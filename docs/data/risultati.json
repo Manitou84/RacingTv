@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-29T11:24:04.141Z",
+  "aggiornato": "2026-11-29T19:28:06.731Z",
   "motogp": {
     "fonte": "Motosprint",
     "gare": [
@@ -210,6 +210,17 @@
           "marco-bezzecchi",
           "jorge-martin",
           "raul-fernandez"
+        ]
+      },
+      {
+        "url": "https://www.motosprint.it/live/moto-gp/gran-premio-di-valencia-901819",
+        "gp": "Gran Premio di Valencia",
+        "circuito": "Comunitat Valenciana - Ricardo Tormo",
+        "data": "2026-11-29",
+        "podio": [
+          "raul-fernandez",
+          "marc-marquez",
+          "pedro-acosta"
         ]
       }
     ]
@@ -423,6 +434,17 @@
         "podio": [
           "max-verstappen",
           "lando-norris",
+          "oscar-piastri"
+        ]
+      },
+      {
+        "url": "https://www.autosprint.it/live/formula-1/gran-premio-del-qatar-900070",
+        "gp": "Gran Premio del Qatar",
+        "circuito": "Lusail International Circuit",
+        "data": "2026-11-29",
+        "podio": [
+          "kimi-antonelli",
+          "george-russell",
           "oscar-piastri"
         ]
       }

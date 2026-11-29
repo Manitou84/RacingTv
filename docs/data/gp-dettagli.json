@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-29T11:24:04.141Z",
+  "aggiornato": "2026-11-29T19:28:06.731Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -967,7 +967,7 @@
         ],
         "sprint": [],
         "futuro": false,
-        "letto": "2026-11-29T11:24:04.141Z"
+        "letto": "2026-11-29T19:28:06.731Z"
       },
       "2026_Valencian_motorcycle_Grand_Prix": {
         "data": "2026-11-29",
@@ -977,11 +977,22 @@
           "chi": "Marco Bezzecchi",
           "tempo": "1:27.844"
         },
-        "giroVeloce": null,
-        "podio": [],
-        "sprint": [],
-        "futuro": true,
-        "letto": "2026-11-29T11:24:04.141Z"
+        "giroVeloce": {
+          "chi": "Raúl Fernández",
+          "tempo": "1:29.458"
+        },
+        "podio": [
+          "Raúl Fernández",
+          "Marc Márquez",
+          "Pedro Acosta"
+        ],
+        "sprint": [
+          "Marco Bezzecchi",
+          "Jorge Martín",
+          "Enea Bastianini"
+        ],
+        "futuro": false,
+        "letto": "2026-11-29T19:28:06.731Z"
       },
       "2026_Thailand_motorcycle_Grand_Prix": {
         "data": "2026-03-01",
@@ -2065,11 +2076,18 @@
           "chi": "George Russell",
           "tempo": "1:21.695"
         },
-        "giroVeloce": null,
-        "podio": [],
+        "giroVeloce": {
+          "chi": "Kimi Antonelli",
+          "tempo": "1:25.407"
+        },
+        "podio": [
+          "Kimi Antonelli",
+          "George Russell",
+          "Oscar Piastri"
+        ],
         "sprint": [],
-        "futuro": true,
-        "letto": "2026-11-29T11:24:04.141Z"
+        "futuro": false,
+        "letto": "2026-11-29T19:28:06.731Z"
       },
       "2026_Abu_Dhabi_Grand_Prix": {
         "data": null,

@@ -1,6 +1,14 @@
 {
-  "aggiornato": "2026-11-29T11:24:04.141Z",
+  "aggiornato": "2026-11-29T19:28:06.731Z",
   "articoli": [
+    {
+      "fonte": "Sky Sport",
+      "titolo": "MotoGP, test Valencia 2026: orari e dove vederli in tv e streaming | Sky Sport",
+      "url": "https://sport.sky.it/motogp/2026/11/29/motogp-test-valencia-2026-orari-dove-vedere",
+      "gp": null,
+      "serie": "motogp",
+      "sessioni": []
+    },
     {
       "fonte": "OA Sport",
       "titolo": "Quando la MotoGP su TV8 oggi, GP Valencia 2026: programma differita gara in chiaro",
@@ -76,28 +84,6 @@
       ]
     },
     {
-      "fonte": "Sky Sport",
-      "titolo": "F1, orari GP Qatar: dove vederlo su Sky e Now in tv, streaming e repliche | Sky Sport",
-      "url": "https://sport.sky.it/formula-1/2026/11/27/formula-1-orari-gp-qatar-2026",
-      "gp": "GP Qatar",
-      "serie": "f1",
-      "sessioni": [
-        "F1 Gara 2026-11-29T16:00:00.000Z"
-      ]
-    },
-    {
-      "fonte": "Sky Sport",
-      "titolo": "Formula 1, orari GP Qatar 2026 a Losail: dove vedere la F1 in tv | Sky Sport",
-      "url": "https://sport.sky.it/formula-1/2026/11/25/f1-orari-gp-qatar-2026-losail",
-      "gp": "GP Qatar",
-      "serie": "f1",
-      "sessioni": [
-        "F1 Prove libere 3 2026-11-28T14:30:00.000Z",
-        "F1 Qualifiche 2026-11-28T18:00:00.000Z",
-        "F1 Gara 2026-11-29T16:00:00.000Z"
-      ]
-    },
-    {
       "fonte": "OA Sport",
       "titolo": "Quando la F1 su TV8 oggi, GP Qatar 2026: orario gara, differita in chiaro",
       "url": "https://www.oasport.it/2026/11/a-che-ora-la-f1-su-tv8-oggi-gp-qatar-2026-programma-gara-differita-in-chiaro/",
@@ -169,20 +155,6 @@
       "sessioni": [
         "F1 Prove libere 1 2026-11-27T13:30:00.000Z",
         "F1 Prove libere 2 2026-11-27T17:00:00.000Z"
-      ]
-    },
-    {
-      "fonte": "OA Sport",
-      "titolo": "F1, GP Qatar 2026: gli orari del fine settimana dalle prove libere alla gara. Guida Sky e TV8",
-      "url": "https://www.oasport.it/2026/11/f1-gp-qatar-2026-gli-orari-del-fine-settimana-dalle-prove-libere-alla-gara-guida-sky-e-tv8/",
-      "gp": "GP Qatar",
-      "serie": "f1",
-      "sessioni": [
-        "F1 Prove libere 1 2026-11-27T13:30:00.000Z",
-        "F1 Prove libere 2 2026-11-27T17:00:00.000Z",
-        "F1 Prove libere 3 2026-11-28T14:30:00.000Z",
-        "F1 Qualifiche 2026-11-28T18:00:00.000Z TV8 diretta 2026-11-28T18:00:00.000Z",
-        "F1 Gara 2026-11-29T16:00:00.000Z TV8 diretta 2026-11-29T16:00:00.000Z"
       ]
     }
   ]

@@ -1,6 +1,186 @@
 {
-  "aggiornato": "2026-11-29T11:24:04.141Z",
+  "aggiornato": "2026-11-29T19:28:06.731Z",
   "articoli": [
+    {
+      "id": "4d04e0382cc5",
+      "serie": "motogp",
+      "titolo": "Domenicali sul sostituto di Marc: “Non sarà né facile né indolore trovarlo”",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/29-9343376/domenicali_sul_sostituto_di_marc_non_sar_n_facile_n_indolore_trovarlo",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T19:28:06.731Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/29/170141880-8c67d2b9-b1e5-46a7-bb14-4c8ed5bd83ea.jpg",
+      "sommario": "Il CEO Ducati è arrivato a Valencia per l’ultima gara stagionale della MotoGP e salutare sia Marquez che Bagnaia e per trovare il nuovo pilota che affiancherà Acosta"
+    },
+    {
+      "id": "dc32f51c9ca9",
+      "serie": "motogp",
+      "titolo": "Quale futuro per Marc Márquez? Spunta l'idea della Academy come Rossi",
+      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9343374/quale_futuro_per_marc_mrquez_spunta_l_idea_della_academy_come_rossi",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T19:28:06.731Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/29/164251350-f7580d34-b8d9-430d-89f6-276b655aa91c.jpg",
+      "sommario": "Nell'ultima conferenza stampa della carriera, il ducatista apre la porta: \"Cerco di aiutare Quiles il più possibile, valuterò se in futuro vorrò espandere questo progetto\""
+    },
+    {
+      "id": "8e6717ce8ec0",
+      "serie": "motogp",
+      "titolo": "Marquez aveva già (involontariamente) spoilerato il suo futuro?",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/29-9339512/marquez_aveva_gi_involontariamente_spoilerato_il_suo_futuro_",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T19:28:06.731Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/153630163-84c58fab-1d55-4ce2-9df1-8e36b112837c.jpg",
+      "sommario": "Lo spagnolo, nel gioco della composizione della griglia 2027 dello scorso febbraio, non si era messo in nessun team. Profezia su quanto annunciato oggi o semplice gioco goliardico?\n"
+    },
+    {
+      "id": "3658a2fbb2f3",
+      "serie": "motogp",
+      "titolo": "Fernandez vince a Valencia su un Marquez mai domo, 4° Bezzecchi",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/29-9342906/fernandez_vince_a_valencia_su_un_marquez_mai_domo_4_bezzecchi",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T19:28:06.731Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/29/140109223-a0d0d88a-81f5-455b-afe6-c2751e01d817.jpg",
+      "sommario": "Raul trionfa in solitaria davanti ad un Marc autore di un’ultima gara eccellente. Acosta completa il podio, top ten per Bastianini e Di Giannantonio. Aprilia vince il titolo costruttori\n"
+    },
+    {
+      "id": "5ce08a5e3e19",
+      "serie": "motogp",
+      "titolo": "Ducati disegna l'era post-Marc Márquez: le parole di Mauro Grassilli",
+      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9342863/ducati_disegna_l_era_post-marc_mrquez_le_parole_di_mauro_grassilli",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T19:28:06.731Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/29/130015430-6d3538b4-e7f5-46db-b98a-b5a661293c92.jpg",
+      "sommario": "Il Direttore Sportivo Ducati Corse: \"Il Team VR46 ci ha dato la massima disponibilità con entrambi i piloti, ora stiamo valutando le opzioni che abbiamo sul tavolo\""
+    },
+    {
+      "id": "631bebd1ad92",
+      "serie": "motogp",
+      "titolo": "Marquez e l’abbraccio della sua gente: “Il Marc pilota finisce oggi, ma la persona resta con voi”",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/29-9342785/marquez_e_labbraccio_della_sua_gente_il_marc_pilota_finisce_oggi_ma_la_persona_resta_con_voi",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T19:28:06.731Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/29/122837541-2b758e9f-032b-4232-82ce-39875582a7b8.jpeg",
+      "sommario": "Lo spagnolo ha vissuto un toccante incontro con i suoi fans, in una Valencia che continua a ribollire per lui\n"
+    },
+    {
+      "id": "6428aaf672bc",
+      "serie": "motogp",
+      "titolo": "Bezzecchi: “Mi aspettavo di più, ma ero in difficoltà sin dai primi giri”",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/bezzecchi-mi-aspettavo-di-piu-ma-ero-in-difficolta-sin-dai-primi-giri.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T18:57:15.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bezzecchi-gp-valencia.jpg?itok=XyEevjvl",
+      "sommario": "“Questo era il massimo che potessi fare. Ho tentato un attacco disperato su Marc, ma sapevo di averne meno di lui. Che effetto fa essere vice-Campione? Nessuno, ma è meglio che arrivare terzo”"
+    },
+    {
+      "id": "a19715afa478",
+      "serie": "motogp",
+      "titolo": "Di Giannantonio: \"Con Ducati una relazione di amore e odio, intensissima\"",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/di-giannantonio-con-ducati-una-relazione-di-amore-e-odio-intensissima.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T18:20:28.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/img-8740.jpg?itok=z08DUHj7",
+      "sommario": "\"La Desmosedici è stata la mia bimba per 5 anni, in KTM entrerò in punta di piedi. La storia con VR46 è stata incredibile, stiamo facendo festa come avessimo vinto un Mondiale\""
+    },
+    {
+      "id": "45e15021c2a2",
+      "serie": "motogp",
+      "titolo": "Acosta: \"Marc meritava di finire da campione, senza che nessuno gli rompesse le palle\"",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/acosta-marc-meritava-di-finire-da-campione-senza-che-nessuno-gli-rompesse-le-palle.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T18:18:46.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/acosta-valencia-26.jpg?itok=MvVirz4I",
+      "sommario": "\"E' la prima volta nella mia vita che non ho lottato all'ultimo giro. Marc può sedere al tavolo con leggende come Jordan e Phelps. Ha preso la decisione giusta, dieci titoli non sono uno scherzo, merita di riposarsi\""
+    },
+    {
+      "id": "fca023ec753e",
+      "serie": "motogp",
+      "titolo": "Marquez: \"L'avevo promesso a mio nonno, non avrei tirato la corda fino a spezzarla\"",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/marquez-lavevo-promesso-a-mio-nonno-non-avrei-tirato-la-corda-fino-a-spezzarla.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T17:24:54.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-ambience.jpg?itok=_FVvizUA",
+      "sommario": "\"Ero al limite e avevo paura di farmi ancora male. Possibilità che ritorni? Zero. Abbracciare mio fratello Alex dopo la gara il momento più bello della mia carriera\""
+    },
+    {
+      "id": "12882527817c",
+      "serie": "motogp",
+      "titolo": "Fernandez: “Sognavo di lottare con Marquez prima della fine della stagione”",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/fernandez-sognavo-di-lottare-con-marquez-prima-della-fine-della-stagione.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T16:56:39.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/fernandez-podio-valencia.jpg?itok=fBzm4ha2",
+      "sommario": "“Nel 2013 ho visto Marc vincere il suo primo titolo e oggi ho duellato con lui per la vittoria: è incredibile! Se mi avesse ripreso e superato l’avrei accettato, perché non avevo altro da dare”"
+    },
+    {
+      "id": "8053a5c4ed8a",
+      "serie": "motogp",
+      "titolo": "Domenicali: “Non è scontato che Marquez faccia i test martedì con Ducati”",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/domenicali-non-e-scontato-che-marquez-faccia-i-test-martedi-con-ducati.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T16:24:59.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/09/MotoGP/generic/domenicali-marquez.jpg?itok=I3qFAIhz",
+      "sommario": "“Vedremo se entro martedì riusciremo a trovare un sostituto. Di certo Marc può fare anche un giro e mezzo. Lui avrà un posto speciale in Ducati”"
+    },
+    {
+      "id": "0dfa429328be",
+      "serie": "motogp",
+      "titolo": "Martin: \"Nel 2025 avrei voluto ammazzare Boselli e Rivola! Ora mi mancheranno\"",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/martin-nel-2025-avrei-voluto-ammazzare-boselli-e-rivola-ora-mi-mancheranno.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T16:20:03.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/img-8734.jpg?itok=HDtyQ4Ei",
+      "sommario": "\"Con Aprilia siamo riusciti a cambiare le cose. Tornare a lotta per il titolo per me è già stata una vittoria. Yamaha? Sono impaziente, ma so che soffriremo un pò\""
+    },
+    {
+      "id": "b5f8f6a48474",
+      "serie": "motogp",
+      "titolo": "Bastianini: \"Un posto in più sul podio senza Marquez? È la realtà dei fatti\"",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/bastianini-un-posto-in-piu-sul-podio-senza-marquez-e-la-realta-dei-fatti.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T16:17:37.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/enea_0.jpg?itok=2OdBVssb",
+      "sommario": "Enea saluta la KTM e si prepara al debutto sull'Aprilia: \"È sempre stato un onore poter sfidare Marc. Sarà diverso senza di lui. Martedì sarà come un nuovo debutto per tanti piloti, cambia tutto\""
+    },
+    {
+      "id": "75f45fb89677",
+      "serie": "motogp",
+      "titolo": "Fabio Quartararo saluta la Yamaha e cita la lezione di Marc Márquez: «puoi sempre tornare al vertice»",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/quartararo-yamaha-la-piu-grande-lezione-lho-imparata-da-marc-marquez.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T15:40:17.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/quartararo_1.jpg?itok=3wwRvzbm",
+      "sommario": "\"Guardando i suoi video ho imparato a non arrendermi, soprattutto nei momenti difficili. A fine gara volevo solo fare il burnout più bello\""
+    },
+    {
+      "id": "0ba06d53be16",
+      "serie": "motogp",
+      "titolo": "LIVE Bar Sport alle 19:00 - Marquez, l'ultimo spettacolo",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/live-bar-sport-alle-19-00-marquez-lultimo-spettacolo.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T14:54:13.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-bs-sito.jpg?itok=yU_qI1X4",
+      "sommario": "VIDEO - Marc saluta la MotoGP con un secondo posto e una gara da protagonista. Aprilia conquista il Mondiale Costruttori grazie alla vittoria di Raul Fernandez. Ne parliamo questa sera con Carlo Pernat."
+    },
+    {
+      "id": "44acd650b92f",
+      "serie": "motogp",
+      "titolo": "Carlos Ezpeleta: \"Il ritiro di Marquez ci ha sorpreso, ma non temiamo un calo della MotoGP\"",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/carlos-ezpeleta-il-ritiro-di-marquez-ci-ha-sorpreso-ma-non-temiamo-un-calo-della-motogp.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T14:18:36.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/carlos-ezpeleta.jpeg?itok=q7bCFyGt",
+      "sommario": "Il numero due della MotoGP guarda al futuro del campionato dopo l'addio di Marc: \"È successo anche con Valentino Rossi. Il nostro compito è creare nuovi personaggi\""
+    },
+    {
+      "id": "f5b35cdb3855",
+      "serie": "motogp",
+      "titolo": "Aprilia, titolo Costruttori MotoGP a Valencia: Raúl Fernández firma il 56° mondiale di Noale",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/aprilia-sul-tetto-del-mondo-a-valencia-conquista-anche-il-titolo-costruttori.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T14:14:48.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/whatsapp-image-2026-11-29-at-14-57-58.jpeg?itok=AR3J0sb4",
+      "sommario": "La vittoria di Raul Fernandez regala alla Casa di Noale il 56° titolo mondiale della sua storia. Rivola: “Chiudere l'era delle 1.000cc con la consapevolezza di aver progettato la moto migliore ha un valore enorme”"
+    },
     {
       "id": "1a8b40bf3a19",
       "serie": "motogp",
@@ -3820,186 +4000,6 @@
       "data": "2026-11-13T12:20:07.167Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/13/121156358-97a8d8c6-59bd-42cd-85f9-7a59b8df548c.jpg",
       "sommario": "Il giudizio di Lewis sul livello dei giovani piloti in griglia è molto positivo e le parole sembrano quasi \"rispondere\" a un giudizio molto diverso espresso da Alonso"
-    },
-    {
-      "id": "a8922843fc32",
-      "serie": "motogp",
-      "titolo": "Chicho Lorenzo: “Marquez ha qualcosa che Rossi e gli altri non avevano”",
-      "link": "https://www.gpone.com/it/2026/11/13/motogp/chicho-lorenzo-marquez-ha-qualcosa-che-rossi-e-gli-altri-non-avevano.html",
-      "fonte": "GPOne",
-      "data": "2026-11-13T12:17:55.000Z",
-      "immagine": "",
-      "sommario": "Non soltanto talento e velocità: secondo il padre di Jorge, Marc possiede un carattere eccezionale e un rapporto con il rischio che gli permette di trasformare le cadute in esperienza"
-    },
-    {
-      "id": "1cd642dcae15",
-      "serie": "motogp",
-      "titolo": "Aprilia 850 in video: Savadori mostra la MotoGP 2027 e ringrazia il test team",
-      "link": "https://www.gpone.com/it/2026/11/13/motogp/savadori-dice-grazie-al-test-team-e-mostra-laprilia-850-in-azione.html",
-      "fonte": "GPOne",
-      "data": "2026-11-13T11:40:04.000Z",
-      "immagine": "",
-      "sommario": "Test conclusi a Jerez, Lorenzo ha voluto rendere merito a chi lavora dietro le quinte e ha pubblicato un breve video della RS-GP 2027 in azione"
-    },
-    {
-      "id": "83f25376292e",
-      "serie": "motogp",
-      "titolo": "La folle sfida di RedBull: MotoGP, F1, Rally, Truck e Motoslitta tutti contro tutti sul ghiaccio!",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/13-9291089/la_folle_sfida_di_redbull_motogp_f1_rally_truck_e_motoslitta_tutti_contro_tutti_sul_ghiaccio_",
-      "fonte": "Motosprint",
-      "data": "2026-11-13T11:22:22.686Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/13/101438465-598546f0-8214-49f6-a2b6-ca9194e44835.jpg",
-      "sommario": "A rappresentare le due ruote è stata la KTM RC16 guidata da Dani Pedrosa che ha saputo difendersi egregiamente grazie a chiodi lunghi più di 3 cm sulle ruote"
-    },
-    {
-      "id": "5f74a618a06a",
-      "serie": "f1",
-      "titolo": "Antonelli, prima a San Siro con vittoria: maglia azzurra e capelli tricolori pronti a tornare",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/13-9290090/antonelli_prima_a_san_siro_con_vittoria_maglia_azzurra_e_capelli_tricolori_pronti_a_tornare",
-      "fonte": "Autosprint",
-      "data": "2026-11-13T11:22:22.686Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/12/232314208-c5dc59e6-b803-4549-90cd-0e1e0a0a58b4.jpeg",
-      "sommario": "Il campione del mondo di F1 ha assistito al successo dell’Italia sulla Francia insieme a Malagò. Per lui una maglia della Nazionale personalizzata con il numero 12"
-    },
-    {
-      "id": "ff16bcec0c14",
-      "serie": "f1",
-      "titolo": "GP Las Vegas: orari TV e dove vedere la F1",
-      "link": "https://www.autosprint.it/news/formula1/f1-orari-tv/2026/11/13-9290952/gp_las_vegas_orari_tv_e_dove_vedere_la_f1",
-      "fonte": "Autosprint",
-      "data": "2026-11-13T11:22:22.686Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/13/103107658-6c05045b-e900-47d3-8f6e-3871e3444e4c.jpg",
-      "sommario": "Ventunesimo appuntamento della stagione 2026 per la nuova Formula 1. Tutti gli orari di prove libere, qualifiche e gara in diretta su Sky, Now e in differita su TV8"
-    },
-    {
-      "id": "83f22d7fc975",
-      "serie": "motogp",
-      "titolo": "Addio a Piero Gagni, dalla Regolarità ai Mondiali di Lawson e Stoner: una vita per le moto",
-      "link": "https://www.gpone.com/it/2026/11/13/motogp/addio-a-piero-gagni-dalla-regolarita-ai-mondiali-di-lawson-e-stoner-una-vita-per-le-moto.html",
-      "fonte": "GPOne",
-      "data": "2026-11-13T10:51:19.000Z",
-      "immagine": "",
-      "sommario": "E' scomparso in seguito ad un incidente a 75 anni uno dei più grandi meccanici del motomondiale, ex campione lui stesso"
-    },
-    {
-      "id": "7a93396590b3",
-      "serie": "motogp",
-      "titolo": "Crutchlow: \"Col talento e l'ambizione di Marc è difficile porgli dei limiti\"",
-      "link": "https://www.gpone.com/it/2026/11/13/motogp/crutchlow-il-talento-e-lambizione-di-marc-rendono-difficile-porgli-dei-limiti.html",
-      "fonte": "GPOne",
-      "data": "2026-11-13T10:20:29.000Z",
-      "immagine": "",
-      "sommario": "In Qatar il britannico commenta la stagione di Marc, il recupero ed il suo ritorno ai massimi livelli. \"Non smette mai di stupirmi, ha saputo sfruttare le opportunità, non lo si può mai dare per spacciato\""
-    },
-    {
-      "id": "c3869ec04c6e",
-      "serie": "motogp",
-      "titolo": "Bagnaia punta al recupero last minute per Portimao, Pirro e Lecuona in stand-by",
-      "link": "https://www.gpone.com/it/2026/11/13/motogp/bagnaia-punta-al-recupero-last-minute-per-portimao-pirro-e-lecuona-in-stand-by.html",
-      "fonte": "GPOne",
-      "data": "2026-11-13T10:17:42.000Z",
-      "immagine": "",
-      "sommario": "Reduce dall’intervento al piede, il pilota piemontese vuole provare a correre in Portogallo. Ducati intanto ha già il Piano B pronto"
-    },
-    {
-      "id": "73c542cb84f6",
-      "serie": "motogp",
-      "titolo": "MotoGP, Kimi Antonelli è sicuro: “Bezzecchi lotterà per il mondiale 2027”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/13-9290690/motogp_kimi_antonelli_sicuro_bezzecchi_lotter_per_il_mondiale_2027",
-      "fonte": "Motosprint",
-      "data": "2026-11-13T09:25:00.858Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/13/084656762-542a615a-dd8b-4ddd-8f41-a45f73f3af12.jpg",
-      "sommario": "Il campione del mondo di Formula 1, grande amico di Marco, ha parlato di lui durante un evento a San Marino: “E’ uno dei miei migliori amici, bellissimo vederlo vincere in Qatar”"
-    },
-    {
-      "id": "44bb59c90ed2",
-      "serie": "f1",
-      "titolo": "Formula 1, un business da capogiro: corre il valore degli 11 team",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/13-9290190/formula_1_un_business_da_capogiro_corre_il_valore_degli_11_team",
-      "fonte": "Autosprint",
-      "data": "2026-11-13T09:25:00.858Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/13/083842078-e48d29c8-74e0-4c43-bda2-2b68438fa24d.jpg",
-      "sommario": "L'incremento percentuale rispetto al 2025 oscilla tra il 30 e il 67% rendendo la F1 un affare secondo solo a NFL e NBA. Ferrari la squadra che vale di più"
-    },
-    {
-      "id": "dad6dff18771",
-      "serie": "f1",
-      "titolo": "Come funzionano i controlli antidoping in F1, il caso di Gasly è esemplare",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/13-9289933/come_funzionano_i_controlli_antidoping_in_f1_il_caso_di_gasly_esemplare",
-      "fonte": "Autosprint",
-      "data": "2026-11-13T09:25:00.858Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/13/082126913-5453f090-7db2-4fa7-b26a-456aedea225e.jpg",
-      "sommario": "Non se ne parla mai, ma anche nel Circus vengono effettuate le analisi per scovare l'eventuale uso di sostanze proibite da parte dei piloti. L'ultima volta è stata in Brasile"
-    },
-    {
-      "id": "9a333817a800",
-      "serie": "motogp",
-      "titolo": "VIDEO - Pedrosa re del ghiaccio: con la KTM batte anche una Formula 1",
-      "link": "https://www.gpone.com/it/2026/11/13/motogp/video-pedrosa-re-del-ghiaccio-con-la-ktm-batte-anche-una-formula-1.html",
-      "fonte": "GPOne",
-      "data": "2026-11-13T08:42:00.000Z",
-      "immagine": "",
-      "sommario": "Lo spagnolo conquista la Red Bull Ultimate Winter Race su un lago ghiacciato del Wisconsin. Una RC16 con 507 chiodi, una monoposto da F1, un’auto da rally, un truck e una motoslitta: gli ingredienti per una sfida decisam"
-    },
-    {
-      "id": "4f149c40759a",
-      "serie": "motogp",
-      "titolo": "ESPN trasmetterà la MotoGP negli Stati Uniti e in America Latina dal 2027",
-      "link": "https://www.gpone.com/it/2026/11/12/motogp/espn-trasmettera-la-motogp-negli-stati-uniti-e-in-america-latina-dal-2027.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T17:55:58.000Z",
-      "immagine": "",
-      "sommario": "L’emittente garantirà la copertura delle gare nel continente americano nel prossimo biennio. Carlos Ezpeleta: “È la piattaforma ideale per continuare ad ampliare la diffusione della MotoGP”"
-    },
-    {
-      "id": "8a3aea1b4248",
-      "serie": "motogp",
-      "titolo": "Bulega e Ducati piegano Savadori e Aprilia nei test di Jerez",
-      "link": "https://www.gpone.com/it/2026/11/12/motogp/bulega-e-ducati-piegano-savadori-e-aprilia-nei-test-di-jerez.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T17:31:44.000Z",
-      "immagine": "",
-      "sommario": "Nicolò chiude davanti a tutti la seconda giornata, rifilando tre decimi alla RS-GP di Lorenzo. 3° Pol Espargarò. Pirro con la Panigale V4 a 3”7 dalla Ducati MotoGP 850. Fermo Lecuona"
-    },
-    {
-      "id": "711d5841d6ac",
-      "serie": "f1",
-      "titolo": "Kimi Antonelli: “Bezzecchi è uno dei miei migliori amici. Nel 2027 lotterà per il mondiale”",
-      "link": "https://www.gpone.com/it/2026/11/12/formula-1/kimi-antonelli-bezzecchi-e-uno-dei-miei-migliori-amici-nel-2027-lottera-per-il-mondiale.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T15:26:03.000Z",
-      "immagine": "",
-      "sommario": "\"Ne abbiamo parlato anche insieme e credo che questa stagione gli abbia insegnato tantissimo, soprattutto perché so quanto sia difficile confrontarsi con un pilota come Marc Marquez\""
-    },
-    {
-      "id": "bf4e4b9bbc2f",
-      "serie": "sbk",
-      "titolo": "Althea non si ferma e ci sarà: Giombini al via del Mondiale con la Ducati V2",
-      "link": "https://www.gpone.com/it/2026/11/12/wsbk/althea-non-si-ferma-e-ci-sara-giombini-al-via-del-mondiale-con-la-ducati-v2.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T15:23:43.000Z",
-      "immagine": "",
-      "sommario": "Nonostante la scomparsa di Genesio Bevilacqua ad inizio anno, la squadra sarà al via del prossimo mondiale SuperSport con una new entry"
-    },
-    {
-      "id": "a637bf5343d7",
-      "serie": "f1",
-      "titolo": "F1 in Qatar e Abu Dhabi, Fia e squadre daranno libertà di scelta al personale",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/12-9289474/f1_in_qatar_e_abu_dhabi_fia_e_squadre_daranno_libert_di_scelta_al_personale",
-      "fonte": "Autosprint",
-      "data": "2026-11-12T14:46:07.392Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/12/142223012-df7cf083-e150-46c5-807c-992950b9e607.jpg",
-      "sommario": "Il personale della Federazione potrà rinunciare alle ultime due trasferte, una linea di libertà di scelta personale anticipata anche da Ferrari e Mercedes"
-    },
-    {
-      "id": "7bff18799044",
-      "serie": "motogp",
-      "titolo": "Marquez e Acosta insieme in rosso: appuntamento il 18 gennaio per Campioni in Pista",
-      "link": "https://www.gpone.com/it/2026/11/12/motogp/marquez-e-acosta-insieme-in-rosso-appuntamento-il-18-gennaio-per-campioni-in-pista.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T14:30:12.000Z",
-      "immagine": "",
-      "sommario": "Fissata la data della presentazione del team Ducati a Madonna di Campiglio. Sul palco la nuova coppia formata da Marc e Pedro e la Desmosedici 850"
     }
   ]
 }

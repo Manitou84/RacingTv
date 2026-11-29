@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-29T11:24:04.141Z",
+  "aggiornato": "2026-11-29T19:28:06.731Z",
   "_fonte": "Wikipedia (inglese)",
   "stagioni": {
     "2021|MotoGP World Championship": {
@@ -10042,37 +10042,37 @@
         {
           "pos": 1,
           "nome": "Marc Márquez",
-          "punti": 439
+          "punti": 459
         },
         {
           "pos": 2,
           "nome": "Marco Bezzecchi",
-          "punti": 406
+          "punti": 419
         },
         {
           "pos": 3,
           "nome": "Jorge Martín",
-          "punti": 405
+          "punti": 416
         },
         {
           "pos": 4,
           "nome": "Pedro Acosta",
-          "punti": 318
+          "punti": 334
         },
         {
           "pos": 5,
           "nome": "Ai Ogura",
-          "punti": 315
+          "punti": 325
         },
         {
           "pos": 6,
           "nome": "Fabio Di Giannantonio",
-          "punti": 301
+          "punti": 308
         },
         {
           "pos": 7,
           "nome": "Raúl Fernández",
-          "punti": 283
+          "punti": 308
         },
         {
           "pos": 8,
@@ -10087,12 +10087,12 @@
         {
           "pos": 10,
           "nome": "Enea Bastianini",
-          "punti": 159
+          "punti": 167
         },
         {
           "pos": 11,
           "nome": "Fermín Aldeguer",
-          "punti": 139
+          "punti": 148
         },
         {
           "pos": 12,
@@ -10102,17 +10102,17 @@
         {
           "pos": 13,
           "nome": "Luca Marini",
-          "punti": 124
+          "punti": 125
         },
         {
           "pos": 14,
           "nome": "Fabio Quartararo",
-          "punti": 85
+          "punti": 87
         },
         {
           "pos": 15,
           "nome": "Diogo Moreira",
-          "punti": 78
+          "punti": 82
         },
         {
           "pos": 16,
@@ -10122,17 +10122,17 @@
         {
           "pos": 17,
           "nome": "Johann Zarco",
-          "punti": 63
+          "punti": 66
         },
         {
           "pos": 18,
-          "nome": "Jack Miller",
-          "punti": 34
+          "nome": "Joan Mir",
+          "punti": 39
         },
         {
           "pos": 19,
-          "nome": "Joan Mir",
-          "punti": 33
+          "nome": "Jack Miller",
+          "punti": 34
         },
         {
           "pos": 20,
@@ -10162,7 +10162,7 @@
         {
           "pos": 25,
           "nome": "Pol Espargaró",
-          "punti": 6
+          "punti": 11
         },
         {
           "pos": 26,
@@ -10209,52 +10209,52 @@
         {
           "pos": 1,
           "nome": "Aprilia Racing",
-          "punti": 811
+          "punti": 835
         },
         {
           "pos": 2,
           "nome": "Ducati Lenovo Team",
-          "punti": 619
+          "punti": 639
         },
         {
           "pos": 3,
           "nome": "SuperFile Trackhouse MotoGP Team",
-          "punti": 598
+          "punti": 633
         },
         {
           "pos": 4,
           "nome": "Red Bull KTM Factory Racing",
-          "punti": 447
+          "punti": 463
         },
         {
           "pos": 5,
           "nome": "Pertamina Enduro VR46 Racing Team",
-          "punti": 374
+          "punti": 381
         },
         {
           "pos": 6,
           "nome": "BK8 Gresini Racing MotoGP",
-          "punti": 365
+          "punti": 374
         },
         {
           "pos": 7,
           "nome": "Red Bull KTM Tech3",
-          "punti": 182
+          "punti": 195
         },
         {
           "pos": 8,
           "nome": "Honda HRC Castrol",
-          "punti": 165
+          "punti": 172
         },
         {
           "pos": 9,
           "nome": "LCR Honda",
-          "punti": 141
+          "punti": 148
         },
         {
           "pos": 10,
           "nome": "Monster Energy Yamaha MotoGP Team",
-          "punti": 116
+          "punti": 118
         },
         {
           "pos": 11,
@@ -10262,7 +10262,7 @@
           "punti": 52
         }
       ],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|Moto2 World Championship": {
@@ -10270,12 +10270,12 @@
         {
           "pos": 1,
           "nome": "Manuel González",
-          "punti": 286.5
+          "punti": 302.5
         },
         {
           "pos": 2,
           "nome": "Izan Guevara",
-          "punti": 282
+          "punti": 302
         },
         {
           "pos": 3,
@@ -10295,52 +10295,52 @@
         {
           "pos": 6,
           "nome": "Senna Agius",
-          "punti": 191
+          "punti": 216
         },
         {
           "pos": 7,
           "nome": "Filip Salač",
-          "punti": 162
+          "punti": 170
         },
         {
           "pos": 8,
+          "nome": "Celestino Vietti",
+          "punti": 156
+        },
+        {
+          "pos": 9,
           "nome": "Alonso López",
           "punti": 154.5
         },
         {
-          "pos": 9,
-          "nome": "Celestino Vietti",
-          "punti": 146
-        },
-        {
           "pos": 10,
           "nome": "Daniel Muñoz",
-          "punti": 122
+          "punti": 131
         },
         {
           "pos": 11,
           "nome": "Collin Veijer",
-          "punti": 96.5
+          "punti": 98.5
         },
         {
           "pos": 12,
           "nome": "Álex Escrig",
-          "punti": 90
+          "punti": 95
         },
         {
           "pos": 13,
           "nome": "Tony Arbolino",
-          "punti": 82.5
+          "punti": 88.5
         },
         {
           "pos": 14,
           "nome": "Adrián Huertas",
-          "punti": 64
+          "punti": 75
         },
         {
           "pos": 15,
           "nome": "Barry Baltus",
-          "punti": 61
+          "punti": 68
         },
         {
           "pos": 16,
@@ -10350,7 +10350,7 @@
         {
           "pos": 17,
           "nome": "Deniz Öncü",
-          "punti": 47.5
+          "punti": 51.5
         },
         {
           "pos": 18,
@@ -10360,17 +10360,17 @@
         {
           "pos": 19,
           "nome": "Luca Lunetta",
-          "punti": 27
+          "punti": 40
         },
         {
           "pos": 20,
-          "nome": "Ayumu Sasaki",
-          "punti": 26
+          "nome": "Ángel Piqueras",
+          "punti": 27
         },
         {
           "pos": 21,
-          "nome": "Ángel Piqueras",
-          "punti": 24
+          "nome": "Ayumu Sasaki",
+          "punti": 26
         },
         {
           "pos": 22,
@@ -10385,7 +10385,7 @@
         {
           "pos": 24,
           "nome": "Arón Canet",
-          "punti": 19.5
+          "punti": 20.5
         },
         {
           "pos": 25,
@@ -10452,17 +10452,17 @@
         {
           "pos": 3,
           "nome": "Blu Cru Pramac Yamaha Moto2",
-          "punti": 302.5
+          "punti": 322.5
         },
         {
           "pos": 4,
           "nome": "[d]",
-          "punti": 254.5
+          "punti": 257.5
         },
         {
           "pos": 7,
           "nome": "SpeedRS Team",
-          "punti": 173
+          "punti": 196
         },
         {
           "pos": 8,
@@ -10471,23 +10471,23 @@
         },
         {
           "pos": 9,
-          "nome": "Red Bull KTM Ajo",
-          "punti": 152.5
+          "nome": "Reds Fantic Racing",
+          "punti": 156.5
         },
         {
           "pos": 10,
-          "nome": "Reds Fantic Racing",
-          "punti": 143.5
+          "nome": "Red Bull KTM Ajo",
+          "punti": 154.5
         },
         {
           "pos": 11,
           "nome": "Klint Racing Team",
-          "punti": 91
+          "punti": 96
         },
         {
           "pos": 12,
           "nome": "Elf Marc VDS Racing Team",
-          "punti": 67
+          "punti": 72
         },
         {
           "pos": 13,
@@ -10495,7 +10495,7 @@
           "punti": 46
         }
       ],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|Moto3 World Championship": {
@@ -10675,22 +10675,22 @@
         {
           "pos": 1,
           "nome": "CFMoto Aspar Team",
-          "punti": 558
+          "punti": 583
         },
         {
           "pos": 2,
           "nome": "Red Bull KTM Ajo",
-          "punti": 441
+          "punti": 470
         },
         {
           "pos": 4,
           "nome": "Leopard Racing",
-          "punti": 288
+          "punti": 297
         },
         {
           "pos": 5,
           "nome": "Red Bull KTM Tech3",
-          "punti": 240
+          "punti": 251
         },
         {
           "pos": 9,
@@ -10700,10 +10700,10 @@
         {
           "pos": 11,
           "nome": "Sic58 Squadra Corse",
-          "punti": 70
+          "punti": 75
         }
       ],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|Superbike World Championship": {
@@ -10860,7 +10860,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|Formula One World Championship": {
@@ -10868,47 +10868,47 @@
         {
           "pos": 1,
           "nome": "Kimi Antonelli",
-          "punti": 402
+          "punti": 427
         },
         {
           "pos": 2,
           "nome": "Max Verstappen",
-          "punti": 304
+          "punti": 316
         },
         {
           "pos": 3,
-          "nome": "Lewis Hamilton",
-          "punti": 267
+          "nome": "George Russell",
+          "punti": 282
         },
         {
           "pos": 4,
-          "nome": "George Russell",
-          "punti": 264
+          "nome": "Lewis Hamilton",
+          "punti": 275
         },
         {
           "pos": 5,
           "nome": "Lando Norris",
-          "punti": 264
+          "punti": 274
         },
         {
           "pos": 6,
           "nome": "Charles Leclerc",
-          "punti": 250
+          "punti": 256
         },
         {
           "pos": 7,
           "nome": "Oscar Piastri",
-          "punti": 167
+          "punti": 182
         },
         {
           "pos": 8,
           "nome": "Isack Hadjar",
-          "punti": 122
+          "punti": 126
         },
         {
           "pos": 9,
           "nome": "Liam Lawson",
-          "punti": 89
+          "punti": 91
         },
         {
           "pos": 10,
@@ -10933,7 +10933,7 @@
         {
           "pos": 14,
           "nome": "Gabriel Bortoleto",
-          "punti": 14
+          "punti": 15
         },
         {
           "pos": 15,
@@ -10995,27 +10995,27 @@
         {
           "pos": 1,
           "nome": "Mercedes",
-          "punti": 666
+          "punti": 709
         },
         {
           "pos": 2,
           "nome": "Ferrari",
-          "punti": 517
+          "punti": 531
         },
         {
           "pos": 3,
           "nome": "Red Bull Racing",
-          "punti": 440
+          "punti": 456
         },
         {
           "pos": 4,
           "nome": "McLaren",
-          "punti": 431
+          "punti": 456
         },
         {
           "pos": 5,
           "nome": "Racing Bulls",
-          "punti": 114
+          "punti": 116
         },
         {
           "pos": 6,
@@ -11030,7 +11030,7 @@
         {
           "pos": 8,
           "nome": "Audi",
-          "punti": 28
+          "punti": 29
         },
         {
           "pos": 9,
@@ -11048,35 +11048,35 @@
           "punti": 0
         }
       ],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|FIA Formula 2 Championship": {
       "piloti": [
         {
           "pos": 1,
-          "nome": "Rafael Câmara",
-          "punti": 207
+          "nome": "Alex Dunne",
+          "punti": 219
         },
         {
           "pos": 2,
           "nome": "Nikola Tsolov",
-          "punti": 205
+          "punti": 213
         },
         {
           "pos": 3,
-          "nome": "Alex Dunne",
-          "punti": 193
+          "nome": "Rafael Câmara",
+          "punti": 207
         },
         {
           "pos": 4,
           "nome": "Gabriele Minì",
-          "punti": 165
+          "punti": 175
         },
         {
           "pos": 5,
           "nome": "Noel León",
-          "punti": 139
+          "punti": 157
         },
         {
           "pos": 6,
@@ -11091,37 +11091,37 @@
         {
           "pos": 8,
           "nome": "Joshua Dürksen",
-          "punti": 98
+          "punti": 100
         },
         {
           "pos": 9,
-          "nome": "Kush Maini",
-          "punti": 90
+          "nome": "Laurens van Hoepen",
+          "punti": 96
         },
         {
           "pos": 10,
-          "nome": "Laurens van Hoepen",
-          "punti": 90
+          "nome": "Kush Maini",
+          "punti": 94
         },
         {
           "pos": 11,
+          "nome": "Ritomo Miyata",
+          "punti": 82
+        },
+        {
+          "pos": 12,
           "nome": "Tasanapol Inthraphuvasak",
           "punti": 71
         },
         {
-          "pos": 12,
-          "nome": "Ritomo Miyata",
-          "punti": 70
-        },
-        {
           "pos": 13,
-          "nome": "Rafael Villagómez",
-          "punti": 43
+          "nome": "Oliver Goethe",
+          "punti": 55
         },
         {
           "pos": 14,
-          "nome": "Oliver Goethe",
-          "punti": 40
+          "nome": "Rafael Villagómez",
+          "punti": 43
         },
         {
           "pos": 15,
@@ -11136,7 +11136,7 @@
         {
           "pos": 17,
           "nome": "Sebastián Montoya",
-          "punti": 30
+          "punti": 31
         },
         {
           "pos": 18,
@@ -11182,10 +11182,15 @@
           "pos": 26,
           "nome": "Nico Pino",
           "punti": 0
+        },
+        {
+          "pos": 27,
+          "nome": "Freddie Slater",
+          "punti": 0
         }
       ],
       "costruttori": [],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|FIA Formula 3 Championship": {
@@ -11367,7 +11372,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|Super Formula Championship": {
@@ -11504,7 +11509,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|Supersport World Championship": {
@@ -11787,7 +11792,7 @@
           "punti": 5
         }
       ],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     },
     "2026|British Superbike Championship": {
@@ -12015,7 +12020,7 @@
           "punti": 0
         }
       ],
-      "letta": "2026-11-29T11:24:04.141Z",
+      "letta": "2026-11-29T19:28:06.731Z",
       "tentativi": 0
     }
   },
@@ -12075,7 +12080,7 @@
     "2026|Moto3 World Championship": "34 piloti, 6 costruttori",
     "2026|Superbike World Championship": "30 piloti, 0 costruttori",
     "2026|Formula One World Championship": "25 piloti, 11 costruttori",
-    "2026|FIA Formula 2 Championship": "26 piloti, 0 costruttori",
+    "2026|FIA Formula 2 Championship": "27 piloti, 0 costruttori",
     "2026|FIA Formula 3 Championship": "35 piloti, 0 costruttori",
     "2026|Super Formula Championship": "26 piloti, 0 costruttori",
     "2026|Supersport World Championship": "47 piloti, 8 costruttori",

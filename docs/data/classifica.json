@@ -1,7 +1,7 @@
 {
-  "aggiornato": "2026-11-29T11:24:04.141Z",
+  "aggiornato": "2026-11-29T19:28:06.731Z",
   "motogp": {
-    "aggiornato": "2026-11-29T11:24:04.141Z",
+    "aggiornato": "2026-11-29T19:28:06.731Z",
     "fonte": "Motosprint",
     "piloti": [
       {
@@ -9,49 +9,49 @@
         "slug": "marc-marquez",
         "nome": "M. Marquez",
         "team": "Ducati Lenovo Team",
-        "punti": 439
+        "punti": 459
       },
       {
         "pos": 2,
         "slug": "marco-bezzecchi",
         "nome": "M. Bezzecchi",
         "team": "Aprilia Racing Team",
-        "punti": 406
+        "punti": 419
       },
       {
         "pos": 3,
         "slug": "jorge-martin",
         "nome": "J. Martin",
         "team": "Aprilia Racing Team",
-        "punti": 405
+        "punti": 416
       },
       {
         "pos": 4,
         "slug": "pedro-acosta",
         "nome": "P. Acosta",
         "team": "Red Bull KTM Factory Racing",
-        "punti": 318
+        "punti": 334
       },
       {
         "pos": 5,
         "slug": "ai-ogura",
         "nome": "A. Ogura",
         "team": "Trackhouse MotoGP Team",
-        "punti": 315
+        "punti": 325
       },
       {
         "pos": 6,
         "slug": "fabio-di-giannantonio",
         "nome": "F. D. Giannantonio",
         "team": "Pertamina Enduro VR46 Racing Team",
-        "punti": 303
+        "punti": 310
       },
       {
         "pos": 7,
         "slug": "raul-fernandez",
         "nome": "R. fernandez",
         "team": "Trackhouse MotoGP Team",
-        "punti": 283
+        "punti": 308
       },
       {
         "pos": 8,
@@ -72,14 +72,14 @@
         "slug": "enea-bastianini",
         "nome": "E. Bastianini",
         "team": "Red Bull KTM Tech 3",
-        "punti": 159
+        "punti": 167
       },
       {
         "pos": 11,
         "slug": "fermin-aldeguer",
         "nome": "F. Aldeguer",
         "team": "BK8 Gresini Racing MotoGP",
-        "punti": 139
+        "punti": 148
       },
       {
         "pos": 12,
@@ -93,21 +93,21 @@
         "slug": "luca-marini",
         "nome": "L. Marini",
         "team": "Honda HRC Castrol",
-        "punti": 124
+        "punti": 125
       },
       {
         "pos": 14,
         "slug": "fabio-quartararo",
         "nome": "F. Quartararo",
         "team": "Monster Energy Yamaha MotoGP",
-        "punti": 85
+        "punti": 87
       },
       {
         "pos": 15,
         "slug": "diogo-moreira",
         "nome": "D. Moreira",
         "team": "LCR Honda",
-        "punti": 78
+        "punti": 82
       },
       {
         "pos": 16,
@@ -121,21 +121,21 @@
         "slug": "johann-zarco",
         "nome": "J. Zarco",
         "team": "LCR Honda Castrol",
-        "punti": 63
+        "punti": 66
       },
       {
         "pos": 18,
+        "slug": "joan-mir",
+        "nome": "J. Mir",
+        "team": "Honda HRC Castrol",
+        "punti": 39
+      },
+      {
+        "pos": 19,
         "slug": "jack-miller",
         "nome": "J. Miller",
         "team": "Prima Pramac Yamaha",
         "punti": 34
-      },
-      {
-        "pos": 19,
-        "slug": "joan-mir",
-        "nome": "J. Mir",
-        "team": "Honda HRC Castrol",
-        "punti": 33
       },
       {
         "pos": 20,
@@ -170,7 +170,7 @@
         "slug": "pol-espargaro",
         "nome": "P. Espargaro",
         "team": "Red Bull KTM Tech 3",
-        "punti": 6
+        "punti": 11
       },
       {
         "pos": 25,
@@ -240,89 +240,104 @@
       {
         "pos": 1,
         "nome": "Aprilia Racing Team",
-        "punti": 811
+        "punti": 835
       },
       {
         "pos": 2,
         "nome": "Ducati Lenovo Team",
-        "punti": 619
+        "punti": 639
       },
       {
         "pos": 3,
         "nome": "Trackhouse MotoGP Team",
-        "punti": 598
+        "punti": 633
       },
       {
         "pos": 4,
         "nome": "Red Bull KTM Factory Racing",
-        "punti": 447
+        "punti": 463
       },
       {
         "pos": 5,
         "nome": "Pertamina Enduro VR46 Racing Team",
-        "punti": 374
+        "punti": 381
       },
       {
         "pos": 6,
         "nome": "BK8 Gresini Racing MotoGP",
-        "punti": 365
+        "punti": 374
       },
       {
         "pos": 7,
         "nome": "Red Bull KTM Tech 3",
-        "punti": 182
+        "punti": 195
       },
       {
         "pos": 8,
         "nome": "Honda HRC Castrol",
-        "punti": 165
+        "punti": 172
       },
       {
         "pos": 9,
         "nome": "LCR Honda",
-        "punti": 141
+        "punti": 148
       },
       {
         "pos": 10,
         "nome": "Monster Energy Yamaha MotoGP",
-        "punti": 116
+        "punti": 118
       },
       {
         "pos": 11,
         "nome": "Prima Pramac Yamaha",
         "punti": 52
+      },
+      {
+        "pos": 12,
+        "nome": "Yamaha Factory Racing Team",
+        "punti": 2
+      },
+      {
+        "pos": 13,
+        "nome": "Team HRC",
+        "punti": 0
+      },
+      {
+        "pos": 14,
+        "nome": "Red Bull GASGAS Tech3",
+        "punti": 0
       }
     ],
     "costruttori": [
       {
         "pos": 1,
         "nome": "Aprilia",
-        "punti": 610
+        "punti": 635
       },
       {
         "pos": 2,
         "nome": "Ducati",
-        "punti": 594
+        "punti": 614
       },
       {
         "pos": 3,
         "nome": "KTM",
-        "punti": 385
+        "punti": 401
       },
       {
         "pos": 4,
         "nome": "Honda",
-        "punti": 197
+        "punti": 203
       },
       {
         "pos": 5,
         "nome": "Yamaha",
-        "punti": 111
+        "punti": 113
       }
     ]
   },
   "f1": {
-    "aggiornato": "2026-11-29T11:24:04.141Z",
+    "aggiornato": "2026-11-29T19:28:06.731Z",
     "fonte": "Autosprint",
     "piloti": [
       {
@@ -330,63 +345,63 @@
         "slug": "kimi-antonelli",
         "nome": "A. K. Antonelli",
         "team": "Mercedes-AMG Petronas F1 Team",
-        "punti": 402
+        "punti": 427
       },
       {
         "pos": 2,
         "slug": "max-verstappen",
         "nome": "M. Verstappen",
         "team": "Oracle Red Bull Racing",
-        "punti": 304
+        "punti": 316
       },
       {
         "pos": 3,
-        "slug": "lewis-hamilton",
-        "nome": "L. Hamilton",
-        "team": "Scuderia Ferrari HP",
-        "punti": 267
-      },
-      {
-        "pos": 4,
         "slug": "george-russell",
         "nome": "G. Russell",
         "team": "Mercedes-AMG Petronas F1 Team",
-        "punti": 264
+        "punti": 282
+      },
+      {
+        "pos": 4,
+        "slug": "lewis-hamilton",
+        "nome": "L. Hamilton",
+        "team": "Scuderia Ferrari HP",
+        "punti": 275
       },
       {
         "pos": 5,
         "slug": "lando-norris",
         "nome": "L. Norris",
         "team": "McLaren Mastercard F1 Team",
-        "punti": 264
+        "punti": 274
       },
       {
         "pos": 6,
         "slug": "charles-leclerc",
         "nome": "C. Leclerc",
         "team": "Scuderia Ferrari HP",
-        "punti": 250
+        "punti": 256
       },
       {
         "pos": 7,
         "slug": "oscar-piastri",
         "nome": "O. Piastri",
         "team": "McLaren Mastercard F1 Team",
-        "punti": 167
+        "punti": 182
       },
       {
         "pos": 8,
         "slug": "isack-hadjar",
         "nome": "I. Hadjar",
         "team": "Oracle Red Bull Racing",
-        "punti": 122
+        "punti": 126
       },
       {
         "pos": 9,
         "slug": "liam-lawson",
         "nome": "L. Lawson",
         "team": "Visa Cash App Racing Bulls Formula One Team",
-        "punti": 89
+        "punti": 91
       },
       {
         "pos": 10,
@@ -421,7 +436,7 @@
         "slug": "gabriel-bortoleto",
         "nome": "G. Bortoleto",
         "team": "Audi Revolut F1 Team",
-        "punti": 14
+        "punti": 15
       },
       {
         "pos": 15,
@@ -506,27 +521,27 @@
       {
         "pos": 1,
         "nome": "Mercedes-AMG Petronas F1 Team",
-        "punti": 666
+        "punti": 709
       },
       {
         "pos": 2,
         "nome": "Scuderia Ferrari HP",
-        "punti": 517
+        "punti": 531
       },
       {
         "pos": 3,
         "nome": "Oracle Red Bull Racing",
-        "punti": 440
+        "punti": 456
       },
       {
         "pos": 4,
         "nome": "McLaren Mastercard F1 Team",
-        "punti": 431
+        "punti": 456
       },
       {
         "pos": 5,
         "nome": "Visa Cash App Racing Bulls Formula One Team",
-        "punti": 114
+        "punti": 116
       },
       {
         "pos": 6,
@@ -541,7 +556,7 @@
       {
         "pos": 8,
         "nome": "Audi Revolut F1 Team",
-        "punti": 28
+        "punti": 29
       },
       {
         "pos": 9,
@@ -561,7 +576,7 @@
     ]
   },
   "sbk": {
-    "aggiornato": "2026-11-29T11:24:04.141Z",
+    "aggiornato": "2026-11-29T19:28:06.731Z",
     "fonte": "Wikipedia",
     "piloti": [
       {
