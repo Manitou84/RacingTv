@@ -1,6 +1,116 @@
 {
-  "aggiornato": "2026-11-29T02:31:07.546Z",
+  "aggiornato": "2026-11-29T11:24:04.141Z",
   "articoli": [
+    {
+      "id": "1a8b40bf3a19",
+      "serie": "motogp",
+      "titolo": "Da campione a campione: Ferran Torres a Valencia per vedere l'ultima gara di Márquez",
+      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9342702/da_campione_a_campione_ferran_torres_a_valencia_per_vedere_l_ultima_gara_di_mrquez",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T11:24:04.141Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/29/110418123-2f38d351-5c54-4434-898a-d8bf9a3708e9.jpg",
+      "sommario": "L'attaccante del Paris Saint-Germain, decisivo nella finale dei Mondiali con il gol dell'1-0, si trova al \"Ricardo Tormo\" per essere testimone dell'ultima gara del ducatista"
+    },
+    {
+      "id": "ccf292b589d7",
+      "serie": "motogp",
+      "titolo": "Chi è il GOAT della MotoGP per Marc Marquez?",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/29-9339520/chi_il_goat_della_motogp_per_marc_marquez_",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T11:24:04.141Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/27/155309682-e749ed61-136f-4468-9fd6-a3d3f0c8bbbd.jpg",
+      "sommario": "I social del sito motogp.com hanno posto una serie di domande allo spagnolo sui grandi di ogni sport. Cosa avrà risposto a quella fatidica?\n"
+    },
+    {
+      "id": "eb72ab90e2a6",
+      "serie": "motogp",
+      "titolo": "MotoGP, diretta GP Valencia: griglia di partenza, risultati e gara LIVE",
+      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9342610/motogp_diretta_gp_valencia_griglia_di_partenza_risultati_e_gara_live",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T11:24:04.141Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/29/101000279-5c1c49cd-b042-473e-ada2-7f24f76b2b95.jpg",
+      "sommario": "Seguite con noi il Gran Premio domenicale conclusivo della stagione. Un momento storico, trattandosi dell'ultima gara della carriera per Marc Marquez"
+    },
+    {
+      "id": "8a58670c47f2",
+      "serie": "motogp",
+      "titolo": "Alex Marquez alza bandiera bianca: non correrà l’ultima gara insieme a Marc",
+      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9342588/alex_marquez_alza_bandiera_bianca_non_correr_lultima_gara_insieme_a_marc",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T11:24:04.141Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/29/083317890-05f1ef4c-69b1-409c-b437-f67824dfcda9.jpg",
+      "sommario": "Il pilota del team Gresini ha accusato problemi di salute che l’hanno costretto ad una visita in ospedale. Non correrà quindi nel GP d’addio del fratello"
+    },
+    {
+      "id": "24fe826cff14",
+      "serie": "f1",
+      "titolo": "Wolff mette a zittire Antonelli e annuncia: \"In gara nessun ordine di scuderia\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/11/29-9342249/wolff_mette_a_zittire_antonelli_e_annuncia_in_gara_nessun_ordine_di_scuderia",
+      "fonte": "Autosprint",
+      "data": "2026-11-29T11:24:04.141Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/28/213042549-24b8ba84-e511-4b25-b88e-69b7c257bef7.jpg",
+      "sommario": "In Qatar l'italiano si è visto soffiare una pole quasi certa dal compagno di squadra Russell lamentandosene poi via radio e in fase di interviste "
+    },
+    {
+      "id": "f9927b66efc8",
+      "serie": "motogp",
+      "titolo": "Valencia: Warm Up d'oro per Marquez, livrea celebrativa e miglior tempo",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/valencia-warm-up-doro-per-marquez-livrea-celebrativa-e-miglior-tempo.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T09:10:48.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-oro.jpeg?itok=NI1zMqnR",
+      "sommario": "Temperature autunnali per l'ultimo turno di prove. Marc ha preceduto Raul Fernandez, Di Giannantonio e Bezzecchi"
+    },
+    {
+      "id": "dc5cae1b9997",
+      "serie": "motogp",
+      "titolo": "Una Ducati d'oro per Marc Marquez a Valencia",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/una-ducati-doro-per-marc-marquez-a-valencia.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T08:46:06.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-oro001.jpeg?itok=nDGjfdvb",
+      "sommario": "L'ultima danza del campione spagnolo sarà in sella ad una Desmosedici decisamente particolare. Ecco il saluto di Borgo Panigale a Marc"
+    },
+    {
+      "id": "14fe158f3a27",
+      "serie": "motogp",
+      "titolo": "Di Giannantonio spiega a Marquez perché non era alla conferenza di addio",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/di-giannantonio-spiega-a-marquez-perche-non-era-alla-conferenza-di-addio.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T08:11:08.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-digiannatonio-podio.jpg?itok=1hpe9-dy",
+      "sommario": "VIDEO - Fabio ha voluto complimentarsi di persona con Marc e ha giustificato la sua assenza: \"la mia fidanzata stava male\""
+    },
+    {
+      "id": "9a73a4b7aead",
+      "serie": "motogp",
+      "titolo": "Lucchinelli: \"Lorenzo l'unico con le palle, gli altri hanno vinto senza Marquez\"",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/lucchinelli-lorenzo-lunico-con-le-palle-gli-altri-hanno-vinto-senza-marquez.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T08:10:12.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2017/article/gallery/06/06-Mugello/lucchinelli02.jpg?itok=SSC4TPzJ",
+      "sommario": "L'ex iridato della 500 teme che ci vorrà molto tempo prima di rivedere un talento come Marc o Valentino Rossi: \"Bisogna che rinasca un campione in fretta, perché ho 72 anni\"."
+    },
+    {
+      "id": "5dfba3de4c51",
+      "serie": "motogp",
+      "titolo": "ULTIM'ORA - MotoGP, Alex Marquez salta Valencia: in ospedale per un broncospasmo",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/ultimora-motogp-alex-marquez-salta-valencia-in-ospedale-per-un-broncospasmo.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T07:45:05.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/alex.jpg?itok=PWiMP4BD",
+      "sommario": "Il pilota del team Gresini Racing è stato costretto a lasciare il circuito per sottoporsi ad accertamenti in ospedale. Non potrà così condividere la griglia di partenza con il fratello Marc nell'ultimo GP della sua carri"
+    },
+    {
+      "id": "49a2aa5ff89c",
+      "serie": "motogp",
+      "titolo": "LIVE - La diretta del Gran Premio MotoGP di Valencia, ultima gara di Marc Marquez",
+      "link": "https://www.gpone.com/it/2026/11/29/motogp/live-la-diretta-del-gran-premio-motogp-di-valencia.html",
+      "fonte": "GPOne",
+      "data": "2026-11-29T07:29:14.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-live-gp_1.jpg?itok=h1M5H8sp",
+      "sommario": "L'ultimo GP della carriera di Marc Marquez, l'ultima gara delle MotoGP da 1000cc e il duello tra Aprilia e Ducati per il titolo Costruttori. Bezzecchi dalla pole, si parte alle 14:00."
+    },
     {
       "id": "4c74f572ecc6",
       "serie": "motogp",
@@ -3890,116 +4000,6 @@
       "data": "2026-11-12T14:30:12.000Z",
       "immagine": "",
       "sommario": "Fissata la data della presentazione del team Ducati a Madonna di Campiglio. Sul palco la nuova coppia formata da Marc e Pedro e la Desmosedici 850"
-    },
-    {
-      "id": "936acdd3f9ba",
-      "serie": "sbk",
-      "titolo": "Doppia gara a Spa e un nuovo format: tutte le novità del Mondiale Endurance 2027",
-      "link": "https://www.gpone.com/it/2026/11/12/wsbk/doppia-gara-a-spa-e-un-nuovo-format-tutte-le-novita-del-mondiale-endurance-2027.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T13:23:57.000Z",
-      "immagine": "",
-      "sommario": "Svelato il calendario della prossima stagione dell’EWC, che passerà da quattro a cinque appuntamenti. Cambia anche il programma delle 24 Ore e delle Qualifiche, a partire dal Round a Le Mans"
-    },
-    {
-      "id": "28726d46538c",
-      "serie": "motogp",
-      "titolo": "Ritorno con podio per Raúl Fernández, pedina importante per Aprilia in vista del gran finale",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/12-9288748/ritorno_con_podio_per_ral_fernndez_pedina_importante_per_aprilia_in_vista_del_gran_finale",
-      "fonte": "Motosprint",
-      "data": "2026-11-12T12:21:01.718Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/12/104709107-0338001d-9297-416b-bac9-21899d0fb5cb.jpeg",
-      "sommario": "Il madrileno, vista la sua conclamata velocità anche dopo l'infortunio alla mano, potrebbe rivelarsi fondamentale sia per la lotta nel Costruttori che del campionato team"
-    },
-    {
-      "id": "f6ea8aeb2db1",
-      "serie": "f1",
-      "titolo": "Russell lancia un'opportunità per i giovani kartisti",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/12-9288308/russell_lancia_un_opportunit_per_i_giovani_kartisti",
-      "fonte": "Autosprint",
-      "data": "2026-11-12T11:26:19.911Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/12/093251839-11e014e0-628d-4ba4-96f0-ea4d35b4c9aa.jpg",
-      "sommario": "Il pilota Mercedes lancia la GR63 Academy a Silverstone: 25 giovani kartisti selezionati per un campionato finanziato e un percorso verso il motorsport"
-    },
-    {
-      "id": "6f53a8850ead",
-      "serie": "sbk",
-      "titolo": "Vierge-Ducati: primo contatto con la Panigale con vista Aragon!",
-      "link": "https://www.gpone.com/it/2026/11/12/wsbk/vierge-ducati-primo-contatto-con-la-panigale-con-vista-aragon.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T10:23:04.000Z",
-      "immagine": "",
-      "sommario": "Lo spagnolo debutterà in pista nei test di Valencia di dicembre, ma oggi sarà già in azione al Motorland con la Ducati V4-S"
-    },
-    {
-      "id": "4c99fa032839",
-      "serie": "motogp",
-      "titolo": "La rimonta di Marc Marquez: scacco matto in 7 Gran Premi",
-      "link": "https://www.gpone.com/it/2026/11/12/motogp/la-rimonta-di-marc-marquez-scacco-matto-in-7-gran-premi.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T09:40:30.000Z",
-      "immagine": "",
-      "sommario": "Portimao potrebbe incoronare lo spagnolo campione per la 10ª volta. Ha recuperato 102 punti, il precedente record erano i 91 di Bagnaia"
-    },
-    {
-      "id": "6cb6629062d8",
-      "serie": "sbk",
-      "titolo": "Non solo Petrucci: il MotoAmerica vuole anche Alvaro Bautista!",
-      "link": "https://www.gpone.com/it/2026/11/12/wsbk/non-solo-petrucci-il-motoamerica-vuole-anche-alvaro-bautista.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T09:26:37.000Z",
-      "immagine": "",
-      "sommario": "Per lo spagnolo potrebbe esserci una Ducati V4 ad attenderlo per il 2027. Ecco qual è la pista per portare Alvaro negli States e chi lo vorrebbe"
-    },
-    {
-      "id": "4d4d8a2fbd1b",
-      "serie": "motogp",
-      "titolo": "MotoGP, l’altro confronto: Ducati e Aprilia vicinissime nel mondiale Costruttori",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/12-9288139/motogp_laltro_confronto_ducati_e_aprilia_vicinissime_nel_mondiale_costruttori",
-      "fonte": "Motosprint",
-      "data": "2026-11-12T09:26:31.023Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/12/090032959-4a618ac3-bc65-4f20-a0ce-53207258bba7.jpg",
-      "sommario": "Mentre per il titolo piloti Marquez ha ormai preso il largo ed è prossimo a festeggiare il titolo, per quel che riguarda le Case la lotta per il primato è ancora serrata"
-    },
-    {
-      "id": "f6fadcc812c2",
-      "serie": "motogp",
-      "titolo": "MotoGP, Valentino Rossi: \"C’è stato il rischio che mia figlia nascesse nel giorno di Marquez\".",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/12-9287060/motogp_valentino_rossi_c_stato_il_rischio_che_mia_figlia_nascesse_nel_giorno_di_marquez_",
-      "fonte": "Motosprint",
-      "data": "2026-11-12T09:26:31.023Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/11/135803272-7e8e49c6-bcf9-4a8e-ae62-61b9cd4a669d.jpg",
-      "sommario": "Il nove volte campione del mondo ha raccontato con ironia il timore che la primogenita potesse nascere il 17 febbraio, condividendo così il compleanno con il suo storico rivale"
-    },
-    {
-      "id": "365b2fecf17f",
-      "serie": "f1",
-      "titolo": "Antonelli a Brackley per la festa Mercedes, l'omaggio all'amico Valentino e all'Italia",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/12-9287927/antonelli_a_brackley_per_la_festa_mercedes_l_omaggio_all_amico_valentino_e_all_italia",
-      "fonte": "Autosprint",
-      "data": "2026-11-12T08:12:33.055Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/12/080555688-b3582908-4681-4b5a-9bbf-07d2504c10c9.jpg",
-      "sommario": "Lo aveva promesso nelle scorse settimane e lo ha fatto. In fabbrica, in Inghilterra, Andrea Kimi si è presentato con i capelli multicolor "
-    },
-    {
-      "id": "d449ddf6a973",
-      "serie": "f1",
-      "titolo": "Formula 1, il caso Ocon non è isolato: chi non ha concluso la sua stagione?",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/12-9287757/formula_1_il_caso_ocon_non_isolato_chi_non_ha_concluso_la_sua_stagione_",
-      "fonte": "Autosprint",
-      "data": "2026-11-12T08:12:33.055Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/12/080432617-97c5533a-b3f3-4306-8b31-2d77638bb877.jpg",
-      "sommario": "L’addio anticipato di Ocon riporta alla memoria alcune delle separazioni più clamorose della storia recente della F1: chi ha perso il volante prima del previsto?"
-    },
-    {
-      "id": "695f295f8dc3",
-      "serie": "motogp",
-      "titolo": "Jorge Lorenzo furioso con i media: “Supera ogni limite di manipolazione giornalistica”",
-      "link": "https://www.gpone.com/it/2026/11/12/motogp/jorge-lorenzo-furioso-con-i-media-supera-ogni-limite-di-manipolazione-giornalistica.html",
-      "fonte": "GPOne",
-      "data": "2026-11-12T07:38:27.000Z",
-      "immagine": "",
-      "sommario": "Jorge denuncia la diffusione di notizie false e titoli che tirano in ballo Valentino Rossi, mai nominato nelle sue dichiarazioni su Márquez e Agostini: “Questo tipo di condotta dovrebbe essere severamente punito!”"
     }
   ]
 }
