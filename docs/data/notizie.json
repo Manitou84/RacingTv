@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-29T19:28:06.731Z",
+  "aggiornato": "2026-11-30T01:31:31.026Z",
   "articoli": [
     {
       "id": "4d04e0382cc5",
@@ -230,6 +230,16 @@
       "data": "2026-11-29T11:24:04.141Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/28/213042549-24b8ba84-e511-4b25-b88e-69b7c257bef7.jpg",
       "sommario": "In Qatar l'italiano si è visto soffiare una pole quasi certa dal compagno di squadra Russell lamentandosene poi via radio e in fase di interviste "
+    },
+    {
+      "id": "2120ea8640dd",
+      "serie": "motogp",
+      "titolo": "Marc Márquez dalla parte dei piloti: servono soluzioni per il 2027",
+      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9344202/marc_mrquez_dalla_parte_dei_piloti_servono_soluzioni_per_il_2027",
+      "fonte": "Motosprint",
+      "data": "2026-11-29T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/29/194151085-f94a2f54-e04e-4381-9d9a-16e5902eab29.jpg",
+      "sommario": "A margine dell'ultima giornata da pilota MotoGP, il campione del mondo tende una mano: \"Offro il mio aiuto per trovare una soluzione per il nuovo format: bisogna preservare i piloti\""
     },
     {
       "id": "f9927b66efc8",
@@ -3990,16 +4000,6 @@
       "data": "2026-11-13T12:52:55.000Z",
       "immagine": "",
       "sommario": "Tutto dovrebbe essere pronto in tempo per il Gran Premio della MotoGP, ma l'Argentina si prepara anche al ritorno della F1"
-    },
-    {
-      "id": "b941a9a25c4a",
-      "serie": "f1",
-      "titolo": "Hamilton dalla parte dei giovani piloti: non voglio parlarne male come fanno altri",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/13-9291601/hamilton_dalla_parte_dei_giovani_piloti_non_voglio_parlarne_male_come_fanno_altri",
-      "fonte": "Autosprint",
-      "data": "2026-11-13T12:20:07.167Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/13/121156358-97a8d8c6-59bd-42cd-85f9-7a59b8df548c.jpg",
-      "sommario": "Il giudizio di Lewis sul livello dei giovani piloti in griglia è molto positivo e le parole sembrano quasi \"rispondere\" a un giudizio molto diverso espresso da Alonso"
     }
   ]
 }

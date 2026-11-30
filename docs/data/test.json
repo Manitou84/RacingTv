@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-29T19:28:06.731Z",
+  "aggiornato": "2026-11-30T01:31:31.026Z",
   "motogp": [
     {
       "id": "motogp-shakedown-sepang-2026",
@@ -50,7 +50,8 @@
       "circuito": "Circuit Ricardo Tormo",
       "dal": "2026-12-01",
       "al": "2026-12-01",
-      "classifiche": []
+      "classifiche": [],
+      "url": "https://www.motosprint.it/live/moto-gp/valencia-test-949382"
     },
     {
       "id": "motogp-shakedown-sepang-2027",

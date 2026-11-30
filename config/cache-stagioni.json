@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-29T19:28:06.731Z",
+  "aggiornato": "2026-11-30T01:31:31.026Z",
   "_fonte": "Wikipedia (inglese)",
   "stagioni": {
     "2021|MotoGP World Championship": {
@@ -10067,7 +10067,7 @@
         {
           "pos": 6,
           "nome": "Fabio Di Giannantonio",
-          "punti": 308
+          "punti": 310
         },
         {
           "pos": 7,
@@ -10156,13 +10156,13 @@
         },
         {
           "pos": 24,
-          "nome": "Augusto Fernández",
-          "punti": 6
+          "nome": "Pol Espargaró",
+          "punti": 11
         },
         {
           "pos": 25,
-          "nome": "Pol Espargaró",
-          "punti": 11
+          "nome": "Augusto Fernández",
+          "punti": 6
         },
         {
           "pos": 26,
@@ -10262,7 +10262,7 @@
           "punti": 52
         }
       ],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|Moto2 World Championship": {
@@ -10379,13 +10379,13 @@
         },
         {
           "pos": 23,
-          "nome": "Zonta van den Goorbergh",
-          "punti": 20
+          "nome": "Arón Canet",
+          "punti": 20.5
         },
         {
           "pos": 24,
-          "nome": "Arón Canet",
-          "punti": 20.5
+          "nome": "Zonta van den Goorbergh",
+          "punti": 20
         },
         {
           "pos": 25,
@@ -10495,7 +10495,7 @@
           "punti": 46
         }
       ],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|Moto3 World Championship": {
@@ -10703,7 +10703,7 @@
           "punti": 75
         }
       ],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|Superbike World Championship": {
@@ -10860,7 +10860,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|Formula One World Championship": {
@@ -11048,7 +11048,7 @@
           "punti": 0
         }
       ],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|FIA Formula 2 Championship": {
@@ -11190,7 +11190,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|FIA Formula 3 Championship": {
@@ -11372,7 +11372,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|Super Formula Championship": {
@@ -11509,7 +11509,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|Supersport World Championship": {
@@ -11792,7 +11792,7 @@
           "punti": 5
         }
       ],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     },
     "2026|British Superbike Championship": {
@@ -12020,7 +12020,7 @@
           "punti": 0
         }
       ],
-      "letta": "2026-11-29T19:28:06.731Z",
+      "letta": "2026-11-30T01:31:31.026Z",
       "tentativi": 0
     }
   },
