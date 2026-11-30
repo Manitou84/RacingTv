@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-30T01:31:31.026Z",
+  "aggiornato": "2026-11-30T10:56:05.069Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -896,7 +896,7 @@
           "Fabio Di Giannantonio"
         ],
         "futuro": true,
-        "letto": "2026-11-29T02:31:07.546Z"
+        "letto": "2026-11-30T10:56:05.069Z"
       },
       "2026_Malaysian_motorcycle_Grand_Prix": {
         "data": "2026-11-01",
@@ -965,9 +965,13 @@
           "Jorge Martín",
           "Raúl Fernández"
         ],
-        "sprint": [],
+        "sprint": [
+          "Marco Bezzecchi",
+          "Raúl Fernández",
+          "Álex Márquez"
+        ],
         "futuro": false,
-        "letto": "2026-11-30T01:31:31.026Z"
+        "letto": "2026-11-30T10:56:05.069Z"
       },
       "2026_Valencian_motorcycle_Grand_Prix": {
         "data": "2026-11-29",
@@ -992,7 +996,7 @@
           "Enea Bastianini"
         ],
         "futuro": false,
-        "letto": "2026-11-30T01:31:31.026Z"
+        "letto": "2026-11-30T10:56:05.069Z"
       },
       "2026_Thailand_motorcycle_Grand_Prix": {
         "data": "2026-03-01",
@@ -1609,7 +1613,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-11-29T02:31:07.546Z"
+        "letto": "2026-11-30T10:56:05.069Z"
       }
     },
     "2026": {
@@ -1664,7 +1668,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-11-29T02:31:07.546Z"
+        "letto": "2026-11-30T10:56:05.069Z"
       },
       "2026_Australian_Grand_Prix": {
         "data": "2026-03-08",
@@ -2087,7 +2091,7 @@
         ],
         "sprint": [],
         "futuro": false,
-        "letto": "2026-11-30T01:31:31.026Z"
+        "letto": "2026-11-30T10:56:05.069Z"
       },
       "2026_Abu_Dhabi_Grand_Prix": {
         "data": null,
@@ -2097,7 +2101,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-11-29T02:31:07.546Z"
+        "letto": "2026-11-30T10:56:05.069Z"
       },
       "2026_Speedway_Grand_Prix": {
         "data": null,
@@ -2107,7 +2111,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-11-29T02:31:07.546Z"
+        "letto": "2026-11-30T10:56:05.069Z"
       }
     }
   }
