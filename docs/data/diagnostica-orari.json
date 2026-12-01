@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-30T23:54:21.236Z",
+  "aggiornato": "2026-12-01T13:50:05.231Z",
   "articoli": [
     {
       "fonte": "Sky Sport",
@@ -8,6 +8,154 @@
       "gp": null,
       "serie": "motogp",
       "sessioni": []
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "Quando la MotoGP su TV8 oggi, GP Valencia 2026: programma differita gara in chiaro",
+      "url": "https://www.oasport.it/2026/11/a-che-ora-la-motogp-su-tv8-oggi-gp-valencia-2026-programma-gara-differita-in-chiaro/",
+      "gp": "GP Valencia",
+      "serie": "motogp",
+      "sessioni": [
+        "MotoGP Warm up 2026-11-29T08:40:00.000Z",
+        "Moto3 Gara 2026-11-29T10:00:00.000Z TV8 differita 2026-11-29T12:55:00.000Z",
+        "Moto2 Gara 2026-11-29T11:15:00.000Z TV8 differita 2026-11-29T14:10:00.000Z",
+        "MotoGP Gara 2026-11-29T13:00:00.000Z TV8 differita 2026-11-29T16:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "MotoGP su TV8, GP Valencia 2026: quando la gara in chiaro, orario e programma",
+      "url": "https://www.oasport.it/2026/11/motogp-su-tv8-gp-valencia-2026-quando-la-gara-in-chiaro-orario-e-programma/",
+      "gp": "GP Valencia",
+      "serie": "motogp",
+      "sessioni": [
+        "MotoGP Warm up 2026-11-29T08:40:00.000Z",
+        "Moto3 Gara 2026-11-29T10:00:00.000Z TV8 differita 2026-11-29T12:55:00.000Z",
+        "Moto2 Gara 2026-11-29T11:15:00.000Z TV8 differita 2026-11-29T14:10:00.000Z",
+        "MotoGP Gara 2026-11-29T13:00:00.000Z TV8 differita 2026-11-29T16:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "Quando la MotoGP oggi in tv, GP Valencia 2026: orari qualifiche e Sprint, streaming, programma TV8",
+      "url": "https://www.oasport.it/2026/11/motogp-oggi-in-tv-gp-valencia-2026-orari-qualifiche-e-sprint-streaming-programma-sky-e-tv8/",
+      "gp": "GP Valencia",
+      "serie": "motogp",
+      "sessioni": [
+        "Moto3 Prove libere 2 2026-11-28T07:40:00.000Z",
+        "Moto2 Prove libere 2 2026-11-28T08:25:00.000Z",
+        "MotoGP Prove libere 2 2026-11-28T09:10:00.000Z",
+        "MotoGP Qualifiche 2026-11-28T09:50:00.000Z TV8 diretta 2026-11-28T09:50:00.000Z",
+        "Moto3 Qualifiche 2026-11-28T11:45:00.000Z TV8 diretta 2026-11-28T11:45:00.000Z",
+        "Moto2 Qualifiche 2026-11-28T12:40:00.000Z TV8 diretta 2026-11-28T12:40:00.000Z",
+        "MotoGP Sprint 2026-11-28T14:00:00.000Z TV8 diretta 2026-11-28T14:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "A che ora la MotoGP su TV8 oggi, GP Valencia 2026: programma qualifiche e Sprint in chiaro",
+      "url": "https://www.oasport.it/2026/11/a-che-ora-la-motogp-su-tv8-oggi-gp-valencia-2026-programma-qualifiche-e-sprint-in-chiaro/",
+      "gp": "GP Valencia",
+      "serie": "motogp",
+      "sessioni": [
+        "Moto3 Prove libere 2 2026-11-28T07:40:00.000Z",
+        "Moto2 Prove libere 2 2026-11-28T08:25:00.000Z",
+        "MotoGP Prove libere 2 2026-11-28T09:10:00.000Z",
+        "MotoGP Qualifiche 2026-11-28T09:50:00.000Z TV8 diretta 2026-11-28T09:50:00.000Z",
+        "Moto3 Qualifiche 2026-11-28T11:45:00.000Z TV8 diretta 2026-11-28T11:45:00.000Z",
+        "Moto2 Qualifiche 2026-11-28T12:40:00.000Z TV8 diretta 2026-11-28T12:40:00.000Z",
+        "MotoGP Sprint 2026-11-28T14:00:00.000Z TV8 diretta 2026-11-28T14:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "MotoGP su TV8, GP Valencia 2026: quando qualifiche e Sprint in chiaro, orari e programma",
+      "url": "https://www.oasport.it/2026/11/motogp-su-tv8-gp-valencia-2026-quando-qualifiche-e-sprint-in-chiaro-orari-e-programma/",
+      "gp": "GP Valencia",
+      "serie": "motogp",
+      "sessioni": [
+        "Moto3 Prove libere 2 2026-11-28T07:40:00.000Z",
+        "Moto2 Prove libere 2 2026-11-28T08:25:00.000Z",
+        "MotoGP Prove libere 2 2026-11-28T09:10:00.000Z",
+        "MotoGP Qualifiche 2026-11-28T09:50:00.000Z TV8 diretta 2026-11-28T09:50:00.000Z",
+        "Moto3 Qualifiche 2026-11-28T11:45:00.000Z TV8 diretta 2026-11-28T11:45:00.000Z",
+        "Moto2 Qualifiche 2026-11-28T12:40:00.000Z TV8 diretta 2026-11-28T12:40:00.000Z",
+        "MotoGP Sprint 2026-11-28T14:00:00.000Z TV8 diretta 2026-11-28T14:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "Quando la F1 su TV8 oggi, GP Qatar 2026: orario gara, differita in chiaro",
+      "url": "https://www.oasport.it/2026/11/a-che-ora-la-f1-su-tv8-oggi-gp-qatar-2026-programma-gara-differita-in-chiaro/",
+      "gp": "GP Qatar",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Gara 2026-11-29T16:00:00.000Z TV8 differita 2026-11-29T20:30:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "F1 su TV8, GP Qatar 2026: quando la gara in chiaro, orario e programma",
+      "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-la-gara-in-chiaro-orario-e-programma/",
+      "gp": "GP Qatar",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Gara 2026-11-29T16:00:00.000Z TV8 diretta 2026-11-29T16:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "Quando la F1 domani in tv, GP Qatar 2026: orario gara, diretta Sky, differita TV8",
+      "url": "https://www.oasport.it/2026/11/quando-la-f1-domani-in-tv-gp-qatar-2026-orario-gara-diretta-sky-differita-tv8/",
+      "gp": "GP Qatar",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Gara 2026-11-29T16:00:00.000Z TV8 differita 2026-11-29T20:30:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "Quando la F1 su TV8 oggi, GP Qatar 2026: orario differita qualifiche in chiaro",
+      "url": "https://www.oasport.it/2026/11/a-che-ora-la-f1-su-tv8-oggi-gp-qatar-2026-programma-qualifiche-differita-in-chiaro/",
+      "gp": "GP Qatar",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Prove libere 3 2026-11-28T14:30:00.000Z",
+        "F1 Qualifiche 2026-11-28T18:00:00.000Z TV8 differita 2026-11-28T20:25:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "A che ora la F1 oggi in tv, GP Qatar 2026: programma FP3 e qualifiche, streaming, differita TV8",
+      "url": "https://www.oasport.it/2026/11/f1-oggi-in-tv-gp-qatar-2026-orari-fp3-e-qualifiche-streaming-programma-sky-e-tv8/",
+      "gp": "GP Qatar",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Prove libere 3 2026-11-28T14:30:00.000Z",
+        "F1 Qualifiche 2026-11-28T18:00:00.000Z TV8 differita 2026-11-28T20:25:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "F1 su TV8, GP Qatar 2026: quando le qualifiche in chiaro, orario e programma",
+      "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-le-qualifiche-in-chiaro-orario-e-programma/",
+      "gp": "GP Qatar",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Prove libere 3 2026-11-28T14:30:00.000Z",
+        "F1 Qualifiche 2026-11-28T18:00:00.000Z TV8 diretta 2026-11-28T18:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "Quando la F1 oggi in tv, GP Qatar 2026: orari prove libere, streaming, programma Sky e TV8",
+      "url": "https://www.oasport.it/2026/11/f1-oggi-in-tv-gp-qatar-2026-orari-prove-libere-streaming-programma-sky-e-tv8/",
+      "gp": "GP Qatar",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Prove libere 1 2026-11-27T13:30:00.000Z",
+        "F1 Prove libere 2 2026-11-27T17:00:00.000Z"
+      ]
     }
   ]
 }
