@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T13:50:05.231Z",
+  "aggiornato": "2026-12-02T12:12:21.729Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -530,6 +530,31 @@
       }
     },
     "2026": {
+      "2026_Qatar_motorcycle_Grand_Prix": {
+        "data": "2026-11-08",
+        "circuito": "lusail",
+        "luogo": "Lusail International Circuit Lusail, Qatar",
+        "pole": {
+          "chi": "Marco Bezzecchi",
+          "tempo": "1:50.028"
+        },
+        "giroVeloce": {
+          "chi": "Marc Márquez",
+          "tempo": "1:52.558"
+        },
+        "podio": [
+          "Marco Bezzecchi",
+          "Marc Márquez",
+          "Raúl Fernández"
+        ],
+        "sprint": [
+          "Marc Márquez",
+          "Fabio Di Giannantonio",
+          "Jorge Martín"
+        ],
+        "futuro": false,
+        "letto": "2026-11-17T23:40:27.668Z"
+      },
       "2026_Italian_motorcycle_Grand_Prix": {
         "data": "2026-05-31",
         "circuito": "mugello",
@@ -923,31 +948,6 @@
         "futuro": false,
         "letto": "2026-11-10T23:58:20.901Z"
       },
-      "2026_Qatar_motorcycle_Grand_Prix": {
-        "data": "2026-11-08",
-        "circuito": "lusail",
-        "luogo": "Lusail International Circuit Lusail, Qatar",
-        "pole": {
-          "chi": "Marco Bezzecchi",
-          "tempo": "1:50.028"
-        },
-        "giroVeloce": {
-          "chi": "Marc Márquez",
-          "tempo": "1:52.558"
-        },
-        "podio": [
-          "Marco Bezzecchi",
-          "Marc Márquez",
-          "Raúl Fernández"
-        ],
-        "sprint": [
-          "Marc Márquez",
-          "Fabio Di Giannantonio",
-          "Jorge Martín"
-        ],
-        "futuro": false,
-        "letto": "2026-11-17T23:40:27.668Z"
-      },
       "2026_Portuguese_motorcycle_Grand_Prix": {
         "data": "2026-11-22",
         "circuito": "portimao",
@@ -996,7 +996,7 @@
           "Enea Bastianini"
         ],
         "futuro": false,
-        "letto": "2026-12-01T13:50:05.231Z"
+        "letto": "2026-12-02T12:12:21.729Z"
       },
       "2026_Thailand_motorcycle_Grand_Prix": {
         "data": "2026-03-01",
@@ -2091,7 +2091,7 @@
         ],
         "sprint": [],
         "futuro": false,
-        "letto": "2026-12-01T13:50:05.231Z"
+        "letto": "2026-12-02T12:12:21.729Z"
       },
       "2026_Abu_Dhabi_Grand_Prix": {
         "data": "2026-12-06",
@@ -2102,7 +2102,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-01T13:50:05.231Z"
+        "letto": "2026-12-02T12:12:21.729Z"
       },
       "2026_Speedway_Grand_Prix": {
         "data": null,

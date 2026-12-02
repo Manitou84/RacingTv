@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T13:50:05.231Z",
+  "aggiornato": "2026-12-02T12:12:21.729Z",
   "weekend": [
     {
       "id": "f1-gp-qatar-2026",
@@ -219,6 +219,56 @@
           "nome": "OA Sport",
           "url": "https://www.oasport.it/2026/11/motogp-su-tv8-gp-valencia-2026-quando-qualifiche-e-sprint-in-chiaro-orari-e-programma/",
           "titolo": "MotoGP su TV8, GP Valencia 2026: quando qualifiche e Sprint in chiaro, orari e programma"
+        }
+      ]
+    },
+    {
+      "id": "f1-gp-abu-dhabi-2026",
+      "serie": "f1",
+      "gp": "GP Abu Dhabi",
+      "sessioni": [
+        {
+          "classe": "F1",
+          "sessione": "Prove libere 1",
+          "inizio": "2026-12-04T09:30:00.000Z",
+          "tv8": null,
+          "fonte": "Sky Sport"
+        },
+        {
+          "classe": "F1",
+          "sessione": "Prove libere 2",
+          "inizio": "2026-12-04T13:00:00.000Z",
+          "tv8": null,
+          "fonte": "Sky Sport"
+        },
+        {
+          "classe": "F1",
+          "sessione": "Prove libere 3",
+          "inizio": "2026-12-05T10:30:00.000Z",
+          "tv8": null,
+          "fonte": "Sky Sport"
+        },
+        {
+          "classe": "F1",
+          "sessione": "Qualifiche",
+          "inizio": "2026-12-05T14:00:00.000Z",
+          "tv8": null,
+          "fonte": "Sky Sport"
+        },
+        {
+          "classe": "F1",
+          "sessione": "Gara",
+          "inizio": "2026-12-06T13:00:00.000Z",
+          "tv8": null,
+          "fonte": "Sky Sport"
+        }
+      ],
+      "tv8Confermati": [],
+      "fonti": [
+        {
+          "nome": "Sky Sport",
+          "url": "https://sport.sky.it/formula-1/2026/12/02/f1-orari-gp-abu-dhabi-2026-yas-marina",
+          "titolo": "Formula 1, orari GP Abu Dhabi 2026 a Yas Marina: dove vedere la F1 in tv | Sky Sport"
         }
       ]
     }

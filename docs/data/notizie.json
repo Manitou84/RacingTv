@@ -1,6 +1,216 @@
 {
-  "aggiornato": "2026-12-01T13:50:05.231Z",
+  "aggiornato": "2026-12-02T12:12:21.729Z",
   "articoli": [
+    {
+      "id": "b21fe2759b23",
+      "serie": "motogp",
+      "titolo": "Più di un terzo incomodo: Honda (e Quartararo) pronti per battere Aprilia e Ducati",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/02-9352463/pi_di_un_terzo_incomodo_honda_e_quartararo_pronti_per_battere_apriiia_e_ducati",
+      "fonte": "Motosprint",
+      "data": "2026-12-02T12:12:21.729Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/02/092143695-08937e56-056b-427c-8dce-d44a92e7d699.jpg",
+      "sommario": "La nuova RC214 V in vetta ai test con Fabio, veloce anche per Moreira, Zarco e Alonso: RS-GP e Desmosedici avvertite"
+    },
+    {
+      "id": "fae3b3e3ede5",
+      "serie": "f1",
+      "titolo": "Verstappen verso un'altra storica 24 Ore per iniziare il suo 2027",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/02-9352363/verstappen_verso_un_altra_storica_24_ore_per_iniziare_il_suo_2027",
+      "fonte": "Autosprint",
+      "data": "2026-12-02T12:12:21.729Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/02/083606839-a0120879-0105-4353-970b-6ea1f15533f8.jpg",
+      "sommario": "Dopo il Nürburgring, Max potrebbe iniziare la prossima stagione con un'altra gara di durata da sommare agli obiettivi del 'Ring e di Spa-Francorchamps"
+    },
+    {
+      "id": "9fe48ab8c152",
+      "serie": "sbk",
+      "titolo": "Alberto Vergani vince la sua battaglia contro il tumore al pancreas",
+      "link": "https://www.gpone.com/it/2026/12/02/wsbk/alberto-vergani-vince-la-sua-battaglia-contro-il-tumore-al-pancreas.html",
+      "fonte": "GPOne",
+      "data": "2026-12-02T11:56:04.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/vergani1.jpg?itok=zsDBW1vy",
+      "sommario": "Quest’oggi Alberto ha lasciato l’Ospedale San Raffaele, dove era ricoverato dalla settimana scorsa per sottoporsi a intervento: finalmente la luce in fondo al tunnel"
+    },
+    {
+      "id": "13e6f82eb693",
+      "serie": "f1",
+      "titolo": "Gran Premio di Abu Dhabi, Yas Marina: gli orari in tv su Sky, TV8 e Now",
+      "link": "https://www.gpone.com/it/2026/12/02/formula-1/gran-premio-di-abu-dhabi-yas-marina-gli-orari-in-tv-su-sky-tv8-e-now.html",
+      "fonte": "GPOne",
+      "data": "2026-12-02T11:43:15.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/FORMULA%201/generic/abu-dhabi-f1.jpg?itok=ypPeigC9",
+      "sommario": "Ultimo appuntamento della stagione per la Formula 1. Tutto il weekend in diretta sulla Pay-TV, in chiaro qualifiche e gara in differita"
+    },
+    {
+      "id": "9fe5111279f5",
+      "serie": "motogp",
+      "titolo": "Senna Agius: “La MotoGP? L'unica cosa simile alla Moto2 sono le Pirelli”",
+      "link": "https://www.gpone.com/it/2026/12/02/motogp/senna-agius-la-motogp-lunica-cosa-simile-alla-moto2-sono-le-pirelli.html",
+      "fonte": "GPOne",
+      "data": "2026-12-02T11:08:08.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/agius-test-valencia-box.jpg?itok=VgzJSbJ8",
+      "sommario": "“Quello che sta sopra le gomme non è paragonabile: l’elettronica cambia tutto. Ho guardato dati tutto il giorno per cercare di imparare dai più esperti”"
+    },
+    {
+      "id": "304a8545e2ec",
+      "serie": "motogp",
+      "titolo": "Gigi Dall'Igna: \"Marc Marquez ha avuto il coraggio di avere paura\"",
+      "link": "https://www.gpone.com/it/2026/12/02/motogp/gigi-dalligna-marc-marquez-ha-avuto-il-coraggio-di-avere-paura.html",
+      "fonte": "GPOne",
+      "data": "2026-12-02T10:29:38.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-team-valencia26.jpg?itok=a1ZjPcub",
+      "sommario": "\"Si è spinto al limite assoluto, raggiungendo un punto insostenibile. Bagnaia è stato il pilastro di un gruppo che ha trasformato Ducati nel punto di riferimento in MotoGP\""
+    },
+    {
+      "id": "c5eceb5c1446",
+      "serie": "motogp",
+      "titolo": "David Alonso: \"Quando Santi mi ha detto 'benvenuto nella giungla' ho riso nel casco\"",
+      "link": "https://www.gpone.com/it/2026/12/02/motogp/david-alonso-quando-santi-mi-ha-detto-benvenuto-nella-giungla-ho-riso-nel-casco.html",
+      "fonte": "GPOne",
+      "data": "2026-12-02T10:06:23.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/alonso-motogp-valencia.jpg?itok=BuZceUt3",
+      "sommario": "Il colombiano all'esordio in MotoGP: \"Mi ha sorpreso alla radio, ha voglia come se fosse al suo primo mondiale. L'aerodinamica fa la differenza, in MotoGP il limite è molto lontano\""
+    },
+    {
+      "id": "2237f2ccb9ce",
+      "serie": "motogp",
+      "titolo": "Meregalli: \"Martin e Ogura sono stati contenti: questa Yamaha ha più velocità\"",
+      "link": "https://www.gpone.com/it/2026/12/02/motogp/meregalli-martin-e-ogura-sono-stati-contenti-questa-yamaha-ha-piu-velocita.html",
+      "fonte": "GPOne",
+      "data": "2026-12-02T08:39:08.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/meregalli.jpeg?itok=kte52Ope",
+      "sommario": "\"Serviva aria fresca ed un bene avere due piloti diversi come Ai e Jorge. Il 90% del motore è questo, non ci saranno stravolgimenti\""
+    },
+    {
+      "id": "a9f401127b91",
+      "serie": "motogp",
+      "titolo": "Francesco Bagnaia dopo i primi test con Aprilia: “Vorrei svegliarmi a Sepang”",
+      "link": "https://www.gpone.com/it/2026/12/02/motogp/bagnaia-si-coccola-laprilia-vorrei-svegliarmi-a-sepang.html",
+      "fonte": "GPOne",
+      "data": "2026-12-02T08:37:07.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/bagnaia.jpg?itok=uA2hjEZe",
+      "sommario": "Un messaggio criptico e al tempo stesso intrigante quello di Pecco dopo i test di Valencia. A quanto pare è già amore a prima vista con la RS-GP"
+    },
+    {
+      "id": "53dcf04592c3",
+      "serie": "motogp",
+      "titolo": "TGPOne Valencia - Quartararo fa sorridere Honda, Yamaha non cambia musica",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/tgpone-valencia-quartararo-fa-sorridere-honda-yamaha-non-cambia-musica.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T19:21:43.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/cover-tg-valencia.jpg?itok=crJf8LcD",
+      "sommario": "VIDEO - Le sorprese del primo test delle 850, le impressioni sulle Pirelli, i debutti e gli interrogativi sul futuro del campionato"
+    },
+    {
+      "id": "539c065c8523",
+      "serie": "motogp",
+      "titolo": "Bezzecchi: “Bagnaia sembra felice sull’Aprilia e anch’io lo sono”",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/bezzecchi-bagnaia-sembra-felice-sullaprilia-e-anchio-lo-sono.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T18:51:45.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/bezzecchi-test-valencia.jpg?itok=_kyPozUJ",
+      "sommario": "“La 850 non ha la velocità stratosferica della 1000, ma è divertente. Cosa ho chiesto per Natale agli ingegneri? Ho una lunga lista, sono un rompiballe, ma loro sono bravi: non serve”"
+    },
+    {
+      "id": "9c9e6fcc5d61",
+      "serie": "motogp",
+      "titolo": "Holgado: “Più facile guidare la MotoGP della Moto2”",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/holgado-piu-facile-guidare-la-motogp-della-moto2.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T18:27:41.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/holgado-jpg.jpeg?itok=4RWowB8n",
+      "sommario": "\"Un sogno che si realizza, compreso poter girare con Marquez. La cosa che mi ha impressionato è l'elettronica. Si sente di più il passaggio tra Moto3 a Moto2 che da Moto2 a MotoGP\"."
+    },
+    {
+      "id": "312c7e706bb6",
+      "serie": "motogp",
+      "titolo": "Diogo Moreira: “Guidare questa Honda mi rende più libero ed è facile”",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/diogo-moreira-guidare-questa-honda-mi-rende-piu-libero-ed-e-facile.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T18:24:39.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/moreira.jpeg?itok=rhj8IbXw",
+      "sommario": "“Adesso che sono nel team factory dovrò essere ancora più chiaro nella comunicazione. Marquez? Mi porto il ricordo del Giappone”"
+    },
+    {
+      "id": "f3bde3870b18",
+      "serie": "motogp",
+      "titolo": "Zarco: \"Con la 850 Honda ha voltato pagina. Sulla 1000 qualcosa li bloccava\"",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/zarco-con-la-850-honda-ha-voltato-pagina-sulla-1000-qualcosa-li-bloccava.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T18:18:47.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/2027-00a-test-valencia-00711.JPG?itok=YOySbfW-",
+      "sommario": "\"Questa moto fa sembrare tutto più facile. C'è meno peso e rallenta meglio. Più difficili solo le partenze senza abbassatore. Pirelli? Il comportamento è diverso e va compresa l'usura\""
+    },
+    {
+      "id": "d8823da162ff",
+      "serie": "motogp",
+      "titolo": "Raul Fernandez: “Le 850 sono più facili e il pilota può fare più differenza”",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/raul-fernandez-le-850-sono-piu-facili-e-il-pilota-puo-fare-piu-differenza.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T18:15:05.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez.jpeg?itok=kxcCd7vH",
+      "sommario": "“Dalle Michelin alle Pirelli cambia tutto: Un pilota ha maggiore libertà, ma serve tempo per conoscerle. Ducati? Non ho nulla da commentare”"
+    },
+    {
+      "id": "e6b6277e1581",
+      "serie": "motogp",
+      "titolo": "Alex Marquez: “Fisicamente ero al limite, ma era importante salire sulla KTM”",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/alex-marquez-fisicamente-ero-al-limite-ma-era-importante-salire-sulla-ktm.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T17:16:11.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/alex-marquez-ktm.jpeg?itok=kIdTmLpS",
+      "sommario": "“Volevo capire com’è la moto e lavorare sull’ergonomia, ma ho guidato troppo poco e troppo piano per trarre conclusioni sulla 850 e le Pirelli. Vacanza con Marc? No, passiamo troppo tempo insieme”"
+    },
+    {
+      "id": "8d2f9a4528e5",
+      "serie": "motogp",
+      "titolo": "Bulega: \"Sono felice in VR46, voglio parlare solo della mia attuale squadra\"",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/bulega-sono-felice-in-vr46-voglio-parlare-solo-della-mia-attuale-squadra.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T17:13:34.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/bulega.jpg?itok=5OOR5jbJ",
+      "sommario": "\"Sono soddisfatto, non volevo fare stupidate ed è stato emozionante vedere il mio nome nel mezzo di quelli che di solito guardavo in tv. Le Pirelli hanno un DNA simile a quelle da SBK, ma sono diverse\""
+    },
+    {
+      "id": "6875bfb84984",
+      "serie": "motogp",
+      "titolo": "MotoGP, Fermin Aldeguer: “A tutti piacerebbe la Ducati Ufficiale”",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/motogp-fermin-aldeguer-a-tutti-piacerebbe-la-ducati-ufficiale.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T17:10:12.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fermin-jpg.jpeg?itok=ybfu9CGw",
+      "sommario": "\"Siamo partiti bene e abbiamo una buona base. Le Pirelli hanno risposto molto bene, sono più facili da capire. Con le 850cc dovremo cambiare un po' stile di guida\""
+    },
+    {
+      "id": "e654525bd76c",
+      "serie": "motogp",
+      "titolo": "La MotoGP di Liberty Media vuole crescere: Case e team sapranno raccontare lo spettacolo?",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/il-futuro-della-motogp-passa-dalla-capacita-di-raccontare-lo-spettacolo-case-e-team-ne-sono-capaci.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T16:48:51.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/cover001.jpg?itok=yJJe5Bf0",
+      "sommario": "MotoGP SEG/Liberty Media ha chiesto ai team attrarre nuovi appassionati. Per riuscirci occorrerà investire nella comunicazione quanto nella promozione"
+    },
+    {
+      "id": "4134e744e0f7",
+      "serie": "motogp",
+      "titolo": "Pavesio: “Né Martin né Ogura ci hanno chiesto di andar via: servono finestre di mercato”",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/pavesio-ne-martin-ne-ogura-ci-hanno-chiesto-di-andar-via-servono-finestre-di-mercato.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T15:25:10.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/paolo-pavesio.jpg?itok=qqnDFzX5",
+      "sommario": "“Purtroppo l’addio di Marquez ha suscitato caos. In MotoGP non va bene che il mercato sia sempre aperto come ora. Yamaha aveva bisogno di freschezza nell’ambiente”"
+    },
+    {
+      "id": "67793bfac9e5",
+      "serie": "motogp",
+      "titolo": "Guevara: “La 850 non c'entra niente con la MotoGP che avevo provato un anno fa”",
+      "link": "https://www.gpone.com/it/2026/12/01/motogp/guevara-la-850-non-centra-niente-con-la-motogp-che-avevo-provato-un-anno-fa.html",
+      "fonte": "GPOne",
+      "data": "2026-12-01T15:13:24.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/guevara-test-valencia.jpeg?itok=37Yh9JrG",
+      "sommario": "“Ho dato tutto per cercare di conquistare il il titolo in Moto2 ma non è stato possibile. La 850 è un punto di svolta? Yamaha sta lavorando duramente, c’è molta fiducia”"
+    },
     {
       "id": "2d8094752af1",
       "serie": "motogp",
@@ -110,6 +320,36 @@
       "data": "2026-12-01T10:00:38.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/pecco1-risultato.jpg?itok=ZEHI8Qhd",
       "sommario": "VIDEO - Pecco lancia la sfida sulle note di Jovanotti: “Sono estremamente contento e orgoglioso. Ho sempre e solo parlato bene con Bezzecchi di questo team. C'è tantissima voglia per ricominciare da capo”"
+    },
+    {
+      "id": "edfbe67bf981",
+      "serie": "motogp",
+      "titolo": "Moreira: \"La velocità di Quartaro dimostra che base è buona. Honda e Honda, prima o poi torna\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9352280/moreira_la_velocit_di_quartaro_dimostra_che_base_buona_honda_e_honda_prima_o_poi_torna",
+      "fonte": "Motosprint",
+      "data": "2026-12-01T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/01/191032006-67a05753-05dc-4fcf-8807-0d7ee6e397f6.jpeg",
+      "sommario": "Il brasiliano soddisfatto: \"Magari la moto non sarà da titolo l'anno prossimo, ma succederà. Con la 850 il pilota può fare più la differenza. Marquez? Abbiamo condiviso un momento speciale a Motegi\"\n"
+    },
+    {
+      "id": "01e8f013d017",
+      "serie": "motogp",
+      "titolo": "Bulega dopo i test di Valencia: \"Volevo fare bene ed evitare stupidate. La Ducati ufficiale? Ora parlo solo di VR46\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9352277/bulega_dopo_i_test_di_valencia_volevo_fare_bene_ed_evitare_stupidate_la_ducati_ufficiale_ora_parlo_solo_di_vr46",
+      "fonte": "Motosprint",
+      "data": "2026-12-01T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/01/183558798-483a0823-a4c7-49d8-a8e0-14fc6998c3f7.jpeg",
+      "sommario": "Nicolò dopo il suo primo giorno da titolare in MotoGP: \"Stamattina ero emozionato, ma ho avuto un bell'approccio. In questo 2026 ho realizzato tanti sogni, ora ho la possibilità di realizzarne altri\""
+    },
+    {
+      "id": "9f8f72811afd",
+      "serie": "motogp",
+      "titolo": "Test Valencia, Marco Bezzecchi: \"La moto è cambiata ma il DNA resta quello di Aprilia\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9352279/test_valencia_marco_bezzecchi_la_moto_cambiata_ma_il_dna_resta_quello_di_aprilia",
+      "fonte": "Motosprint",
+      "data": "2026-12-01T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/01/175927118-cf1f665d-f526-48b4-a156-9628ae8efec3.jpeg",
+      "sommario": "Il riminese ha iniziato a prendere confidenza con la MotoGP del futuro. Nel test di Valencia, che ha aperto simbolicamente il percorso verso il 2027, il vice-campione del mondo ha chiuso la giornata con il nono tempo\n\n \n"
     },
     {
       "id": "d8fb577e6db6",
@@ -3760,246 +4000,6 @@
       "data": "2026-11-18T14:44:16.131Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/18/113509525-c5fd267c-0a13-4d0d-b763-9868928cea8c.jpg",
       "sommario": "L’inglese, già impegnato con la RC213V in Qatar, correrà anche il GP portoghese come sostituto dell’ancora convalescente Joan Mir"
-    },
-    {
-      "id": "1a96ffc15c9d",
-      "serie": "motogp",
-      "titolo": "Marquez verso Portimao: \"Bisogna restare con i piedi per terra\"",
-      "link": "https://www.gpone.com/it/2026/11/18/motogp/marquez-verso-portimao-bisogna-restare-con-i-piedi-per-terra.html",
-      "fonte": "GPOne",
-      "data": "2026-11-18T14:22:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-marc.jpg?itok=N_hPo2Ub",
-      "sommario": "Marc al secondo Match Point: \"Qui avremo la possibilità di chiudere i giochi, ma non dobbiamo cambiare approccio\". Lecuona pronto a sostituire Bagnaia: \"Portimao pista complessa, spero di fare bene\""
-    },
-    {
-      "id": "585611440859",
-      "serie": "f1",
-      "titolo": "Verstappen, Las Vegas e Qatar preparate al simulatore: \"Chiudiamo in bellezza\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/18-9303487/verstappen_las_vegas_e_qatar_preparate_al_simulatore_chiudiamo_in_bellezza",
-      "fonte": "Autosprint",
-      "data": "2026-11-18T12:22:15.469Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/18/115201146-5500de57-1f0c-47ce-b235-42d74b8f5ea4.jpg",
-      "sommario": "Red Bull è teoricamente in corsa per un difficilissimo secondo posto nel Costruttori, Max guida un gruppetto di 5 piloti che possono finire alle spalle di Antonelli"
-    },
-    {
-      "id": "42e6d5baaab0",
-      "serie": "motogp",
-      "titolo": "Dixon sulla Honda di Mir anche a Portimao: “Ripartirò da dove avevo lasciato”",
-      "link": "https://www.gpone.com/it/2026/11/18/motogp/dixon-sulla-honda-di-mir-anche-a-portimao-ripartiro-da-dove-avevo-lasciato.html",
-      "fonte": "GPOne",
-      "data": "2026-11-18T11:39:38.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/qatar-dixon.jpg?itok=Dd34GKSD",
-      "sommario": "Joan continuerà il suo percorso di recupero con l’obiettivo di rientrare a Valencia. Sarà di nuovo il pilota inglese a sostituirlo affiancando Marini, pronto per tornare in pista dopo aver saltato il GP del Qatar"
-    },
-    {
-      "id": "d359117fd0a2",
-      "serie": "f1",
-      "titolo": "La F1 del posto fisso: sempre più contratti ultra-decennali per i piloti",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/18-9300007/la_f1_del_posto_fisso_sempre_pi_contratti_ultra-decennali_per_i_piloti",
-      "fonte": "Autosprint",
-      "data": "2026-11-18T10:29:36.029Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/18/100525858-a3b22b82-30b4-4229-8ea2-855a561036d6.jpg",
-      "sommario": "Negli ultimi anni, le scuderie hanno deciso di puntare su rinnovi a lunghissimo termine per i loro piloti, battendo tutti i record di longevità del passato"
-    },
-    {
-      "id": "286280d70fc9",
-      "serie": "sbk",
-      "titolo": "Rebus risolto: un’elettronica di spicco per Franco Morbidelli in Superbike",
-      "link": "https://www.gpone.com/it/2026/11/18/wsbk/rebus-risolto-unelettronica-di-spicco-per-franco-morbidelli-in-superbike.html",
-      "fonte": "GPOne",
-      "data": "2026-11-18T10:10:50.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/franco_0.jpg?itok=SK4vtHe1",
-      "sommario": "Dopo i contatti con Gentile, Ducati e Aruba hanno optato per un una figura di spicco per la SBK nel 2027. Ecco di chi si tratta e da dove arriva"
-    },
-    {
-      "id": "1dfeaff5ea51",
-      "serie": "f1",
-      "titolo": "La griglia della F1 2027 si completa con Bottas",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/18-9305313/la_griglia_della_f1_2027_si_completa_con_bottas",
-      "fonte": "Autosprint",
-      "data": "2026-11-18T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/18/213257583-a55dfa00-dd48-4df3-b20d-d6b4321eae32.jpg",
-      "sommario": "Dopo aver annunciato il rinnovo di Perez, la Cadillac prende finalmente una decisione anche su Bottas: era l'unico tassello del puzzle 2027 ancora mancante"
-    },
-    {
-      "id": "4430eb4948aa",
-      "serie": "f1",
-      "titolo": "F1 2026: cosa resta da assegnare",
-      "link": "https://www.autosprint.it/news/formula1/in-diretta/2026/11/18-9302259/f1_2026_cosa_resta_da_assegnare",
-      "fonte": "Autosprint",
-      "data": "2026-11-18T08:10:15.322Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/18/074819036-7c9b108b-005f-4eb0-8a62-7db236a5b4c0.jpg",
-      "sommario": "Titoli andati, ma le classifiche hanno ancora qualcosa da offrire: sarà volata per il 2° posto in classifica Piloti, altre tre le sfide nella classifica Costruttori"
-    },
-    {
-      "id": "beb8f5c0ea1d",
-      "serie": "f1",
-      "titolo": "Il periodo nero di Vasseur, tra accuse di conflitto d'interessi, insulti e bocciature",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/18-9302258/il_periodo_nero_di_vasseur_tra_accuse_di_conflitto_d_interessi_insulti_e_bocciature",
-      "fonte": "Autosprint",
-      "data": "2026-11-18T08:10:15.322Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/18/080739469-533b2a10-e9d3-4c43-8192-64c518f533bd.jpg",
-      "sommario": "Quando mancano ancora poche gare alla fine della stagione 2026 della F1, il team principal Ferrari è balzato agli onori delle cronache anche per una vicenda extra GP"
-    },
-    {
-      "id": "aacf5efe4b93",
-      "serie": "sbk",
-      "titolo": "Aprilia, il ritorno nel Mondiale SBK passa dal BSB: Redding proverà la RSV4 a Jerez",
-      "link": "https://www.gpone.com/it/2026/11/17/wsbk/aprilia-il-ritorno-nel-mondiale-sbk-passa-dal-bsb-redding-provera-la-rsv4-a-jerez.html",
-      "fonte": "GPOne",
-      "data": "2026-11-17T18:45:15.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/aprilia-rsv4.Jpg?itok=t4mG5hm4",
-      "sommario": "Il nuovo regolamento del BSB offrirebbe alla Casa di Noale il banco di prova perfetto per iniziare a costruire il rientro nella Superbike iridata nel 2030. Il piano è quello di supportare il team PBM in veste ufficiale"
-    },
-    {
-      "id": "db434ba2addd",
-      "serie": "f1",
-      "titolo": "F1, svolta storica: dal 2030 tornano i V8 turbo, raggiunto l'accordo sui nuovi motori",
-      "link": "https://www.gpone.com/it/2026/11/17/formula-1/f1-svolta-storica-dal-2030-tornano-i-v8-turbo-raggiunto-laccordo-sui-nuovi-motori.html",
-      "fonte": "GPOne",
-      "data": "2026-11-17T17:10:35.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/FORMULA%201/generic/si202611100428.jpg?itok=aiaCe-_r",
-      "sommario": "La FIA annuncia l'intesa di massima per il ritorno dei motori a otto cilindri da 2,1 litri. Meno elettrico, monoposto più leggere e costi ridotti: la Formula 1 prepara una rivoluzione tecnica con un anno di anticipo"
-    },
-    {
-      "id": "cb10db70ddbc",
-      "serie": "f1",
-      "titolo": "Piastri: \"Nel 2026 ho perso il flow, nel 2027 dovrò reagire\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/17-9300005/piastri_nel_2026_ho_perso_il_flow_nel_2027_dovr_reagire",
-      "fonte": "Autosprint",
-      "data": "2026-11-17T16:23:57.084Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/17/124026040-29d4c4ca-db8d-48db-8d13-9bcecd2157fb.jpg",
-      "sommario": "L'australiano analizza le difficoltà della stagione: \"I problemi non si risolveranno da soli. Dovrò prendere in mano la situazione\""
-    },
-    {
-      "id": "05b0ee43a68c",
-      "serie": "sbk",
-      "titolo": "“Conosci Jake Dixon?”: il sondaggio manda tutti nel panico",
-      "link": "https://www.gpone.com/it/2026/11/17/wsbk/conosci-jake-dixon-il-sondaggio-manda-tutti-nel-panico.html",
-      "fonte": "GPOne",
-      "data": "2026-11-17T15:35:28.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/dixon.jpg?itok=kndbwZ4N",
-      "sommario": "VIDEO - A EICMA il portacolori Honda ha trovato il tempo per interrogare i tanti appassionati presenti al Salone, porgendo una semplice domanda"
-    },
-    {
-      "id": "829f63e6b903",
-      "serie": "motogp",
-      "titolo": "David Alonso e la Honda 850: spunta il test segreto a Sepang prima del debutto in MotoGP",
-      "link": "https://www.gpone.com/it/2026/11/17/motogp/david-alonso-ha-gia-provato-la-honda-850-test-segreto-a-sepang-prima-del-debutto.html",
-      "fonte": "GPOne",
-      "data": "2026-11-17T15:19:30.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/alonso.jpg?itok=do5WFbdq",
-      "sommario": "Il colombiano ha avuto il primo assaggio della RC214V che guiderà nel 2027 con il team LCR. Una giornata di test in Malesia al fianco dei collaudatori HRC Aleix Espargaró e Takaaki Nakagami, con riscontri incoraggianti"
-    },
-    {
-      "id": "4ae4e88769fc",
-      "serie": "motogp",
-      "titolo": "La nuova era della MotoGP è alle porte: ecco le prime immagini della Aprilia RS-GP 2027",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/17-9299952/la_nuova_era_della_motogp_alle_porte_ecco_le_prime_immagini_della_aprilia_rs-gp_2027",
-      "fonte": "Motosprint",
-      "data": "2026-11-17T15:18:15.817Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/17/121358235-996234ee-1a6e-4d29-96fc-39a3aa513be3.jpg",
-      "sommario": "Il confermato tester Lorenzo Savadori ha svelato una prima interpretazione della moto che verrà usata il prossimo anno da Bezzecchi e Bagnaia"
-    },
-    {
-      "id": "35b66c215f8f",
-      "serie": "motogp",
-      "titolo": "Riposo finito per Alex Marquez, pronto per il Gran Premio del Portogallo",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/17-9299501/riposo_finito_per_alex_marquez_pronto_per_il_gran_premio_del_portogallo",
-      "fonte": "Motosprint",
-      "data": "2026-11-17T15:18:15.817Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/17/111147335-ebd00a6a-a9dd-4513-8872-dcc268e3c559.jpg",
-      "sommario": "Il portacolori Gresini, sottoposto a intervento chirurgico, aveva saltato il Qatar. Ancora due weekend e saluterà la Ducati Desmosedici"
-    },
-    {
-      "id": "fd3d601ea2ee",
-      "serie": "f1",
-      "titolo": "Dieci anni fa la separazione tra la McLaren e Dennis. Brown: \"L'ambiente era tossico\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/17-9300102/dieci_anni_fa_la_separazione_tra_la_mclaren_e_dennis_brown_l_ambiente_era_tossico",
-      "fonte": "Autosprint",
-      "data": "2026-11-17T15:18:15.817Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/17/140715499-07a8bc1b-e6d0-4a49-a9d0-19faaeb496ab.jpg",
-      "sommario": "Nel 2016 si chiudeva una lunga e, in parte, gloriosa partnership tra la scuderia e il manager di Woking, dando vita ad una ristrutturazione totale in stile americano"
-    },
-    {
-      "id": "958b2197fff7",
-      "serie": "motogp",
-      "titolo": "Alex Marquez 'abile e arruolato': tornerà sulla sua Ducati a Portimao",
-      "link": "https://www.gpone.com/it/2026/11/17/motogp/alex-marquez-abile-e-arruolato-tornera-sulla-sua-ducati-a-portimao.html",
-      "fonte": "GPOne",
-      "data": "2026-11-17T15:09:32.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/01/MotoGP/generic/amarquez-viso-1769768949.jpg?itok=mpi3y4HV",
-      "sommario": "Il team Gresini ha comunicato ufficialmente che lo spagnolo prenderà parte al Gran Premio del Portogallo dopo avere saltato il Qatar per un'operazione"
-    },
-    {
-      "id": "d74fde5bdc20",
-      "serie": "f1",
-      "titolo": "Una poltrona... per cinque: ecco la volata per il 2° posto tra i Piloti",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/17-9300006/una_poltrona_per_cinque_ecco_la_volata_per_il_2_posto_tra_i_piloti",
-      "fonte": "Autosprint",
-      "data": "2026-11-17T14:05:11.595Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/17/131619953-70255e2e-e1bf-4e8b-9d94-75523fe2fa38.jpg",
-      "sommario": "Verstappen, Russell, Hamilton, Leclerc, Norris: ecco la volata per la piazza d'onore tra i Piloti. Ecco come si presentano al rush finale, uno ad uno, i protagonisti"
-    },
-    {
-      "id": "f72ae0a48129",
-      "serie": "motogp",
-      "titolo": "Bradl: \"Il ritiro di Marc? è abbastanza intelligente da aver pianificato tutto\"",
-      "link": "https://www.gpone.com/it/2026/11/17/motogp/bradl-il-ritiro-di-marc-e-abbastanza-intelligente-da-aver-pianificato-tutto.html",
-      "fonte": "GPOne",
-      "data": "2026-11-17T11:52:51.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marc-malesia-2026.jpg?itok=5ViXZa4R",
-      "sommario": "\"Ovvio che ci stia riflettendo. In Ducati avranno un piano, ma un Marquez non si può sostituire. Aprilia? dovranno chiedersi perchè hanno perso il titolo, se lo sono lasciato sfuggire e Marquez è risorto\""
-    },
-    {
-      "id": "a2f057ac60c7",
-      "serie": "motogp",
-      "titolo": "Griglia MotoGP quasi ai minimi storici: solo 16 in Qatar",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/17-9277033/griglia_motogp_quasi_ai_minimi_storici_solo_16_in_qatar",
-      "fonte": "Motosprint",
-      "data": "2026-11-17T11:40:50.381Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/08/142040629-2d888232-a8db-4095-90c1-4eccf42e1099.jpg",
-      "sommario": "Piloti Yamaha a casa, Bagnaia infortunato e Marini affaticato: gara di Lusail piena di problemi"
-    },
-    {
-      "id": "129f4687363f",
-      "serie": "motogp",
-      "titolo": "Portimao, l'ultima speranza di Martin. \"Sto decisamente meglio\"",
-      "link": "https://www.gpone.com/it/2026/11/17/motogp/portimao-lultima-speranza-di-martin-sto-decisamente-meglio.html",
-      "fonte": "GPOne",
-      "data": "2026-11-17T11:10:33.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/10/MotoGP/generic/martin-viso.jpeg?itok=hhV-v8K5",
-      "sommario": "Per il titolo piloti i giochi sono praticamente fatti a favore di Marquez, ma Aprilia punta a quello costruttori. Bezzecchi: \"chiudiamo al meglio questa stagione\""
-    },
-    {
-      "id": "f26ec3577744",
-      "serie": "sbk",
-      "titolo": "Beatriz Neila correrà con Hadden Racing nel Mondiale Femminile 2027",
-      "link": "https://www.gpone.com/it/2026/11/17/wsbk/beatriz-neila-correra-con-hadden-racing-nel-mondiale-femminile-2027.html",
-      "fonte": "GPOne",
-      "data": "2026-11-17T10:50:49.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/neila-hadden.jpg?itok=WIPbHjSS",
-      "sommario": "La 24enne spagnola unirà le forze con il team Hadden per la prossima stagione. Affiancherà Paola Ramos e la confermata Arianna Barale, con l’obiettivo di confermarsi ai vertici del campionato"
-    },
-    {
-      "id": "2c9e5960cba7",
-      "serie": "motogp",
-      "titolo": "Tutto quello che c’è da sapere su Portimao: l’analisi delle criticità per la MotoGP",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/17-9297520/tutto_quello_che_c_da_sapere_su_portimao_lanalisi_delle_criticit_per_la_motogp",
-      "fonte": "Motosprint",
-      "data": "2026-11-17T09:28:49.879Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/16/165013844-ec43df77-db92-46f4-8531-a061e92b038c.jpg",
-      "sommario": "Ecco tutto quello che c’è da sapere sul tracciato dell’Algarve, dove nel fine settimana si svolgerà il penultimo appuntamento del Motomondiale\n"
-    },
-    {
-      "id": "b4770c8d951d",
-      "serie": "motogp",
-      "titolo": "Jorge Lorenzo incorona Marquez: \"È il Messi delle moto, tecnicamente è superiore a tutti, Rossi è dietro di lui\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/17-9296338/jorge_lorenzo_incorona_marquez_il_messi_delle_moto_tecnicamente_superiore_a_tutti_rossi_dietro_di_lui",
-      "fonte": "Motosprint",
-      "data": "2026-11-17T09:28:49.879Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/16/141021063-bb7ea13e-0956-4171-baee-d2e2f1a20237.jpg",
-      "sommario": "Il cinque volte iridato ha stilato la sua top 5 personale relativa ai piloti migliori di tutti i tempi ed ha commentato anche le polemiche tra Marquez e Rossi legate al 2015\n"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "aggiornato": "2026-12-01T13:50:05.231Z",
+  "aggiornato": "2026-12-02T12:12:21.729Z",
   "motogp": {
-    "aggiornato": "2026-12-01T13:50:05.231Z",
+    "aggiornato": "2026-12-02T12:12:21.729Z",
     "fonte": "Motosprint",
     "piloti": [
       {
@@ -333,11 +333,21 @@
         "pos": 5,
         "nome": "Yamaha",
         "punti": 113
+      },
+      {
+        "pos": 6,
+        "nome": "Kalex",
+        "punti": 0
+      },
+      {
+        "pos": 7,
+        "nome": "Boscoscuro",
+        "punti": 0
       }
     ]
   },
   "f1": {
-    "aggiornato": "2026-12-01T13:50:05.231Z",
+    "aggiornato": "2026-12-02T12:12:21.729Z",
     "fonte": "Autosprint",
     "piloti": [
       {
@@ -576,7 +586,7 @@
     ]
   },
   "sbk": {
-    "aggiornato": "2026-12-01T13:50:05.231Z",
+    "aggiornato": "2026-12-02T12:12:21.729Z",
     "fonte": "Wikipedia",
     "piloti": [
       {
