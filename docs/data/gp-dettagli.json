@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-02T12:12:21.729Z",
+  "aggiornato": "2026-12-03T15:12:50.213Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -921,7 +921,7 @@
           "Fabio Di Giannantonio"
         ],
         "futuro": true,
-        "letto": "2026-12-01T13:50:05.231Z"
+        "letto": "2026-12-03T15:12:50.213Z"
       },
       "2026_Malaysian_motorcycle_Grand_Prix": {
         "data": "2026-11-01",
@@ -996,7 +996,7 @@
           "Enea Bastianini"
         ],
         "futuro": false,
-        "letto": "2026-12-02T12:12:21.729Z"
+        "letto": "2026-12-03T15:12:50.213Z"
       },
       "2026_Thailand_motorcycle_Grand_Prix": {
         "data": "2026-03-01",
@@ -1613,7 +1613,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-01T13:50:05.231Z"
+        "letto": "2026-12-03T15:12:50.213Z"
       }
     },
     "2026": {
@@ -1668,7 +1668,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-01T13:50:05.231Z"
+        "letto": "2026-12-03T15:12:50.213Z"
       },
       "2026_Australian_Grand_Prix": {
         "data": "2026-03-08",
@@ -2091,7 +2091,7 @@
         ],
         "sprint": [],
         "futuro": false,
-        "letto": "2026-12-02T12:12:21.729Z"
+        "letto": "2026-12-03T15:12:50.213Z"
       },
       "2026_Abu_Dhabi_Grand_Prix": {
         "data": "2026-12-06",
@@ -2102,7 +2102,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-02T12:12:21.729Z"
+        "letto": "2026-12-03T15:12:50.213Z"
       },
       "2026_Speedway_Grand_Prix": {
         "data": null,
@@ -2112,7 +2112,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-01T13:50:05.231Z"
+        "letto": "2026-12-03T15:12:50.213Z"
       }
     }
   }

@@ -1,91 +1,6 @@
 {
-  "aggiornato": "2026-12-02T12:12:21.729Z",
+  "aggiornato": "2026-12-03T15:12:50.213Z",
   "weekend": [
-    {
-      "id": "f1-gp-qatar-2026",
-      "serie": "f1",
-      "gp": "GP Qatar",
-      "sessioni": [
-        {
-          "classe": "F1",
-          "sessione": "Prove libere 1",
-          "inizio": "2026-11-27T13:30:00.000Z",
-          "tv8": null,
-          "fonte": "OA Sport"
-        },
-        {
-          "classe": "F1",
-          "sessione": "Prove libere 2",
-          "inizio": "2026-11-27T17:00:00.000Z",
-          "tv8": null,
-          "fonte": "OA Sport"
-        },
-        {
-          "classe": "F1",
-          "sessione": "Prove libere 3",
-          "inizio": "2026-11-28T14:30:00.000Z",
-          "tv8": null,
-          "fonte": "OA Sport"
-        },
-        {
-          "classe": "F1",
-          "sessione": "Qualifiche",
-          "inizio": "2026-11-28T18:00:00.000Z",
-          "tv8": {
-            "tipo": "diretta",
-            "inizio": "2026-11-28T18:00:00.000Z"
-          },
-          "fonte": "OA Sport"
-        },
-        {
-          "classe": "F1",
-          "sessione": "Gara",
-          "inizio": "2026-11-29T16:00:00.000Z",
-          "tv8": {
-            "tipo": "differita",
-            "inizio": "2026-11-29T20:30:00.000Z"
-          },
-          "fonte": "OA Sport"
-        }
-      ],
-      "tv8Confermati": [
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29"
-      ],
-      "fonti": [
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-la-gara-in-chiaro-orario-e-programma/",
-          "titolo": "F1 su TV8, GP Qatar 2026: quando la gara in chiaro, orario e programma"
-        },
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/quando-la-f1-domani-in-tv-gp-qatar-2026-orario-gara-diretta-sky-differita-tv8/",
-          "titolo": "Quando la F1 domani in tv, GP Qatar 2026: orario gara, diretta Sky, differita TV8"
-        },
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/a-che-ora-la-f1-su-tv8-oggi-gp-qatar-2026-programma-qualifiche-differita-in-chiaro/",
-          "titolo": "Quando la F1 su TV8 oggi, GP Qatar 2026: orario differita qualifiche in chiaro"
-        },
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/f1-oggi-in-tv-gp-qatar-2026-orari-fp3-e-qualifiche-streaming-programma-sky-e-tv8/",
-          "titolo": "A che ora la F1 oggi in tv, GP Qatar 2026: programma FP3 e qualifiche, streaming, differita TV8"
-        },
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-le-qualifiche-in-chiaro-orario-e-programma/",
-          "titolo": "F1 su TV8, GP Qatar 2026: quando le qualifiche in chiaro, orario e programma"
-        },
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/f1-oggi-in-tv-gp-qatar-2026-orari-prove-libere-streaming-programma-sky-e-tv8/",
-          "titolo": "Quando la F1 oggi in tv, GP Qatar 2026: orari prove libere, streaming, programma Sky e TV8"
-        }
-      ]
-    },
     {
       "id": "motogp-gp-valencia-2026",
       "serie": "motogp",
@@ -223,6 +138,76 @@
       ]
     },
     {
+      "id": "f1-gp-qatar-2026",
+      "serie": "f1",
+      "gp": "GP Qatar",
+      "sessioni": [
+        {
+          "classe": "F1",
+          "sessione": "Prove libere 3",
+          "inizio": "2026-11-28T14:30:00.000Z",
+          "tv8": null,
+          "fonte": "OA Sport"
+        },
+        {
+          "classe": "F1",
+          "sessione": "Qualifiche",
+          "inizio": "2026-11-28T18:00:00.000Z",
+          "tv8": {
+            "tipo": "diretta",
+            "inizio": "2026-11-28T18:00:00.000Z"
+          },
+          "fonte": "OA Sport"
+        },
+        {
+          "classe": "F1",
+          "sessione": "Gara",
+          "inizio": "2026-11-29T16:00:00.000Z",
+          "tv8": {
+            "tipo": "differita",
+            "inizio": "2026-11-29T20:30:00.000Z"
+          },
+          "fonte": "OA Sport"
+        }
+      ],
+      "tv8Confermati": [
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "fonti": [
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/11/a-che-ora-la-f1-su-tv8-oggi-gp-qatar-2026-programma-gara-differita-in-chiaro/",
+          "titolo": "Quando la F1 su TV8 oggi, GP Qatar 2026: orario gara, differita in chiaro"
+        },
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-la-gara-in-chiaro-orario-e-programma/",
+          "titolo": "F1 su TV8, GP Qatar 2026: quando la gara in chiaro, orario e programma"
+        },
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/11/quando-la-f1-domani-in-tv-gp-qatar-2026-orario-gara-diretta-sky-differita-tv8/",
+          "titolo": "Quando la F1 domani in tv, GP Qatar 2026: orario gara, diretta Sky, differita TV8"
+        },
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/11/a-che-ora-la-f1-su-tv8-oggi-gp-qatar-2026-programma-qualifiche-differita-in-chiaro/",
+          "titolo": "Quando la F1 su TV8 oggi, GP Qatar 2026: orario differita qualifiche in chiaro"
+        },
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/11/f1-oggi-in-tv-gp-qatar-2026-orari-fp3-e-qualifiche-streaming-programma-sky-e-tv8/",
+          "titolo": "A che ora la F1 oggi in tv, GP Qatar 2026: programma FP3 e qualifiche, streaming, differita TV8"
+        },
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-le-qualifiche-in-chiaro-orario-e-programma/",
+          "titolo": "F1 su TV8, GP Qatar 2026: quando le qualifiche in chiaro, orario e programma"
+        }
+      ]
+    },
+    {
       "id": "f1-gp-abu-dhabi-2026",
       "serie": "f1",
       "gp": "GP Abu Dhabi",
@@ -232,43 +217,58 @@
           "sessione": "Prove libere 1",
           "inizio": "2026-12-04T09:30:00.000Z",
           "tv8": null,
-          "fonte": "Sky Sport"
+          "fonte": "OA Sport"
         },
         {
           "classe": "F1",
           "sessione": "Prove libere 2",
           "inizio": "2026-12-04T13:00:00.000Z",
           "tv8": null,
-          "fonte": "Sky Sport"
+          "fonte": "OA Sport"
         },
         {
           "classe": "F1",
           "sessione": "Prove libere 3",
           "inizio": "2026-12-05T10:30:00.000Z",
           "tv8": null,
-          "fonte": "Sky Sport"
+          "fonte": "OA Sport"
         },
         {
           "classe": "F1",
           "sessione": "Qualifiche",
           "inizio": "2026-12-05T14:00:00.000Z",
-          "tv8": null,
-          "fonte": "Sky Sport"
+          "tv8": {
+            "tipo": "differita",
+            "inizio": "2026-12-05T16:30:00.000Z"
+          },
+          "fonte": "OA Sport"
         },
         {
           "classe": "F1",
           "sessione": "Gara",
           "inizio": "2026-12-06T13:00:00.000Z",
-          "tv8": null,
-          "fonte": "Sky Sport"
+          "tv8": {
+            "tipo": "differita",
+            "inizio": "2026-12-06T16:00:00.000Z"
+          },
+          "fonte": "OA Sport"
         }
       ],
-      "tv8Confermati": [],
+      "tv8Confermati": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
       "fonti": [
         {
           "nome": "Sky Sport",
           "url": "https://sport.sky.it/formula-1/2026/12/02/f1-orari-gp-abu-dhabi-2026-yas-marina",
           "titolo": "Formula 1, orari GP Abu Dhabi 2026 a Yas Marina: dove vedere la F1 in tv | Sky Sport"
+        },
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/12/f1-gp-abu-dhabi-2026-gli-orari-su-tv8-da-venerdi-a-domenica/",
+          "titolo": "F1, GP Abu Dhabi 2026: gli orari su TV8 da venerdì a domenica"
         }
       ]
     }
