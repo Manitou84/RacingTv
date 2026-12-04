@@ -61,7 +61,7 @@ function datiStagione(serie, anno = annoStagione(serie)) {
           if (pos) { pti += tg[pos - 1] || 0; gare.push(pos); st.gare++; st.somma += pos; if (pos === 1) st.vittorie++; if (pos <= 3) st.podi++; st.migliore = Math.min(st.migliore ?? 99, pos); }
           else if (/^(ret|dnf|nc|dsq)/i.test(testo)) { st.ritiri++; gare.push(null); }
           if (sp) { pti += ts[sp - 1] || 0; sprint.push(sp); if (sp === 1) st.sprintVinte++; if (sp <= 3) st.sprintPodi++; }
-          if (pole) st.pole++;
+          if (pole && (!sbk || c === g.colonne[0])) st.pole++; // in Superbike la Superpole vale per il round: conto solo Gara 1
           if (gv) st.giriVeloci++;
         }
       }
