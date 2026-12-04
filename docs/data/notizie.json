@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2026-12-04T10:29:40.533Z",
+  "aggiornato": "2026-12-04T10:34:51.409Z",
   "articoli": [
+    {
+      "id": "3a794a006876",
+      "serie": "motogp",
+      "titolo": "Marc Marquez: \"Dopo l'incidente di Alex a Barcellona ho lottato contro la paura\"",
+      "link": "https://www.gpone.com/it/2026/12/04/motogp/marc-marquez-dopo-lincidente-di-alex-a-barcellona-ho-lottato-contro-la-paura.html",
+      "fonte": "GPOne",
+      "data": "2026-12-04T10:33:29.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marc-marquez-celebrato-a-el-hormiguero.png?itok=O_7kKxhN",
+      "sommario": "Il campione a 'El Hormiguero': \"Impossibile passare a zero dopo aver vissuto a 300 all'ora, aiuterò mio fratello e Quiles\""
+    },
     {
       "id": "f016f2c247bd",
       "serie": "motogp",
@@ -3990,16 +4000,6 @@
       "data": "2026-11-19T21:57:13.558Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/19/133438519-1aea070e-14b2-46f0-a7cc-9666ba967a79.jpg",
       "sommario": "Ancora due Gran Premi, e Pedro lascerà KTM per andare in Ducati: \"La vita è così: nulla durerà per sempre\""
-    },
-    {
-      "id": "36aa5dc00071",
-      "serie": "f1",
-      "titolo": "A Las Vegas Alonso svela due segreti: quando si ritirerà e perché ha detto sì alla Dakar",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/19-9309490/a_las_vegas_alonso_svela_due_segreti_quando_si_ritirer_e_perch_ha_detto_s_alla_dakar",
-      "fonte": "Autosprint",
-      "data": "2026-11-19T21:57:13.558Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/19/163051325-18698baf-488f-4e0c-9c4b-df9672a22a30.jpg",
-      "sommario": "Il pilota Aston Martin aveva dichiarato che non avrebbe più preso parte a competizioni extra durante la sua permanenza in F1"
     }
   ]
 }
