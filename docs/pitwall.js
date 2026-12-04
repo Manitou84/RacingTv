@@ -817,7 +817,9 @@ function htmlSemafori() {
     <div class="sem-portale" aria-hidden="true">${Array.from({ length: 5 }, (_, i) => `<div class="sem-colonna"><i></i><i class="sem-luce" data-luce="${i}"></i></div>`).join('')}</div>
     <button type="button" class="sem-tocca" id="semTocca" aria-live="polite"><strong>Tocca per iniziare</strong><small>Quando le luci rosse si spengono, tocca qui il più in fretta possibile</small></button>
     <div class="g-numeri sem-numeri"><div><b>${r.migliore ? r.migliore : '–'}</b><small>miglior tempo (ms)</small></div><div><b>${media ?? '–'}</b><small>media ultime ${r.ultimi?.length || 0}</small></div><div><b>${r.partenze || 0}</b><small>partenze</small></div></div>
-    <p class="nota">Un pilota di F1 reagisce in circa due decimi di secondo. Sotto i 100 ms il tempo non vale: è partenza anticipata.</p>
+    <div class="g-numeri sem-numeri sem-numeri2"><div><b>${r.migliorPosizione && r.migliorPosizione < 99 ? 'P' + r.migliorPosizione : '–'}</b><small>miglior posizione</small></div><div><b>${r.vittorie || 0}</b><small>partenze vinte</small></div></div>
+    <div id="semGriglia" class="sem-griglia"></div>
+    <p class="nota">Dopo ogni partenza valida ti metto in classifica con i piloti di ${esc(SERIE[stato.serie])}. I loro tempi sono simulati a ogni partenza, attorno ai valori reali: in F1 una partenza tipica è tra 0,2 e 0,3 secondi. Sotto i 100 ms il tempo non vale: è partenza anticipata.</p>
   </section>`;
 }
 function semFine() { sem.timer.forEach(clearTimeout); sem.timer = []; }
@@ -849,10 +851,21 @@ function semTocco() {
     if (record) r.migliore = ms;
     r.ultimi = [...(r.ultimi || []), ms].slice(-10); r.partenze = (r.partenze || 0) + 1;
     salva();
+    // la partenza contro i piloti della serie: i loro tempi sono simulati attorno ai valori reali (0,2-0,3 secondi)
+    const griglia = grigliaSimulata(ms);
+    const pos = griglia.findIndex(x => x.io) + 1;
+    r.vittorie = (r.vittorie || 0) + (pos === 1 ? 1 : 0);
+    r.migliorPosizione = Math.min(r.migliorPosizione || 99, pos);
+    salva();
     const media = Math.round(r.ultimi.reduce((a, b) => a + b, 0) / r.ultimi.length);
+    const g = $('#semGriglia');
+    if (g) g.innerHTML = htmlGrigliaReazione(griglia, pos);
     const n = document.querySelectorAll('.sem-numeri b');
-    if (n.length === 3) { n[0].textContent = r.migliore; n[1].textContent = media; n[2].textContent = r.partenze; n[1].nextElementSibling.textContent = `media ultime ${r.ultimi.length}`; }
-    return semScrivi(`${ms} ms`, `${votoReazione(ms)}${record ? ' · nuovo record!' : ''} · tocca per riprovare`, record ? 'record' : 'fatto');
+    if (n.length >= 5) {
+      n[0].textContent = r.migliore; n[1].textContent = media; n[2].textContent = r.partenze; n[1].nextElementSibling.textContent = `media ultime ${r.ultimi.length}`;
+      n[3].textContent = 'P' + r.migliorPosizione; n[4].textContent = r.vittorie;
+    }
+    return semScrivi(`${ms} ms · P${pos}`, `${pos === 1 ? 'Sei scattato meglio di tutti!' : votoReazione(ms)}${record ? ' · nuovo record!' : ''} · tocca per riprovare`, record || pos === 1 ? 'record' : 'fatto');
   }
 }
 // pointerdown invece di click: risponde subito al dito, senza il ritardo del tocco
@@ -861,3 +874,24 @@ document.addEventListener('pointerdown', e => {
   e.preventDefault();
   semTocco();
 });
+
+function grigliaSimulata(mio) {
+  // tempi a caso con distribuzione normale (media 235 ms, deviazione 28), mai sotto i 150
+  const normale = () => { let u = 0, v = 0; while (!u) u = Math.random(); while (!v) v = Math.random(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+  const piloti = pilotiSerie(stato.serie).slice(0, 24);
+  const lista = piloti.map(p => ({ nome: `${p.nome[0]}. ${p.cognome}`, p, ms: Math.max(150, Math.round(235 + 28 * normale())) }));
+  lista.push({ nome: 'Tu', io: true, ms: mio });
+  return lista.sort((a, b) => a.ms - b.ms || (a.io ? -1 : 1));
+}
+function htmlGrigliaReazione(g, pos) {
+  // mostro i primi 3, poi chi ti sta intorno
+  const vicini = new Set([0, 1, 2, pos - 3, pos - 2, pos - 1, pos, pos + 1].filter(i => i >= 0 && i < g.length));
+  let html = '<h3 class="pal-titolo">Classifica della partenza</h3><ol class="sem-classifica">', prima = -1;
+  [...vicini].sort((a, b) => a - b).forEach(i => {
+    if (i > prima + 1) html += '<li class="sem-salto" aria-hidden="true">…</li>';
+    const x = g[i];
+    html += `<li class="${x.io ? 'io' : ''}"><span class="sc-pos">${i + 1}</span>${x.p ? piastra(x.p, ' piccola') : '<span class="piastra piccola sem-io">TU</span>'}<span class="sc-nome">${esc(x.nome)}</span><span class="sc-ms">${x.ms} ms</span></li>`;
+    prima = i;
+  });
+  return html + '</ol>';
+}

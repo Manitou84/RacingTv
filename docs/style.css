@@ -819,3 +819,13 @@ button.matchpoint { width: 100%; border: 0; text-align: left; font: inherit; cur
 .sem-tocca.record strong { color: var(--giallo); }
 .sem-numeri { justify-content: space-around; margin-top: 14px; text-align: center; }
 .sem-numeri div { align-items: center; }
+.sem-numeri2 { margin-top: 6px; }
+.sem-classifica { list-style: none; margin: 0; padding: 0; }
+.sem-classifica li { display: flex; align-items: center; gap: 10px; padding: 8px 6px; border-bottom: 1px solid var(--riga); font-size: 15px; }
+.sem-classifica li.io { background: rgba(255,210,63,.12); border-radius: 8px; }
+.sem-classifica li.io .sc-nome { color: var(--giallo); font-weight: 800; }
+.sem-classifica .sc-pos { width: 26px; font-family: var(--display); font-weight: 800; font-size: 20px; color: var(--grigio); }
+.sem-classifica .sc-nome { flex: 1; }
+.sem-classifica .sc-ms { font-variant-numeric: tabular-nums; color: var(--grigio); }
+.sem-classifica .sem-salto { justify-content: center; color: var(--grigio); border: 0; padding: 2px; }
+.sem-io { background: var(--giallo); color: #111; display: inline-grid; place-items: center; font-weight: 800; font-size: 11px; }
