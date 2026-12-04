@@ -146,6 +146,146 @@
       "gp": "GP Thailandia",
       "circuito": "Chang International Circuit, Buriram",
       "data": "2027-03-07"
+    },
+    "prossimoCalendario": {
+      "anno": 2027,
+      "provvisorio": true,
+      "fonte": "MotoGP, calendario pubblicato il 25 settembre 2026",
+      "gare": [
+        {
+          "gp": "GP Thailandia",
+          "data": "2027-03-07",
+          "circuito": "buriram",
+          "sprint": true
+        },
+        {
+          "gp": "GP Qatar",
+          "data": "2027-03-14",
+          "circuito": "lusail",
+          "sprint": true,
+          "nota": "Potrebbe scambiarsi con l'Indonesia se la situazione in Medio Oriente resta complicata"
+        },
+        {
+          "gp": "GP Brasile",
+          "data": "2027-04-04",
+          "circuito": "goiania",
+          "sprint": true
+        },
+        {
+          "gp": "GP Argentina",
+          "data": "2027-04-11",
+          "circuito": "buenos-aires",
+          "sprint": true
+        },
+        {
+          "gp": "GP USA",
+          "data": "2027-04-25",
+          "circuito": "austin",
+          "sprint": true
+        },
+        {
+          "gp": "GP Spagna",
+          "data": "2027-05-09",
+          "circuito": "jerez",
+          "sprint": true
+        },
+        {
+          "gp": "GP Francia",
+          "data": "2027-05-16",
+          "circuito": "le-mans",
+          "sprint": true
+        },
+        {
+          "gp": "GP Italia",
+          "data": "2027-05-30",
+          "circuito": "mugello",
+          "sprint": true
+        },
+        {
+          "gp": "GP Catalogna",
+          "data": "2027-06-13",
+          "circuito": "barcellona",
+          "sprint": true
+        },
+        {
+          "gp": "GP Olanda",
+          "data": "2027-06-27",
+          "circuito": "assen",
+          "sprint": true
+        },
+        {
+          "gp": "GP Germania",
+          "data": "2027-07-11",
+          "circuito": "sachsenring",
+          "sprint": true
+        },
+        {
+          "gp": "GP Repubblica Ceca",
+          "data": "2027-07-18",
+          "circuito": "brno",
+          "sprint": true
+        },
+        {
+          "gp": "GP Gran Bretagna",
+          "data": "2027-08-15",
+          "circuito": "silverstone",
+          "sprint": true
+        },
+        {
+          "gp": "GP Austria",
+          "data": "2027-08-29",
+          "circuito": "spielberg",
+          "sprint": true
+        },
+        {
+          "gp": "GP San Marino",
+          "data": "2027-09-12",
+          "circuito": "misano",
+          "sprint": true
+        },
+        {
+          "gp": "GP Aragona",
+          "data": "2027-09-19",
+          "circuito": "aragon",
+          "sprint": true
+        },
+        {
+          "gp": "GP Portogallo",
+          "data": "2027-10-03",
+          "circuito": "portimao",
+          "sprint": true
+        },
+        {
+          "gp": "GP Giappone",
+          "data": "2027-10-17",
+          "circuito": "motegi",
+          "sprint": true
+        },
+        {
+          "gp": "GP Malesia",
+          "data": "2027-10-24",
+          "circuito": "sepang",
+          "sprint": true
+        },
+        {
+          "gp": "GP Indonesia",
+          "data": "2027-10-31",
+          "circuito": "mandalika",
+          "sprint": true
+        },
+        {
+          "gp": "GP Australia",
+          "data": "2027-11-14",
+          "circuito": "adelaide",
+          "sprint": true
+        },
+        {
+          "gp": "GP Valencia",
+          "data": "2027-11-28",
+          "circuito": "valencia",
+          "sprint": true
+        }
+      ]
     }
   },
   "f1": {
@@ -300,6 +440,158 @@
       "gp": "GP Bahrain",
       "circuito": "Bahrain International Circuit, Sakhir",
       "data": "2027-03-14"
+    },
+    "prossimoCalendario": {
+      "anno": 2027,
+      "provvisorio": false,
+      "fonte": "Formula 1, calendario pubblicato il 16 settembre 2026",
+      "gare": [
+        {
+          "gp": "GP Bahrain",
+          "data": "2027-03-14",
+          "circuito": "sakhir",
+          "sprint": true
+        },
+        {
+          "gp": "GP Arabia Saudita",
+          "data": "2027-03-21",
+          "circuito": "jeddah",
+          "sprint": false
+        },
+        {
+          "gp": "GP Australia",
+          "data": "2027-04-04",
+          "circuito": "melbourne",
+          "sprint": true
+        },
+        {
+          "gp": "GP Giappone",
+          "data": "2027-04-11",
+          "circuito": "suzuka",
+          "sprint": true
+        },
+        {
+          "gp": "GP Cina",
+          "data": "2027-04-18",
+          "circuito": "shanghai",
+          "sprint": false
+        },
+        {
+          "gp": "GP Miami",
+          "data": "2027-05-02",
+          "circuito": "miami",
+          "sprint": false
+        },
+        {
+          "gp": "GP Canada",
+          "data": "2027-05-23",
+          "circuito": "montreal",
+          "sprint": true
+        },
+        {
+          "gp": "GP Monaco",
+          "data": "2027-06-06",
+          "circuito": "monaco",
+          "sprint": true
+        },
+        {
+          "gp": "GP Portogallo",
+          "data": "2027-06-20",
+          "circuito": "portimao",
+          "sprint": false
+        },
+        {
+          "gp": "GP Gran Bretagna",
+          "data": "2027-07-04",
+          "circuito": "silverstone",
+          "sprint": true
+        },
+        {
+          "gp": "GP Austria",
+          "data": "2027-07-11",
+          "circuito": "spielberg",
+          "sprint": false
+        },
+        {
+          "gp": "GP Belgio",
+          "data": "2027-07-25",
+          "circuito": "spa",
+          "sprint": false
+        },
+        {
+          "gp": "GP Ungheria",
+          "data": "2027-08-01",
+          "circuito": "hungaroring",
+          "sprint": false
+        },
+        {
+          "gp": "GP Italia",
+          "data": "2027-09-05",
+          "circuito": "monza",
+          "sprint": true
+        },
+        {
+          "gp": "GP Spagna",
+          "data": "2027-09-12",
+          "circuito": "madrid",
+          "sprint": false
+        },
+        {
+          "gp": "GP Azerbaijan",
+          "data": "2027-09-26",
+          "circuito": "baku",
+          "sprint": false
+        },
+        {
+          "gp": "GP Turchia",
+          "data": "2027-10-03",
+          "circuito": "istanbul",
+          "sprint": false
+        },
+        {
+          "gp": "GP Singapore",
+          "data": "2027-10-10",
+          "circuito": "singapore",
+          "sprint": false
+        },
+        {
+          "gp": "GP USA",
+          "data": "2027-10-24",
+          "circuito": "austin",
+          "sprint": false
+        },
+        {
+          "gp": "GP Messico",
+          "data": "2027-10-31",
+          "circuito": "citta-del-messico",
+          "sprint": false
+        },
+        {
+          "gp": "GP Brasile",
+          "data": "2027-11-07",
+          "circuito": "interlagos",
+          "sprint": true
+        },
+        {
+          "gp": "GP Las Vegas",
+          "data": "2027-11-20",
+          "circuito": "las-vegas",
+          "sprint": false,
+          "nota": "Gara il sabato sera (ora locale)"
+        },
+        {
+          "gp": "GP Qatar",
+          "data": "2027-12-05",
+          "circuito": "lusail",
+          "sprint": true
+        },
+        {
+          "gp": "GP Abu Dhabi",
+          "data": "2027-12-12",
+          "circuito": "yas-marina",
+          "sprint": true
+        }
+      ]
     }
   },
   "sbk": {

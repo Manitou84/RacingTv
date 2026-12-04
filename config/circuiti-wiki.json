@@ -1,6 +1,10 @@
 {
   "_istruzioni": "Circuiti di cui lo script legge da Wikipedia (inglese e italiana) e da Wikidata: dati del tracciato, storia, record, coordinate per il meteo e mappa. Aggiungi qui i nuovi circuiti: id usato in calendario.json, titolo della pagina Wikipedia inglese e luogo in italiano. I dati scritti a mano in docs/data/circuiti.json hanno la precedenza.",
   "circuiti": {
+    "adelaide": {
+      "wiki": "Adelaide_Street_Circuit",
+      "luogo": "Adelaide, Australia"
+    },
     "aragon": {
       "wiki": "MotorLand_Aragón",
       "luogo": "Alcañiz, Spagna"
@@ -28,6 +32,10 @@
     "brno": {
       "wiki": "Brno_Circuit",
       "luogo": "Brno, Repubblica Ceca"
+    },
+    "buenos-aires": {
+      "wiki": "Autódromo_Oscar_y_Juan_Gálvez",
+      "luogo": "Buenos Aires, Argentina"
     },
     "buriram": {
       "wiki": "Chang_International_Circuit",
@@ -60,6 +68,14 @@
     "interlagos": {
       "wiki": "Interlagos_Circuit",
       "luogo": "San Paolo, Brasile"
+    },
+    "istanbul": {
+      "wiki": "Istanbul_Park",
+      "luogo": "Istanbul, Turchia"
+    },
+    "jeddah": {
+      "wiki": "Jeddah_Corniche_Circuit",
+      "luogo": "Gedda, Arabia Saudita"
     },
     "jerez": {
       "wiki": "Circuito_de_Jerez",
@@ -136,6 +152,10 @@
     "sachsenring": {
       "wiki": "Sachsenring",
       "luogo": "Hohenstein-Ernstthal, Germania"
+    },
+    "sakhir": {
+      "wiki": "Bahrain_International_Circuit",
+      "luogo": "Sakhir, Bahrein"
     },
     "sepang": {
       "wiki": "Sepang_International_Circuit",

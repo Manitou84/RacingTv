@@ -1,0 +1,526 @@
+{
+  "_istruzioni": "Schieramenti e novità della prossima stagione. Scritto a mano: aggiorna qui quando arrivano gli annunci. 'provenienza' serve solo per chi arriva da un altro campionato; i cambi di squadra dentro la stessa serie l'app li trova da sola confrontando con piloti.json.",
+  "anno": 2027,
+  "motogp": {
+    "aggiornato": "2026-12-04",
+    "fonte": "motogp.com, griglia 2027 (aggiornata al 20 ottobre 2026) e notizie dopo il ritiro di Marc Márquez",
+    "squadre": [
+      {
+        "team": "Ducati Lenovo Team",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Pedro Acosta"
+          },
+          {
+            "nome": "Da definire",
+            "nota": "Dopo il ritiro di Marc Márquez: in corsa Aldeguer e Bulega"
+          }
+        ]
+      },
+      {
+        "team": "Aprilia Racing",
+        "moto": "Aprilia",
+        "piloti": [
+          {
+            "nome": "Marco Bezzecchi"
+          },
+          {
+            "nome": "Francesco Bagnaia"
+          }
+        ]
+      },
+      {
+        "team": "Monster Energy Yamaha MotoGP",
+        "moto": "Yamaha",
+        "piloti": [
+          {
+            "nome": "Jorge Martín"
+          },
+          {
+            "nome": "Ai Ogura"
+          }
+        ]
+      },
+      {
+        "team": "Red Bull KTM Factory Racing",
+        "moto": "KTM",
+        "piloti": [
+          {
+            "nome": "Álex Márquez"
+          },
+          {
+            "nome": "Fabio Di Giannantonio"
+          }
+        ]
+      },
+      {
+        "team": "Honda HRC Castrol",
+        "moto": "Honda",
+        "piloti": [
+          {
+            "nome": "Fabio Quartararo"
+          },
+          {
+            "nome": "Diogo Moreira"
+          }
+        ]
+      },
+      {
+        "team": "Pertamina Enduro VR46",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Fermín Aldeguer"
+          },
+          {
+            "nome": "Nicolò Bulega",
+            "provenienza": "dalla Superbike (campione 2026)"
+          }
+        ]
+      },
+      {
+        "team": "BK8 Gresini Racing",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Joan Mir"
+          },
+          {
+            "nome": "Daniel Holgado",
+            "provenienza": "dalla Moto2",
+            "debuttante": true
+          }
+        ]
+      },
+      {
+        "team": "Trackhouse MotoGP Team",
+        "moto": "Aprilia",
+        "piloti": [
+          {
+            "nome": "Raúl Fernández"
+          },
+          {
+            "nome": "Enea Bastianini"
+          }
+        ]
+      },
+      {
+        "team": "Castrol Honda LCR",
+        "moto": "Honda",
+        "piloti": [
+          {
+            "nome": "Johann Zarco"
+          },
+          {
+            "nome": "David Alonso",
+            "provenienza": "dalla Moto2",
+            "debuttante": true
+          }
+        ]
+      },
+      {
+        "team": "Red Bull KTM Tech3",
+        "moto": "KTM",
+        "piloti": [
+          {
+            "nome": "Luca Marini"
+          },
+          {
+            "nome": "Senna Agius",
+            "provenienza": "dalla Moto2",
+            "debuttante": true
+          }
+        ]
+      },
+      {
+        "team": "Prima Pramac Yamaha",
+        "moto": "Yamaha",
+        "piloti": [
+          {
+            "nome": "Toprak Razgatlıoğlu"
+          },
+          {
+            "nome": "Izan Guevara",
+            "provenienza": "dalla Moto2",
+            "debuttante": true
+          }
+        ]
+      }
+    ],
+    "usciti": [
+      "Marc Márquez (ritirato dopo il titolo 2026)",
+      "Álex Rins",
+      "Maverick Viñales",
+      "Franco Morbidelli (va in Superbike)",
+      "Brad Binder (va in Superbike)",
+      "Jack Miller (va in Superbike)"
+    ],
+    "novita": [
+      {
+        "titolo": "Motori da 850 cc",
+        "testo": "La cilindrata scende da 1000 a 850 cc e l'alesaggio massimo da 81 a 75 mm: meno velocità di punta, più sicurezza e consumi più bassi."
+      },
+      {
+        "titolo": "Gomme Pirelli",
+        "testo": "Pirelli sostituisce Michelin come fornitore unico. Per molti piloti è il cambiamento più importante; chi arriva dalla Moto2 le conosce già."
+      },
+      {
+        "titolo": "Addio abbassatori",
+        "testo": "Vietati tutti i dispositivi che abbassano la moto: anteriori, posteriori e quelli per la partenza (holeshot)."
+      },
+      {
+        "titolo": "Meno aerodinamica",
+        "testo": "Ali e appendici più piccole, con la parte posteriore della moto da omologare: l'obiettivo è rendere più facili i sorpassi."
+      },
+      {
+        "titolo": "Sei motori a stagione",
+        "testo": "Ogni pilota passa da sette a sei motori per tutto il campionato, con carburante sostenibile al 100%."
+      },
+      {
+        "titolo": "Calendario",
+        "testo": "22 GP: torna l'Argentina, a Buenos Aires; l'Australia si sposta sul cittadino di Adelaide; esce l'Ungheria. Si parte il 7 marzo a Buriram, si chiude il 28 novembre a Valencia."
+      },
+      {
+        "titolo": "Precampionato più corto",
+        "testo": "Shakedown e test di Sepang durano due giorni ciascuno, poi due giorni a Buriram. Presentazione della stagione a Rio de Janeiro il 21 febbraio."
+      }
+    ]
+  },
+  "f1": {
+    "aggiornato": "2026-12-04",
+    "fonte": "formula1.com, schieramenti 2027 completi (26 novembre 2026)",
+    "squadre": [
+      {
+        "team": "Mercedes",
+        "moto": "Mercedes",
+        "piloti": [
+          {
+            "nome": "Kimi Antonelli"
+          },
+          {
+            "nome": "George Russell"
+          }
+        ]
+      },
+      {
+        "team": "Ferrari",
+        "moto": "Ferrari",
+        "piloti": [
+          {
+            "nome": "Lewis Hamilton"
+          },
+          {
+            "nome": "Charles Leclerc"
+          }
+        ]
+      },
+      {
+        "team": "Red Bull",
+        "moto": "Red Bull Ford",
+        "piloti": [
+          {
+            "nome": "Max Verstappen"
+          },
+          {
+            "nome": "Isack Hadjar"
+          }
+        ]
+      },
+      {
+        "team": "McLaren",
+        "moto": "McLaren Mercedes",
+        "piloti": [
+          {
+            "nome": "Lando Norris"
+          },
+          {
+            "nome": "Oscar Piastri"
+          }
+        ]
+      },
+      {
+        "team": "Racing Bulls",
+        "moto": "Red Bull Ford",
+        "piloti": [
+          {
+            "nome": "Liam Lawson"
+          },
+          {
+            "nome": "Arvid Lindblad"
+          }
+        ]
+      },
+      {
+        "team": "Alpine",
+        "moto": "Alpine Mercedes",
+        "piloti": [
+          {
+            "nome": "Pierre Gasly"
+          },
+          {
+            "nome": "Franco Colapinto"
+          }
+        ]
+      },
+      {
+        "team": "Haas",
+        "moto": "Haas Ferrari",
+        "piloti": [
+          {
+            "nome": "Oliver Bearman"
+          },
+          {
+            "nome": "Rafael Câmara",
+            "provenienza": "dalla Formula 2",
+            "debuttante": true
+          }
+        ]
+      },
+      {
+        "team": "Audi",
+        "moto": "Audi",
+        "piloti": [
+          {
+            "nome": "Nico Hülkenberg"
+          },
+          {
+            "nome": "Gabriel Bortoleto"
+          }
+        ]
+      },
+      {
+        "team": "Williams",
+        "moto": "Williams Mercedes",
+        "piloti": [
+          {
+            "nome": "Carlos Sainz"
+          },
+          {
+            "nome": "Alexander Albon"
+          }
+        ]
+      },
+      {
+        "team": "Aston Martin",
+        "moto": "Aston Martin Honda",
+        "piloti": [
+          {
+            "nome": "Fernando Alonso"
+          },
+          {
+            "nome": "Lance Stroll"
+          }
+        ]
+      },
+      {
+        "team": "Cadillac",
+        "moto": "Cadillac Ferrari",
+        "piloti": [
+          {
+            "nome": "Sergio Pérez"
+          },
+          {
+            "nome": "Valtteri Bottas"
+          }
+        ]
+      }
+    ],
+    "usciti": [
+      "Esteban Ocon"
+    ],
+    "novita": [
+      {
+        "titolo": "Dieci Sprint",
+        "testo": "Le Sprint passano da sei a dieci, con il debutto a Monaco e a Monza."
+      },
+      {
+        "titolo": "Monaco cambia formato",
+        "testo": "Nel weekend di Monaco ci saranno due qualifiche e la Sprint tra i guardrail."
+      },
+      {
+        "titolo": "Calendario",
+        "testo": "24 GP in 22 Paesi: tornano Portogallo (Portimão) e Turchia (Istanbul Park), escono Olanda e Barcellona. Si parte in Bahrain il 14 marzo, si chiude ad Abu Dhabi il 12 dicembre."
+      },
+      {
+        "titolo": "Un solo test",
+        "testo": "Il precampionato si riduce a quattro giorni in Bahrain, dal 24 al 27 febbraio."
+      },
+      {
+        "titolo": "Regole tecniche",
+        "testo": "Secondo anno delle monoposto e dei motori introdotti nel 2026: niente rivoluzioni, si lavora sull'evoluzione."
+      }
+    ]
+  },
+  "sbk": {
+    "aggiornato": "2026-12-04",
+    "fonte": "crash.net, schieramento WorldSBK 2027 (9 novembre 2026)",
+    "squadre": [
+      {
+        "team": "Aruba.it Ducati",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Iker Lecuona"
+          },
+          {
+            "nome": "Franco Morbidelli",
+            "provenienza": "dalla MotoGP"
+          }
+        ]
+      },
+      {
+        "team": "ROKiT BMW",
+        "moto": "BMW",
+        "piloti": [
+          {
+            "nome": "Miguel Oliveira"
+          },
+          {
+            "nome": "Brad Binder",
+            "provenienza": "dalla MotoGP"
+          }
+        ]
+      },
+      {
+        "team": "Pata Maxus Yamaha",
+        "moto": "Yamaha",
+        "piloti": [
+          {
+            "nome": "Jack Miller",
+            "provenienza": "dalla MotoGP"
+          },
+          {
+            "nome": "Andrea Locatelli"
+          }
+        ]
+      },
+      {
+        "team": "Barni Ducati",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Yari Montella"
+          },
+          {
+            "nome": "Xavi Vierge"
+          }
+        ]
+      },
+      {
+        "team": "bimota",
+        "moto": "bimota",
+        "piloti": [
+          {
+            "nome": "Alex Lowes"
+          },
+          {
+            "nome": "Axel Bassani"
+          }
+        ]
+      },
+      {
+        "team": "Honda HRC",
+        "moto": "Honda",
+        "piloti": [
+          {
+            "nome": "Jake Dixon"
+          },
+          {
+            "nome": "Somkiat Chantra"
+          }
+        ]
+      },
+      {
+        "team": "GYTR GRT Yamaha",
+        "moto": "Yamaha",
+        "piloti": [
+          {
+            "nome": "Remy Gardner"
+          },
+          {
+            "nome": "Stefano Manzi"
+          }
+        ]
+      },
+      {
+        "team": "Kawasaki",
+        "moto": "Kawasaki",
+        "piloti": [
+          {
+            "nome": "Garrett Gerloff"
+          }
+        ]
+      },
+      {
+        "team": "Marc VDS Ducati",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Sam Lowes"
+          }
+        ]
+      },
+      {
+        "team": "Superbike Advocates Ducati",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Tommy Bridewell"
+          }
+        ]
+      },
+      {
+        "team": "Motocorsa Ducati",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Alberto Surra"
+          }
+        ]
+      },
+      {
+        "team": "Motoxracing Yamaha",
+        "moto": "Yamaha",
+        "piloti": [
+          {
+            "nome": "Mattia Rato"
+          },
+          {
+            "nome": "Twan Smits"
+          }
+        ]
+      },
+      {
+        "team": "Goeleven Ducati",
+        "moto": "Ducati",
+        "piloti": [
+          {
+            "nome": "Lorenzo Baldassarri"
+          },
+          {
+            "nome": "Albert Arenas"
+          }
+        ]
+      }
+    ],
+    "usciti": [
+      "Nicolò Bulega (va in MotoGP)",
+      "Álvaro Bautista"
+    ],
+    "novita": [
+      {
+        "titolo": "Gomme Michelin",
+        "testo": "Primo anno con Michelin come fornitore unico al posto di Pirelli."
+      },
+      {
+        "titolo": "Arrivano dalla MotoGP",
+        "testo": "Morbidelli in Ducati ufficiale, Binder in BMW e Miller in Yamaha. Il campione Bulega fa il percorso inverso e passa alla MotoGP."
+      },
+      {
+        "titolo": "Calendario",
+        "testo": "12 round in 9 Paesi: debutta Shanghai, torna Valencia dopo 16 anni, escono Balaton e Jerez. Ultima volta a Phillip Island prima del trasloco a The Bend nel 2028."
+      }
+    ]
+  }
+}

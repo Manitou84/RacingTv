@@ -729,3 +729,20 @@ export function creaIcs(weekend) {
   }
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//RacingTv//IT', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:RacingTv', 'X-WR-TIMEZONE:Europe/Rome', 'REFRESH-INTERVAL;VALUE=DURATION:PT6H', ...ev, 'END:VCALENDAR'].join('\r\n') + '\r\n';
 }
+
+/* ---------- Calendario di una stagione intera (eventi di tutto il weekend, venerdì–domenica) ---------- */
+export function creaIcsStagione(serie, nomeSerie, cal, nomiCircuiti = {}) {
+  const giorno = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10).replace(/-/g, '');
+  const ev = cal.gare.map((g, i) => [
+    'BEGIN:VEVENT',
+    `UID:${serie}-${cal.anno}-${i + 1}@racingtv`,
+    `DTSTAMP:${cal.anno - 1}0101T000000Z`,
+    `DTSTART;VALUE=DATE:${giorno(g.data, -2)}`,
+    `DTEND;VALUE=DATE:${giorno(g.data, 1)}`,
+    `SUMMARY:${nomeSerie} · ${g.gp}${g.sprint && serie !== 'sbk' ? ' (Sprint)' : ''}`,
+    `LOCATION:${(nomiCircuiti[g.circuito] || g.circuito).replace(/[,;]/g, ' ')}`,
+    `DESCRIPTION:Round ${i + 1} di ${cal.gare.length}${g.nota ? ' – ' + g.nota.replace(/[,;]/g, ' ') : ''}. Orari TV8 nell'app RacingTv.`,
+    'TRANSP:TRANSPARENT',
+    'END:VEVENT'].join('\r\n'));
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//RacingTv//IT', 'CALSCALE:GREGORIAN', `X-WR-CALNAME:${nomeSerie} ${cal.anno}`, 'X-WR-TIMEZONE:Europe/Rome', 'REFRESH-INTERVAL;VALUE=DURATION:P1D', ...ev, 'END:VCALENDAR'].join('\r\n') + '\r\n';
+}

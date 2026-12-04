@@ -452,6 +452,22 @@ async function aggiornaStorico() {
   log(`storico: ${letture} pagine lette, ${Object.values(perPilota).filter(r => r.length).length} piloti con risultati`);
 }
 
+/* ---------- Calendari della stagione da aggiungere all'iPhone ---------- */
+// docs/calendari/<serie>-<anno>.ics per la stagione in corso e per la prossima (se il calendario è già uscito)
+async function aggiornaCalendariIcs() {
+  const cal = await leggiJson(DATI + 'calendario.json', {});
+  const circ = { ...(await leggiJson(DATI + 'circuiti-auto.json', {})).circuiti, ...(await leggiJson(DATI + 'circuiti.json', {})) };
+  const nomi = Object.fromEntries(Object.entries(circ).filter(([, v]) => v?.nome).map(([k, v]) => [k, v.nome]));
+  await mkdir(RADICE + 'docs/calendari', { recursive: true });
+  const NOMI = { motogp: 'MotoGP', f1: 'Formula 1', sbk: 'Superbike' };
+  for (const serie of ['motogp', 'f1', 'sbk']) {
+    const c = cal[serie];
+    if (!c?.gare?.length) continue;
+    const stagioni = [{ anno: +c.gare[0].data.slice(0, 4), gare: c.gare }, c.prossimoCalendario].filter(x => x?.gare?.length);
+    for (const st of stagioni) await writeFile(RADICE + `docs/calendari/${serie}-${st.anno}.ics`, L.creaIcsStagione(serie, NOMI[serie], st, nomi));
+  }
+}
+
 /* ---------- Schede dei circuiti di tutto il calendario ---------- */
 // Dati da Wikipedia inglese (infobox e record), riassunto dalla Wikipedia italiana, coordinate da Wikidata.
 // Ogni circuito si rilegge una volta al mese.
@@ -608,3 +624,4 @@ await aggiornaTest();
 await tenta('circuiti', aggiornaCircuiti);
 await aggiornaMappe();
 if (!FIXTURES) await tenta('dettagli gp', aggiornaDettagliGp);
+await tenta('calendari stagione', aggiornaCalendariIcs);
