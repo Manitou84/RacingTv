@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-03T15:12:50.213Z",
+  "aggiornato": "2026-12-04T08:45:32.607Z",
   "weekend": [
     {
       "id": "motogp-gp-valencia-2026",
@@ -154,8 +154,8 @@
           "sessione": "Qualifiche",
           "inizio": "2026-11-28T18:00:00.000Z",
           "tv8": {
-            "tipo": "diretta",
-            "inizio": "2026-11-28T18:00:00.000Z"
+            "tipo": "differita",
+            "inizio": "2026-11-28T20:25:00.000Z"
           },
           "fonte": "OA Sport"
         },
@@ -199,11 +199,6 @@
           "nome": "OA Sport",
           "url": "https://www.oasport.it/2026/11/f1-oggi-in-tv-gp-qatar-2026-orari-fp3-e-qualifiche-streaming-programma-sky-e-tv8/",
           "titolo": "A che ora la F1 oggi in tv, GP Qatar 2026: programma FP3 e qualifiche, streaming, differita TV8"
-        },
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-le-qualifiche-in-chiaro-orario-e-programma/",
-          "titolo": "F1 su TV8, GP Qatar 2026: quando le qualifiche in chiaro, orario e programma"
         }
       ]
     },

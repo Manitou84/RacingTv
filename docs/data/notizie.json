@@ -1,6 +1,56 @@
 {
-  "aggiornato": "2026-12-03T15:12:50.213Z",
+  "aggiornato": "2026-12-04T08:45:32.607Z",
   "articoli": [
+    {
+      "id": "ae16f5783f35",
+      "serie": "f1",
+      "titolo": "I piloti di F1 hanno paura di Ben Sulayem? Ecco le parole di Russell sul caso Qatar",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/04-9358037/i_piloti_di_f1_hanno_paura_di_ben_sulayem_ecco_le_parole_di_russell_sul_caso_qatar",
+      "fonte": "Autosprint",
+      "data": "2026-12-04T08:45:32.607Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/03/222349820-8c75d7c0-16b4-4aee-9925-796c2e88a5df.jpg",
+      "sommario": "Ad Abu Dhabi George è tornato sulla battuta del presidente FIA circa la maggior pericolosità di Messico e Brasile. Intanto sbucano le immagini di un incontro privato "
+    },
+    {
+      "id": "5371e95f37f1",
+      "serie": "motogp",
+      "titolo": "Jorge Martin torna sotto i ferri dopo i test di Valencia",
+      "link": "https://www.gpone.com/it/2026/12/04/motogp/jorge-martin-torna-sotto-i-ferri-dopo-i-test-di-valencia.html",
+      "fonte": "GPOne",
+      "data": "2026-12-04T08:06:39.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/936709679-18659430799053162-1847086474927155516-n.jpeg?itok=eIlXYwr5",
+      "sommario": "Il nuovo portacolori Yamaha si è sottoposto a intervento chirurgico per rimuovere la placca inserita nella clavicola"
+    },
+    {
+      "id": "02a14601eb7e",
+      "serie": "motogp",
+      "titolo": "Binder: \"In KTM presa una direzione che penalizzava il mio stile, complice l'aerodinamica\"",
+      "link": "https://www.gpone.com/it/2026/12/03/motogp/binder-in-ktm-presa-una-direzione-che-penalizzava-il-mio-stile-complice-laerodinamica.html",
+      "fonte": "GPOne",
+      "data": "2026-12-03T21:11:57.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/img-8925.jpg?itok=E1G9-Ehh",
+      "sommario": "\"Ultimi 2 anni difficili: ho provato ad adattare il mio stile aggressivo, ma con una guida più dolce facevo fatica. SBK rispetto a MotoGP? Il livello delle moto non è lo stesso\""
+    },
+    {
+      "id": "165fe1b61bbf",
+      "serie": "motogp",
+      "titolo": "Verstappen: “Marquez va rispettato: il suo ritiro non mi ha scioccato”",
+      "link": "https://www.gpone.com/it/2026/12/03/motogp/verstappen-marquez-va-rispettato-il-suo-ritiro-non-mi-ha-scioccato.html",
+      "fonte": "GPOne",
+      "data": "2026-12-03T16:59:19.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/max.jpg?itok=dA0NKLNL",
+      "sommario": "“Tutte le volte che ho parlato con Marc si è rivelato aperto e cordiale: è fantastico, lui merita enorme rispetto per quello che ha fatto”"
+    },
+    {
+      "id": "1e5f1dbeff7f",
+      "serie": "motogp",
+      "titolo": "Marc Márquez-Ducati, quanto può costare rompere un contratto milionario?",
+      "link": "https://www.gpone.com/it/2026/12/03/motogp/marquez-ducati-quanto-puo-costare-rompere-un-contratto-milionario.html",
+      "fonte": "GPOne",
+      "data": "2026-12-03T16:01:59.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/cover-marquez-ritiro001.jpg?itok=Nl4XPLSB",
+      "sommario": "Il ritiro dello spagnolo, con un contratto valido sino al 2028, apre un interessante interrogativo giuridico. Un pilota può liberarsi unilateralmente da un contratto? Esaminiamo i possibili scenari"
+    },
     {
       "id": "40192a5e83f1",
       "serie": "motogp",
@@ -120,6 +170,36 @@
       "data": "2026-12-03T11:15:29.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez1.jpg?itok=Pj5ueMsn",
       "sommario": "VIDEO - Un video pubblicato sui social mostra l’esatto momento in cui Marc annuncia la propria decisione, scusando per lo scarso preavviso"
+    },
+    {
+      "id": "5c660c055322",
+      "serie": "motogp",
+      "titolo": "Come ha annunciato Marquez a Ducati il suo ritiro dalle competizioni? La confessione dello spagnolo",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9357605/come_ha_annunciato_marquez_a_ducati_il_suo_ritiro_dalle_competizioni_al_team_la_confessione_dello_spagnolo",
+      "fonte": "Motosprint",
+      "data": "2026-12-03T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/03/164437298-a3011440-0de9-4029-a0f7-5a9125f24b16.jpg",
+      "sommario": "In un estratto per i social del video sul canale YouTube di Ducati, Marc ha riunito tutta la sua squadra prima dei famosi cartelli in mondovisione\n"
+    },
+    {
+      "id": "d7306b5d15cf",
+      "serie": "motogp",
+      "titolo": "Il buongiorno alla MotoGP si vede dal mattino: test Pirelli incoraggiante a Valencia",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9357038/il_buongiorno_alla_motogp_si_vede_dal_mattino_test_pirelli_incoraggiante_a_valencia",
+      "fonte": "Motosprint",
+      "data": "2026-12-03T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/03/155540519-a3c99305-262f-478d-9b4e-6d1a4bdfe268.jpg",
+      "sommario": "Commenti, sensazioni e tempi positivi da team e piloti al Ricardo Tormo. La Casa milanese comincia l'era 850 con modalità... indiavolata"
+    },
+    {
+      "id": "59cf5bd5a3b1",
+      "serie": "motogp",
+      "titolo": "Quanto sono veloci le MotoGP 850? Honda la più rapida, ma la differenza con le 1000 è evidente",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9357473/quanto_sono_veloci_le_motogp_850_honda_la_pi_rapida_ma_la_differenza_con_le_1000_evidente",
+      "fonte": "Motosprint",
+      "data": "2026-12-03T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/03/163422925-3648b327-af00-4475-bb6d-86d481f68106.jpeg",
+      "sommario": "Cilindrata e aerodinamica ridotte e abolizione degli abbassatori: il passaggio tra 1000 e 850 porta in dote anche una differenza sostanziale delle velocità sul dritto"
     },
     {
       "id": "617b312cd1a2",
@@ -3920,86 +4000,6 @@
       "data": "2026-11-19T18:50:21.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/romagnoli-cover-d0001.jpg?itok=gE6h_UOi",
       "sommario": "VIDEO - Parla il capotecnico di Jorge: \"abbiamo fatto tanti errori, ma non possiamo cancellarli. Martin mi era piaciuto fin dal primo momento. Mi dispiacerà abbandonare le 1.000, sono gioielli tecnologici\""
-    },
-    {
-      "id": "4d1876014c55",
-      "serie": "motogp",
-      "titolo": "Marquez: \"Vedo rischi ovunque, ho un solo numero in mente, 14 punti\"",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/marquez-vedo-rischi-ovunque-daro-il-100-ma-in-modo-intelligente.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T18:20:47.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-viso-portimao-0001.jpg?itok=Q7hl1bMK",
-      "sommario": "\"Non importa cosa faranno gli altri, il rischio zero non esiste. Darò il 100% ma in modo intelligente. Il miglior Marquez? quello di oggi, vorrei aver avuto questa mentalità a 20 anni\""
-    },
-    {
-      "id": "b87a28820e3c",
-      "serie": "motogp",
-      "titolo": "Martin: “Proverò a tener viva la lotta, ma non butterò giù Marc per cercare di vincere”",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/martin-provero-a-tener-viva-la-lotta-ma-non-buttero-giu-marc-per-cercare-di-vincere.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T17:55:15.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/martin-portimao-brunetti.jpg?itok=wC4otDcW",
-      "sommario": "“Non è tutto lecito e per me è già una vittoria essere ancora in lotta, quando a inizio anno non riuscivo neanche a indossare la tuta. Marc è un campione straordinario, aver lottato con lui dimostra quanto valgo”"
-    },
-    {
-      "id": "cf947057f796",
-      "serie": "motogp",
-      "titolo": "Bezzecchi: \"Sinner non mi ha dato dritte. Solo un dritto ed un rovescio!\"",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/bezzecchi-sinner-non-mi-ha-dato-dritte-solo-un-dritto-ed-un-rovescio.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T17:25:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bez_0.jpg?itok=C5audEu_",
-      "sommario": "\"Incontrare questi fenomeni, mi fa sempre venire l'ansia, mi emoziona. Questo titolo piloti non è più nelle mie mani. Resta il Costruttori e so quanto è importante per Aprilia\""
-    },
-    {
-      "id": "7a90df08988a",
-      "serie": "motogp",
-      "titolo": "Morbidelli: “La priorità in Superbike sarà ritrovare la fiducia per vincere”",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/morbidelli-la-priorita-in-superbike-sara-ritrovare-la-fiducia-per-vincere.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T15:45:38.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/whatsapp-image-2026-11-19-at-16-18-49.jpeg?itok=OovTd75S",
-      "sommario": "“Non ho rimpianti, so di aver dato tutto in questi anni di MotoGP. La biografia di Rossi l’ho divorata in 5 giorni, è inebriante, eccitante e coinvolgente”"
-    },
-    {
-      "id": "46cf20e0479e",
-      "serie": "motogp",
-      "titolo": "Augusto Fernandez, Yamaha V4 sotto le attese. Sul 2027: \"abbiamo già un pacchetto migliore di questo\"",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/augusto-fernandez-abbiamo-gia-un-pacchetto-migliore-di-questo-per-il-prossimo-anno.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T15:35:58.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/fernandez-pramac.png?itok=YTZHz5Bc",
-      "sommario": "Il tester Yamaha racconta le differenze con la 850: \"La 1000 è più impegnativa anche fisicamente\". Sull'usura delle Pirelli: \"I piloti dovranno adattarsi a un calo che potrebbe sorprenderli\""
-    },
-    {
-      "id": "a8c6a922b5d1",
-      "serie": "motogp",
-      "titolo": "Pedro Acosta: “Non c’è lotta per il titolo, per me Marquez chiuderà i giochi domenica”",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/acosta-non-ce-lotta-per-il-titolo-per-me-marquez-chiudera-i-giochi-domenica.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T15:19:38.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pedro-acosta-red-bull-ktm-lusail.jpg?itok=QwU6xMl7",
-      "sommario": "“Meglio vincere il titolo domenica, senza rischi inutili. Il Pedro del primo podio KTM era felice di arrivare, quello di oggi di andarsene”"
-    },
-    {
-      "id": "b17b8a8c3636",
-      "serie": "motogp",
-      "titolo": "Bastianini: \"Mi piacerebbe andare via da KTM con un bel ricordo\"",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/bastianini-mi-piacerebbe-andare-via-da-ktm-con-un-bel-ricordo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T14:15:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/enea.jpg?itok=VR-0_GbG",
-      "sommario": "\"Digerire di trovarmi sempre dietro quando ero abituato a stare davanti è stato difficile, ma è stato bello ritrovare velocità. La cosa più difficile in MotoGP è far tornare a funzionare le cose\""
-    },
-    {
-      "id": "33ee579c3a05",
-      "serie": "motogp",
-      "titolo": "Miller: \"I piloti MotoGP si stanno organizzando per creare un'associazione”",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/miller-il-qatar-tutti-devono-aver-diritto-a-esprimere-la-propria-opinione.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T13:47:43.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/miller.jpg?itok=sOMsQJHM",
-      "sommario": "“Negli altri sport esiste già qualcosa del genere\". Dopo il caso Qatar, Jack conferma l'iniziativa collettiva e ricorda Mike Trimby: \"Sapeva andare controcorrente e difenderci\"”"
     }
   ]
 }
