@@ -662,7 +662,7 @@ function statCostruttore(serie, m) {
   };
 }
 function schedeGarage() {
-  return `<div class="commuta garage-schede" role="group" aria-label="Sezioni del garage">${[['3d', '3D'], ['spiegoni', 'Tecnica'], ['mezzi', 'Mezzi'], ['confronto', 'Confronto'], ['glossario', 'Glossario']]
+  return `<div class="commuta garage-schede" role="group" aria-label="Sezioni del garage">${[['3d', '3D'], ['semafori', 'Semafori'], ['spiegoni', 'Tecnica'], ['mezzi', 'Mezzi'], ['confronto', 'Confronto'], ['glossario', 'Glossario']]
     .map(([k, t]) => `<button type="button" data-pw-garage="${k}" aria-pressed="${garage.scheda === k}">${t}</button>`).join('')}</div>`;
 }
 function disegnaGarage() {
@@ -681,6 +681,10 @@ function disegnaGarage() {
     el.innerHTML = html;
     monta3d(mezzo);
     return;
+  }
+  if (garage.scheda === 'semafori') {
+    if ((sem.fase === 'accensione' || sem.fase === 'via') && $('#semTocca')) return; // non interrompo una partenza in corso
+    sem.fase = 'pronto'; semFine(); el.innerHTML = html + htmlSemafori(); return;
   }
   if (garage.scheda === 'spiegoni') {
     const lista = G.spiegoni?.[serie] || [];
@@ -798,4 +802,62 @@ document.addEventListener('input', e => {
   if (!s) return;
   const q = compatto(s.value);
   document.querySelectorAll('.glossario > div').forEach(v => { v.hidden = !!q && !v.dataset.voce.includes(q); });
+});
+
+/* ---------- Gioco: i semafori della partenza ----------
+   Si accendono le cinque luci rosse, una al secondo; dopo una pausa a caso si spengono: tocca il più in fretta possibile.
+   Se tocchi prima che si spengano è partenza anticipata. Migliore tempo e ultime prove restano nel profilo. */
+const sem = { fase: 'pronto', timer: [], t0: 0 };
+const VOTI_REAZIONE = [[180, 'Da campione del mondo'], [220, 'Da pole position'], [260, 'Da zona punti'], [320, 'Da metà griglia'], [450, 'Partenza lenta'], [Infinity, 'Ti hanno passato tutti']];
+const votoReazione = ms => VOTI_REAZIONE.find(([lim]) => ms < lim)[1];
+function htmlSemafori() {
+  const r = stato.reazione || {};
+  const media = r.ultimi?.length ? Math.round(r.ultimi.reduce((a, b) => a + b, 0) / r.ultimi.length) : null;
+  return `<section class="semafori-gioco">
+    <div class="sem-portale" aria-hidden="true">${Array.from({ length: 5 }, (_, i) => `<div class="sem-colonna"><i></i><i class="sem-luce" data-luce="${i}"></i></div>`).join('')}</div>
+    <button type="button" class="sem-tocca" id="semTocca" aria-live="polite"><strong>Tocca per iniziare</strong><small>Quando le luci rosse si spengono, tocca qui il più in fretta possibile</small></button>
+    <div class="g-numeri sem-numeri"><div><b>${r.migliore ? r.migliore : '–'}</b><small>miglior tempo (ms)</small></div><div><b>${media ?? '–'}</b><small>media ultime ${r.ultimi?.length || 0}</small></div><div><b>${r.partenze || 0}</b><small>partenze</small></div></div>
+    <p class="nota">Un pilota di F1 reagisce in circa due decimi di secondo. Sotto i 100 ms il tempo non vale: è partenza anticipata.</p>
+  </section>`;
+}
+function semFine() { sem.timer.forEach(clearTimeout); sem.timer = []; }
+function semLuci(n) { document.querySelectorAll('.sem-luce').forEach((l, i) => l.classList.toggle('accesa', i < n)); }
+function semScrivi(titolo, sotto, classe = '') {
+  const b = $('#semTocca'); if (!b) return;
+  b.className = 'sem-tocca ' + classe;
+  b.innerHTML = `<strong>${titolo}</strong><small>${sotto}</small>`;
+}
+function semTocco() {
+  if (sem.fase === 'pronto' || sem.fase === 'finito') {
+    semFine(); semLuci(0); sem.fase = 'accensione';
+    semScrivi('Attento…', 'Aspetta che si spengano tutte', 'attesa');
+    for (let i = 1; i <= 5; i++) sem.timer.push(setTimeout(() => { if (sem.fase === 'accensione') semLuci(i); }, i * 900));
+    const buio = 5 * 900 + 400 + Math.random() * 2600;
+    sem.timer.push(setTimeout(() => { if (sem.fase !== 'accensione') return; semLuci(0); sem.fase = 'via'; sem.t0 = performance.now(); semScrivi('VIA!', 'Tocca adesso', 'via'); }, buio));
+    return;
+  }
+  if (sem.fase === 'accensione') {
+    semFine(); sem.fase = 'finito'; semLuci(0);
+    return semScrivi('Partenza anticipata', 'Hai toccato prima che le luci si spegnessero. Tocca per riprovare', 'anticipata');
+  }
+  if (sem.fase === 'via') {
+    const ms = Math.round(performance.now() - sem.t0);
+    sem.fase = 'finito';
+    if (ms < 100) return semScrivi('Partenza anticipata', `${ms} ms è troppo poco per essere vero. Tocca per riprovare`, 'anticipata');
+    const r = stato.reazione = { migliore: null, ultimi: [], partenze: 0, ...(stato.reazione || {}) };
+    const record = !r.migliore || ms < r.migliore;
+    if (record) r.migliore = ms;
+    r.ultimi = [...(r.ultimi || []), ms].slice(-10); r.partenze = (r.partenze || 0) + 1;
+    salva();
+    const media = Math.round(r.ultimi.reduce((a, b) => a + b, 0) / r.ultimi.length);
+    const n = document.querySelectorAll('.sem-numeri b');
+    if (n.length === 3) { n[0].textContent = r.migliore; n[1].textContent = media; n[2].textContent = r.partenze; n[1].nextElementSibling.textContent = `media ultime ${r.ultimi.length}`; }
+    return semScrivi(`${ms} ms`, `${votoReazione(ms)}${record ? ' · nuovo record!' : ''} · tocca per riprovare`, record ? 'record' : 'fatto');
+  }
+}
+// pointerdown invece di click: risponde subito al dito, senza il ritardo del tocco
+document.addEventListener('pointerdown', e => {
+  if (!e.target.closest('#semTocca')) return;
+  e.preventDefault();
+  semTocco();
 });

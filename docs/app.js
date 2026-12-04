@@ -32,14 +32,14 @@ const memoria = {
 // Preferenze personali: salvate sul telefono e, con la multi utenza attiva, anche nel profilo dell'utente.
 const stato = {
   serie: 'motogp', vista: 'tv8', preferiti: new Set(), visti: new Set(), antiSpoiler: tutteLeSerie(true), soloTv8: true,
-  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, paddock: 'classifiche',
+  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, reazione: { migliore: null, ultimi: [], partenze: 0 }, paddock: 'classifiche',
   tabella: 'piloti', filtro: 'tutte', scoperte: new Set(), aperto: null, pilotiVista: 'attivi', hofFiltro: 'tutti'   // queste valgono solo per la sessione
 };
 let chiavePreferenze = 'pref-locale';
 const preferenzeAttuali = () => ({
   serie: stato.serie, vista: stato.vista, preferiti: [...stato.preferiti], visti: [...stato.visti].slice(-300),
   antiSpoiler: { ...stato.antiSpoiler }, soloTv8: stato.soloTv8, griglieViste: [...stato.griglieViste].slice(-50), ultimaVisitaNotizie: stato.ultimaVisitaNotizie,
-  pronostici: stato.pronostici, quiz: stato.quiz, paddock: stato.paddock
+  pronostici: stato.pronostici, quiz: stato.quiz, reazione: stato.reazione, paddock: stato.paddock
 });
 function applicaPreferenze(p) {
   if (!p) return;
@@ -55,6 +55,7 @@ function applicaPreferenze(p) {
   if (p.ultimaVisitaNotizie) stato.ultimaVisitaNotizie = p.ultimaVisitaNotizie;
   if (p.pronostici && typeof p.pronostici === 'object') stato.pronostici = p.pronostici;
   if (p.quiz && typeof p.quiz === 'object') stato.quiz = p.quiz;
+  if (p.reazione && typeof p.reazione === 'object') stato.reazione = { migliore: p.reazione.migliore ?? null, ultimi: Array.isArray(p.reazione.ultimi) ? p.reazione.ultimi.slice(-20) : [], partenze: p.reazione.partenze || 0 };
   if (p.paddock === 'piloti' || p.paddock === 'classifiche') stato.paddock = p.paddock;
 }
 // prima versione dell'app: preferenze salvate in chiavi separate
