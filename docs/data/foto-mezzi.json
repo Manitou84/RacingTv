@@ -1,0 +1,101 @@
+{
+  "aggiornato": "2026-12-04T15:16:44.396Z",
+  "foto": {
+    "motogp-ducati": {
+      "file": "garage/foto/motogp-ducati.jpg",
+      "pagina": "Ducati Desmosedici",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MotoGP_2026_Austria_Nr._93_M%C3%A1rquez_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "motogp-aprilia": {
+      "file": "garage/foto/motogp-aprilia.jpg",
+      "pagina": "Aprilia RS-GP",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MotoGP_2026_Austria_Nr._72_Bezzecchi_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "motogp-ktm": {
+      "file": "garage/foto/motogp-ktm.jpg",
+      "pagina": "KTM RC16",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MotoGP_2026_Austria_Nr._37_Acosta_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "motogp-honda": {
+      "file": "garage/foto/motogp-honda.jpg",
+      "pagina": "Honda RC213V",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MotoGP_2026_Austria_Nr._10_Marini_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "motogp-yamaha": {
+      "file": "garage/foto/motogp-yamaha.jpg",
+      "pagina": "Yamaha YZR-M1",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MotoGP_2026_Austria_Nr._20_Quartararo_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "f1-mercedes": {
+      "file": "garage/foto/f1-mercedes.jpg",
+      "pagina": "Mercedes W17",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._12_Antonelli_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "f1-mclaren": {
+      "file": "garage/foto/f1-mclaren.jpg",
+      "pagina": "McLaren MCL40",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._1_Norris_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "f1-ferrari": {
+      "file": "garage/foto/f1-ferrari.jpg",
+      "pagina": "Ferrari SF-26",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._44_Hamilton_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "f1-redbull": {
+      "file": "garage/foto/f1-redbull.jpg",
+      "pagina": "Red Bull Racing RB22",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._3_Verstappen_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "f1-williams": {
+      "file": "garage/foto/f1-williams.jpg",
+      "pagina": "Williams FW48",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._23_Albon_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "f1-racingbulls": {
+      "file": "garage/foto/f1-racingbulls.jpg",
+      "pagina": "Racing Bulls VCARB 03",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._41_Lindblad_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "f1-astonmartin": {
+      "file": "garage/foto/f1-astonmartin.jpg",
+      "pagina": "Aston Martin AMR26",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._14_Alonso_(1).jpg",
+      "letta": "2026-12-04T15:16:44.396Z"
+    }
+  }
+}

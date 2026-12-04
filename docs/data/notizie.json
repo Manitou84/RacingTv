@@ -1,6 +1,66 @@
 {
-  "aggiornato": "2026-12-04T10:34:51.409Z",
+  "aggiornato": "2026-12-04T15:16:44.396Z",
   "articoli": [
+    {
+      "id": "a457f7c9ed47",
+      "serie": "motogp",
+      "titolo": "MotoGP, la grande occasione di Bulega: perché Nicolò merita la Ducati ufficiale",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9359243/motogp_la_grande_occasione_di_bulega_perch_nicol_merita_la_ducati_ufficiale",
+      "fonte": "Motosprint",
+      "data": "2026-12-04T15:16:44.396Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/103455363-805573ed-2903-4caf-b333-a38068403443.jpg",
+      "sommario": "Il ritiro a sorpresa di Marc Marquez ha lasciato libero uno dei posti più ambiti della MotoGP. Tra i candidati spuntano diversi nomi, ma il pilota romagnolo ha argomenti importanti per convincere Ducati\n\n \n"
+    },
+    {
+      "id": "a62f6f05f4f4",
+      "serie": "motogp",
+      "titolo": "Márquez incorona Lorenzo come rivale più ostico: \"Se gli lasciavi un secondo, era imbattibile\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9359246/mrquez_incorona_lorenzo_come_rivale_pi_ostico_se_gli_lasciavi_un_secondo_era_imbattibile",
+      "fonte": "Motosprint",
+      "data": "2026-12-04T15:16:44.396Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/105713624-6408fe28-89b2-44fc-9fd7-02d98fe8b7cd.jpg",
+      "sommario": "Il catalano ammette: \"I miei rivali più grandi sono quelli dei primi titoli: Lorenzo, Rossi e Pedrosa; ho imparato molto da loro. Per il futuro...\""
+    },
+    {
+      "id": "3d0e7ac06446",
+      "serie": "f1",
+      "titolo": "La Ferrari fa ridere, ecco perché il 2026 sarà ricordato come un annus horribilis",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/04-9360531/la_ferrari_fa_ridere_ecco_perch_il_2026_sar_ricordato_come_un_annus_horribilis",
+      "fonte": "Autosprint",
+      "data": "2026-12-04T15:16:44.396Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/04/140440641-4f36208d-d803-488a-a2cd-3c6f914dd9cb.jpg",
+      "sommario": "A tratti poco competitiva e con due piloti in lite, la Scuderia sta per archiviare una delle stagioni più complesse, mentre i rivali ed ex F1 non risparmiano battute"
+    },
+    {
+      "id": "4fec18d2dc4b",
+      "serie": "motogp",
+      "titolo": "Il retroscena sul ritiro di Marquez: poteva rescindere il vecchio contratto senza penali",
+      "link": "https://www.gpone.com/it/2026/12/04/motogp/il-retroscena-sul-ritiro-di-marquez-poteva-rescindere-il-vecchio-contratto-senza-penali.html",
+      "fonte": "GPOne",
+      "data": "2026-12-04T13:32:19.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-box-valencia.jpg?itok=DzFfnu46",
+      "sommario": "Ricard Jové ha spiegato come potrebbe aver fatto Marc a liberarsi dall’ultimo biennale siglato con Ducati: “È sempre due passi avanti e, venerdì scorso, il vecchio contratto era ancora in vigore”"
+    },
+    {
+      "id": "46a50c665132",
+      "serie": "motogp",
+      "titolo": "La bomba di Natale: Raúl Fernández vuole la Ducati, Justin Marks di Trackhouse resiste",
+      "link": "https://www.gpone.com/it/2026/12/04/motogp/la-bomba-di-natale-raul-fernandez-vuole-la-ducati-trackhouse-resiste.html-0",
+      "fonte": "GPOne",
+      "data": "2026-12-04T12:22:38.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-valencia002_0.jpg?itok=09M6oM5Q",
+      "sommario": "Lo spagnolo vorrebbe liberarsi dal biennale con il team americano per prendere il posto di Márquez. Justin Marks non intende lasciarlo andare, ma una trattativa è possibile. E per Manu González potrebbe aprirsi la porta "
+    },
+    {
+      "id": "43170363ce44",
+      "serie": "motogp",
+      "titolo": "Sterlacchini: \"In 3 o 4 anni le 850 saranno veloci quanto le 1000 in tutti i circuiti\"",
+      "link": "https://www.gpone.com/it/2026/12/04/motogp/sterlacchini-in-3-o-4-anni-le-850-saranno-veloci-quanto-le-1000-in-tutti-i-circuiti.html",
+      "fonte": "GPOne",
+      "data": "2026-12-04T11:30:01.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/04/MotoGP/generic/sterlacchini.jpg?itok=sTHL2e8w",
+      "sommario": "Il dt di Aprilia: \"Nelle piste più lente succederà già nel 2027. Bagnaia ha l'energia della novità\". De Luca: \"abbiamo portato il DNA della RS-GP 2026 nella nuova moto\""
+    },
     {
       "id": "3a794a006876",
       "serie": "motogp",
@@ -3940,66 +4000,6 @@
       "data": "2026-11-20T02:52:10.724Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/20/003913998-ab89d623-b315-458a-a9ea-0b2a08a76631.jpg",
       "sommario": "Prende avvio il primo appuntamento della tripletta che chiude la stagione 2026 della Formula 1. Prima bandiera verde alle 01:30 italiana"
-    },
-    {
-      "id": "6a26fd95710e",
-      "serie": "motogp",
-      "titolo": "Bezzecchi tra Portimão e tennis: \"Vorrei vincere. Sinner? Ci ho pranzato, è un figo\"",
-      "link": "https://www.motosprint.it/news/eventi/gp-portimao/2026/11/19-9310052/bezzecchi_tra_portimo_e_tennis_vorrei_vincere_sinner_ci_ho_pranzato_un_figo",
-      "fonte": "Motosprint",
-      "data": "2026-11-19T21:57:13.558Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/19/171211046-c38be363-013b-4279-af3d-5db4085f9956.jpg",
-      "sommario": "Il pilota romagnolo è realista: \"Le chance di titolo sono veramente poco, non mi tengono sveglio la notte\". E aggiunge: \"Quando conosco sportivi come alle ATP Finals ho sempre l'ansia\""
-    },
-    {
-      "id": "52aa7217a070",
-      "serie": "motogp",
-      "titolo": "Marquez: “Il ritiro? Ora penso al titolo, ma ho un contratto firmato con Ducati”",
-      "link": "https://www.motosprint.it/news/eventi/gp-portimao/2026/11/19-9310051/marquez_il_ritiro_ora_penso_al_titolo_ma_ho_un_contratto_firmato_con_ducati",
-      "fonte": "Motosprint",
-      "data": "2026-11-19T21:57:13.558Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/19/170658149-2e19829c-c3d8-4864-9cc4-a77ad7af979d.jpg",
-      "sommario": "Il catalano potrebbe chiudere i giochi questo fine settimana: “Quello di adesso è il miglior Marc di sempre. In Portogallo è avvenuto il mio debutto iridato, sarebbe bello diventare campione qui”"
-    },
-    {
-      "id": "ce13a0cb7780",
-      "serie": "motogp",
-      "titolo": "GP Portimao, Jorge Martin: \"L'obiettivo è vincere, recuperare 24 punti su Marquez? Impossibile\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/19-9309743/gp_portimao_jorge_martin_l_obiettivo_vincere_recuperare_24_punti_su_marquez_impossibile",
-      "fonte": "Motosprint",
-      "data": "2026-11-19T21:57:13.558Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/19/160109253-05abb28b-2933-44ad-aef8-358273fdd965.jpg",
-      "sommario": "Lo spagnolo è pronto per il week-end portoghese in cui cercherà di tenere viva la lotta per il mondiale contro un Marc Marquez al primo vero match point"
-    },
-    {
-      "id": "a467400aabb5",
-      "serie": "motogp",
-      "titolo": "Da GTA 1 a GTA 6, quasi 30 anni di storia: com'è cambiata la MotoGP, da Doohan a Marquez",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/19-9308963/da_gta_1_a_gta_6_quasi_30_anni_di_storia_com_cambiata_la_motogp_da_doohan_a_marquez",
-      "fonte": "Motosprint",
-      "data": "2026-11-19T21:57:13.558Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/19/144642866-086e948c-f1c8-45ff-99ac-c6b89850e8b6.jpg",
-      "sommario": "Nel 1997 l'australiano dominava la 500 e Valentino Rossi conquistava il primo titolo in 125. Oggi, con l'arrivo del sesto capitolo della saga Rockstar, Marquez è pronto a festeggiare il decimo Mondiale della carriera\n"
-    },
-    {
-      "id": "ffa221258954",
-      "serie": "motogp",
-      "titolo": "Di Giannantonio: “L’incidente di Marquez? Non devo insegnare nulla a nessuno. Ora voglio fare bene per tre persone”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/19-9309050/di_giannantonio_lincidente_di_marquez_non_devo_insegnare_nulla_a_nessuno_ora_voglio_fare_bene_per_tre_persone",
-      "fonte": "Motosprint",
-      "data": "2026-11-19T21:57:13.558Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/19/144049223-499128d2-a75c-451c-9815-c6d68073a721.jpg",
-      "sommario": "Fabio tra vita privata e pista. “Non vedo l’ora di fare il papà e correre in moto. Sull’incidente ho dato una opinione e non incolpo nessuno. Hating verso di me? Cerco di essere me stesso”\n"
-    },
-    {
-      "id": "827d7fa0c99a",
-      "serie": "motogp",
-      "titolo": "Acosta: \"Scelsi il mio futuro tempo fa, ma darò tutto per chiudere bene il 2026\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/19-9308047/acosta_scelsi_il_mio_futuro_tempo_fa_ma_dar_tutto_per_chiudere_bene_il_2026",
-      "fonte": "Motosprint",
-      "data": "2026-11-19T21:57:13.558Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/19/133438519-1aea070e-14b2-46f0-a7cc-9666ba967a79.jpg",
-      "sommario": "Ancora due Gran Premi, e Pedro lascerà KTM per andare in Ducati: \"La vita è così: nulla durerà per sempre\""
     }
   ]
 }

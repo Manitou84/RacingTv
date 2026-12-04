@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T10:34:51.409Z",
+  "aggiornato": "2026-12-04T15:16:44.396Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -921,7 +921,7 @@
           "Fabio Di Giannantonio"
         ],
         "futuro": true,
-        "letto": "2026-12-03T15:12:50.213Z"
+        "letto": "2026-12-04T15:16:44.396Z"
       },
       "2026_Malaysian_motorcycle_Grand_Prix": {
         "data": "2026-11-01",
@@ -996,7 +996,7 @@
           "Enea Bastianini"
         ],
         "futuro": false,
-        "letto": "2026-12-04T10:34:51.409Z"
+        "letto": "2026-12-04T15:16:44.396Z"
       },
       "2026_Thailand_motorcycle_Grand_Prix": {
         "data": "2026-03-01",
@@ -1613,7 +1613,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-03T15:12:50.213Z"
+        "letto": "2026-12-04T15:16:44.396Z"
       }
     },
     "2026": {
@@ -1661,14 +1661,14 @@
       },
       "2026_Saudi_Arabian_Grand_Prix": {
         "data": "2026-04-19",
-        "circuito": "yas-marina",
+        "circuito": "jeddah",
         "luogo": "Jeddah Corniche Circuit Jeddah, Saudi Arabia",
         "pole": null,
         "giroVeloce": null,
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-03T15:12:50.213Z"
+        "letto": "2026-12-04T15:16:44.396Z"
       },
       "2026_Australian_Grand_Prix": {
         "data": "2026-03-08",
@@ -2091,7 +2091,7 @@
         ],
         "sprint": [],
         "futuro": false,
-        "letto": "2026-12-04T10:34:51.409Z"
+        "letto": "2026-12-04T15:16:44.396Z"
       },
       "2026_Abu_Dhabi_Grand_Prix": {
         "data": "2026-12-06",
@@ -2102,7 +2102,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-04T10:18:57.561Z"
+        "letto": "2026-12-04T15:16:44.396Z"
       },
       "2026_Speedway_Grand_Prix": {
         "data": null,
@@ -2112,7 +2112,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-03T15:12:50.213Z"
+        "letto": "2026-12-04T15:16:44.396Z"
       }
     }
   }
