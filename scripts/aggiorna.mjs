@@ -381,6 +381,7 @@ const CAMPIONATI = {
 };
 const PRINCIPALE = { motogp: 'MotoGP World Championship', f1: 'Formula One World Championship', sbk: 'Superbike World Championship' };
 const PRINCIPALI = Object.values(PRINCIPALE);
+const GARE_VER = 2; // da cambiare quando cambia il modo di leggere i risultati gara per gara
 const NOME_CAMPIONATO = { 'MotoGP World Championship': 'MotoGP', 'Moto2 World Championship': 'Moto2', 'Moto3 World Championship': 'Moto3', 'Superbike World Championship': 'Superbike',
   'Formula One World Championship': 'Formula 1', 'FIA Formula 2 Championship': 'Formula 2', 'FIA Formula 3 Championship': 'Formula 3', 'Super Formula Championship': 'Super Formula',
   'Supersport World Championship': 'Supersport', 'British Superbike Championship': 'BSB' };
@@ -398,7 +399,7 @@ async function aggiornaStorico() {
     // le stagioni passate non cambiano più; quella in corso la rileggo ogni 3 ore
     // per i campionati delle tre serie (quest'anno e l'anno scorso) servono anche i risultati gara per gara
     const conGare = PRINCIPALI.includes(c) && a >= anno - 1;
-    const manca = conGare && !v?.gare?.piloti?.length && (v?.tentativiGare || 0) < 3;
+    const manca = conGare && (!v?.gare?.piloti?.length || v?.gareVer !== GARE_VER) && (v?.tentativiGare || 0) < 3;
     if (v && !manca && (a < anno ? v.piloti?.length >= 10 || v.mancante || (v.tentativi || 0) >= 3 : recente(v.letta, 0.125))) continue;
     if (letture >= 66) break;
     letture++;
@@ -410,7 +411,7 @@ async function aggiornaStorico() {
       const html = await res.text();
       return L.parseClassificaWiki(html, conGare);
     }, null);
-    if (r) STAGIONI[k] = { ...r, letta: ADESSO.toISOString(), tentativi: r.piloti.length ? 0 : (v?.tentativi || 0) + 1, ...(conGare ? { tentativiGare: r.gare?.piloti?.length ? 0 : (v?.tentativiGare || 0) + 1 } : {}) };
+    if (r) STAGIONI[k] = { ...r, letta: ADESSO.toISOString(), tentativi: r.piloti.length ? 0 : (v?.tentativi || 0) + 1, ...(conGare ? { gareVer: GARE_VER, tentativiGare: r.gare?.piloti?.length ? 0 : (v?.gareVer === GARE_VER ? (v?.tentativiGare || 0) : 0) + 1 } : {}) };
   }
   // risultati gara per gara delle tre serie, per grafico, testa a testa e riepilogo della stagione
   const tutti = (await leggiJson(DATI + 'piloti.json', { piloti: [] })).piloti;

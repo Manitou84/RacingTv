@@ -532,16 +532,21 @@ function tabellaDopo(html, rxTitolo, conTabella = false) {
 // Risultati gara per gara dalla stessa tabella della classifica: per ogni round la posizione in gara,
 // l'esponente (la Sprint in MotoGP e F1) e il grassetto (pole). In Superbike ogni round ha tre colonne (R1, SR, R2).
 const espandi = celle => celle.flatMap(c => Array(Math.min(+((c.match(/colspan="?(\d+)/i) || [])[1] || 1), 12)).fill(c));
-const NON_ROUND = /^(pos\.?|rider|driver|bike|team|pts\.?|points|constructor|manufacturer|no\.?|chassis|engine|entrant)$/i;
+const NON_ROUND = /^(pos(ition)?\.?|rider|driver|bike|team|pts\.?|points|constructor|manufacturer|no\.?|chassis|engine|entrant)$/i;
 function cellaRound(c) {
   const dentro = c.replace(/^<t[hd][^>]*>/i, '').replace(/<\/t[hd]>$/i, '');
   const senzaRif = dentro.replace(/<sup[^>]*class="[^"]*reference[\s\S]*?<\/sup>/gi, '');
   const sup = [...senzaRif.matchAll(/<sup[^>]*>([\s\S]*?)<\/sup>/gi)].map(m => htmlInTesto(m[1]).trim()).join('').replace(/\s+/g, '');
   const corpo = senzaRif.replace(/<sup[\s\S]*?<\/sup>/gi, '');
   const testo = htmlInTesto(corpo).replace(/\s+/g, ' ').trim();
-  return [testo.slice(0, 6), sup.slice(0, 4), /<b[\s>]/i.test(corpo) ? 1 : 0];
+  // esponente: numero = Sprint, P = pole, F = giro veloce (MotoGP e F1); senza lettere la pole è il grassetto
+  const sprint = (sup.match(/\d+/) || [''])[0];
+  const lettere = /[PF]/i.test(sup);
+  return [testo.slice(0, 6), sprint, lettere ? (/P/i.test(sup) ? 1 : 0) : (/<b[\s>]/i.test(corpo) ? 1 : 0), /F/i.test(sup) ? 1 : 0];
 }
 export function gareClassifica(tab) {
+  // gli attributi data-mw della REST API contengono «>» e confondono la lettura delle celle
+  tab = tab.replace(/\sdata-mw=(?:'[^']*'|"[^"]*")/g, '').replace(/\sabout="[^"]*"|\stypeof="[^"]*"/g, '');
   const righe = tab.match(/<tr[\s\S]*?<\/tr>/gi) || [];
   const testate = [];
   for (const tr of righe) {
