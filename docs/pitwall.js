@@ -325,11 +325,22 @@ const anello = (perc, testo) => `<svg class="anello" viewBox="0 0 96 96" role="i
   <circle cx="48" cy="48" r="40" fill="none" stroke="var(--riga)" stroke-width="10"/>
   <circle cx="48" cy="48" r="40" fill="none" stroke="var(--giallo)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(perc / 100 * 251.3).toFixed(1)} 251.3" transform="rotate(-90 48 48)"/>
   <text x="48" y="54" text-anchor="middle">${testo}</text></svg>`;
+// Il mio gioco: pronostici e quiz, più i due giochi (semafori della partenza e Sorpasso)
+const giochi = { scheda: 'pronostici' };
 function disegnaGioco() {
   const el = $('#vista-gioco');
   const serie = stato.serie;
+  const schede = `<div class="commuta" role="group" aria-label="Giochi">${[['pronostici', 'Pronostici'], ['semafori', 'Semafori'], ['sorpasso', 'Sorpasso']].map(([k, t]) => `<button type="button" data-pw-giochi="${k}" aria-pressed="${giochi.scheda === k}">${t}</button>`).join('')}</div>`;
+  if (giochi.scheda === 'sorpasso') {
+    if (arcade.vivo && $('#arcadeTela')) return; // non interrompo una partita
+    el.innerHTML = schede + htmlSorpasso(); preparaSorpasso(); return;
+  }
+  if (giochi.scheda === 'semafori') {
+    if ((sem.fase === 'accensione' || sem.fase === 'via') && $('#semTocca')) return; // non interrompo una partenza in corso
+    sem.fase = 'pronto'; semFine(); el.innerHTML = schede + htmlSemafori(); return;
+  }
   const g = prossimoGpGioco(serie);
-  let html = '';
+  let html = schede;
   if (g) {
     const k = chiavePron(serie, g), pr = stato.pronostici[k];
     const chiude = chiusuraPronostico(serie, g);
@@ -559,7 +570,7 @@ function disegnaPitwall() {
   const q = statisticheQuiz();
   const tess = [
     ['garage', 'Garage', 'Mezzi in 3D e tecnica', 'data-pw-vai="garage"'],
-    ['gioco', 'Il mio gioco', 'Pronostici e statistiche', 'data-pw-vai="gioco"'],
+    ['gioco', 'Il mio gioco', 'Pronostici, quiz e giochi', 'data-pw-vai="gioco"'],
     ['quiz', 'Quiz', q.oggi ? `Oggi ${q.oggi.punti} su 5` : 'Il quiz del giorno', 'data-pw-quiz'],
     ['riepilogo', `Riepilogo ${anno}`, 'Numeri e record della stagione', 'data-pw-riepilogo'],
     ['duello', 'Testa a testa', 'Due piloti a confronto', 'data-pw-vai="duello"'],
@@ -662,7 +673,7 @@ function statCostruttore(serie, m) {
   };
 }
 function schedeGarage() {
-  return `<div class="commuta garage-schede" role="group" aria-label="Sezioni del garage">${[['3d', '3D'], ['semafori', 'Semafori'], ['sorpasso', 'Sorpasso'], ['spiegoni', 'Tecnica'], ['mezzi', 'Mezzi'], ['confronto', 'Confronto'], ['glossario', 'Glossario']]
+  return `<div class="commuta garage-schede" role="group" aria-label="Sezioni del garage">${[['3d', '3D'], ['spiegoni', 'Tecnica'], ['mezzi', 'Mezzi'], ['confronto', 'Confronto'], ['glossario', 'Glossario']]
     .map(([k, t]) => `<button type="button" data-pw-garage="${k}" aria-pressed="${garage.scheda === k}">${t}</button>`).join('')}</div>`;
 }
 function disegnaGarage() {
@@ -681,14 +692,6 @@ function disegnaGarage() {
     el.innerHTML = html;
     monta3d(mezzo);
     return;
-  }
-  if (garage.scheda === 'sorpasso') {
-    if (arcade.vivo && $('#arcadeTela')) return; // non interrompo una partita
-    el.innerHTML = html + htmlSorpasso(); preparaSorpasso(); return;
-  }
-  if (garage.scheda === 'semafori') {
-    if ((sem.fase === 'accensione' || sem.fase === 'via') && $('#semTocca')) return; // non interrompo una partenza in corso
-    sem.fase = 'pronto'; semFine(); el.innerHTML = html + htmlSemafori(); return;
   }
   if (garage.scheda === 'spiegoni') {
     const lista = G.spiegoni?.[serie] || [];
@@ -788,6 +791,7 @@ document.addEventListener('click', e => {
   const t = e.target.closest('button');
   if (!t) return;
   const d = t.dataset;
+  if (d.pwGiochi) { giochi.scheda = d.pwGiochi; return disegna(); }
   if (d.pwGarage) { garage.scheda = d.pwGarage; garage.spiegone = null; return disegna(); }
   if (d.pwSpiegone !== undefined) { garage.spiegone = d.pwSpiegone || null; disegna(); return window.scrollTo(0, 0); }
   if (d.pwMezzo3d) { garage.mezzo3d = d.pwMezzo3d; return disegna(); }
