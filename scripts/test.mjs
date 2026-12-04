@@ -148,7 +148,7 @@ console.log('Notti ok');
 <tr><th>Pos.</th><th>Rider</th><th>Bike</th><th>THA</th><th>BRA</th><th>Pts</th></tr></table>`;
   const r = L.parseClassificaWiki(moto, true);
   assert.deepEqual(r.gare.round, ['THA', 'BRA']);
-  assert.deepEqual(r.gare.piloti[0].gare, [['1', '2', 1, 0], ['Ret', '1', 0, 0]]);
+  assert.deepEqual(r.gare.piloti[0].gare, [['1', '2', 1, 0], ['Ret', '1', 0, 0]]); // nessuna «P»: pole dal grassetto
   assert.equal(r.gare.piloti[1].nome, 'Marco Bezzecchi');
   const sbk = `<h2>Riders' championship</h2><table class="wikitable"><tr><th rowspan="2">Pos.</th><th rowspan="2">Rider</th><th colspan="3">AUS</th><th colspan="3">POR</th><th rowspan="2">Pts</th></tr><tr><th>R1</th><th>SR</th><th>R2</th><th>R1</th><th>SR</th><th>R2</th></tr>
 <tr><td>1</td><td><a href="./NB">Nicolò Bulega</a></td><td>1</td><td>1</td><td>1</td><td>2</td><td>1</td><td>1</td><td>132</td></tr>

@@ -542,8 +542,7 @@ function cellaRound(c) {
   const testo = (htmlInTesto(corpo).replace(/\s+/g, ' ').trim().match(/^(\d+|[A-Za-z]+)/) || [''])[0];
   // esponente: numero = Sprint, P = pole, F = giro veloce (MotoGP e F1); senza lettere la pole è il grassetto
   const sprint = (sup.match(/\d+/) || [''])[0];
-  const lettere = /[PF]/i.test(sup);
-  return [testo.slice(0, 6), sprint, lettere ? (/P/i.test(sup) ? 1 : 0) : (/<b[\s>]/i.test(corpo) ? 1 : 0), /F/i.test(sup) ? 1 : 0];
+  return [testo.slice(0, 6), sprint, /P/.test(sup) ? 1 : 0, /F/.test(sup) ? 1 : 0, /<b[\s>]/i.test(corpo) ? 1 : 0];
 }
 export function gareClassifica(tab) {
   // gli attributi data-mw della REST API contengono «>» e confondono la lettura delle celle
@@ -585,6 +584,9 @@ export function gareClassifica(tab) {
     out.push({ pos, nome, punti: Number.isNaN(punti) ? null : punti, gare: corpo.slice(-N).map(cellaRound) });
     if (out.length >= 40) break;
   }
+  // se la tabella segna la pole con la «P» in esponente uso quella, altrimenti il grassetto
+  const conP = out.some(r => r.gare.some(g => g[2]));
+  for (const r of out) r.gare = r.gare.map(([t, sp, p, gv, b]) => [t, sp, conP ? p : b, gv]);
   return { round, piloti: out };
 }
 function righeClassifica(tab, persone) {
