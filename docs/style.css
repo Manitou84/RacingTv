@@ -558,3 +558,199 @@ button.matchpoint { width: 100%; border: 0; text-align: left; font: inherit; cur
 .bs-range::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; width: 44px; height: 38px; margin-top: 0; border: 0; border-radius: 0; background: url(icons/casco.svg) center / contain no-repeat; filter: drop-shadow(0 3px 6px rgba(0,0,0,.6)); cursor: grab; }
 .bs-range::-moz-range-thumb { pointer-events: auto; width: 44px; height: 38px; border: 0; border-radius: 0; background: url(icons/casco.svg) center / contain no-repeat; }
 
+
+/* ---------- Paddock: selettore Classifiche / Piloti ---------- */
+.paddock-commuta { margin-top: 6px; }
+.nascosto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Foglio Pit wall (sale dal basso) ---------- */
+.pitwall {
+  width: 100%; max-width: 640px; margin: auto auto 0; border: 0; border-radius: 18px 18px 0 0; max-height: 88dvh; overflow-y: auto;
+  background: var(--pista); color: var(--gesso); padding: 6px var(--gutter) calc(20px + env(safe-area-inset-bottom));
+  box-shadow: 0 -10px 40px rgba(0,0,0,.5); transition: transform .22s ease;
+}
+.pitwall[open] { animation: sale .26s cubic-bezier(.2,.8,.2,1); }
+.pitwall.chiuso { transform: translateY(105%) !important; }
+.pitwall::backdrop { background: rgba(0,0,0,.55); }
+@keyframes sale { from { transform: translateY(100%); } to { transform: translateY(0); } }
+.pw-maniglia { width: 44px; height: 5px; border-radius: 3px; background: #5a5f68; margin: 4px auto 6px; touch-action: none; }
+.pw-testa { display: flex; align-items: center; justify-content: space-between; touch-action: none; }
+.pw-testa h2 { font-family: var(--display); font-weight: 900; font-size: 30px; text-transform: uppercase; margin: 4px 0 8px; }
+.pw-serie { grid-column: 1 / -1; margin: 0; color: var(--grigio); font-size: 13px; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; }
+.pw-griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pw-tassello {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-height: 104px; padding: 12px; text-align: left;
+  border: 0; border-radius: 12px; background: var(--pista-2); color: var(--gesso); text-decoration: none;
+}
+.pw-tassello svg { width: 26px; height: 26px; color: var(--giallo); margin-bottom: 4px; }
+.pw-tassello strong { font-size: 15px; line-height: 1.2; }
+.pw-tassello small { color: var(--grigio); font-size: 13px; }
+.pw-tassello.largo { grid-column: 1 / -1; min-height: 0; flex-direction: row; flex-wrap: wrap; align-items: center; column-gap: 10px; }
+.pw-tassello.largo svg { margin: 0; }
+.pw-tassello.largo small { flex-basis: 100%; padding-left: 36px; }
+.pw-tassello:active { transform: scale(.98); }
+
+/* ---------- Home fuori stagione ---------- */
+.inv-campione, .inv-riga {
+  display: flex; align-items: center; gap: 12px; width: 100%; margin: 12px 0 0; padding: 14px; text-align: left;
+  border: 0; border-radius: 10px; background: var(--pista); color: var(--gesso);
+}
+.inv-coppa { flex: none; width: 52px; height: 52px; border-radius: 10px; background: var(--rosso); display: grid; place-items: center; }
+.inv-coppa svg { width: 28px; height: 28px; color: #fff; }
+.inv-testo { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.inv-testo small, .inv-riga small, .inv-scheda small { color: var(--grigio); font-size: 13px; }
+.inv-testo small { text-transform: uppercase; letter-spacing: .08em; font-size: 12px; }
+.inv-testo strong { font-family: var(--display); font-weight: 800; font-size: 22px; text-transform: uppercase; line-height: 1.05; }
+.inv-testo em { font-style: normal; color: var(--grigio); font-size: 13px; }
+.inv-riga span:first-child { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.inv-scheda { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--pista); }
+.inv-scheda-testa { display: flex; justify-content: space-between; align-items: baseline; }
+.inv-scheda-testa strong { font-family: var(--display); font-weight: 800; font-size: 20px; text-transform: uppercase; }
+.inv-cambi { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 7px; }
+.inv-cambi li { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.inv-cambi li span { flex: 1; font-weight: 600; }
+.inv-cambi i { width: 8px; height: 8px; border-radius: 4px; background: var(--giallo); flex: none; }
+.inv-cambi i.mc-debutto { background: var(--gesso); }
+.inv-cambi i.mc-nuovo { background: #4cc9f0; }
+.inv-tasselli { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 12px 0 0; }
+.inv-tasselli button { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-height: 96px; padding: 12px; border: 0; border-radius: 10px; background: var(--pista); color: var(--gesso); text-align: left; }
+.inv-tasselli small { color: var(--grigio); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.inv-tasselli strong { font-size: 16px; }
+.inv-tasselli span { color: var(--giallo); font-size: 13px; }
+
+/* ---------- Grafico dell'andamento ---------- */
+.andamento { margin: 16px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--pista); }
+.and-testa { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.and-testa strong { font-family: var(--display); font-weight: 800; font-size: 20px; text-transform: uppercase; }
+.and-testa small { color: var(--grigio); font-size: 12px; }
+.grafico { display: block; width: 100%; height: auto; }
+.gr-riga { stroke: var(--riga); stroke-width: 1; }
+.gr-asse { fill: var(--grigio); font-size: 10px; font-family: var(--testo); }
+.and-legenda { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.and-legenda button { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 10px; border: 1px solid var(--riga); border-radius: 16px; background: none; color: var(--gesso); font-size: 13px; }
+.and-legenda button[aria-pressed="false"] { opacity: .4; }
+.and-legenda i { width: 12px; height: 3px; border-radius: 2px; }
+.and-duello { margin-top: 10px; }
+
+/* ---------- Riepilogo a pagine (storie) ---------- */
+.storia { width: 100vw; height: 100dvh; max-width: 100vw; max-height: 100dvh; margin: 0; padding: 0; border: 0; background: #000; color: #fff; }
+.storia::backdrop { background: #000; }
+.st-pagina { position: relative; height: 100%; display: flex; flex-direction: column; padding: calc(env(safe-area-inset-top) + 12px) 20px calc(env(safe-area-inset-bottom) + 24px); max-width: 640px; margin: 0 auto; box-sizing: border-box; }
+.st-rosso { background: #b80023; } .st-nero { background: #16181b; } .st-giallo { background: #f2c230; color: #111; } .st-blu { background: #12324a; }
+.st-barre { display: flex; gap: 4px; }
+.st-barre span { flex: 1; height: 3px; border-radius: 2px; background: currentColor; opacity: .3; }
+.st-barre span.fatta, .st-barre span.ora { opacity: 1; }
+.st-testa { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.st-chiudi { width: 44px; height: 44px; margin-right: -10px; display: grid; place-items: center; border: 0; background: none; color: inherit; position: relative; z-index: 3; }
+.st-corpo { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 10px; position: relative; z-index: 2; pointer-events: none; }
+.st-corpo button, .st-corpo a { pointer-events: auto; }
+.st-tocchi { position: absolute; inset: 70px 0 0 0; display: grid; grid-template-columns: 1fr 2fr; z-index: 1; }
+.st-tocchi button { border: 0; background: none; }
+.st-occhiello { margin: 0; font-size: 16px; font-weight: 700; }
+.st-enorme { margin: 0; font-family: var(--display); font-weight: 900; font-size: clamp(56px, 18vw, 92px); line-height: .85; text-transform: uppercase; }
+.st-cifra { margin: 8px 0 0; font-family: var(--display); font-weight: 900; font-size: 88px; line-height: .9; color: var(--giallo); }
+.st-giallo .st-cifra { color: #111; }
+.st-cifra small { font-family: var(--testo); font-size: 18px; margin-left: 8px; color: inherit; }
+.st-testo { margin: 4px 0 0; font-size: 17px; line-height: 1.4; }
+.st-righe { margin: 10px 0 0; display: grid; gap: 8px; font-size: 17px; }
+.st-righe div { display: flex; justify-content: space-between; border-top: 1px solid currentColor; border-color: rgba(255,255,255,.35); padding-top: 8px; }
+.st-righe dt { margin: 0; } .st-righe dd { margin: 0; font-weight: 700; }
+.st-podio, .st-classifica { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 12px; }
+.st-podio li, .st-classifica li { display: grid; grid-template-columns: 40px 1fr auto; align-items: baseline; gap: 10px; }
+.st-podio b, .st-classifica b { font-family: var(--display); font-weight: 900; font-size: 34px; opacity: .7; }
+.st-podio span, .st-classifica span { font-family: var(--display); font-weight: 800; font-size: 28px; text-transform: uppercase; line-height: 1; }
+.st-podio em, .st-classifica em { font-style: normal; font-family: var(--display); font-weight: 900; font-size: 30px; }
+.st-classifica em small { font-family: var(--testo); font-weight: 600; font-size: 13px; }
+.st-miei { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; }
+.st-miei strong { display: block; font-family: var(--display); font-weight: 800; font-size: 28px; text-transform: uppercase; }
+.st-miei span { font-size: 16px; opacity: .85; }
+.st-azioni { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.andamento .st-azioni { margin-top: 10px; }
+
+/* ---------- Testa a testa ---------- */
+.duello-scelte { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; margin: 14px 0 0; }
+.duello-scelta select { width: 100%; min-height: 44px; padding: 0 8px; border-radius: 8px; border: 2px solid var(--rosso); background: var(--pista); color: var(--gesso); font-size: 14px; }
+.duello-scelta.lato-b select { border-color: var(--giallo); }
+.duello-vs { font-family: var(--display); font-weight: 900; font-size: 20px; color: var(--grigio); }
+.duello { list-style: none; margin: 14px 0 0; padding: 0; }
+.duello li { display: grid; grid-template-columns: 56px 1fr 56px; align-items: center; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--riga); }
+.dv-a, .dv-b { font-family: var(--display); font-weight: 800; font-size: 24px; color: var(--grigio); font-variant-numeric: tabular-nums; }
+.dv-b { text-align: right; }
+.dv-a.vince { color: #ff4d6a; } .dv-b.vince { color: var(--giallo); }
+.dv-t { text-align: center; font-size: 13px; color: var(--grigio); display: flex; flex-direction: column; gap: 5px; align-items: stretch; }
+.dv-barra { display: block; height: 4px; border-radius: 2px; background: var(--giallo); overflow: hidden; }
+.dv-barra b { display: block; height: 100%; background: var(--rosso); }
+
+/* ---------- Schieramenti ---------- */
+.mercato-cambi { list-style: none; margin: 0; padding: 0; }
+.mercato-cambi li { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--riga); }
+.mc-chi, .mc-verso { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.mc-verso { text-align: right; align-items: flex-end; }
+.mc-chi small, .mc-verso small { color: var(--grigio); font-size: 13px; }
+.mc-verso em { font-style: normal; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--giallo); }
+.mc-debutto .mc-verso em { color: var(--gesso); } .mc-nuovo .mc-verso em { color: #4cc9f0; }
+.mercato-squadre { display: grid; gap: 10px; }
+.ms-squadra { padding: 10px 12px; border-radius: 10px; background: var(--pista); }
+.ms-squadra h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin: 0 0 6px; font-size: 15px; }
+.ms-squadra h3 small { color: var(--grigio); font-weight: 600; font-size: 12px; text-transform: uppercase; }
+.ms-squadra ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ms-squadra li { display: flex; align-items: center; gap: 10px; }
+.ms-squadra li span:last-child { display: flex; flex-direction: column; }
+.ms-squadra li small { color: var(--grigio); font-size: 12px; }
+.ms-squadra li.da-definire strong { color: var(--giallo); }
+.mercato-usciti { color: var(--grigio); font-size: 14px; margin: 0; }
+.lista-notizie.compatta li a { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; color: var(--gesso); text-decoration: none; border-bottom: 1px solid var(--riga); }
+.lista-notizie.compatta small { color: var(--grigio); font-size: 12px; }
+
+/* ---------- Cosa cambia ---------- */
+.novita { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.novita li { display: grid; grid-template-columns: 44px 1fr; gap: 10px; padding: 12px; border-radius: 10px; background: var(--pista); }
+.novita b { font-family: var(--display); font-weight: 900; font-size: 30px; color: var(--giallo); line-height: 1; }
+.novita strong { font-size: 16px; }
+.novita p { margin: 4px 0 0; color: #c9ccd1; font-size: 14px; line-height: 1.45; }
+.nov-cal { list-style: none; margin: 0; padding: 0; }
+.nov-cal li { display: grid; grid-template-columns: 28px 1fr auto; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--riga); font-size: 14px; }
+.nov-cal b { color: var(--grigio); } .nov-cal small { color: var(--grigio); }
+
+/* ---------- Il mio gioco ---------- */
+.pronostico { margin: 14px 0 0; padding: 14px; border-radius: 10px; background: var(--lavagna); border: 3px solid #3b3f46; }
+.pr-testa { display: flex; flex-direction: column; gap: 2px; }
+.pr-testa span { font-size: 12px; color: var(--giallo); font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
+.pr-testa strong { font-family: var(--display); font-weight: 900; font-size: 30px; text-transform: uppercase; line-height: 1; }
+.pr-testa small { color: var(--grigio); font-size: 13px; }
+.pr-slot-riga { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+.pr-slot { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 64px; padding: 8px 4px; border: 1px dashed var(--grigio); border-radius: 8px; background: var(--pista); color: var(--gesso); }
+.pr-slot b { font-family: var(--display); font-weight: 900; font-size: 20px; color: var(--giallo); }
+.pr-slot span { font-size: 12px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pr-slot.pieno { border-style: solid; border-color: var(--giallo); }
+.pr-slot.pieno span { font-weight: 700; font-size: 13px; }
+.gioco-stat { display: flex; gap: 14px; align-items: center; padding: 14px; border-radius: 10px; background: var(--pista); }
+.anello { width: 96px; height: 96px; flex: none; }
+.anello text { fill: var(--gesso); font-family: var(--display); font-weight: 900; font-size: 26px; }
+.gioco-stat dl { flex: 1; margin: 0; display: grid; gap: 5px; font-size: 14px; }
+.gioco-stat dl div { display: flex; justify-content: space-between; gap: 8px; }
+.gioco-stat dt { color: #c9ccd1; } .gioco-stat dd { margin: 0; font-weight: 700; } .gioco-stat dd.giallo { color: var(--giallo); }
+.pr-storico { list-style: none; margin: 0; padding: 0; }
+.pr-storico li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--riga); }
+.pr-storico span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pr-storico small { color: var(--grigio); font-size: 12px; }
+.pr-storico em { font-style: normal; font-weight: 700; color: var(--giallo); white-space: nowrap; }
+.quiz-scheda { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 10px; background: var(--pista); }
+.quiz-scheda div { display: flex; flex-direction: column; gap: 2px; }
+.quiz-scheda small { color: var(--grigio); font-size: 13px; }
+.scelta-lista { max-height: 64dvh; overflow-y: auto; }
+.scelta-lista h3 { margin: 12px 0 4px; font-size: 12px; color: var(--grigio); text-transform: uppercase; letter-spacing: .08em; }
+.scelta-pilota { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 46px; padding: 6px 0; border: 0; border-bottom: 1px solid var(--riga); background: none; color: var(--gesso); text-align: left; font-size: 15px; }
+.scelta-pilota:disabled { opacity: .35; }
+
+/* ---------- Quiz ---------- */
+.quiz-domanda { font-size: 19px; font-weight: 700; line-height: 1.35; margin: 6px 0 14px; }
+.quiz-opzioni { display: grid; gap: 8px; }
+.quiz-opzioni button { min-height: 50px; padding: 10px 14px; border: 1px solid var(--riga); border-radius: 10px; background: var(--pista-2); color: var(--gesso); text-align: left; font-size: 15px; }
+.quiz-opzioni button.giusta { border-color: #2fbf71; background: #164b31; }
+.quiz-opzioni button.sbagliata { border-color: var(--rosso); background: #4a1420; }
+.quiz-opzioni button:disabled { color: var(--gesso); opacity: 1; }
+.quiz-esito { font-weight: 700; margin: 14px 0 10px; }
+.quiz-fine { text-align: center; padding: 10px 0 6px; }
+.quiz-fine b { display: block; font-family: var(--display); font-weight: 900; font-size: 96px; color: var(--giallo); line-height: 1; }
+.quiz-fine b small { font-size: 36px; color: var(--grigio); }

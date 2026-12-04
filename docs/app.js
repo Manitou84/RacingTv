@@ -20,7 +20,9 @@ const eGara = nome => /^Gara( [12])?$/.test(nome);
 const eSprint = nome => nome === 'Sprint' || nome === 'Superpole Race';
 const eQualifica = nome => /^Qualifiche/.test(nome) || nome === 'Superpole';
 const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
-const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test'];
+const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita'];
+// le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
+const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', test: 'pitwall', gioco: 'pitwall', duello: 'pitwall', mercato: 'pitwall', novita: 'pitwall' };
 
 /* ---------- Memoria locale (può mancare: l'app funziona lo stesso) ---------- */
 const memoria = {
@@ -30,13 +32,14 @@ const memoria = {
 // Preferenze personali: salvate sul telefono e, con la multi utenza attiva, anche nel profilo dell'utente.
 const stato = {
   serie: 'motogp', vista: 'tv8', preferiti: new Set(), visti: new Set(), antiSpoiler: tutteLeSerie(true), soloTv8: true,
-  griglieViste: new Set(), ultimaVisitaNotizie: 0,
+  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, paddock: 'classifiche',
   tabella: 'piloti', filtro: 'tutte', scoperte: new Set(), aperto: null, pilotiVista: 'attivi', hofFiltro: 'tutti'   // queste valgono solo per la sessione
 };
 let chiavePreferenze = 'pref-locale';
 const preferenzeAttuali = () => ({
   serie: stato.serie, vista: stato.vista, preferiti: [...stato.preferiti], visti: [...stato.visti].slice(-300),
-  antiSpoiler: { ...stato.antiSpoiler }, soloTv8: stato.soloTv8, griglieViste: [...stato.griglieViste].slice(-50), ultimaVisitaNotizie: stato.ultimaVisitaNotizie
+  antiSpoiler: { ...stato.antiSpoiler }, soloTv8: stato.soloTv8, griglieViste: [...stato.griglieViste].slice(-50), ultimaVisitaNotizie: stato.ultimaVisitaNotizie,
+  pronostici: stato.pronostici, quiz: stato.quiz, paddock: stato.paddock
 });
 function applicaPreferenze(p) {
   if (!p) return;
@@ -50,6 +53,9 @@ function applicaPreferenze(p) {
   if (typeof p.soloTv8 === 'boolean') stato.soloTv8 = p.soloTv8;
   if (Array.isArray(p.griglieViste)) stato.griglieViste = new Set(p.griglieViste);
   if (p.ultimaVisitaNotizie) stato.ultimaVisitaNotizie = p.ultimaVisitaNotizie;
+  if (p.pronostici && typeof p.pronostici === 'object') stato.pronostici = p.pronostici;
+  if (p.quiz && typeof p.quiz === 'object') stato.quiz = p.quiz;
+  if (p.paddock === 'piloti' || p.paddock === 'classifiche') stato.paddock = p.paddock;
 }
 // prima versione dell'app: preferenze salvate in chiavi separate
 const vecchiePreferenze = () => {
@@ -80,15 +86,17 @@ function quandoRelativo(iso) {
 }
 
 /* ---------- Dati ---------- */
-const D = { palinsesto: { weekend: [] }, notizie: { articoli: [] }, piloti: [], classifica: {}, calendario: {}, risultati: {}, circuiti: {}, griglie: {}, test: {}, mappe: {}, hof: {}, arrivi: {}, storico: {}, calendarioAnno: {}, gpDettagli: {} };
+const D = { palinsesto: { weekend: [] }, notizie: { articoli: [] }, piloti: [], classifica: {}, calendario: {}, risultati: {}, circuiti: {}, griglie: {}, test: {}, mappe: {}, hof: {}, arrivi: {}, storico: {}, calendarioAnno: {}, gpDettagli: {}, stagione: {}, inverno: {} };
 async function carica(nome) {
   const r = await fetch(`data/${nome}.json`, { cache: 'no-cache' });
   if (!r.ok) throw new Error(nome);
   return r.json();
 }
 async function caricaTutto() {
-  const [p, n, pi, c, ca, ri, ci, gr, te, ma, hf, ar, st, cia, gpd] = await Promise.allSettled(['palinsesto', 'notizie', 'piloti', 'classifica', 'calendario', 'risultati', 'circuiti', 'griglie', 'test', 'mappe', 'hall-of-fame', 'arrivi', 'storico', 'circuiti-auto', 'gp-dettagli'].map(carica));
+  const [p, n, pi, c, ca, ri, ci, gr, te, ma, hf, ar, st, cia, gpd, sg, inv] = await Promise.allSettled(['palinsesto', 'notizie', 'piloti', 'classifica', 'calendario', 'risultati', 'circuiti', 'griglie', 'test', 'mappe', 'hall-of-fame', 'arrivi', 'storico', 'circuiti-auto', 'gp-dettagli', 'stagione', 'inverno'].map(carica));
   if (gpd.status === 'fulfilled') D.gpDettagli = gpd.value;
+  if (sg.status === 'fulfilled') D.stagione = sg.value;
+  if (inv.status === 'fulfilled') D.inverno = inv.value;
 
   if (st.status === 'fulfilled') D.storico = st.value.piloti || {};
   if (hf.status === 'fulfilled') D.hof = hf.value;
@@ -875,7 +883,7 @@ function disegnaTv8() {
       <span aria-hidden="true" class="freccia">›</span></button>` : '';
   if (!w && stagioneFinita(stato.serie)) {
     if (!testataProssimoGp(stato.serie)) { $('#titoloGp').textContent = SERIE[stato.serie]; $('#dateGp').textContent = 'Stagione conclusa'; }
-    el.innerHTML = bloccoCampione(stato.serie) + rimando;
+    el.innerHTML = (typeof homeInverno === 'function' ? homeInverno(stato.serie) : bloccoCampione(stato.serie)) + rimando;
     const via = D.calendario[stato.serie].prossimaStagione;
     if (via && !oraFinta) timer = setInterval(() => { const c = $('#contoStagione'); if (!c) return clearInterval(timer); c.innerHTML = cifre(new Date(via.data + 'T12:00:00Z') - adesso()); }, 1000);
     return;
@@ -1118,7 +1126,7 @@ function disegnaPiloti() {
   const preferiti = tutti.filter(p => stato.preferiti.has(p.id));
   // raggruppo per squadra, nell'ordine della classifica squadre quando c'è
   const squadre = [...new Set(tutti.map(p => p.team))];
-  let html = `<div class="commuta" role="group" aria-label="Quali piloti">
+  let html = commutaPaddock() + `<div class="commuta" role="group" aria-label="Quali piloti">
     <button type="button" data-pvista="attivi" aria-pressed="${stato.pilotiVista === 'attivi'}">In attività</button>
     <button type="button" data-pvista="hof" aria-pressed="${stato.pilotiVista === 'hof'}">Hall of Fame</button></div>`;
   if (stato.pilotiVista === 'hof') { el.innerHTML = html + disegnaHof(); return; }
@@ -1151,7 +1159,7 @@ function disegnaClassifiche() {
     : stato.serie === 'sbk' ? [['piloti', 'Piloti'], ['costruttori', 'Costruttori']]
     : [['piloti', 'Piloti'], ['squadre', 'Squadre'], ['costruttori', 'Costruttori']];
   if (!tabelle.some(([k]) => k === stato.tabella)) stato.tabella = 'piloti';
-  let html = avvisoSpoiler();
+  let html = commutaPaddock() + avvisoSpoiler();
   html += `<div class="commuta" role="group" aria-label="Quale classifica">${tabelle.map(([k, t]) => `<button type="button" data-tabella="${k}" aria-pressed="${stato.tabella === k}">${t}</button>`).join('')}</div>`;
   const righe = c?.[stato.tabella] || [];
   if (!righe.length) {
@@ -1163,7 +1171,7 @@ function disegnaClassifiche() {
     el.innerHTML = html; return;
   }
   const capo = righe[0].punti;
-  if (stato.tabella === 'piloti') html += calcolatore(stato.serie);
+  if (stato.tabella === 'piloti') html += calcolatore(stato.serie) + (typeof bloccoAndamento === 'function' ? bloccoAndamento(stato.serie) : '');
   html += '<ol class="classifica">';
   for (const r of righe) {
     const distacco = r.punti === capo ? '' : `<small class="dist">−${capo - r.punti}</small>`;
@@ -1283,11 +1291,20 @@ function disegnaTest() {
 }
 
 /* ---------- Navigazione ed eventi ---------- */
-const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Piloti', classifiche: 'Classifiche', test: 'Test' };
+const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Il mio gioco', duello: 'Testa a testa', mercato: 'Schieramenti', novita: 'Cosa cambia' };
+// Paddock: classifiche e piloti nella stessa scheda, con un selettore in cima
+const commutaPaddock = () => `<div class="commuta paddock-commuta" role="group" aria-label="Paddock">
+  <button type="button" data-vai="classifiche" aria-pressed="${stato.vista === 'classifiche'}">Classifiche</button>
+  <button type="button" data-vai="piloti" aria-pressed="${stato.vista === 'piloti'}">Piloti</button></div>`;
 function mostra(vista) {
-  stato.vista = vista; salva();
+  if (vista === 'paddock') vista = stato.paddock;
+  if (!VISTE.includes(vista)) vista = 'tv8';
+  stato.vista = vista;
+  if (vista === 'piloti' || vista === 'classifiche') stato.paddock = vista;
+  salva();
   for (const v of VISTE) $(`#vista-${v}`).hidden = v !== vista;
-  document.querySelectorAll('.schede button').forEach(b => b.dataset.vista === vista ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+  const scheda = SCHEDA_DI[vista] || vista;
+  document.querySelectorAll('.schede button').forEach(b => b.dataset.vista === scheda || b.dataset.pitwall !== undefined && scheda === 'pitwall' ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   if (vista === 'notizie') { stato.ultimaVisitaNotizie = adesso().getTime(); salva(); }
   disegna();
   window.scrollTo(0, 0);
@@ -1307,7 +1324,8 @@ function disegna() {
     $('#titoloGp').textContent = TITOLI[stato.vista];
     const w = weekendCorrente();
     $('#dateGp').textContent = SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
-    ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest })[stato.vista]();
+    ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest,
+      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita() })[stato.vista]();
   }
   aggiornaBadge();
 }

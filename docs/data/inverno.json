@@ -1,5 +1,5 @@
 {
-  "_istruzioni": "Schieramenti e novità della prossima stagione. Scritto a mano: aggiorna qui quando arrivano gli annunci. 'provenienza' serve solo per chi arriva da un altro campionato; i cambi di squadra dentro la stessa serie l'app li trova da sola confrontando con piloti.json.",
+  "_istruzioni": "Schieramenti e novità della prossima stagione. Scritto a mano: aggiorna qui quando arrivano gli annunci. 'provenienza' serve solo per chi arriva da un altro campionato; i cambi di squadra dentro la stessa serie l'app li trova da sola confrontando con piloti.json. 'cambio': true segna chi cambia squadra nella stessa serie (l'app mostra da quale squadra arriva).",
   "anno": 2027,
   "motogp": {
     "aggiornato": "2026-12-04",
@@ -10,7 +10,8 @@
         "moto": "Ducati",
         "piloti": [
           {
-            "nome": "Pedro Acosta"
+            "nome": "Pedro Acosta",
+            "cambio": true
           },
           {
             "nome": "Da definire",
@@ -26,7 +27,8 @@
             "nome": "Marco Bezzecchi"
           },
           {
-            "nome": "Francesco Bagnaia"
+            "nome": "Francesco Bagnaia",
+            "cambio": true
           }
         ]
       },
@@ -35,10 +37,12 @@
         "moto": "Yamaha",
         "piloti": [
           {
-            "nome": "Jorge Martín"
+            "nome": "Jorge Martín",
+            "cambio": true
           },
           {
-            "nome": "Ai Ogura"
+            "nome": "Ai Ogura",
+            "cambio": true
           }
         ]
       },
@@ -47,10 +51,12 @@
         "moto": "KTM",
         "piloti": [
           {
-            "nome": "Álex Márquez"
+            "nome": "Álex Márquez",
+            "cambio": true
           },
           {
-            "nome": "Fabio Di Giannantonio"
+            "nome": "Fabio Di Giannantonio",
+            "cambio": true
           }
         ]
       },
@@ -59,10 +65,12 @@
         "moto": "Honda",
         "piloti": [
           {
-            "nome": "Fabio Quartararo"
+            "nome": "Fabio Quartararo",
+            "cambio": true
           },
           {
-            "nome": "Diogo Moreira"
+            "nome": "Diogo Moreira",
+            "cambio": true
           }
         ]
       },
@@ -71,7 +79,8 @@
         "moto": "Ducati",
         "piloti": [
           {
-            "nome": "Fermín Aldeguer"
+            "nome": "Fermín Aldeguer",
+            "cambio": true
           },
           {
             "nome": "Nicolò Bulega",
@@ -84,7 +93,8 @@
         "moto": "Ducati",
         "piloti": [
           {
-            "nome": "Joan Mir"
+            "nome": "Joan Mir",
+            "cambio": true
           },
           {
             "nome": "Daniel Holgado",
@@ -101,7 +111,8 @@
             "nome": "Raúl Fernández"
           },
           {
-            "nome": "Enea Bastianini"
+            "nome": "Enea Bastianini",
+            "cambio": true
           }
         ]
       },
@@ -124,7 +135,8 @@
         "moto": "KTM",
         "piloti": [
           {
-            "nome": "Luca Marini"
+            "nome": "Luca Marini",
+            "cambio": true
           },
           {
             "nome": "Senna Agius",
@@ -403,7 +415,8 @@
             "nome": "Yari Montella"
           },
           {
-            "nome": "Xavi Vierge"
+            "nome": "Xavi Vierge",
+            "cambio": true
           }
         ]
       },

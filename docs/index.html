@@ -50,13 +50,17 @@
   <section id="vista-notizie" class="vista" hidden aria-label="Notizie"></section>
   <section id="vista-piloti" class="vista" hidden aria-label="Piloti"></section>
   <section id="vista-classifiche" class="vista" hidden aria-label="Classifiche"></section>
-  <section id="vista-test" class="vista" hidden aria-label="Test"></section>
+  <section id="vista-test" class="vista" hidden aria-label="Test e presentazioni"></section>
+  <section id="vista-gioco" class="vista" hidden aria-label="Il mio gioco"></section>
+  <section id="vista-duello" class="vista" hidden aria-label="Testa a testa"></section>
+  <section id="vista-mercato" class="vista" hidden aria-label="Schieramenti"></section>
+  <section id="vista-novita" class="vista" hidden aria-label="Cosa cambia"></section>
 </main>
 
 <nav class="schede" aria-label="Sezioni">
   <button data-vista="tv8" aria-current="page">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v11H3zM8 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-    <span>TV8</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3zM9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    <span>Home</span>
   </button>
   <button data-vista="calendario">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h2M14 14h2M8 17h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
@@ -66,26 +70,32 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
     <span>Notizie</span><b class="pallino" id="badgeNotizie" hidden></b>
   </button>
-  <button data-vista="piloti">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15a9 9 0 0 1 17-4l1 4v3H6a3 3 0 0 1-3-3zm9-3h9M14 7l-2 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-    <span>Piloti</span>
-  </button>
-  <button data-vista="classifiche">
+  <button data-vista="paddock">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V13h5v7M9 20V8h6v12M15 20v-9h5v9M3 20h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-    <span>Classifiche</span>
+    <span>Paddock</span>
   </button>
-  <button data-vista="test">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6M12 5V2M12 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16zm0-8 3-3M19 6l1.5-1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <span>Test</span>
+  <button data-pitwall aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v10H3zM7 19h10M12 15v4M6.5 11l3-3 2.5 2.5L17 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <span>Pit wall</span>
   </button>
 </nav>
+
+<dialog id="pitwall" class="pitwall" aria-label="Pit wall">
+  <div class="pw-maniglia" aria-hidden="true"></div>
+  <div class="pw-testa"><h2>Pit wall</h2><button type="button" class="testo-btn" data-pw-chiudi>Chiudi</button></div>
+  <div class="pw-griglia" id="pwGriglia"></div>
+</dialog>
+
+<dialog id="storia" class="storia" aria-label="Riepilogo della stagione"></dialog>
+<dialog id="quiz" class="foglio quiz-foglio" aria-label="Quiz"></dialog>
+<dialog id="sceltaPilota" class="foglio" aria-label="Scegli il pilota"></dialog>
 
 <dialog id="impostazioni" class="foglio">
   <form method="dialog">
     <div class="foglio-testa"><h2>Impostazioni</h2><button class="testo-btn" value="chiudi">Fatto</button></div>
   </form>
   <div class="riga-opzione colonna">
-    <span><strong>Anti-spoiler</strong><small>Lo accendi e spegni dai tasti in alto, uno per ogni campionato (MotoGP, Formula 1 e Superbike). Copre notizie, punti e griglia dal via di ogni qualifica e gara finché non tocchi «L'ho già vista» (al massimo tre giorni dopo la messa in onda su TV8).</small></span>
+    <span><strong>Anti-spoiler</strong><small>Lo accendi e spegni dai tasti in alto, uno per ogni campionato (MotoGP, Formula 1 e Superbike). Lavora solo nel weekend di gara: dal venerdì alle 18 fino alla fine della gara su TV8 la domenica (al più tardi a mezzanotte). Copre notizie, punti e griglia; con la barra del casco scopri quello che hai già visto.</small></span>
   </div>
   <div class="riga-opzione colonna">
     <span><strong>Avvisi sul calendario</strong><small>Aggiungi gli orari TV8 al Calendario dell'iPhone: ricevi un avviso 15 minuti prima, senza risultati.</small></span>
@@ -151,5 +161,6 @@
 <script src="config.js" defer></script>
 <script src="account.js" defer></script>
 <script src="app.js" defer></script>
+<script src="pitwall.js" defer></script>
 </body>
 </html>
