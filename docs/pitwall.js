@@ -912,7 +912,7 @@ function htmlSorpasso() {
   const r = stato.sorpasso || {};
   return `<section class="arcade">
     <div class="arcade-tela-box"><canvas id="arcadeTela" class="arcade-tela" aria-label="Gioco Sorpasso: tocca a sinistra o a destra per cambiare corsia"></canvas>
-      <div class="arcade-schermo" id="arcadeSchermo"><strong>Sorpasso</strong><p>Tocca a sinistra o a destra per cambiare corsia. Evita chi va più piano, prendi le scie gialle.</p><button type="button" class="bottone" data-pw-arcade>Via!</button></div></div>
+      <div class="arcade-schermo" id="arcadeSchermo"><strong>Sorpasso</strong><p>Guidi una Formula 1: tocca a sinistra o a destra per cambiare corsia. Evita chi va più piano, prendi le scie gialle.</p><button type="button" class="bottone" data-pw-arcade>Via!</button></div></div>
     <div class="g-numeri sem-numeri"><div><b id="arcadeRecord">${r.record ? r.record.toLocaleString('it-IT') : '–'}</b><small>record (metri)</small></div><div><b id="arcadePartite">${r.partite || 0}</b><small>partite</small></div></div>
   </section>`;
 }
@@ -926,28 +926,64 @@ function preparaSorpasso() {
   const W = box.clientWidth, H = Math.round(Math.max(300, Math.min(480, innerHeight - barra - 16 - Math.min(sopra, innerHeight * 0.45))));
   tela.width = W * dpr; tela.height = H * dpr; tela.style.height = H + 'px';
   const c = tela.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0);
-  const moto = stato.serie !== 'f1';
-  const pref = pilotiSerie(stato.serie).find(p => stato.preferiti.has(p.id));
+  // sempre monoposto di F1, con i colori delle squadre; la mia ha il colore del mio pilota F1 preferito
+  const grigliaF1 = pilotiSerie('f1');
+  const pref = grigliaF1.find(p => stato.preferiti.has(p.id));
   const mioColore = pref?.colore || '#e4002b';
-  const altri = pilotiSerie(stato.serie).map(p => p.colore).filter(Boolean);
+  const altri = [...new Set(grigliaF1.map(p => p.colore).filter(Boolean))];
   const margine = 34, larghCorsia = (W - margine * 2) / 3;
   const corsiaX = i => margine + larghCorsia * (i + 0.5);
   const g = { corsia: 1, x: corsiaX(1), vel: 260, metri: 0, ostacoli: [], scie: [], scorri: 0, boost: 0, prossimo: 0.9, prossimaScia: 4, fine: false, t: 0 };
-  const lungh = moto ? 54 : 70, largh = moto ? 22 : 34;
-  function veicolo(x, y, col, mio) {
-    c.save(); c.translate(x, y);
-    if (moto) {
-      c.fillStyle = '#111'; c.fillRect(-4, -lungh / 2, 8, 14); c.fillRect(-4, lungh / 2 - 14, 8, 14);      // ruote
-      c.fillStyle = col; c.beginPath(); c.ellipse(0, 0, largh / 2, lungh / 2 - 6, 0, 0, Math.PI * 2); c.fill(); // carena
-      c.fillStyle = mio ? '#ffd23f' : '#222'; c.beginPath(); c.arc(0, -4, 7, 0, Math.PI * 2); c.fill();        // casco
-      c.fillStyle = 'rgba(255,255,255,.75)'; c.fillRect(-largh / 2 - 3, -14, largh + 6, 3);                     // spalle e manubrio
-    } else {
-      c.fillStyle = '#111'; [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sy]) => c.fillRect(sx * (largh / 2) - 5, sy * (lungh / 2 - 14) - 8, 10, 16)); // gomme
-      c.fillStyle = col; c.beginPath(); c.roundRect(-9, -lungh / 2, 18, lungh, 8); c.fill();                     // scocca
-      c.fillRect(-largh / 2, -lungh / 2, largh, 6); c.fillRect(-largh / 2 + 2, lungh / 2 - 7, largh - 4, 7);     // ali
-      c.fillStyle = mio ? '#ffd23f' : '#222'; c.beginPath(); c.arc(0, 2, 5, 0, Math.PI * 2); c.fill();          // casco
-    }
-    c.restore();
+  const lungh = Math.min(92, larghCorsia * 0.95), largh = lungh * 0.42;
+  // ogni monoposto la disegno una volta su una tela a parte, poi la copio: più fluido
+  const sprite = new Map();
+  function monoposto(col, mio) {
+    const k = col + (mio ? '*' : '');
+    if (sprite.has(k)) return sprite.get(k);
+    const t = document.createElement('canvas'), sc = lungh / 92;
+    t.width = Math.ceil(44 * sc * dpr); t.height = Math.ceil(96 * sc * dpr);
+    const x = t.getContext('2d');
+    x.setTransform(dpr * sc, 0, 0, dpr * sc, 22 * dpr * sc, 48 * dpr * sc);
+    const scuro = '#15171b', seconda = mio ? '#ffd23f' : '#f2f2f2';
+    const rr = (px, py, w, h, r) => { x.beginPath(); x.roundRect(px, py, w, h, r); x.fill(); };
+    // bracci delle sospensioni
+    x.strokeStyle = '#2b2e34'; x.lineWidth = 1.6;
+    x.beginPath(); x.moveTo(-5, -30); x.lineTo(-15, -26); x.moveTo(5, -30); x.lineTo(15, -26); x.moveTo(-5, -20); x.lineTo(-15, -24); x.moveTo(5, -20); x.lineTo(15, -24);
+    x.moveTo(-7, 24); x.lineTo(-15, 27); x.moveTo(7, 24); x.lineTo(15, 27); x.stroke();
+    // gomme con la spalla colorata
+    x.fillStyle = '#0d0e10';
+    rr(-20, -34, 8, 16, 2.5); rr(12, -34, 8, 16, 2.5); rr(-21.5, 18, 10, 19, 3); rr(11.5, 18, 10, 19, 3);
+    x.fillStyle = 'rgba(255,255,255,.18)'; x.fillRect(-19.2, -26.5, 6.4, 1.2); x.fillRect(12.8, -26.5, 6.4, 1.2); x.fillRect(-20.7, 27, 8.4, 1.4); x.fillRect(12.3, 27, 8.4, 1.4);
+    // ala anteriore con le paratie
+    x.fillStyle = seconda; rr(-19, -46, 38, 4, 1.5);
+    x.fillStyle = scuro; rr(-19, -47, 2.5, 7, 1); rr(16.5, -47, 2.5, 7, 1); x.fillRect(-17, -42.5, 34, 1.4);
+    // muso
+    x.fillStyle = col; x.beginPath(); x.moveTo(-3, -44); x.lineTo(3, -44); x.lineTo(5.5, -14); x.lineTo(-5.5, -14); x.closePath(); x.fill();
+    // pance laterali e scocca
+    x.beginPath(); x.moveTo(-6, -16); x.quadraticCurveTo(-16, -12, -15, 4); x.quadraticCurveTo(-14, 18, -7, 26); x.lineTo(7, 26); x.quadraticCurveTo(14, 18, 15, 4); x.quadraticCurveTo(16, -12, 6, -16); x.closePath(); x.fill();
+    // ombra delle pance e prese d'aria
+    x.fillStyle = 'rgba(0,0,0,.28)'; x.beginPath(); x.ellipse(-11, 4, 2.2, 9, 0, 0, Math.PI * 2); x.ellipse(11, 4, 2.2, 9, 0, 0, Math.PI * 2); x.fill();
+    x.fillStyle = scuro; x.fillRect(-13.5, -11, 4, 2.2); x.fillRect(9.5, -11, 4, 2.2);
+    // cofano motore con la striscia
+    x.fillStyle = col; x.beginPath(); x.moveTo(-7, 6); x.lineTo(7, 6); x.lineTo(3.5, 36); x.lineTo(-3.5, 36); x.closePath(); x.fill();
+    x.fillStyle = seconda; x.beginPath(); x.moveTo(-1.6, -40); x.lineTo(1.6, -40); x.lineTo(2.2, -14); x.lineTo(-2.2, -14); x.closePath(); x.fill();
+    x.fillRect(-1.2, 8, 2.4, 26);
+    // abitacolo, casco e halo
+    x.fillStyle = '#0b0c0e'; x.beginPath(); x.ellipse(0, -6, 4.2, 7.5, 0, 0, Math.PI * 2); x.fill();
+    x.fillStyle = mio ? '#ffd23f' : '#e8e8e8'; x.beginPath(); x.arc(0, -4.5, 3.3, 0, Math.PI * 2); x.fill();
+    x.strokeStyle = '#2b2e34'; x.lineWidth = 1.8; x.beginPath(); x.moveTo(-4.5, 1); x.quadraticCurveTo(-5, -12, 0, -13.5); x.quadraticCurveTo(5, -12, 4.5, 1); x.stroke();
+    x.beginPath(); x.moveTo(0, -13.5); x.lineTo(0, -10); x.stroke();
+    // ala posteriore
+    x.fillStyle = scuro; rr(-15, 37, 30, 3, 1); x.fillStyle = seconda; rr(-14, 40.5, 28, 4, 1.2);
+    x.fillStyle = col; rr(-16, 36, 2.5, 10, 1); rr(13.5, 36, 2.5, 10, 1);
+    // luce posteriore
+    x.fillStyle = '#ff3b3b'; x.fillRect(-1.2, 45, 2.4, 1.6);
+    sprite.set(k, t);
+    return t;
+  }
+  function veicolo(px, py, col, mio) {
+    const t = monoposto(col, mio);
+    c.drawImage(t, px - t.width / dpr / 2, py - t.height / dpr / 2, t.width / dpr, t.height / dpr);
   }
   function pista() {
     c.fillStyle = '#2a2d33'; c.fillRect(0, 0, W, H);
@@ -964,7 +1000,7 @@ function preparaSorpasso() {
     for (const s of g.scie) { c.fillStyle = '#ffd23f'; c.save(); c.translate(corsiaX(s.corsia), s.y); for (const dy of [0, 12]) { c.beginPath(); c.moveTo(-12, dy + 8); c.lineTo(0, dy - 4); c.lineTo(12, dy + 8); c.lineTo(12, dy + 2); c.lineTo(0, dy - 10); c.lineTo(-12, dy + 2); c.fill(); } c.restore(); }
     for (const o of g.ostacoli) veicolo(corsiaX(o.corsia), o.y, o.col, false);
     veicolo(g.x, H - 70, mioColore, true);
-    if (g.boost > 0) { c.fillStyle = 'rgba(255,210,63,.5)'; for (let i = 0; i < 3; i++) c.fillRect(g.x - 2 + (i - 1) * 7, H - 70 + lungh / 2 + 4 + i * 3, 3, 14 + i * 4); }
+    if (g.boost > 0) { c.fillStyle = 'rgba(255,210,63,.55)'; for (let i = 0; i < 3; i++) c.fillRect(g.x - 1.5 + (i - 1) * 8, H - 70 + lungh / 2 + 2 + (i === 1 ? 4 : 0), 3, 18 + (i === 1 ? 8 : 0)); }
     c.fillStyle = 'rgba(0,0,0,.55)'; c.fillRect(8, 8, 150, 46);
     c.fillStyle = '#fff'; c.font = '800 22px "Big Shoulders Display", sans-serif'; c.fillText(`${Math.floor(g.metri).toLocaleString('it-IT')} m`, 16, 32);
     c.fillStyle = '#ffd23f'; c.font = '600 12px Archivo, sans-serif'; c.fillText(`${Math.round(g.vel * 0.9)} km/h${g.boost > 0 ? ' · scia!' : ''}`, 16, 48);
@@ -993,7 +1029,7 @@ function preparaSorpasso() {
     for (const s of g.scie) if (!s.presa && Math.abs(s.y - yMio) < 30 && Math.abs(corsiaX(s.corsia) - g.x) < larghCorsia / 2) { s.presa = true; g.boost = 2.5; g.metri += 50; }
     g.scie = g.scie.filter(s => !s.presa && s.y < H + 40);
     // tamponamento: rettangoli che si toccano
-    for (const o of g.ostacoli) if (Math.abs(o.y - yMio) < lungh - 8 && Math.abs(corsiaX(o.corsia) - g.x) < largh - 4) { g.fine = true; break; }
+    for (const o of g.ostacoli) if (Math.abs(o.y - yMio) < lungh - 10 && Math.abs(corsiaX(o.corsia) - g.x) < largh - 2) { g.fine = true; break; }
   }
   let ultimo = 0;
   function giro(t) {
