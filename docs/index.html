@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self' https://api.open-meteo.com https://it.wikipedia.org https://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' blob: data: https://api.open-meteo.com https://it.wikipedia.org https://*.supabase.co; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <title>RacingTv</title>
 <meta name="description" content="MotoGP, Formula 1 e Superbike in chiaro su TV8: orari, notizie, piloti preferiti e classifiche, senza spoiler.">
@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=Big+Shoulders+Display:wght@600;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="garage/garage.css">
 </head>
 <body>
 <div class="cordolo" aria-hidden="true"></div>
@@ -56,6 +57,7 @@
   <section id="vista-mercato" class="vista" hidden aria-label="Schieramenti"></section>
   <section id="vista-novita" class="vista" hidden aria-label="Cosa cambia"></section>
   <section id="vista-riepilogo" class="vista" hidden aria-label="Riepilogo della stagione"></section>
+  <section id="vista-garage" class="vista" hidden aria-label="Garage"></section>
 </main>
 
 <nav class="schede" aria-label="Sezioni">

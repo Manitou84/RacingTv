@@ -343,14 +343,17 @@ export function creaVisore(contenitore, { livrea = 'rossa', alPunto, modello = n
   let vivo = true;
   function giro() {
     if (!vivo) return;
+    // fuori dalla pagina o con l'app in secondo piano non disegno, per non consumare batteria
+    if (!contenitore.isConnected || document.hidden) { requestAnimationFrame(giro); return; }
+    if (renderer.domElement.width !== Math.round(largh() * renderer.getPixelRatio()) && largh() > 0) ridimensiona();
     controlli.update();
     renderer.render(scena, camera);
     aggiornaPunti();
     requestAnimationFrame(giro);
   }
-  giro();
   const ridimensiona = () => { camera.aspect = largh() / alt(); camera.updateProjectionMatrix(); renderer.setSize(largh(), alt()); };
   addEventListener('resize', ridimensiona);
+  giro();
 
   return {
     livrea(nome) { if (modello) return; scena.remove(moto); moto = costruisciMoto(LIVREE[nome]); scena.add(moto); },

@@ -1,0 +1,715 @@
+{
+ "_istruzioni": "Contenuti del Garage: schede dei mezzi, spiegoni, glossario e dati Brembo sui freni per circuito. Scritto a mano con fonti; le statistiche di stagione dei costruttori le calcola l'app.",
+ "aggiornato": "2026-12-04",
+ "mezzi": {
+  "motogp": {
+   "anno": 2026,
+   "comune": [
+    [
+     "Motore",
+     "4 cilindri, 1000 cc fino al 2026 (850 cc dal 2027)"
+    ],
+    [
+     "Peso minimo",
+     "157 kg senza carburante"
+    ],
+    [
+     "Gomme",
+     "Michelin da 17 pollici (Pirelli dal 2027)"
+    ],
+    [
+     "Elettronica",
+     "Centralina unica uguale per tutti"
+    ]
+   ],
+   "lista": [
+    {
+     "id": "ducati",
+     "nome": "Ducati Desmosedici GP26",
+     "costruttore": "Ducati",
+     "colore": "#d0102a",
+     "motore": "V4 a 90° con distribuzione desmodromica",
+     "squadre": [
+      "Ducati Lenovo",
+      "Gresini",
+      "VR46"
+     ],
+     "nota": "La moto di riferimento degli ultimi anni: titolo piloti ogni stagione dal 2022 al 2026. Desmodromica vuol dire che le valvole si chiudono con un comando meccanico invece che con le molle.",
+     "modello3d": "motogp"
+    },
+    {
+     "id": "aprilia",
+     "nome": "Aprilia RS-GP26",
+     "costruttore": "Aprilia",
+     "colore": "#1d1d1d",
+     "motore": "V4",
+     "squadre": [
+      "Aprilia Racing",
+      "Trackhouse"
+     ],
+     "nota": "Ultima evoluzione dell'era 1000 cc. Nel 2026 Bezzecchi ha chiuso secondo nel mondiale."
+    },
+    {
+     "id": "ktm",
+     "nome": "KTM RC16",
+     "costruttore": "KTM",
+     "colore": "#ff6600",
+     "motore": "V4",
+     "squadre": [
+      "KTM Factory",
+      "KTM Tech3"
+     ],
+     "nota": "La casa austriaca schiera quattro moto: la squadra ufficiale e la Tech3."
+    },
+    {
+     "id": "honda",
+     "nome": "Honda RC213V",
+     "costruttore": "Honda",
+     "colore": "#cc0000",
+     "motore": "V4",
+     "squadre": [
+      "Honda HRC",
+      "LCR Honda"
+     ],
+     "nota": "Il V4 Honda corre in MotoGP dal 2012 con la sigla RC213V; due squadre, la ufficiale HRC e la LCR."
+    },
+    {
+     "id": "yamaha",
+     "nome": "Yamaha YZR-M1",
+     "costruttore": "Yamaha",
+     "colore": "#0a3d91",
+     "motore": "V4 dal 2026 (prima 4 cilindri in linea)",
+     "squadre": [
+      "Yamaha Factory",
+      "Pramac Yamaha"
+     ],
+     "nota": "Nel 2026 Yamaha ha abbandonato il motore in linea che usava da decenni e ha ridisegnato tutta la moto attorno al nuovo V4."
+    }
+   ]
+  },
+  "f1": {
+   "anno": 2026,
+   "comune": [
+    [
+     "Power unit",
+     "V6 turbo 1,6 litri + motore elettrico da 350 kW, circa metà e metà"
+    ],
+    [
+     "Peso minimo",
+     "768 kg"
+    ],
+    [
+     "Gomme",
+     "Pirelli da 18 pollici"
+    ],
+    [
+     "Aerodinamica",
+     "Ali mobili davanti e dietro, niente più DRS"
+    ]
+   ],
+   "lista": [
+    {
+     "id": "mercedes",
+     "nome": "Mercedes W17",
+     "costruttore": "Mercedes",
+     "colore": "#00a19c",
+     "motore": "Mercedes",
+     "squadre": [
+      "Mercedes"
+     ],
+     "nota": "La monoposto del titolo 2026 di Kimi Antonelli.",
+     "modello3d": "f1"
+    },
+    {
+     "id": "mclaren",
+     "nome": "McLaren MCL40",
+     "costruttore": "McLaren",
+     "colore": "#ff8000",
+     "motore": "Mercedes",
+     "squadre": [
+      "McLaren"
+     ],
+     "nota": "Cliente Mercedes per la power unit, telaio fatto in casa a Woking."
+    },
+    {
+     "id": "ferrari",
+     "nome": "Ferrari SF-26",
+     "costruttore": "Ferrari",
+     "colore": "#dc0000",
+     "motore": "Ferrari",
+     "squadre": [
+      "Ferrari"
+     ],
+     "nota": "Tra le novità un'ala posteriore che può ruotare di 180 gradi."
+    },
+    {
+     "id": "redbull",
+     "nome": "Red Bull RB22",
+     "costruttore": "Red Bull",
+     "colore": "#1e41ff",
+     "motore": "Red Bull Ford DM01",
+     "squadre": [
+      "Red Bull"
+     ],
+     "nota": "La prima Red Bull con un motore fatto in casa, insieme a Ford."
+    },
+    {
+     "id": "williams",
+     "nome": "Williams FW48",
+     "costruttore": "Williams",
+     "colore": "#1868db",
+     "motore": "Mercedes",
+     "squadre": [
+      "Williams"
+     ],
+     "nota": "Cliente Mercedes."
+    },
+    {
+     "id": "racingbulls",
+     "nome": "Racing Bulls VCARB 03",
+     "costruttore": "Racing Bulls",
+     "colore": "#6692ff",
+     "motore": "Red Bull Ford DM01",
+     "squadre": [
+      "Racing Bulls"
+     ],
+     "nota": "La squadra sorella della Red Bull, con lo stesso motore."
+    },
+    {
+     "id": "astonmartin",
+     "nome": "Aston Martin AMR26",
+     "costruttore": "Aston Martin",
+     "colore": "#006f62",
+     "motore": "Honda",
+     "squadre": [
+      "Aston Martin"
+     ],
+     "nota": "Primo anno con Honda come motorista ufficiale."
+    },
+    {
+     "id": "haas",
+     "nome": "Haas VF-26",
+     "costruttore": "Haas",
+     "colore": "#b6babd",
+     "motore": "Ferrari",
+     "squadre": [
+      "Haas"
+     ],
+     "nota": "Cliente Ferrari."
+    },
+    {
+     "id": "audi",
+     "nome": "Audi R26",
+     "costruttore": "Audi",
+     "colore": "#9b9b9b",
+     "motore": "Audi",
+     "squadre": [
+      "Audi"
+     ],
+     "nota": "Debutto di Audi in Formula 1, dopo aver rilevato la Sauber."
+    },
+    {
+     "id": "alpine",
+     "nome": "Alpine A526",
+     "costruttore": "Alpine",
+     "colore": "#2293d1",
+     "motore": "Mercedes",
+     "squadre": [
+      "Alpine"
+     ],
+     "nota": "Dal 2026 Alpine usa il motore Mercedes."
+    },
+    {
+     "id": "cadillac",
+     "nome": "Cadillac MAC-26",
+     "costruttore": "Cadillac",
+     "colore": "#c9a227",
+     "motore": "Ferrari",
+     "squadre": [
+      "Cadillac"
+     ],
+     "nota": "La nuova undicesima squadra, con motore Ferrari."
+    }
+   ]
+  },
+  "sbk": {
+   "anno": 2026,
+   "comune": [
+    [
+     "Motore",
+     "Derivato dalla moto di serie, fino a 1000 cc"
+    ],
+    [
+     "Gomme",
+     "Pirelli da 17 pollici (Michelin dal 2027)"
+    ],
+    [
+     "Bilanciamento",
+     "Flusso di carburante diverso per ogni costruttore"
+    ],
+    [
+     "Telaio",
+     "Quello della moto in vendita, con modifiche limitate"
+    ]
+   ],
+   "lista": [
+    {
+     "id": "ducati",
+     "nome": "Ducati Panigale V4 R",
+     "costruttore": "Ducati",
+     "colore": "#d0102a",
+     "motore": "V4, nuova omologazione 2026",
+     "flusso": 44.5,
+     "squadre": [
+      "Aruba.it Racing - Ducati",
+      "Barni Spark Racing Team",
+      "Motocorsa Racing",
+      "BEL ELF Marc VDS Racing Team",
+      "Superbike Advocates",
+      "Team Goeleven",
+      "MGM Optical Express Racing"
+     ],
+     "nota": "La moto più numerosa in griglia, nuova per il 2026. È anche la più frenata dal regolamento: ha il flusso di carburante più basso."
+    },
+    {
+     "id": "bmw",
+     "nome": "BMW M 1000 RR",
+     "costruttore": "BMW",
+     "colore": "#1c69d4",
+     "motore": "4 cilindri in linea",
+     "flusso": 45,
+     "squadre": [
+      "ROKiT BMW Motorrad WorldSBK Team"
+     ],
+     "nota": "La moto con cui Toprak Razgatlıoğlu ha vinto i titoli 2024 e 2025."
+    },
+    {
+     "id": "yamaha",
+     "nome": "Yamaha YZF-R1",
+     "costruttore": "Yamaha",
+     "colore": "#0a3d91",
+     "motore": "4 cilindri in linea con albero a croce",
+     "flusso": 46.5,
+     "squadre": [
+      "PATA Maxus Yamaha",
+      "GYTR GRT Yamaha WorldSBK Team",
+      "Motoxracing WorldSBK Team"
+     ],
+     "nota": "L'albero a croce fa scoppiare i cilindri a intervalli irregolari, come un V4: più trazione in uscita di curva."
+    },
+    {
+     "id": "kawasaki",
+     "nome": "Kawasaki ZX-10RR",
+     "costruttore": "Kawasaki",
+     "colore": "#5fbf2a",
+     "motore": "4 cilindri in linea, nuova omologazione 2026",
+     "flusso": 46,
+     "squadre": [
+      "Kawasaki WorldSBK Team"
+     ],
+     "nota": "La moto dei sei titoli di fila di Jonathan Rea (2015-2020)."
+    },
+    {
+     "id": "honda",
+     "nome": "Honda CBR1000RR-R SP",
+     "costruttore": "Honda",
+     "colore": "#cc0000",
+     "motore": "4 cilindri in linea",
+     "flusso": 46.5,
+     "squadre": [
+      "Honda HRC"
+     ],
+     "nota": "La Fireblade da corsa, gestita direttamente dal reparto corse Honda."
+    },
+    {
+     "id": "bimota",
+     "nome": "bimota KB998 Rimini",
+     "costruttore": "Bimota",
+     "colore": "#b40000",
+     "motore": "4 cilindri in linea di origine Kawasaki",
+     "flusso": 45.5,
+     "squadre": [
+      "Bimota by Kawasaki Racing Team"
+     ],
+     "nota": "Telaio e ciclistica bimota, motore Kawasaki: il marchio di Rimini è tornato in Superbike nel 2025."
+    }
+   ],
+   "notaFlusso": "Flusso di carburante consentito dopo il controllo di Assen 2026, in kg/h: meno carburante vuol dire meno potenza."
+  }
+ },
+ "spiegoni": {
+  "motogp": [
+   {
+    "id": "aero",
+    "titolo": "Ali e aerodinamica",
+    "breve": "Perché le MotoGP hanno le ali",
+    "figura": "aero",
+    "testo": [
+     "Una MotoGP ha più di 250 cavalli e tende a impennarsi in accelerazione: la ruota anteriore si alza e il pilota deve chiudere il gas.",
+     "Le ali sul muso spingono l'anteriore verso il basso (carico aerodinamico): la moto resta a terra e si può aprire il gas prima. In frenata il carico aiuta a fermarsi in meno spazio.",
+     "Il rovescio della medaglia: chi segue da vicino si trova nell'aria sporca della moto davanti, perde carico e fatica a sorpassare. Per questo dal 2027 le ali saranno più piccole."
+    ]
+   },
+   {
+    "id": "abbassatore",
+    "titolo": "L'abbassatore",
+    "breve": "Il trucco vietato dal 2027",
+    "figura": "abbassatore",
+    "testo": [
+     "In partenza e in uscita di curva la moto tende a impennarsi. L'abbassatore comprime la sospensione posteriore e la blocca più in basso: il baricentro scende, la moto si impenna meno e scarica meglio la potenza.",
+     "Il pilota lo attiva con un pulsante sul manubrio prima della partenza (holeshot) e, nella versione più evoluta, anche in pista prima delle curve lente.",
+     "Dal 2027 sono vietati tutti: sia quello per la partenza sia quello in pista. Si torna a moto più alte e ballerine, e conterà di più la guida."
+    ]
+   },
+   {
+    "id": "elettronica",
+    "titolo": "L'elettronica",
+    "breve": "Controllo di trazione, anti-impennata, freno motore",
+    "figura": "elettronica",
+    "testo": [
+     "Dal 2016 tutte le MotoGP usano la stessa centralina e lo stesso software: nessuno può avere un'elettronica segreta.",
+     "Le squadre regolano curva per curva il controllo di trazione (quanto la gomma posteriore può slittare), l'anti-impennata, il freno motore e la mappa di erogazione.",
+     "Il pilota cambia le impostazioni dal manubrio durante la gara, per esempio quando la gomma posteriore si consuma."
+    ]
+   },
+   {
+    "id": "gomme",
+    "titolo": "Gomme e pressioni",
+    "breve": "La regola che fa discutere",
+    "figura": "gomme",
+    "testo": [
+     "Le gomme devono restare in una finestra di temperatura precisa: fuori da quella non hanno aderenza.",
+     "C'è anche una pressione minima dell'anteriore da rispettare per gran parte della gara: chi sta dietro a un'altra moto riceve aria calda, la pressione sale e la gomma perde aderenza. Chi scende sotto il limite viene penalizzato.",
+     "Dal 2027 il fornitore unico sarà Pirelli al posto di Michelin: gomme diverse, da capire da zero per quasi tutti."
+    ]
+   }
+  ],
+  "f1": [
+   {
+    "id": "pu",
+    "titolo": "La power unit 2026",
+    "breve": "Metà benzina, metà elettrico",
+    "figura": "pu",
+    "testo": [
+     "Il motore termico resta un V6 turbo di 1,6 litri, ma il motore elettrico (MGU-K) passa a 350 kW: circa metà della potenza arriva dalla batteria.",
+     "La batteria si ricarica soprattutto in frenata, recuperando l'energia che prima si perdeva in calore nei freni. Il recupero dal turbo (MGU-H) è stato tolto.",
+     "Il carburante è sostenibile al 100%. Gestire l'energia nel giro è diventato importante quanto guidare: se la batteria si scarica in rettilineo, si perde velocità."
+    ]
+   },
+   {
+    "id": "aeroattiva",
+    "titolo": "Aerodinamica attiva",
+    "breve": "Ali che si aprono e si chiudono",
+    "figura": "aeroattiva",
+    "testo": [
+     "Il DRS non c'è più. Al suo posto ali anteriore e posteriore mobili, che lavorano in due modalità.",
+     "In curva le ali sono chiuse: tanto carico per stare incollati all'asfalto. Nei rettilinei previsti si aprono insieme: meno resistenza, più velocità e meno energia consumata.",
+     "Le monoposto sono anche più corte, più strette e più leggere di prima, con meno effetto suolo."
+    ]
+   },
+   {
+    "id": "sorpasso",
+    "titolo": "Come si sorpassa",
+    "breve": "La spinta elettrica in più",
+    "figura": "sorpasso",
+    "testo": [
+     "Senza DRS, per aiutare i sorpassi c'è una modalità che dà energia elettrica in più a chi si trova vicino alla macchina davanti.",
+     "Chi attacca può usare più energia per qualche giro, chi difende no. Conta scegliere bene dove spendere la batteria.",
+     "Le ali che si aprono in rettilineo valgono per tutti, quindi da sole non bastano per passare."
+    ]
+   },
+   {
+    "id": "sicurezza",
+    "titolo": "La sicurezza",
+    "breve": "Halo, scocca e crash test",
+    "figura": "sicurezza",
+    "testo": [
+     "L'halo, l'arco di titanio sopra l'abitacolo, è obbligatorio dal 2018 e ha già salvato più piloti da incidenti gravi.",
+     "La scocca in fibra di carbonio deve superare crash test frontali, laterali e posteriori prima di poter correre.",
+     "Dal 2026 le prove di resistenza sono ancora più severe, per proteggere meglio il pilota negli urti laterali e nei ribaltamenti."
+    ]
+   }
+  ],
+  "sbk": [
+   {
+    "id": "serie",
+    "titolo": "Moto di serie",
+    "breve": "Cosa vuol dire derivate dalla produzione",
+    "figura": "serie",
+    "testo": [
+     "Le Superbike partono da moto che chiunque può comprare in concessionaria. Il modello deve essere omologato: prodotto in un numero minimo di esemplari.",
+     "Telaio, forma e motore base restano quelli di serie; si possono cambiare sospensioni, freni, scarico ed elettronica entro limiti precisi.",
+     "Per questo le Superbike sono un po' più lente delle MotoGP, che invece sono prototipi costruiti solo per correre."
+    ]
+   },
+   {
+    "id": "bilanciamento",
+    "titolo": "Il bilanciamento",
+    "breve": "Perché la Ducati riceve meno carburante",
+    "figura": "bilanciamento",
+    "testo": [
+     "Per tenere vicine moto molto diverse, il regolamento corregge le prestazioni durante la stagione.",
+     "Dal 2026 ogni due round si controllano i tempi medi in gara: chi va troppo forte riceve un flusso di carburante più basso, cioè meno potenza.",
+     "Dopo Assen 2026 la Ducati era al limite minimo di 44,5 kg/h, mentre Honda e Yamaha avevano 46,5."
+    ]
+   }
+  ]
+ },
+ "glossario": [
+  [
+   "Abbassatore",
+   "Dispositivo che abbassa la moto in partenza e in uscita di curva per farla impennare meno. Vietato in MotoGP dal 2027."
+  ],
+  [
+   "Alesaggio",
+   "Il diametro del cilindro del motore. Dal 2027 in MotoGP massimo 75 mm."
+  ],
+  [
+   "Bandiera blu",
+   "Avvisa un pilota doppiato che sta per arrivare chi lo doppia: deve lasciarlo passare."
+  ],
+  [
+   "Bandiera gialla",
+   "Pericolo in pista: vietato sorpassare in quel tratto."
+  ],
+  [
+   "Bandiera rossa",
+   "Sessione sospesa: tutti rientrano ai box."
+  ],
+  [
+   "Box",
+   "Il garage di ogni squadra lungo la corsia dei box."
+  ],
+  [
+   "Carico aerodinamico",
+   "La spinta verso il basso prodotta dall'aria su ali e carrozzeria. Più carico vuol dire più aderenza."
+  ],
+  [
+   "Centralina unica",
+   "In MotoGP tutti usano la stessa elettronica e lo stesso software, dal 2016."
+  ],
+  [
+   "Cilindrata",
+   "Il volume dei cilindri del motore: 1000 cc in MotoGP fino al 2026, 850 dal 2027."
+  ],
+  [
+   "Concessioni",
+   "In MotoGP i costruttori in difficoltà hanno più test e più libertà di sviluppo per recuperare."
+  ],
+  [
+   "Corda",
+   "Il punto interno della curva dove si passa più vicini al cordolo."
+  ],
+  [
+   "Cordolo",
+   "Il bordo bianco e rosso ai lati della pista, in curva."
+  ],
+  [
+   "DRS",
+   "L'ala posteriore apribile della F1 per aiutare i sorpassi. Usata fino al 2025, sostituita dalle ali mobili."
+  ],
+  [
+   "Effetto suolo",
+   "Il carico generato dal fondo della monoposto che la risucchia verso l'asfalto."
+  ],
+  [
+   "ERS",
+   "In F1, il sistema che recupera energia e la restituisce attraverso il motore elettrico."
+  ],
+  [
+   "Giro di formazione",
+   "Il giro prima della partenza per scaldare gomme e freni."
+  ],
+  [
+   "Giro lungo",
+   "In moto, penalità che obbliga a passare in un tratto più lungo fuori dalla traiettoria."
+  ],
+  [
+   "Graining",
+   "Gomma che si sgrana in superficie e perde aderenza per qualche giro."
+  ],
+  [
+   "Halo",
+   "L'arco in titanio che protegge la testa del pilota in F1."
+  ],
+  [
+   "Holeshot",
+   "Il dispositivo che abbassa la moto solo per la partenza. Anche questo vietato in MotoGP dal 2027."
+  ],
+  [
+   "Long lap",
+   "Vedi Giro lungo."
+  ],
+  [
+   "MGU-H",
+   "In F1, il generatore collegato al turbo che recuperava energia dai gas di scarico. Tolto dal 2026."
+  ],
+  [
+   "MGU-K",
+   "In F1, il motore-generatore elettrico collegato alle ruote: recupera in frenata e spinge in accelerazione."
+  ],
+  [
+   "Parco chiuso",
+   "Dopo le qualifiche, o a fine gara, le macchine non si possono più modificare."
+  ],
+  [
+   "Pit lane",
+   "La corsia dei box, con limite di velocità."
+  ],
+  [
+   "Pole position",
+   "Il primo posto sulla griglia di partenza, per il più veloce in qualifica."
+  ],
+  [
+   "Porpoising",
+   "In F1, il saltellare della monoposto in rettilineo per colpa dell'effetto suolo."
+  ],
+  [
+   "Q1 e Q2",
+   "Le due manche delle qualifiche MotoGP: i migliori passano direttamente in Q2, gli altri si giocano due posti in Q1."
+  ],
+  [
+   "Safety car",
+   "L'auto che entra in pista dopo un incidente: i piloti la seguono in fila senza sorpassare."
+  ],
+  [
+   "Scia",
+   "Stare dietro a un avversario in rettilineo per sfruttare la minore resistenza dell'aria."
+  ],
+  [
+   "Slick",
+   "Gomme lisce, senza intagli, per l'asciutto."
+  ],
+  [
+   "Sprint",
+   "Gara corta del sabato, con metà distanza e metà punti circa."
+  ],
+  [
+   "Superpole",
+   "Le qualifiche della Superbike."
+  ],
+  [
+   "Superpole Race",
+   "In Superbike, gara corta di 10 giri la domenica mattina."
+  ],
+  [
+   "Telemetria",
+   "I dati che la moto o la macchina trasmettono al box: velocità, giri motore, temperature."
+  ],
+  [
+   "Track limits",
+   "I limiti della pista: chi li supera più volte viene penalizzato."
+  ],
+  [
+   "Undercut",
+   "In F1, fermarsi ai box prima dell'avversario per guadagnare tempo con gomme nuove."
+  ],
+  [
+   "Virtual safety car",
+   "Come la safety car ma senza l'auto: tutti devono rallentare a un tempo stabilito."
+  ],
+  [
+   "Wildcard",
+   "Pilota che corre una sola gara fuori dalla griglia fissa, di solito un collaudatore."
+  ]
+ ],
+ "freni": {
+  "fonte": "Dati Brembo per ogni GP, ripresi da moto.it e altre testate",
+  "scalaMotogp": 6,
+  "motogp": {
+   "buriram": {
+    "anno": 2026,
+    "indice": 6,
+    "nota": "Quattro frenate classificate High, ciascuna con oltre 195 metri di spazio di arresto."
+   },
+   "goiania": {
+    "anno": 2026,
+    "indice": 4,
+    "frenate": 7,
+    "nota": "3 frenate High, 3 Medium e 1 Low; tutte tranne una oltre 1,3 g di decelerazione."
+   },
+   "austin": {
+    "anno": 2026,
+    "indice": 3,
+    "frenate": 9,
+    "curva": "Curva 12: da 339 a 68 km/h in 5,8 secondi, dopo un rettilineo di 1.200 metri."
+   },
+   "jerez": {
+    "anno": 2026,
+    "indice": 4,
+    "frenate": 11,
+    "secondi": 33.5,
+    "curva": "Curva 6 (Pedrosa): 5,4 secondi attaccati ai freni."
+   },
+   "brno": {
+    "anno": 2026,
+    "indice": 4,
+    "frenate": 8,
+    "secondi": 29.5,
+    "curva": "Curva 3: da 305 a 104 km/h in 4,5 secondi."
+   },
+   "aragon": {
+    "anno": 2026,
+    "indice": 4,
+    "frenate": 11,
+    "secondi": 31
+   },
+   "misano": {
+    "anno": 2026,
+    "indice": 4,
+    "frenate": 11,
+    "secondi": 28,
+    "curva": "La Quercia è la curva più dura."
+   },
+   "motegi": {
+    "anno": 2026,
+    "indice": 6,
+    "nota": "Tra le piste più impegnative in assoluto per i freni."
+   },
+   "le-mans": {
+    "anno": 2024,
+    "indice": 4,
+    "nota": "Freni quasi a riposo nelle prime curve, poi sempre in azione dalla 6 alla 9."
+   },
+   "spielberg": {
+    "anno": 2025,
+    "indice": 6,
+    "nota": "Cinque frenate Hard e tre Medium."
+   },
+   "sepang": {
+    "anno": 2025,
+    "indice": 5,
+    "frenate": 11,
+    "secondi": 36.5
+   },
+   "phillip-island": {
+    "anno": 2025,
+    "indice": 1,
+    "frenate": 6,
+    "secondi": 22,
+    "nota": "La pista meno impegnativa per i freni della stagione."
+   }
+  },
+  "scalaF1": 5,
+  "f1": {
+   "spa": {
+    "indice": 4,
+    "frenate": 7,
+    "curva": "Curva 18: da 333 a 92 km/h in 134 metri."
+   },
+   "miami": {
+    "indice": 3,
+    "frenate": 7,
+    "curva": "Curva 17, dopo un lunghissimo rettilineo."
+   },
+   "zandvoort": {
+    "indice": 2,
+    "nota": "Tra le piste meno impegnative per i freni."
+   },
+   "singapore": {
+    "frenate": 15,
+    "nota": "4 frenate impegnative, 5 medie e 6 leggere."
+   }
+  }
+ }
+}

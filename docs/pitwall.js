@@ -17,6 +17,7 @@ const ICONA = {
   novita: '<path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/>',
   test: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>',
   hof: '<path d="M5 21h14M7 21V10M17 21V10M12 21V10M3 10l9-6 9 6z"/>',
+  garage: '<path d="M3 21V9l9-6 9 6v12M7 21v-8h10v8M7 17h10"/>',
   calendario: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M12 13v5M9.5 15.5h5"/>',
   impostazioni: '<circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>'
 };
@@ -557,6 +558,7 @@ function disegnaPitwall() {
   const annoIcs = cal?.prossimoCalendario?.anno || (cal?.gare?.[0]?.data || '').slice(0, 4);
   const q = statisticheQuiz();
   const tess = [
+    ['garage', 'Garage', 'Mezzi in 3D e tecnica', 'data-pw-vai="garage"'],
     ['gioco', 'Il mio gioco', 'Pronostici e statistiche', 'data-pw-vai="gioco"'],
     ['quiz', 'Quiz', q.oggi ? `Oggi ${q.oggi.punti} su 5` : 'Il quiz del giorno', 'data-pw-quiz'],
     ['riepilogo', `Riepilogo ${anno}`, 'Numeri e record della stagione', 'data-pw-riepilogo'],
@@ -630,4 +632,157 @@ document.addEventListener('change', e => {
   if (!s) return;
   duello[s.dataset.pwDuello] = s.value;
   disegna();
+});
+
+/* ---------- Garage: 3D, come funziona, mezzi, confronto, glossario ---------- */
+const garage = { scheda: '3d', mezzo3d: null, spiegone: null, a: null, b: null };
+let visore3d = null, contenitore3d = null, caricamento3d = null;
+const FIGURE = {
+  aero: '<circle cx="52" cy="100" r="18"/><circle cx="150" cy="100" r="18"/><path d="M36 58 L74 66 Q98 52 124 54 L138 48 Q162 56 172 76 L154 90 L112 98 L84 94 L60 76 Z"/><path d="M136 48 L130 38"/><path d="M150 100 L160 82 M52 100 L76 92"/><path d="M170 26 v24 m-6 -6 l6 6 6 -6 M150 22 v24 m-6 -6 l6 6 6 -6" class="fig-acc"/><path d="M162 70 l18 -4" class="fig-acc"/>',
+  abbassatore: '<circle cx="52" cy="100" r="18"/><circle cx="150" cy="100" r="18"/><path d="M36 58 L74 66 Q98 52 124 54 L138 48 Q162 56 172 76 L154 90 L112 98 L84 94 L60 76 Z"/><path d="M136 48 L130 38"/><path d="M150 100 L160 82 M52 100 L76 92"/><path d="M56 22 v26 m-7 -7 l7 7 7 -7" class="fig-acc"/><path d="M80 120 h-56" class="fig-acc" stroke-dasharray="6 6"/>',
+  elettronica: '<rect x="70" y="40" width="70" height="60" rx="6"/><path d="M80 40 v-14 M100 40 v-14 M120 40 v-14 M80 100 v14 M100 100 v14 M120 100 v14 M70 60 h-14 M70 80 h-14 M140 60 h14 M140 80 h14"/><path d="M88 74 l10 -12 l10 16 l12 -14" class="fig-acc"/>',
+  gomme: '<circle cx="90" cy="72" r="46"/><circle cx="90" cy="72" r="26"/><path d="M150 30 v60" /><circle cx="150" cy="100" r="10" class="fig-acc"/><path d="M150 50 v44" class="fig-acc"/>',
+  pu: '<rect x="30" y="46" width="70" height="50" rx="6"/><path d="M42 46 v-12 h46 v12 M50 66 h30 M50 78 h30"/><rect x="128" y="50" width="50" height="40" rx="6" class="fig-acc"/><path d="M150 58 l-8 14 h14 l-8 14" class="fig-acc"/><path d="M100 70 h28"/>',
+  aeroattiva: '<path d="M30 60 h70 l10 -14" /><path d="M30 96 h70 l10 4" class="fig-acc"/><text x="120" y="54">curva</text><text x="120" y="102">rettilineo</text>',
+  sorpasso: '<rect x="20" y="78" width="60" height="22" rx="8"/><rect x="110" y="56" width="60" height="22" rx="8"/><path d="M92 40 l-12 22 h16 l-12 22" class="fig-acc"/>',
+  sicurezza: '<path d="M40 100 C40 40, 160 40, 160 100" /><path d="M100 46 v54"/><circle cx="100" cy="88" r="14" class="fig-acc"/>',
+  serie: '<g transform="translate(-18 10) scale(.6)"><circle cx="52" cy="100" r="18"/><circle cx="150" cy="100" r="18"/><path d="M36 58 L74 66 Q98 52 124 54 L138 48 Q162 56 172 76 L154 90 L112 98 L84 94 L60 76 Z"/><path d="M136 48 L130 38"/><path d="M150 100 L160 82 M52 100 L76 92"/></g><path d="M96 70 h18 m-6 -6 l6 6 -6 6" class="fig-acc"/><g transform="translate(78 10) scale(.6)"><circle cx="52" cy="100" r="18"/><circle cx="150" cy="100" r="18"/><path d="M36 58 L74 66 Q98 52 124 54 L138 48 Q162 56 172 76 L154 90 L112 98 L84 94 L60 76 Z"/><path d="M136 48 L130 38"/><path d="M150 100 L160 82 M52 100 L76 92"/><path d="M40 60 h30" class="fig-acc"/></g>',
+  bilanciamento: '<path d="M40 100 A60 60 0 0 1 160 100"/><path d="M100 100 L72 58" class="fig-acc"/><circle cx="100" cy="100" r="6"/><text x="42" y="120">meno</text><text x="132" y="120">più</text>'
+};
+const figura = k => FIGURE[k] ? `<svg class="g-figura" viewBox="0 0 200 130" role="img" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${FIGURE[k]}</g></svg>` : '';
+function statCostruttore(serie, m) {
+  const dati = datiStagione(serie, D.garage?.mezzi?.[serie]?.anno || annoStagione(serie));
+  if (!dati) return null;
+  const suoi = dati.piloti.filter(x => x.p && (serie === 'f1' ? x.p.team === m.costruttore : compatto(x.p.moto) === compatto(m.costruttore)));
+  if (!suoi.length) return { vittorie: 0, podi: 0, pole: 0, punti: 0, migliore: null, piloti: 0 };
+  return {
+    vittorie: suoi.reduce((s, x) => s + x.st.vittorie, 0), podi: suoi.reduce((s, x) => s + x.st.podi, 0),
+    pole: suoi.reduce((s, x) => s + x.st.pole, 0), punti: suoi.reduce((s, x) => s + (x.punti || 0), 0),
+    migliore: [...suoi].sort((a, b) => a.pos - b.pos)[0], piloti: suoi.length, anno: dati.anno
+  };
+}
+function schedeGarage() {
+  return `<div class="commuta garage-schede" role="group" aria-label="Sezioni del garage">${[['3d', '3D'], ['spiegoni', 'Tecnica'], ['mezzi', 'Mezzi'], ['confronto', 'Confronto'], ['glossario', 'Glossario']]
+    .map(([k, t]) => `<button type="button" data-pw-garage="${k}" aria-pressed="${garage.scheda === k}">${t}</button>`).join('')}</div>`;
+}
+function disegnaGarage() {
+  const el = $('#vista-garage');
+  const serie = stato.serie, G = D.garage || {};
+  let html = schedeGarage();
+  if (garage.scheda === '3d') {
+    const mezzo = garage.mezzo3d || (serie === 'f1' ? 'f1' : 'motogp');
+    html += `${serie === 'sbk' && !garage.mezzo3d ? '<p class="nota piccola">Per la Superbike non c\'è ancora un modello 3D: intanto c\'è la MotoGP.</p>' : ''}
+      <div class="g3-posto"></div>
+      <div class="g3-comandi"><div class="commuta" role="group" aria-label="Inquadratura">${[['tre4', '3/4'], ['lato', 'Lato'], ['fronte', 'Fronte'], ['alto', 'Dall\'alto']].map(([k, t], i) => `<button type="button" data-pw-vista3d="${k}" aria-pressed="${i === 0}">${t}</button>`).join('')}</div>
+        <div class="commuta g3-livree" role="group" aria-label="Mezzo">${[['motogp', 'MotoGP'], ['f1', 'F1']].map(([k, t]) => `<button type="button" data-pw-mezzo3d="${k}" aria-pressed="${k === mezzo}">${t}</button>`).join('')}</div></div>
+      <section class="g3-scheda" id="g3Scheda" aria-live="polite"><span class="g3-num">?</span><div><strong>Tocca un numero</strong><p>Ruota col dito, avvicinati con due dita. Ogni punto spiega una parte e cosa cambia con le regole nuove.</p></div></section>
+      <p class="nota piccola g3-crediti" id="g3Crediti"></p>`;
+    el.innerHTML = html;
+    monta3d(mezzo);
+    return;
+  }
+  if (garage.scheda === 'spiegoni') {
+    const lista = G.spiegoni?.[serie] || [];
+    const aperto = lista.find(x => x.id === garage.spiegone);
+    if (aperto) html += `<article class="spiegone"><button type="button" class="testo-btn" data-pw-spiegone="">‹ Tutti gli argomenti</button>
+        <h2>${esc(aperto.titolo)}</h2>${figura(aperto.figura)}${aperto.testo.map(t => `<p>${esc(t)}</p>`).join('')}</article>`;
+    else html += `<div class="spiegoni">${lista.map(x => `<button type="button" class="spiegone-tassello" data-pw-spiegone="${x.id}">${figura(x.figura)}<strong>${esc(x.titolo)}</strong><small>${esc(x.breve)}</small></button>`).join('')}</div>`;
+  }
+  if (garage.scheda === 'mezzi') {
+    const M = G.mezzi?.[serie];
+    if (M) {
+      html += `<section class="andamento"><div class="and-testa"><strong>Regole comuni ${M.anno}</strong><small>${esc(SERIE[serie])}</small></div>
+        <dl class="g-comune">${M.comune.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`;
+      html += `<div class="g-mezzi">${M.lista.map(m => { const s = statCostruttore(serie, m);
+        return `<article class="g-mezzo" style="--colore:${esc(m.colore)}"><h3>${esc(m.nome)}</h3>
+          <p class="g-motore">${esc(m.motore)}${m.flusso ? ` · ${String(m.flusso).replace('.', ',')} kg/h` : ''}</p>
+          ${s ? `<div class="g-numeri"><div><b>${s.vittorie}</b><small>vittorie</small></div><div><b>${s.podi}</b><small>podi</small></div><div><b>${s.pole}</b><small>pole</small></div>${s.migliore ? `<div><b>${s.migliore.pos}°</b><small>${esc(s.migliore.nome)}</small></div>` : ''}</div>` : ''}
+          <p class="g-nota">${esc(m.nota)}</p><p class="g-squadre">${m.squadre.map(esc).join(' · ')}</p>
+          ${m.modello3d ? `<button type="button" class="bottone secondario piccolo" data-pw-vedi3d="${m.modello3d}">Guardala in 3D</button>` : ''}</article>`; }).join('')}</div>`;
+      html += `<p class="nota">${M.notaFlusso ? esc(M.notaFlusso) + ' ' : ''}Vittorie, podi e pole della stagione ${M.anno} calcolati dai risultati di Wikipedia per i piloti in elenco nell'app.</p>`;
+    }
+  }
+  if (garage.scheda === 'confronto') {
+    const M = G.mezzi?.[serie];
+    if (M) {
+      const ids = M.lista.map(m => m.id);
+      if (!ids.includes(garage.a)) garage.a = ids[0];
+      if (!ids.includes(garage.b) || garage.b === garage.a) garage.b = ids.find(x => x !== garage.a);
+      const A = M.lista.find(m => m.id === garage.a), B = M.lista.find(m => m.id === garage.b);
+      const sa = statCostruttore(serie, A) || {}, sb = statCostruttore(serie, B) || {};
+      const scelta = (lato, val) => `<label class="duello-scelta lato-${lato}"><span class="nascosto">Mezzo ${lato === 'a' ? 'rosso' : 'giallo'}</span><select data-pw-confronto="${lato}">${M.lista.map(m => `<option value="${m.id}"${m.id === val ? ' selected' : ''}>${esc(m.nome)}</option>`).join('')}</select></label>`;
+      const testo = (t, a, b) => `<li class="dv-testo"><span class="dv-t">${esc(t)}</span><span class="dv-a">${esc(a)}</span><span class="dv-b">${esc(b)}</span></li>`;
+      const riga = ([t, a, b, basso]) => { const vinceA = a !== b && (basso ? a < b : a > b), vinceB = a !== b && !vinceA;
+        return `<li><span class="dv-a${vinceA ? ' vince' : ''}">${a}</span><span class="dv-t">${esc(t)}</span><span class="dv-b${vinceB ? ' vince' : ''}">${b}</span></li>`; };
+      html += `<div class="duello-scelte">${scelta('a', garage.a)}<span class="duello-vs">VS</span>${scelta('b', garage.b)}</div>
+        <ul class="duello">${[['Vittorie', sa.vittorie ?? 0, sb.vittorie ?? 0], ['Podi', sa.podi ?? 0, sb.podi ?? 0], ['Pole', sa.pole ?? 0, sb.pole ?? 0], ['Punti dei piloti', sa.punti ?? 0, sb.punti ?? 0], ['Piloti in griglia', sa.piloti ?? 0, sb.piloti ?? 0],
+          ...(A.flusso ? [['Carburante (kg/h)', A.flusso, B.flusso]] : [])].map(riga).join('')}
+          ${sa.migliore || sb.migliore ? `<li><span class="dv-a">${sa.migliore ? sa.migliore.pos + '°' : '–'}</span><span class="dv-t">Miglior pilota${sa.migliore || sb.migliore ? `<small>${esc(sa.migliore?.nome || '–')} / ${esc(sb.migliore?.nome || '–')}</small>` : ''}</span><span class="dv-b">${sb.migliore ? sb.migliore.pos + '°' : '–'}</span></li>` : ''}</ul>
+        <ul class="g-confronto-testo">${[['Motore', A.motore, B.motore], ['Squadre', A.squadre.join(', '), B.squadre.join(', ')]].map(([t, a, b]) => `<li><strong>${esc(t)}</strong><span class="lato-a">${esc(a)}</span><span class="lato-b">${esc(b)}</span></li>`).join('')}</ul>
+        <p class="nota">Numeri della stagione ${M.anno}, sommando tutti i piloti di quel costruttore.</p>`;
+    }
+  }
+  if (garage.scheda === 'glossario') {
+    const lista = G.glossario || [];
+    html += `<label class="g-cerca"><span class="nascosto">Cerca nel glossario</span><input type="search" placeholder="Cerca una parola" data-pw-glossario autocomplete="off"></label>
+      <dl class="glossario">${lista.map(([k, v]) => `<div data-voce="${esc(compatto(k + ' ' + v))}"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
+  }
+  el.innerHTML = html;
+}
+function monta3d(mezzo) {
+  const posto = $('#vista-garage .g3-posto');
+  if (!posto) return;
+  if (!contenitore3d) { contenitore3d = document.createElement('div'); contenitore3d.className = 'g3-visore'; contenitore3d.setAttribute('aria-label', 'Modello 3D da ruotare'); }
+  posto.replaceWith(contenitore3d);
+  const mostraPunto = (p, i) => { const s = $('#g3Scheda'); if (s) s.innerHTML = `<span class="g3-num">${i + 1}</span><div><strong>${esc(p.titolo)}</strong><p>${esc(p.testo)}</p></div>`; };
+  const crediti = M => { const c = $('#g3Crediti'); if (c) c.innerHTML = `Modello 3D «${esc(M.titolo)}» di <a href="${esc(M.fonte)}" target="_blank" rel="noopener noreferrer">${esc(M.autore)}</a> su Sketchfab, licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Alleggerito per l'app; punti e testi di RacingTv.`; };
+  if (visore3d && visore3d.mezzo === mezzo) { crediti(visore3d.M); visore3d.alPunto = mostraPunto; return; }
+  if (caricamento3d === mezzo) return;
+  caricamento3d = mezzo;
+  if (visore3d) { visore3d.v.chiudi(); visore3d = null; }
+  contenitore3d.innerHTML = '<p class="g3-attesa">Carico il modello 3D…</p>';
+  import('./garage/moto3d.js').then(mod => {
+    const M = mod.MEZZI[mezzo];
+    contenitore3d.innerHTML = '';
+    const rif = { mezzo, M, alPunto: mostraPunto };
+    rif.v = mod.creaVisore(contenitore3d, { alPunto: (p, i) => rif.alPunto(p, i), modello: 'garage/' + M.modello, ruotaModello: M.ruota * Math.PI / 180, lunghezza: M.lunghezza, elenco: M.punti, punti: M.posizioni || null });
+    visore3d = rif; caricamento3d = null;
+    crediti(M);
+  }).catch(() => { caricamento3d = null; contenitore3d.innerHTML = '<p class="g3-attesa">Il visore 3D non si è caricato: riprova più tardi.</p>'; });
+}
+
+/* ---------- Freni nella scheda del circuito (dati Brembo) ---------- */
+function bloccoFreni(id) {
+  const F = D.garage?.freni;
+  if (!F) return '';
+  const parti = [['motogp', F.motogp?.[id], F.scalaMotogp], ['f1', F.f1?.[id], F.scalaF1]].filter(x => x[1]);
+  if (!parti.length) return '';
+  return `<h3 class="pal-titolo">Freni</h3>${parti.map(([se, d, scala]) => `<div class="freni">
+    <div class="freni-testa"><strong>${esc(SERIE[se])}</strong>${d.indice ? `<span class="freni-indice" aria-label="Indice di difficoltà ${d.indice} su ${scala}">${Array.from({ length: scala }, (_, i) => `<i class="${i < d.indice ? 'pieno' : ''}"></i>`).join('')}<b>${d.indice}/${scala}</b></span>` : ''}</div>
+    <div class="pal-numeri">${d.frenate ? `<div><b>${d.frenate}</b><small>frenate al giro</small></div>` : ''}${d.secondi ? `<div><b>${String(d.secondi).replace('.', ',')}</b><small>secondi sui freni al giro</small></div>` : ''}</div>
+    ${d.curva ? `<p class="freni-curva">${esc(d.curva)}</p>` : ''}${d.nota ? `<p class="nota piccola">${esc(d.nota)}</p>` : ''}
+    <p class="nota piccola">Dati Brembo${d.anno ? ` (${d.anno})` : ''}, indice di difficoltà per i freni da 1 a ${scala}.</p></div>`).join('')}`;
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button');
+  if (!t) return;
+  const d = t.dataset;
+  if (d.pwGarage) { garage.scheda = d.pwGarage; garage.spiegone = null; return disegna(); }
+  if (d.pwSpiegone !== undefined) { garage.spiegone = d.pwSpiegone || null; disegna(); return window.scrollTo(0, 0); }
+  if (d.pwMezzo3d) { garage.mezzo3d = d.pwMezzo3d; return disegna(); }
+  if (d.pwVedi3d) { garage.mezzo3d = d.pwVedi3d; garage.scheda = '3d'; disegna(); return window.scrollTo(0, 0); }
+  if (d.pwVista3d) { visore3d?.v.vista(d.pwVista3d); t.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === t)); }
+});
+document.addEventListener('change', e => {
+  const s = e.target.closest('[data-pw-confronto]');
+  if (!s) return;
+  garage[s.dataset.pwConfronto] = s.value;
+  disegna();
+});
+document.addEventListener('input', e => {
+  const s = e.target.closest('[data-pw-glossario]');
+  if (!s) return;
+  const q = compatto(s.value);
+  document.querySelectorAll('.glossario > div').forEach(v => { v.hidden = !!q && !v.dataset.voce.includes(q); });
 });

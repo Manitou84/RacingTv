@@ -20,9 +20,9 @@ const eGara = nome => /^Gara( [12])?$/.test(nome);
 const eSprint = nome => nome === 'Sprint' || nome === 'Superpole Race';
 const eQualifica = nome => /^Qualifiche/.test(nome) || nome === 'Superpole';
 const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
-const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo'];
+const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
-const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', test: 'pitwall', gioco: 'pitwall', duello: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall' };
+const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', test: 'pitwall', gioco: 'pitwall', duello: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall' };
 
 /* ---------- Memoria locale (può mancare: l'app funziona lo stesso) ---------- */
 const memoria = {
@@ -86,17 +86,18 @@ function quandoRelativo(iso) {
 }
 
 /* ---------- Dati ---------- */
-const D = { palinsesto: { weekend: [] }, notizie: { articoli: [] }, piloti: [], classifica: {}, calendario: {}, risultati: {}, circuiti: {}, griglie: {}, test: {}, mappe: {}, hof: {}, arrivi: {}, storico: {}, calendarioAnno: {}, gpDettagli: {}, stagione: {}, inverno: {} };
+const D = { palinsesto: { weekend: [] }, notizie: { articoli: [] }, piloti: [], classifica: {}, calendario: {}, risultati: {}, circuiti: {}, griglie: {}, test: {}, mappe: {}, hof: {}, arrivi: {}, storico: {}, calendarioAnno: {}, gpDettagli: {}, stagione: {}, inverno: {}, garage: {} };
 async function carica(nome) {
   const r = await fetch(`data/${nome}.json`, { cache: 'no-cache' });
   if (!r.ok) throw new Error(nome);
   return r.json();
 }
 async function caricaTutto() {
-  const [p, n, pi, c, ca, ri, ci, gr, te, ma, hf, ar, st, cia, gpd, sg, inv] = await Promise.allSettled(['palinsesto', 'notizie', 'piloti', 'classifica', 'calendario', 'risultati', 'circuiti', 'griglie', 'test', 'mappe', 'hall-of-fame', 'arrivi', 'storico', 'circuiti-auto', 'gp-dettagli', 'stagione', 'inverno'].map(carica));
+  const [p, n, pi, c, ca, ri, ci, gr, te, ma, hf, ar, st, cia, gpd, sg, inv, gar] = await Promise.allSettled(['palinsesto', 'notizie', 'piloti', 'classifica', 'calendario', 'risultati', 'circuiti', 'griglie', 'test', 'mappe', 'hall-of-fame', 'arrivi', 'storico', 'circuiti-auto', 'gp-dettagli', 'stagione', 'inverno', 'garage'].map(carica));
   if (gpd.status === 'fulfilled') D.gpDettagli = gpd.value;
   if (sg.status === 'fulfilled') D.stagione = sg.value;
   if (inv.status === 'fulfilled') D.inverno = inv.value;
+  if (gar.status === 'fulfilled') D.garage = gar.value;
 
   if (st.status === 'fulfilled') D.storico = st.value.piloti || {};
   if (hf.status === 'fulfilled') D.hof = hf.value;
@@ -491,6 +492,7 @@ function apriTracciato(id, gara = null) {
       : '<p class="nota piccola">Mappa del tracciato non ancora disponibile: arriva con il prossimo aggiornamento dei dati.</p>'}
     <div class="pal-numeri">${dato(c.lunghezza?.toLocaleString('it-IT', { minimumFractionDigits: 3 }), 'km al giro')}${dato(c.curve, 'curve')}${dato(c.rettilineo?.toLocaleString('it-IT'), 'km di rettilineo')}${dato(c.dal, 'inaugurato')}</div>
     ${gara && c.lat != null ? bloccoMeteo(null, { circuito: id, data: gara.data }) : ''}
+    ${typeof bloccoFreni === 'function' ? bloccoFreni(id) : ''}
     ${qui.length ? `<h3 class="pal-titolo">In calendario</h3><ul class="hof-curiosita">${qui.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
     ${podiStagione(id)}
     ${c.storia ? `<h3 class="pal-titolo">La storia</h3><p class="hof-bio">${esc(c.storia)}</p>${c.fonteStoria ? `<p class="nota piccola">Da <a href="${esc(urlSicuro(c.fonteStoria))}" target="_blank" rel="noopener noreferrer">Wikipedia</a></p>` : ''}` : ''}
@@ -1291,7 +1293,7 @@ function disegnaTest() {
 }
 
 /* ---------- Navigazione ed eventi ---------- */
-const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Il mio gioco', duello: 'Testa a testa', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo' };
+const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Il mio gioco', duello: 'Testa a testa', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage' };
 // Paddock: classifiche e piloti nella stessa scheda, con un selettore in cima
 const commutaPaddock = () => `<div class="commuta paddock-commuta" role="group" aria-label="Paddock">
   <button type="button" data-vai="classifiche" aria-pressed="${stato.vista === 'classifiche'}">Classifiche</button>
@@ -1325,7 +1327,7 @@ function disegna() {
     const w = weekendCorrente();
     $('#dateGp').textContent = SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
     ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest,
-      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo() })[stato.vista]();
+      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage() })[stato.vista]();
   }
   aggiornaBadge();
 }

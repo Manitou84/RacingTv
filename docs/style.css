@@ -742,3 +742,56 @@ button.matchpoint { width: 100%; border: 0; text-align: left; font: inherit; cur
 .quiz-fine { text-align: center; padding: 10px 0 6px; }
 .quiz-fine b { display: block; font-family: var(--display); font-weight: 900; font-size: 96px; color: var(--giallo); line-height: 1; }
 .quiz-fine b small { font-size: 36px; color: var(--grigio); }
+
+/* ---------- Garage ---------- */
+.garage-schede { overflow-x: auto; scrollbar-width: none; }
+.garage-schede button { white-space: nowrap; padding-inline: 10px; font-size: 14px; }
+#vista-garage .g3-visore { margin: 10px calc(-1 * var(--gutter)) 0; }
+#vista-garage .g3-comandi, #vista-garage .g3-scheda { margin-inline: 0; padding-inline: 0; }
+#vista-garage .g3-scheda { padding: 14px; }
+#vista-garage .g3-crediti { padding: 10px 0 0; }
+.g3-attesa { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; color: var(--grigio); font-size: 14px; }
+.g-figura { display: block; width: 100%; max-width: 220px; height: auto; color: var(--gesso); margin: 0 auto; }
+.g-figura .fig-acc { stroke: var(--giallo); }
+.g-figura text { fill: var(--grigio); stroke: none; font-size: 13px; font-family: var(--testo); }
+.spiegoni { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.spiegone-tassello { display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 0; border-radius: 10px; background: var(--pista); color: var(--gesso); text-align: left; }
+.spiegone-tassello .g-figura { max-width: 120px; margin: 0 0 4px; }
+.spiegone-tassello strong { font-size: 15px; }
+.spiegone-tassello small { color: var(--grigio); font-size: 13px; }
+.spiegone { margin-top: 10px; }
+.spiegone h2 { font-family: var(--display); font-weight: 900; font-size: 32px; text-transform: uppercase; line-height: 1; margin: 10px 0 12px; }
+.spiegone .g-figura { margin: 0 0 12px; padding: 12px; border-radius: 10px; background: var(--pista); max-width: none; box-sizing: border-box; }
+.spiegone p { font-size: 16px; line-height: 1.55; color: #d6d8dc; margin: 0 0 12px; }
+.g-comune { margin: 0; display: grid; gap: 8px; }
+.g-comune div { display: grid; grid-template-columns: 110px 1fr; gap: 10px; font-size: 14px; }
+.g-comune dt { color: var(--grigio); } .g-comune dd { margin: 0; }
+.g-mezzi { display: grid; gap: 10px; margin-top: 12px; }
+.g-mezzo { padding: 12px 14px 14px; border-radius: 10px; background: var(--pista); border-left: 0; box-shadow: inset 0 4px 0 var(--colore); }
+.g-mezzo h3 { margin: 4px 0 2px; font-family: var(--display); font-weight: 800; font-size: 22px; text-transform: uppercase; }
+.g-motore { margin: 0; color: var(--grigio); font-size: 13px; }
+.g-numeri { display: flex; gap: 16px; margin: 10px 0 4px; flex-wrap: wrap; }
+.g-numeri div { display: flex; flex-direction: column; }
+.g-numeri b { font-family: var(--display); font-weight: 900; font-size: 26px; color: var(--giallo); line-height: 1; }
+.g-numeri small { color: var(--grigio); font-size: 12px; }
+.g-nota { margin: 8px 0 4px; font-size: 14px; line-height: 1.45; color: #d6d8dc; }
+.g-squadre { margin: 0 0 8px; font-size: 12px; color: var(--grigio); }
+.g-confronto-testo { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+.g-confronto-testo li { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; padding: 10px 12px; border-radius: 10px; background: var(--pista); font-size: 13px; }
+.g-confronto-testo strong { grid-column: 1 / -1; font-size: 12px; color: var(--grigio); text-transform: uppercase; letter-spacing: .06em; }
+.g-confronto-testo .lato-a { border-left: 3px solid var(--rosso); padding-left: 6px; }
+.g-confronto-testo .lato-b { border-left: 3px solid var(--giallo); padding-left: 6px; }
+.dv-t small { display: block; color: var(--grigio); font-size: 11px; }
+.g-cerca input { width: 100%; box-sizing: border-box; min-height: 44px; margin-top: 14px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--riga); background: var(--pista); color: var(--gesso); font-size: 16px; }
+.glossario { margin: 10px 0 0; }
+.glossario div { padding: 10px 0; border-bottom: 1px solid var(--riga); }
+.glossario dt { font-weight: 700; font-size: 15px; }
+.glossario dd { margin: 3px 0 0; color: #c9ccd1; font-size: 14px; line-height: 1.45; }
+.freni { margin: 8px 0 12px; padding: 12px 14px; border-radius: 10px; background: var(--pista); }
+.freni-testa { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.freni-indice { display: inline-flex; align-items: center; gap: 3px; }
+.freni-indice i { width: 14px; height: 8px; border-radius: 2px; background: var(--riga); }
+.freni-indice i.pieno { background: var(--rosso); }
+.freni-indice b { margin-left: 6px; font-size: 14px; }
+.freni .pal-numeri { margin: 8px 0 0; }
+.freni-curva { margin: 8px 0 0; font-size: 14px; }
