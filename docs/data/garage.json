@@ -35,7 +35,8 @@
       "VR46"
      ],
      "nota": "La moto di riferimento degli ultimi anni: titolo piloti ogni stagione dal 2022 al 2026. Desmodromica vuol dire che le valvole si chiudono con un comando meccanico invece che con le molle.",
-     "modello3d": "motogp"
+     "modello3d": "motogp",
+     "cerca": "Ducati Desmosedici"
     },
     {
      "id": "aprilia",
@@ -47,7 +48,8 @@
       "Aprilia Racing",
       "Trackhouse"
      ],
-     "nota": "Ultima evoluzione dell'era 1000 cc. Nel 2026 Bezzecchi ha chiuso secondo nel mondiale."
+     "nota": "Ultima evoluzione dell'era 1000 cc. Nel 2026 Bezzecchi ha chiuso secondo nel mondiale.",
+     "cerca": "Aprilia RS-GP"
     },
     {
      "id": "ktm",
@@ -59,7 +61,8 @@
       "KTM Factory",
       "KTM Tech3"
      ],
-     "nota": "La casa austriaca schiera quattro moto: la squadra ufficiale e la Tech3."
+     "nota": "La casa austriaca schiera quattro moto: la squadra ufficiale e la Tech3.",
+     "cerca": "KTM RC16"
     },
     {
      "id": "honda",
@@ -71,7 +74,8 @@
       "Honda HRC",
       "LCR Honda"
      ],
-     "nota": "Il V4 Honda corre in MotoGP dal 2012 con la sigla RC213V; due squadre, la ufficiale HRC e la LCR."
+     "nota": "Il V4 Honda corre in MotoGP dal 2012 con la sigla RC213V; due squadre, la ufficiale HRC e la LCR.",
+     "cerca": "Honda RC213V"
     },
     {
      "id": "yamaha",
@@ -83,7 +87,8 @@
       "Yamaha Factory",
       "Pramac Yamaha"
      ],
-     "nota": "Nel 2026 Yamaha ha abbandonato il motore in linea che usava da decenni e ha ridisegnato tutta la moto attorno al nuovo V4."
+     "nota": "Nel 2026 Yamaha ha abbandonato il motore in linea che usava da decenni e ha ridisegnato tutta la moto attorno al nuovo V4.",
+     "cerca": "Yamaha YZR-M1"
     }
    ]
   },
@@ -118,7 +123,8 @@
       "Mercedes"
      ],
      "nota": "La monoposto del titolo 2026 di Kimi Antonelli.",
-     "modello3d": "f1"
+     "modello3d": "f1",
+     "cerca": "Mercedes W17 Formula One car 2026"
     },
     {
      "id": "mclaren",
@@ -129,7 +135,8 @@
      "squadre": [
       "McLaren"
      ],
-     "nota": "Cliente Mercedes per la power unit, telaio fatto in casa a Woking."
+     "nota": "Cliente Mercedes per la power unit, telaio fatto in casa a Woking.",
+     "cerca": "McLaren MCL40"
     },
     {
      "id": "ferrari",
@@ -140,7 +147,8 @@
      "squadre": [
       "Ferrari"
      ],
-     "nota": "Tra le novità un'ala posteriore che può ruotare di 180 gradi."
+     "nota": "Tra le novità un'ala posteriore che può ruotare di 180 gradi.",
+     "cerca": "Ferrari SF-26"
     },
     {
      "id": "redbull",
@@ -151,7 +159,8 @@
      "squadre": [
       "Red Bull"
      ],
-     "nota": "La prima Red Bull con un motore fatto in casa, insieme a Ford."
+     "nota": "La prima Red Bull con un motore fatto in casa, insieme a Ford.",
+     "cerca": "Red Bull RB22"
     },
     {
      "id": "williams",
@@ -162,7 +171,8 @@
      "squadre": [
       "Williams"
      ],
-     "nota": "Cliente Mercedes."
+     "nota": "Cliente Mercedes.",
+     "cerca": "Williams FW48"
     },
     {
      "id": "racingbulls",
@@ -173,7 +183,8 @@
      "squadre": [
       "Racing Bulls"
      ],
-     "nota": "La squadra sorella della Red Bull, con lo stesso motore."
+     "nota": "La squadra sorella della Red Bull, con lo stesso motore.",
+     "cerca": "Racing Bulls VCARB 03"
     },
     {
      "id": "astonmartin",
@@ -184,7 +195,8 @@
      "squadre": [
       "Aston Martin"
      ],
-     "nota": "Primo anno con Honda come motorista ufficiale."
+     "nota": "Primo anno con Honda come motorista ufficiale.",
+     "cerca": "Aston Martin AMR26"
     },
     {
      "id": "haas",
@@ -195,7 +207,8 @@
      "squadre": [
       "Haas"
      ],
-     "nota": "Cliente Ferrari."
+     "nota": "Cliente Ferrari.",
+     "cerca": "Haas VF-26"
     },
     {
      "id": "audi",
@@ -206,7 +219,8 @@
      "squadre": [
       "Audi"
      ],
-     "nota": "Debutto di Audi in Formula 1, dopo aver rilevato la Sauber."
+     "nota": "Debutto di Audi in Formula 1, dopo aver rilevato la Sauber.",
+     "cerca": "Audi R26 Formula One"
     },
     {
      "id": "alpine",
@@ -217,7 +231,8 @@
      "squadre": [
       "Alpine"
      ],
-     "nota": "Dal 2026 Alpine usa il motore Mercedes."
+     "nota": "Dal 2026 Alpine usa il motore Mercedes.",
+     "cerca": "Alpine A526"
     },
     {
      "id": "cadillac",
@@ -228,7 +243,8 @@
      "squadre": [
       "Cadillac"
      ],
-     "nota": "La nuova undicesima squadra, con motore Ferrari."
+     "nota": "La nuova undicesima squadra, con motore Ferrari.",
+     "cerca": "Cadillac MAC-26 Formula One"
     }
    ]
   },
@@ -269,7 +285,8 @@
       "Team Goeleven",
       "MGM Optical Express Racing"
      ],
-     "nota": "La moto più numerosa in griglia, nuova per il 2026. È anche la più frenata dal regolamento: ha il flusso di carburante più basso."
+     "nota": "La moto più numerosa in griglia, nuova per il 2026. È anche la più frenata dal regolamento: ha il flusso di carburante più basso.",
+     "cerca": "Ducati Panigale V4"
     },
     {
      "id": "bmw",
@@ -281,7 +298,8 @@
      "squadre": [
       "ROKiT BMW Motorrad WorldSBK Team"
      ],
-     "nota": "La moto con cui Toprak Razgatlıoğlu ha vinto i titoli 2024 e 2025."
+     "nota": "La moto con cui Toprak Razgatlıoğlu ha vinto i titoli 2024 e 2025.",
+     "cerca": "BMW M1000RR"
     },
     {
      "id": "yamaha",
@@ -295,7 +313,8 @@
       "GYTR GRT Yamaha WorldSBK Team",
       "Motoxracing WorldSBK Team"
      ],
-     "nota": "L'albero a croce fa scoppiare i cilindri a intervalli irregolari, come un V4: più trazione in uscita di curva."
+     "nota": "L'albero a croce fa scoppiare i cilindri a intervalli irregolari, come un V4: più trazione in uscita di curva.",
+     "cerca": "Yamaha YZF-R1"
     },
     {
      "id": "kawasaki",
@@ -307,7 +326,8 @@
      "squadre": [
       "Kawasaki WorldSBK Team"
      ],
-     "nota": "La moto dei sei titoli di fila di Jonathan Rea (2015-2020)."
+     "nota": "La moto dei sei titoli di fila di Jonathan Rea (2015-2020).",
+     "cerca": "Kawasaki Ninja ZX-10R"
     },
     {
      "id": "honda",
@@ -319,7 +339,8 @@
      "squadre": [
       "Honda HRC"
      ],
-     "nota": "La Fireblade da corsa, gestita direttamente dal reparto corse Honda."
+     "nota": "La Fireblade da corsa, gestita direttamente dal reparto corse Honda.",
+     "cerca": "Honda CBR1000RR-R"
     },
     {
      "id": "bimota",
@@ -331,7 +352,8 @@
      "squadre": [
       "Bimota by Kawasaki Racing Team"
      ],
-     "nota": "Telaio e ciclistica bimota, motore Kawasaki: il marchio di Rimini è tornato in Superbike nel 2025."
+     "nota": "Telaio e ciclistica bimota, motore Kawasaki: il marchio di Rimini è tornato in Superbike nel 2025.",
+     "cerca": "Bimota KB998"
     }
    ],
    "notaFlusso": "Flusso di carburante consentito dopo il controllo di Assen 2026, in kg/h: meno carburante vuol dire meno potenza."

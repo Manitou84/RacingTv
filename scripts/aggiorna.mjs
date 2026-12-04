@@ -453,6 +453,45 @@ async function aggiornaStorico() {
   log(`storico: ${letture} pagine lette, ${Object.values(perPilota).filter(r => r.length).length} piloti con risultati`);
 }
 
+/* ---------- Foto dei mezzi del Garage (solo immagini con licenza libera di Wikimedia Commons) ---------- */
+async function aggiornaFotoMezzi() {
+  const G = await leggiJson(DATI + 'garage.json', {});
+  const vecchie = await leggiJson(DATI + 'foto-mezzi.json', {});
+  const out = { aggiornato: ADESSO.toISOString(), foto: {} }, errori = {};
+  const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)' };
+  const pausa = ms => new Promise(r => setTimeout(r, ms));
+  const prendi = async u => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(`${r.status}`); return r.json(); };
+  await mkdir(RADICE + 'docs/garage/foto', { recursive: true });
+  let lette = 0;
+  for (const [serie, M] of Object.entries(G.mezzi || {})) for (const m of M.lista || []) {
+    const k = `${serie}-${m.id}`, v = vecchie.foto?.[k];
+    if (v && (v.file ? existsSync(RADICE + 'docs/' + v.file) : true) && recente(v.letta, 30)) { out.foto[k] = v; continue; }
+    if (lette >= 12) { if (v) out.foto[k] = v; continue; }
+    lette++;
+    await pausa(1200);
+    try {
+      // la pagina Wikipedia più vicina alla ricerca, e la sua immagine principale
+      const j = await prendi(`https://en.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrlimit=3&gsrsearch=${encodeURIComponent(m.cerca || m.nome)}&prop=pageimages&piprop=name`);
+      const pagine = Object.values(j?.query?.pages || {}).sort((a, b) => a.index - b.index);
+      const pg = pagine.find(p => p.pageimage && !/\.svg$/i.test(p.pageimage) && !/logo/i.test(p.pageimage));
+      if (!pg) { out.foto[k] = { letta: ADESSO.toISOString(), nessuna: true }; errori[k] = 'nessuna immagine: ' + pagine.map(p => p.title).join(' | '); continue; }
+      // solo file su Commons (licenza libera): quelli caricati solo su en.wikipedia di solito non lo sono
+      const c = await prendi(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=800&titles=${encodeURIComponent('File:' + pg.pageimage)}`);
+      const ii = Object.values(c?.query?.pages || {})[0]?.imageinfo?.[0];
+      if (!ii) { out.foto[k] = { letta: ADESSO.toISOString(), nessuna: true }; errori[k] = 'non su Commons: ' + pg.pageimage; continue; }
+      const meta = ii.extmetadata || {};
+      const togli = t => String(t || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+      const r = await fetch(ii.thumburl, { headers: UA, signal: AbortSignal.timeout(30000) });
+      if (!r.ok) throw new Error('foto ' + r.status);
+      const file = `garage/foto/${k}.jpg`;
+      await writeFile(RADICE + 'docs/' + file, Buffer.from(await r.arrayBuffer()));
+      out.foto[k] = { file, pagina: pg.title, autore: togli(meta.Artist?.value).slice(0, 80), licenza: togli(meta.LicenseShortName?.value), url: ii.descriptionurl, letta: ADESSO.toISOString() };
+    } catch (e) { if (v) out.foto[k] = v; errori[k] = String(e.message || e); }
+  }
+  if (Object.keys(errori).length) out._errori = errori;
+  await scriviJson(DATI + 'foto-mezzi.json', out);
+}
+
 /* ---------- Calendari della stagione da aggiungere all'iPhone ---------- */
 // docs/calendari/<serie>-<anno>.ics per la stagione in corso e per la prossima (se il calendario è già uscito)
 async function aggiornaCalendariIcs() {
@@ -626,3 +665,4 @@ await tenta('circuiti', aggiornaCircuiti);
 await aggiornaMappe();
 if (!FIXTURES) await tenta('dettagli gp', aggiornaDettagliGp);
 await tenta('calendari stagione', aggiornaCalendariIcs);
+if (!FIXTURES) await tenta('foto mezzi', aggiornaFotoMezzi);

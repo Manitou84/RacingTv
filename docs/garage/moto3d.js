@@ -311,6 +311,7 @@ export function creaVisore(contenitore, { livrea = 'rossa', alPunto, modello = n
   controlli.enablePan = false;
   controlli.autoRotate = true; controlli.autoRotateSpeed = 1.2;
   controlli.addEventListener('start', () => { controlli.autoRotate = false; });
+  setTimeout(() => { controlli.autoRotate = false; }, 9000); // un giro di presentazione, poi ferma: i numeri si toccano meglio
 
   // punti numerati
   const strato = document.createElement('div');
@@ -320,7 +321,9 @@ export function creaVisore(contenitore, { livrea = 'rossa', alPunto, modello = n
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'g3-punto'; b.textContent = i + 1;
     b.setAttribute('aria-label', p.titolo);
-    b.addEventListener('click', () => { controlli.autoRotate = false; alPunto?.(p, i); bottoni.forEach(x => x.classList.toggle('attivo', x === b)); });
+    const scegli = ev => { ev.preventDefault(); ev.stopPropagation(); controlli.autoRotate = false; alPunto?.(p, i); bottoni.forEach(x => x.classList.toggle('attivo', x === b)); };
+    b.addEventListener('pointerdown', ev => ev.stopPropagation());
+    b.addEventListener('click', scegli);
     strato.appendChild(b);
     return b;
   });
@@ -335,7 +338,8 @@ export function creaVisore(contenitore, { livrea = 'rossa', alPunto, modello = n
       const nascosto = pz !== 0 && Math.sign(pz) !== Math.sign(camera.position.z - controlli.target.z);
       v.project(camera);
       const b = bottoni[i];
-      b.style.transform = `translate(${(v.x * 0.5 + 0.5) * largh() - 16}px, ${(-v.y * 0.5 + 0.5) * alt() - 16}px)`;
+      const tr = `translate(${Math.round((v.x * 0.5 + 0.5) * largh() - 18)}px, ${Math.round((-v.y * 0.5 + 0.5) * alt() - 18)}px)`;
+      if (b.style.transform !== tr) b.style.transform = tr;
       b.classList.toggle('dietro', nascosto);
     });
   }
@@ -356,6 +360,7 @@ export function creaVisore(contenitore, { livrea = 'rossa', alPunto, modello = n
   giro();
 
   return {
+    punto(i) { bottoni[i]?.click(); },
     livrea(nome) { if (modello) return; scena.remove(moto); moto = costruisciMoto(LIVREE[nome]); scena.add(moto); },
     vista(nome) { // inquadrature pronte
       const P = { lato: [0, 0.6, 4.6], fronte: [4.2, 1.0, 0.5], alto: [0.4, 4.2, 1.4], tre4: [2.7, 1.3, 3.7] }[nome];

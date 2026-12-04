@@ -3,7 +3,14 @@ const q = new URLSearchParams(location.search);
 const chiave = q.get('mezzo') === 'f1' ? 'f1' : 'motogp';
 const M = MEZZI[chiave];
 const scheda = document.getElementById('scheda');
-const mostra = (p, i) => { scheda.innerHTML = `<span class="g3-num">${i + 1}</span><div><strong>${p.titolo}</strong><p>${p.testo}</p></div>`; };
+const mostra = (p, i) => {
+  const html = `<span class="g3-num">${i + 1}</span><div><strong>${p.titolo}</strong><p>${p.testo}</p></div>`;
+  scheda.innerHTML = html;
+  const box = document.getElementById('visore'); let f = box.querySelector('.g3-fumetto');
+  if (!f) { f = document.createElement('div'); f.className = 'g3-fumetto'; box.appendChild(f); }
+  f.innerHTML = html + '<button type="button" class="g3-chiudi" aria-label="Chiudi">×</button>';
+  f.querySelector('.g3-chiudi').addEventListener('click', ev => { ev.stopPropagation(); f.remove(); });
+};
 document.querySelector('.g3-testa h1').textContent = chiave === 'f1' ? 'La Formula 1' : 'La moto da GP';
 const v = creaVisore(document.getElementById('visore'), {
   alPunto: mostra, modello: 'garage/' + M.modello, ruotaModello: +(q.get('ruota') ?? M.ruota) * Math.PI / 180,

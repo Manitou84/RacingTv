@@ -675,6 +675,7 @@ function disegnaGarage() {
       <div class="g3-posto"></div>
       <div class="g3-comandi"><div class="commuta" role="group" aria-label="Inquadratura">${[['tre4', '3/4'], ['lato', 'Lato'], ['fronte', 'Fronte'], ['alto', 'Dall\'alto']].map(([k, t], i) => `<button type="button" data-pw-vista3d="${k}" aria-pressed="${i === 0}">${t}</button>`).join('')}</div>
         <div class="commuta g3-livree" role="group" aria-label="Mezzo">${[['motogp', 'MotoGP'], ['f1', 'F1']].map(([k, t]) => `<button type="button" data-pw-mezzo3d="${k}" aria-pressed="${k === mezzo}">${t}</button>`).join('')}</div></div>
+      <div class="g3-elenco" id="g3Elenco"></div>
       <section class="g3-scheda" id="g3Scheda" aria-live="polite"><span class="g3-num">?</span><div><strong>Tocca un numero</strong><p>Ruota col dito, avvicinati con due dita. Ogni punto spiega una parte e cosa cambia con le regole nuove.</p></div></section>
       <p class="nota piccola g3-crediti" id="g3Crediti"></p>`;
     el.innerHTML = html;
@@ -694,7 +695,9 @@ function disegnaGarage() {
       html += `<section class="andamento"><div class="and-testa"><strong>Regole comuni ${M.anno}</strong><small>${esc(SERIE[serie])}</small></div>
         <dl class="g-comune">${M.comune.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`;
       html += `<div class="g-mezzi">${M.lista.map(m => { const s = statCostruttore(serie, m);
-        return `<article class="g-mezzo" style="--colore:${esc(m.colore)}"><h3>${esc(m.nome)}</h3>
+        const f = D.fotoMezzi?.foto?.[`${serie}-${m.id}`];
+        const foto = f?.file ? `<figure class="g-foto"><img src="${esc(f.file)}" alt="${esc(m.nome)}" loading="lazy"><figcaption>${esc(f.pagina || '')} · foto ${esc(f.autore || 'Wikimedia Commons')}${f.licenza ? `, ${esc(f.licenza)}` : ''} · <a href="${esc(urlSicuro(f.url))}" target="_blank" rel="noopener noreferrer">Commons</a></figcaption></figure>` : '';
+        return `<article class="g-mezzo" style="--colore:${esc(m.colore)}">${foto}<h3>${esc(m.nome)}</h3>
           <p class="g-motore">${esc(m.motore)}${m.flusso ? ` · ${String(m.flusso).replace('.', ',')} kg/h` : ''}</p>
           ${s ? `<div class="g-numeri"><div><b>${s.vittorie}</b><small>vittorie</small></div><div><b>${s.podi}</b><small>podi</small></div><div><b>${s.pole}</b><small>pole</small></div>${s.migliore ? `<div><b>${s.migliore.pos}°</b><small>${esc(s.migliore.nome)}</small></div>` : ''}</div>` : ''}
           <p class="g-nota">${esc(m.nota)}</p><p class="g-squadre">${m.squadre.map(esc).join(' · ')}</p>
@@ -734,9 +737,18 @@ function monta3d(mezzo) {
   if (!posto) return;
   if (!contenitore3d) { contenitore3d = document.createElement('div'); contenitore3d.className = 'g3-visore'; contenitore3d.setAttribute('aria-label', 'Modello 3D da ruotare'); }
   posto.replaceWith(contenitore3d);
-  const mostraPunto = (p, i) => { const s = $('#g3Scheda'); if (s) s.innerHTML = `<span class="g3-num">${i + 1}</span><div><strong>${esc(p.titolo)}</strong><p>${esc(p.testo)}</p></div>`; };
+  // la spiegazione compare dentro il riquadro 3D (sotto potrebbe essere fuori dallo schermo) e anche nella scheda sotto
+  const mostraPunto = (p, i) => {
+    const html = `<span class="g3-num">${i + 1}</span><div><strong>${esc(p.titolo)}</strong><p>${esc(p.testo)}</p></div>`;
+    const s = $('#g3Scheda'); if (s) s.innerHTML = html;
+    let f = contenitore3d.querySelector('.g3-fumetto');
+    if (!f) { f = document.createElement('div'); f.className = 'g3-fumetto'; contenitore3d.appendChild(f); }
+    f.innerHTML = html + '<button type="button" class="g3-chiudi" aria-label="Chiudi la spiegazione">×</button>';
+    f.querySelector('.g3-chiudi').addEventListener('click', ev => { ev.stopPropagation(); f.remove(); contenitore3d.querySelectorAll('.g3-punto.attivo').forEach(b => b.classList.remove('attivo')); });
+  };
   const crediti = M => { const c = $('#g3Crediti'); if (c) c.innerHTML = `Modello 3D «${esc(M.titolo)}» di <a href="${esc(M.fonte)}" target="_blank" rel="noopener noreferrer">${esc(M.autore)}</a> su Sketchfab, licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Alleggerito per l'app; punti e testi di RacingTv.`; };
-  if (visore3d && visore3d.mezzo === mezzo) { crediti(visore3d.M); visore3d.alPunto = mostraPunto; return; }
+  const elenco = M => { const e = $('#g3Elenco'); if (e) e.innerHTML = M.punti.map((p, i) => `<button type="button" data-pw-punto3d="${i}"><b>${i + 1}</b>${esc(p.titolo)}</button>`).join(''); };
+  if (visore3d && visore3d.mezzo === mezzo) { crediti(visore3d.M); elenco(visore3d.M); visore3d.alPunto = mostraPunto; return; }
   if (caricamento3d === mezzo) return;
   caricamento3d = mezzo;
   if (visore3d) { visore3d.v.chiudi(); visore3d = null; }
@@ -747,7 +759,7 @@ function monta3d(mezzo) {
     const rif = { mezzo, M, alPunto: mostraPunto };
     rif.v = mod.creaVisore(contenitore3d, { alPunto: (p, i) => rif.alPunto(p, i), modello: 'garage/' + M.modello, ruotaModello: M.ruota * Math.PI / 180, lunghezza: M.lunghezza, elenco: M.punti, punti: M.posizioni || null });
     visore3d = rif; caricamento3d = null;
-    crediti(M);
+    crediti(M); elenco(M);
   }).catch(() => { caricamento3d = null; contenitore3d.innerHTML = '<p class="g3-attesa">Il visore 3D non si è caricato: riprova più tardi.</p>'; });
 }
 
@@ -772,6 +784,7 @@ document.addEventListener('click', e => {
   if (d.pwSpiegone !== undefined) { garage.spiegone = d.pwSpiegone || null; disegna(); return window.scrollTo(0, 0); }
   if (d.pwMezzo3d) { garage.mezzo3d = d.pwMezzo3d; return disegna(); }
   if (d.pwVedi3d) { garage.mezzo3d = d.pwVedi3d; garage.scheda = '3d'; disegna(); return window.scrollTo(0, 0); }
+  if (d.pwPunto3d) { visore3d?.v.punto(+d.pwPunto3d); return; }
   if (d.pwVista3d) { visore3d?.v.vista(d.pwVista3d); t.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === t)); }
 });
 document.addEventListener('change', e => {
