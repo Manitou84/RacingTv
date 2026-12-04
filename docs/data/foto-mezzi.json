@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T15:16:44.396Z",
+  "aggiornato": "2026-12-04T15:19:18.157Z",
   "foto": {
     "motogp-ducati": {
       "file": "garage/foto/motogp-ducati.jpg",
@@ -96,6 +96,86 @@
       "licenza": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._14_Alonso_(1).jpg",
       "letta": "2026-12-04T15:16:44.396Z"
+    },
+    "f1-haas": {
+      "file": "garage/foto/f1-haas.jpg",
+      "pagina": "Haas VF-26",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._87_Bearman_(1).jpg",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "f1-audi": {
+      "file": "garage/foto/f1-audi.jpg",
+      "pagina": "Audi R26",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._27_H%C3%BClkenberg_(1).jpg",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "f1-alpine": {
+      "file": "garage/foto/f1-alpine.jpg",
+      "pagina": "Alpine A526",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._10_Gasly_(1).jpg",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "f1-cadillac": {
+      "file": "garage/foto/f1-cadillac.jpg",
+      "pagina": "Cadillac MAC-26",
+      "autore": "Lukas Raich",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._11_Perez_(1).jpg",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "sbk-ducati": {
+      "file": "garage/foto/sbk-ducati.jpg",
+      "pagina": "Ducati Panigale V4",
+      "autore": "Matti Blume",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ducati_Panigale_V4_-_Tuning_World_Bodensee_2018,_Friedrichshafen_(OW1A0484).jpg",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "sbk-bmw": {
+      "file": "garage/foto/sbk-bmw.jpg",
+      "pagina": "BMW S1000RR",
+      "autore": "先従隗始",
+      "licenza": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_-_BMW_M_1000_RR_50_Years_M_(22121615413).jpg",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "sbk-yamaha": {
+      "file": "garage/foto/sbk-yamaha.jpg",
+      "pagina": "Yamaha YZF-R1",
+      "autore": "Rainmaker47",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_crop.JPG",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "sbk-kawasaki": {
+      "file": "garage/foto/sbk-kawasaki.jpg",
+      "pagina": "Kawasaki Ninja ZX-10R",
+      "autore": "Rainmaker47",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kwasaki_ZX-10R_tokyo.JPG",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "sbk-honda": {
+      "file": "garage/foto/sbk-honda.jpg",
+      "pagina": "Honda CBR1000RR",
+      "autore": "オーバードライブ83",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2023_Honda_CBR1000RR-R_Fireblade_SP_30th_Anniversary_Edition_(20241102).jpg",
+      "letta": "2026-12-04T15:19:18.157Z"
+    },
+    "sbk-bimota": {
+      "file": "garage/foto/sbk-bimota.jpg",
+      "pagina": "Bimota",
+      "autore": "Matthb13195",
+      "licenza": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BIMOTA_KB998_Rimini_SBK_(2025)_(2).jpg",
+      "letta": "2026-12-04T15:19:18.157Z"
     }
   }
 }
