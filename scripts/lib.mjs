@@ -511,7 +511,7 @@ function tabelle(html) {
   }
   return out;
 }
-function tabellaDopo(html, rxTitolo) {
+function tabellaDopo(html, rxTitolo, conTabella = false) {
   const titoli = [...html.matchAll(/<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>/gi)];
   for (const t of titoli) {
     if (!rxTitolo.test(htmlInTesto(t[1]).replace(/\n/g, ' '))) continue;
@@ -519,15 +519,67 @@ function tabellaDopo(html, rxTitolo) {
     const prossimo = dopo.search(/<h2[\s>]/i);
     const pezzo = prossimo > 0 ? dopo.slice(0, prossimo) : dopo;
     // la tabella giusta è quella da cui escono più righe (prima ci può essere quella del punteggio)
-    let migliore = null, n = 0;
+    let migliore = null, n = 0, tabMigliore = null;
     for (const tab of tabelle(pezzo)) {
       if (!/wikitable/.test(tab.slice(0, 300)) || !/(Pts|Points)/i.test(tab)) continue;
       const r = righeClassifica(tab);
-      if (r.length > n) { n = r.length; migliore = r; }
+      if (r.length > n) { n = r.length; migliore = r; tabMigliore = tab; }
     }
-    if (migliore && n >= 3) return migliore;
+    if (migliore && n >= 3) return conTabella ? { righe: migliore, tab: tabMigliore } : migliore;
   }
   return null;
+}
+// Risultati gara per gara dalla stessa tabella della classifica: per ogni round la posizione in gara,
+// l'esponente (la Sprint in MotoGP e F1) e il grassetto (pole). In Superbike ogni round ha tre colonne (R1, SR, R2).
+const espandi = celle => celle.flatMap(c => Array(Math.min(+((c.match(/colspan="?(\d+)/i) || [])[1] || 1), 12)).fill(c));
+const NON_ROUND = /^(pos\.?|rider|driver|bike|team|pts\.?|points|constructor|manufacturer|no\.?|chassis|engine|entrant)$/i;
+function cellaRound(c) {
+  const dentro = c.replace(/^<t[hd][^>]*>/i, '').replace(/<\/t[hd]>$/i, '');
+  const senzaRif = dentro.replace(/<sup[^>]*class="[^"]*reference[\s\S]*?<\/sup>/gi, '');
+  const sup = [...senzaRif.matchAll(/<sup[^>]*>([\s\S]*?)<\/sup>/gi)].map(m => htmlInTesto(m[1]).trim()).join('').replace(/\s+/g, '');
+  const corpo = senzaRif.replace(/<sup[\s\S]*?<\/sup>/gi, '');
+  const testo = htmlInTesto(corpo).replace(/\s+/g, ' ').trim();
+  return [testo.slice(0, 6), sup.slice(0, 4), /<b[\s>]/i.test(corpo) ? 1 : 0];
+}
+export function gareClassifica(tab) {
+  const righe = tab.match(/<tr[\s\S]*?<\/tr>/gi) || [];
+  const testate = [];
+  for (const tr of righe) {
+    const celle = tr.match(/<t[hd][^>]*>[\s\S]*?<\/t[hd]>/gi) || [];
+    if (parseInt(htmlInTesto(celle[0] || ''))) break;
+    if (celle.length) testate.push(celle);
+  }
+  if (!testate.length) return null;
+  // prima riga di testata con i colspan espansi; la seconda (se c'è) dà le sottocolonne
+  const prima = espandi(testate[0]);
+  const sotto = testate[1] ? testate[1].map(c => htmlInTesto(c).trim()) : [];
+  let k = 0;
+  const etichette = prima.map((c, i) => {
+    const t = htmlInTesto(c).replace(/\s+/g, ' ').trim();
+    const multipla = +((c.match(/colspan="?(\d+)/i) || [])[1] || 1) > 1;
+    const rowspan = /rowspan/i.test(c);
+    return { t, sub: multipla && !rowspan && sotto.length ? (sotto[k++] || '') : '' };
+  });
+  const idx = etichette.map((e, i) => NON_ROUND.test(e.t) || !e.t ? -1 : i).filter(i => i >= 0);
+  if (!idx.length) return null;
+  const round = idx.map(i => etichette[i].sub ? `${etichette[i].t} ${etichette[i].sub}` : etichette[i].t);
+  const N = round.length;
+  const out = [];
+  for (const tr of righe) {
+    const celle = tr.match(/<t[hd][^>]*>[\s\S]*?<\/t[hd]>/gi) || [];
+    const pos = parseInt(htmlInTesto(celle[0] || ''));
+    if (!pos) continue;
+    const link = [...tr.matchAll(/<a[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)].find(m => !/File:|Image:/i.test(m[1]) && htmlInTesto(m[2]).trim());
+    if (!link) continue;
+    const nome = decodifica(htmlInTesto(link[2]).replace(/\n/g, ' ').trim()).slice(0, 50);
+    const esp = espandi(celle);
+    const punti = parseFloat(htmlInTesto(esp.at(-1)).replace(',', '.').replace(/[^\d.]/g, ''));
+    const corpo = esp.slice(0, -1);
+    if (corpo.length < N + 2) continue;
+    out.push({ pos, nome, punti: Number.isNaN(punti) ? null : punti, gare: corpo.slice(-N).map(cellaRound) });
+    if (out.length >= 40) break;
+  }
+  return { round, piloti: out };
 }
 function righeClassifica(tab, persone) {
   const out = [];
@@ -551,10 +603,13 @@ function righeClassifica(tab, persone) {
   }
   return out;
 }
-export function parseClassificaWiki(html) {
-  const tp = tabellaDopo(html, /(riders|drivers)['’]?\s+(world\s+)?(championship\s+)?standings|(riders|drivers)['’]?\s+(world\s+)?championship/i);
+export function parseClassificaWiki(html, conGare = false) {
+  const tpx = tabellaDopo(html, /(riders|drivers)['’]?\s+(world\s+)?(championship\s+)?standings|(riders|drivers)['’]?\s+(world\s+)?championship/i, true);
+  const tp = tpx?.righe;
   const tc = tabellaDopo(html, /manufacturers['’]?\s+(world\s+)?(championship\s+)?standings|manufacturers['’]?\s+(world\s+)?championship|constructors['’]?\s+(world\s+)?(championship\s+)?standings/i);
-  return { piloti: tp || [], costruttori: tc || [] };
+  const out = { piloti: tp || [], costruttori: tc || [] };
+  if (conGare && tpx?.tab) { try { out.gare = gareClassifica(tpx.tab); } catch (e) { out.gare = { errore: String(e.message || e) }; } }
+  return out;
 }
 
 /* ---------- Scheda di un circuito da Wikipedia (inglese) ---------- */
