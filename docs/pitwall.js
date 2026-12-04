@@ -116,68 +116,52 @@ function bloccoAndamento(serie) {
   </section>`;
 }
 
-/* ---------- Riepilogo della stagione: pagine a tutto schermo ---------- */
-let storia = null;
-function pagineRiepilogo(serie) {
+/* ---------- Riepilogo della stagione: una pagina da scorrere ---------- */
+let testoRiepilogo = '';
+function apriRiepilogo() { mostra('riepilogo'); }
+function disegnaRiepilogo() {
+  const el = $('#vista-riepilogo');
+  const serie = stato.serie;
+  if (finestreAttive(serie).length) { el.innerHTML = `<div class="vuoto coperta-grande"><strong>Riepilogo coperto</strong>C'è una sessione di questo weekend che non hai ancora visto: i numeri potrebbero svelare il risultato.<br><br></div>` + barraSpoiler(); return; }
   const dati = datiStagione(serie);
   const cl = D.classifica?.[serie];
-  const nomeS = SERIE[serie];
-  const pagine = [];
-  const ordinati = dati ? [...dati.piloti].sort((a, b) => a.pos - b.pos) : (cl?.piloti || []).map(r => ({ nome: (trovaPilota(r, serie) || {}).cognome || r.nome, nomeCompleto: r.nome, punti: r.punti, pos: r.pos, p: trovaPilota(r, serie), st: null }));
-  if (!ordinati.length) return [];
+  const ordinati = dati ? [...dati.piloti].sort((a, b) => a.pos - b.pos)
+    : (cl?.piloti || []).map(r => { const p = trovaPilota(r, serie); return { nome: p ? p.cognome : r.nome, nomeCompleto: r.nome, punti: r.punti, pos: r.pos, p, st: null }; });
+  if (!ordinati.length) { el.innerHTML = `<div class="vuoto"><strong>Riepilogo non ancora disponibile</strong>Arriva con il prossimo aggiornamento automatico.</div>`; return; }
   const anno = dati?.anno || (D.calendario?.[serie]?.gare?.[0]?.data || '').slice(0, 4);
   const [c, s2, s3] = ordinati;
   const nomeIntero = x => x.p ? `${x.p.nome} ${x.p.cognome}` : x.nomeCompleto;
-  const vincitori = dati ? dati.piloti.filter(p => p.st.vittorie > 0).length : null;
-  pagine.push({ colore: 'nero', html: `<p class="st-occhiello">${esc(nomeS)}</p><h2 class="st-enorme">Il ${esc(String(anno))}<br>in pagine</h2>
-    <p class="st-testo">${dati ? `${dati.corse} ${serie === 'sbk' ? 'round' : 'Gran Premi'}, ${vincitori} vincitori diversi.` : ''} Tocca a destra per andare avanti, a sinistra per tornare indietro.</p>` });
-  pagine.push({ colore: 'rosso', html: `<p class="st-occhiello">Il campione</p><h2 class="st-enorme">${esc(nomeIntero(c)).replace(' ', '<br>')}</h2>
-    <p class="st-cifra">${c.punti}<small>punti</small></p>
-    <dl class="st-righe">${s2 ? `<div><dt>Sul secondo, ${esc(s2.nome)}</dt><dd>+${c.punti - s2.punti}</dd></div>` : ''}
-      ${c.st ? `<div><dt>Vittorie${serie === 'sbk' ? ' (gare)' : ''}</dt><dd>${c.st.vittorie}</dd></div><div><dt>Podi</dt><dd>${c.st.podi}</dd></div>${c.st.pole ? `<div><dt>Pole</dt><dd>${c.st.pole}</dd></div>` : ''}` : ''}</dl>` });
-  if (s2 && s3) pagine.push({ colore: 'giallo', html: `<p class="st-occhiello">Il podio del campionato</p>
-    <ol class="st-podio">${[c, s2, s3].map((x, i) => `<li><b>${i + 1}</b><span>${esc(nomeIntero(x))}</span><em>${x.punti}</em></li>`).join('')}</ol>
-    <p class="st-testo">${s2.punti - s3.punti <= 10 ? `Secondo posto deciso per ${s2.punti - s3.punti} punt${s2.punti - s3.punti === 1 ? 'o' : 'i'}.` : `${esc(s2.nome)} chiude a ${c.punti - s2.punti} punti dal campione.`}</p>` });
+  const fineAnno = stagioneFinita(serie) || +anno < +(D.calendario?.[serie]?.gare?.[0]?.data || '0').slice(0, 4);
+  let html = `<p class="nota">Stagione ${esc(String(anno))} di ${esc(SERIE[serie])}${dati ? ` · ${dati.corse} ${serie === 'sbk' ? 'round' : 'Gran Premi'}, ${dati.piloti.filter(p => p.st.vittorie > 0).length} vincitori diversi` : ''}${fineAnno ? '' : ' · stagione ancora in corso'}.</p>`;
+  html += `<section class="rp-campione">
+    <span class="campione-etichetta">${fineAnno ? `Campione ${esc(String(anno))}` : 'In testa al campionato'}</span>
+    <h2>${esc(nomeIntero(c))}</h2>
+    <div class="rp-numeri"><div><b>${c.punti}</b><small>punti</small></div>${s2 ? `<div><b>+${c.punti - s2.punti}</b><small>sul secondo</small></div>` : ''}
+      ${c.st ? `<div><b>${c.st.vittorie}</b><small>${serie === 'sbk' ? 'gare vinte' : 'vittorie'}</small></div><div><b>${c.st.podi}</b><small>podi</small></div>${c.st.pole ? `<div><b>${c.st.pole}</b><small>pole</small></div>` : ''}` : ''}</div></section>`;
+  if (s2 && s3) html += `<h2 class="sezione-titolo">Il podio del campionato</h2><ol class="classifica">${[c, s2, s3].map(x => `<li class="cl-riga"><span class="pos">${x.pos}</span>${piastra(x.p, ' piccola')}
+      <span class="chi"><strong><b>${esc(x.nome)}</b></strong><small>${x.p ? esc(x.p.team) : ''}</small></span><span class="punti"><span>${x.punti}<small>pt</small></span>${x === c ? '' : `<small class="dist">−${c.punti - x.punti}</small>`}</span></li>`).join('')}</ol>
+    ${s2.punti - s3.punti <= 10 ? `<p class="nota piccola">Secondo posto deciso per ${s2.punti - s3.punti} punt${s2.punti - s3.punti === 1 ? 'o' : 'i'}.</p>` : ''}`;
   if (dati) {
-    const lista = (campo, unita) => classificaPer(dati, campo, 5).map((x, i) => `<li><b>${i + 1}</b><span>${esc(x.nome)}</span><em>${x.st[campo]}<small> ${unita}</small></em></li>`).join('');
-    const vit = lista('vittorie', serie === 'sbk' ? 'gare' : 'GP');
-    if (vit) pagine.push({ colore: 'nero', html: `<p class="st-occhiello">Re delle vittorie</p><ol class="st-classifica">${vit}</ol>` });
-    if (serie !== 'sbk') { const sp = lista('sprintVinte', 'Sprint'); if (sp) pagine.push({ colore: 'blu', html: `<p class="st-occhiello">Re delle Sprint</p><ol class="st-classifica">${sp}</ol>` }); }
-    else { const sp = lista('sprintVinte', 'SR'); if (sp) pagine.push({ colore: 'blu', html: `<p class="st-occhiello">Superpole Race vinte</p><ol class="st-classifica">${sp}</ol>` }); }
-    const po = lista('pole', 'pole');
-    if (po) pagine.push({ colore: 'rosso', html: `<p class="st-occhiello">Re del giro secco</p><ol class="st-classifica">${po}</ol>` });
-    const pd = lista('podi', 'podi');
-    if (pd) pagine.push({ colore: 'giallo', html: `<p class="st-occhiello">Sempre lì davanti</p><ol class="st-classifica">${pd}</ol>` });
+    const blocco = (titolo, campo, unita) => {
+      const r = classificaPer(dati, campo, 5);
+      return r.length ? `<section class="rp-blocco"><h3>${esc(titolo)}</h3><ol>${r.map(x => `<li><span>${esc(x.nome)}</span><b>${x.st[campo]}</b></li>`).join('')}</ol><small>${esc(unita)}</small></section>` : '';
+    };
+    html += `<h2 class="sezione-titolo">I record della stagione</h2><div class="rp-griglia">
+      ${blocco('Vittorie', 'vittorie', serie === 'sbk' ? 'gare vinte' : 'GP vinti')}
+      ${blocco(serie === 'sbk' ? 'Superpole Race' : 'Sprint', 'sprintVinte', serie === 'sbk' ? 'Superpole Race vinte' : 'Sprint vinte')}
+      ${blocco('Pole', 'pole', serie === 'sbk' ? 'Superpole' : 'pole position')}
+      ${blocco('Podi', 'podi', serie === 'sbk' ? 'podi in gara' : 'podi nei GP')}</div>`;
     const miei = dati.piloti.filter(p => p.id && stato.preferiti.has(p.id));
-    pagine.push({ colore: 'nero', html: `<p class="st-occhiello">I tuoi piloti</p>${miei.length
-      ? `<ul class="st-miei">${miei.slice(0, 4).map(x => `<li><strong>${esc(nomeIntero(x))}</strong><span>${x.pos}° · ${x.punti} punti${x.st.vittorie ? ` · ${x.st.vittorie} vittori${x.st.vittorie === 1 ? 'a' : 'e'}` : ''}${x.st.podi ? ` · ${x.st.podi} podi` : ''}</span></li>`).join('')}</ul>`
-      : '<p class="st-testo">Non segui ancora nessun pilota di questa serie: tocca la stella nel Paddock e il prossimo anno ritrovi qui la sua stagione.</p>'}` });
+    html += `<h2 class="sezione-titolo">I tuoi piloti</h2>${miei.length
+      ? `<ul class="rp-miei">${miei.map(x => `<li>${piastra(x.p, ' piccola')}<span><strong>${esc(nomeIntero(x))}</strong><small>${x.pos}° · ${x.punti} punti · ${x.st.vittorie} vittori${x.st.vittorie === 1 ? 'a' : 'e'} · ${x.st.podi} podi${x.st.pole ? ` · ${x.st.pole} pole` : ''}</small></span></li>`).join('')}</ul>`
+      : '<p class="nota">Non segui ancora nessun pilota di questa serie: tocca la stella nel Paddock e qui ritrovi la sua stagione.</p>'}`;
+    html += bloccoAndamento(serie);
   }
-  const inv = D.inverno?.[serie], prossima = D.calendario?.[serie]?.prossimoCalendario?.gare?.[0] || D.calendario?.[serie]?.prossimaStagione;
-  pagine.push({ colore: 'rosso', html: `<p class="st-occhiello">Si riparte</p><h2 class="st-enorme">${esc(String(D.inverno?.anno || +anno + 1))}</h2>
-    ${prossima ? `<p class="st-testo">Primo appuntamento: ${esc(prossima.gp)}, ${esc(fGiornoMese(prossima.data))}.</p>` : ''}
-    ${inv?.novita?.length ? `<p class="st-testo">${esc(inv.novita[0].titolo)}${inv.novita[1] ? `, ${esc(inv.novita[1].titolo.toLowerCase())}` : ''} e non solo.</p>` : ''}
-    <div class="st-azioni"><button type="button" class="bottone" data-pw-condividi>Condividi il riepilogo</button><button type="button" class="bottone secondario" data-pw-vai="novita" data-pw-chiudi-storia>Cosa cambia</button></div>` });
-  storia = { serie, pagine, testo: `${nomeS} ${anno}: campione ${nomeIntero(c)} con ${c.punti} punti${s2 ? `, davanti a ${nomeIntero(s2)} (${s2.punti})` : ''}${s3 ? ` e ${nomeIntero(s3)} (${s3.punti})` : ''}.` };
-  return pagine;
-}
-function apriRiepilogo(serie = stato.serie) {
-  if (finestreAttive(serie).length) { alert('Il riepilogo è coperto dall\'anti-spoiler: c\'è una sessione di questo weekend che non hai ancora visto.'); return; }
-  const pagine = pagineRiepilogo(serie);
-  if (!pagine.length) return;
-  storia.i = 0;
-  disegnaStoria();
-  const d = $('#storia');
-  if (!d.open) d.showModal();
-}
-function disegnaStoria() {
-  const { pagine, i } = storia;
-  $('#storia').innerHTML = `<div class="st-pagina st-${pagine[i].colore}">
-    <div class="st-barre">${pagine.map((_, k) => `<span class="${k < i ? 'fatta' : k === i ? 'ora' : ''}"></span>`).join('')}</div>
-    <div class="st-testa"><span>${esc(SERIE[storia.serie])}</span><button type="button" class="st-chiudi" data-pw-chiudi-storia aria-label="Chiudi">${'<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>'}</button></div>
-    <div class="st-corpo">${pagine[i].html}</div>
-    <div class="st-tocchi"><button type="button" data-pw-storia="-1" aria-label="Pagina precedente"></button><button type="button" data-pw-storia="1" aria-label="Pagina successiva"></button></div>
-  </div>`;
+  const prossima = D.calendario?.[serie]?.prossimoCalendario?.gare?.[0];
+  html += `<div class="st-azioni">${prossima ? `<button type="button" class="bottone secondario" data-pw-vai="novita">Cosa cambia nel ${esc(prossima.data.slice(0, 4))}</button>` : ''}<button type="button" class="bottone" data-pw-condividi>Condividi il riepilogo</button></div>`;
+  html += `<p class="nota">Statistiche calcolate dai risultati gara per gara di Wikipedia.</p>`;
+  testoRiepilogo = `${SERIE[serie]} ${anno}: ${fineAnno ? 'campione' : 'in testa'} ${nomeIntero(c)} con ${c.punti} punti${s2 ? `, davanti a ${nomeIntero(s2)} (${s2.punti})` : ''}${s3 ? ` e ${nomeIntero(s3)} (${s3.punti})` : ''}.`;
+  el.innerHTML = html;
 }
 
 /* ---------- Testa a testa ---------- */
@@ -575,7 +559,7 @@ function disegnaPitwall() {
   const tess = [
     ['gioco', 'Il mio gioco', 'Pronostici e statistiche', 'data-pw-vai="gioco"'],
     ['quiz', 'Quiz', q.oggi ? `Oggi ${q.oggi.punti} su 5` : 'Il quiz del giorno', 'data-pw-quiz'],
-    ['riepilogo', `Riepilogo ${anno}`, 'La stagione in pagine', 'data-pw-riepilogo'],
+    ['riepilogo', `Riepilogo ${anno}`, 'Numeri e record della stagione', 'data-pw-riepilogo'],
     ['duello', 'Testa a testa', 'Due piloti a confronto', 'data-pw-vai="duello"'],
     ['mercato', `Schieramenti ${prossimo}`, 'Chi va dove', 'data-pw-vai="mercato"'],
     ['novita', `Cosa cambia nel ${prossimo}`, 'Regole e calendario', 'data-pw-vai="novita"'],
@@ -620,15 +604,13 @@ document.addEventListener('click', e => {
   const d = t.dataset;
   if (d.pitwall !== undefined) return apriPitwall();
   if (d.pwChiudi !== undefined) return chiudiPitwall();
-  if (d.pwVai) { chiudiPitwall(); if (d.pwChiudiStoria !== undefined) $('#storia').close(); return mostra(d.pwVai); }
+  if (d.pwVai) { chiudiPitwall(); return mostra(d.pwVai); }
   if (d.pwHof !== undefined) { chiudiPitwall(); stato.pilotiVista = 'hof'; return mostra('piloti'); }
   if (d.pwImpostazioni !== undefined) { chiudiPitwall(); return $('#apriImpostazioni').click(); }
   if (d.pwRiepilogo !== undefined) { chiudiPitwall(); return apriRiepilogo(); }
   if (d.pwQuiz !== undefined) { chiudiPitwall(); return apriQuiz(); }
-  if (d.pwChiudiStoria !== undefined) return $('#storia').close();
-  if (d.pwStoria) { const i = storia.i + +d.pwStoria; if (i < 0) return; if (i >= storia.pagine.length) return $('#storia').close(); storia.i = i; return disegnaStoria(); }
   if (d.pwCondividi !== undefined) {
-    const testo = `${storia.testo} (da RacingTv)`;
+    const testo = `${testoRiepilogo} (da RacingTv)`;
     if (navigator.share) navigator.share({ title: 'RacingTv', text: testo }).catch(() => {});
     else navigator.clipboard?.writeText(testo).then(() => { t.textContent = 'Copiato'; }).catch(() => {});
     return;

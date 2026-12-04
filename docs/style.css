@@ -632,38 +632,26 @@ button.matchpoint { width: 100%; border: 0; text-align: left; font: inherit; cur
 .and-legenda i { width: 12px; height: 3px; border-radius: 2px; }
 .and-duello { margin-top: 10px; }
 
-/* ---------- Riepilogo a pagine (storie) ---------- */
-.storia { width: 100vw; height: 100dvh; max-width: 100vw; max-height: 100dvh; margin: 0; padding: 0; border: 0; background: #000; color: #fff; }
-.storia::backdrop { background: #000; }
-.st-pagina { position: relative; height: 100%; display: flex; flex-direction: column; padding: calc(env(safe-area-inset-top) + 12px) 20px calc(env(safe-area-inset-bottom) + 24px); max-width: 640px; margin: 0 auto; box-sizing: border-box; }
-.st-rosso { background: #b80023; } .st-nero { background: #16181b; } .st-giallo { background: #f2c230; color: #111; } .st-blu { background: #12324a; }
-.st-barre { display: flex; gap: 4px; }
-.st-barre span { flex: 1; height: 3px; border-radius: 2px; background: currentColor; opacity: .3; }
-.st-barre span.fatta, .st-barre span.ora { opacity: 1; }
-.st-testa { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.st-chiudi { width: 44px; height: 44px; margin-right: -10px; display: grid; place-items: center; border: 0; background: none; color: inherit; position: relative; z-index: 3; }
-.st-corpo { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 10px; position: relative; z-index: 2; pointer-events: none; }
-.st-corpo button, .st-corpo a { pointer-events: auto; }
-.st-tocchi { position: absolute; inset: 70px 0 0 0; display: grid; grid-template-columns: 1fr 2fr; z-index: 1; }
-.st-tocchi button { border: 0; background: none; }
-.st-occhiello { margin: 0; font-size: 16px; font-weight: 700; }
-.st-enorme { margin: 0; font-family: var(--display); font-weight: 900; font-size: clamp(56px, 18vw, 92px); line-height: .85; text-transform: uppercase; }
-.st-cifra { margin: 8px 0 0; font-family: var(--display); font-weight: 900; font-size: 88px; line-height: .9; color: var(--giallo); }
-.st-giallo .st-cifra { color: #111; }
-.st-cifra small { font-family: var(--testo); font-size: 18px; margin-left: 8px; color: inherit; }
-.st-testo { margin: 4px 0 0; font-size: 17px; line-height: 1.4; }
-.st-righe { margin: 10px 0 0; display: grid; gap: 8px; font-size: 17px; }
-.st-righe div { display: flex; justify-content: space-between; border-top: 1px solid currentColor; border-color: rgba(255,255,255,.35); padding-top: 8px; }
-.st-righe dt { margin: 0; } .st-righe dd { margin: 0; font-weight: 700; }
-.st-podio, .st-classifica { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 12px; }
-.st-podio li, .st-classifica li { display: grid; grid-template-columns: 40px 1fr auto; align-items: baseline; gap: 10px; }
-.st-podio b, .st-classifica b { font-family: var(--display); font-weight: 900; font-size: 34px; opacity: .7; }
-.st-podio span, .st-classifica span { font-family: var(--display); font-weight: 800; font-size: 28px; text-transform: uppercase; line-height: 1; }
-.st-podio em, .st-classifica em { font-style: normal; font-family: var(--display); font-weight: 900; font-size: 30px; }
-.st-classifica em small { font-family: var(--testo); font-weight: 600; font-size: 13px; }
-.st-miei { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; }
-.st-miei strong { display: block; font-family: var(--display); font-weight: 800; font-size: 28px; text-transform: uppercase; }
-.st-miei span { font-size: 16px; opacity: .85; }
+/* ---------- Riepilogo della stagione ---------- */
+.rp-campione { margin: 14px 0 0; padding: 14px 16px 16px; border-radius: 10px; background: var(--lavagna); border: 3px solid var(--giallo); }
+.rp-campione h2 { margin: 8px 0 10px; font-family: var(--display); font-weight: 900; font-size: 38px; line-height: .95; text-transform: uppercase; }
+.rp-numeri { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.rp-numeri div { display: flex; flex-direction: column; }
+.rp-numeri b { font-family: var(--display); font-weight: 900; font-size: 32px; line-height: 1; color: var(--giallo); }
+.rp-numeri small { color: var(--grigio); font-size: 12px; }
+.rp-griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.rp-blocco { padding: 12px; border-radius: 10px; background: var(--pista); }
+.rp-blocco h3 { margin: 0 0 6px; font-family: var(--display); font-weight: 800; font-size: 18px; text-transform: uppercase; }
+.rp-blocco ol { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; }
+.rp-blocco li { padding-left: 2px; }
+.rp-blocco li span { display: inline-block; max-width: calc(100% - 30px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
+.rp-blocco li b { float: right; }
+.rp-blocco li:first-child { font-weight: 700; color: var(--giallo); }
+.rp-blocco small { display: block; margin-top: 6px; color: var(--grigio); font-size: 12px; }
+.rp-miei { list-style: none; margin: 0; padding: 0; }
+.rp-miei li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--riga); }
+.rp-miei span { display: flex; flex-direction: column; }
+.rp-miei small { color: var(--grigio); font-size: 13px; }
 .st-azioni { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 .andamento .st-azioni { margin-top: 10px; }
 

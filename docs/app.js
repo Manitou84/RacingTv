@@ -20,9 +20,9 @@ const eGara = nome => /^Gara( [12])?$/.test(nome);
 const eSprint = nome => nome === 'Sprint' || nome === 'Superpole Race';
 const eQualifica = nome => /^Qualifiche/.test(nome) || nome === 'Superpole';
 const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
-const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita'];
+const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
-const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', test: 'pitwall', gioco: 'pitwall', duello: 'pitwall', mercato: 'pitwall', novita: 'pitwall' };
+const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', test: 'pitwall', gioco: 'pitwall', duello: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall' };
 
 /* ---------- Memoria locale (può mancare: l'app funziona lo stesso) ---------- */
 const memoria = {
@@ -1291,7 +1291,7 @@ function disegnaTest() {
 }
 
 /* ---------- Navigazione ed eventi ---------- */
-const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Il mio gioco', duello: 'Testa a testa', mercato: 'Schieramenti', novita: 'Cosa cambia' };
+const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Il mio gioco', duello: 'Testa a testa', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo' };
 // Paddock: classifiche e piloti nella stessa scheda, con un selettore in cima
 const commutaPaddock = () => `<div class="commuta paddock-commuta" role="group" aria-label="Paddock">
   <button type="button" data-vai="classifiche" aria-pressed="${stato.vista === 'classifiche'}">Classifiche</button>
@@ -1325,7 +1325,7 @@ function disegna() {
     const w = weekendCorrente();
     $('#dateGp').textContent = SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
     ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest,
-      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita() })[stato.vista]();
+      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo() })[stato.vista]();
   }
   aggiornaBadge();
 }
