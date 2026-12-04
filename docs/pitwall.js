@@ -920,7 +920,10 @@ function preparaSorpasso() {
   const tela = $('#arcadeTela');
   if (!tela) return;
   const box = tela.parentElement, dpr = Math.min(devicePixelRatio || 1, 2);
-  const W = box.clientWidth, H = Math.round(Math.min(560, Math.max(420, innerHeight * 0.62)));
+  // la pista deve stare tutta nello schermo, sopra la barra delle schede: altezza calcolata dallo spazio libero
+  const barra = document.querySelector('.schede')?.offsetHeight || 84;
+  const sopra = box.getBoundingClientRect().top + scrollY;
+  const W = box.clientWidth, H = Math.round(Math.max(300, Math.min(480, innerHeight - barra - 16 - Math.min(sopra, innerHeight * 0.45))));
   tela.width = W * dpr; tela.height = H * dpr; tela.style.height = H + 'px';
   const c = tela.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0);
   const moto = stato.serie !== 'f1';
@@ -960,8 +963,8 @@ function preparaSorpasso() {
     pista();
     for (const s of g.scie) { c.fillStyle = '#ffd23f'; c.save(); c.translate(corsiaX(s.corsia), s.y); for (const dy of [0, 12]) { c.beginPath(); c.moveTo(-12, dy + 8); c.lineTo(0, dy - 4); c.lineTo(12, dy + 8); c.lineTo(12, dy + 2); c.lineTo(0, dy - 10); c.lineTo(-12, dy + 2); c.fill(); } c.restore(); }
     for (const o of g.ostacoli) veicolo(corsiaX(o.corsia), o.y, o.col, false);
-    veicolo(g.x, H - 90, mioColore, true);
-    if (g.boost > 0) { c.fillStyle = 'rgba(255,210,63,.5)'; for (let i = 0; i < 3; i++) c.fillRect(g.x - 2 + (i - 1) * 7, H - 90 + lungh / 2 + 4 + i * 3, 3, 14 + i * 4); }
+    veicolo(g.x, H - 70, mioColore, true);
+    if (g.boost > 0) { c.fillStyle = 'rgba(255,210,63,.5)'; for (let i = 0; i < 3; i++) c.fillRect(g.x - 2 + (i - 1) * 7, H - 70 + lungh / 2 + 4 + i * 3, 3, 14 + i * 4); }
     c.fillStyle = 'rgba(0,0,0,.55)'; c.fillRect(8, 8, 150, 46);
     c.fillStyle = '#fff'; c.font = '800 22px "Big Shoulders Display", sans-serif'; c.fillText(`${Math.floor(g.metri).toLocaleString('it-IT')} m`, 16, 32);
     c.fillStyle = '#ffd23f'; c.font = '600 12px Archivo, sans-serif'; c.fillText(`${Math.round(g.vel * 0.9)} km/h${g.boost > 0 ? ' · scia!' : ''}`, 16, 48);
@@ -986,7 +989,7 @@ function preparaSorpasso() {
     for (const o of g.ostacoli) o.y += (v - o.vel) * dt * 0.9;
     for (const s of g.scie) s.y += v * dt * 0.9;
     g.ostacoli = g.ostacoli.filter(o => o.y < H + lungh);
-    const yMio = H - 90;
+    const yMio = H - 70;
     for (const s of g.scie) if (!s.presa && Math.abs(s.y - yMio) < 30 && Math.abs(corsiaX(s.corsia) - g.x) < larghCorsia / 2) { s.presa = true; g.boost = 2.5; g.metri += 50; }
     g.scie = g.scie.filter(s => !s.presa && s.y < H + 40);
     // tamponamento: rettangoli che si toccano
@@ -1016,6 +1019,8 @@ function preparaSorpasso() {
   arcade.parti = () => {
     Object.assign(g, { corsia: 1, x: corsiaX(1), vel: 260, metri: 0, ostacoli: [], scie: [], boost: 0, prossimo: 0.9, prossimaScia: 4, fine: false, t: 0 });
     $('#arcadeSchermo').hidden = true;
+    // porto la pista in vista, intera
+    const r = box.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight - barra) window.scrollBy({ top: r.top - Math.max(8, (innerHeight - barra - r.height) / 2), behavior: 'smooth' });
     arcade.vivo = true; ultimo = 0;
     cancelAnimationFrame(arcade.raf); arcade.raf = requestAnimationFrame(giro);
   };
