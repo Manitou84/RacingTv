@@ -142,7 +142,7 @@ console.log('Notti ok');
 // Classifica Wikipedia con i risultati gara per gara (MotoGP: esponente = Sprint; SBK: tre colonne per round)
 {
   const moto = `<h2>Riders' standings</h2><table class="wikitable"><tr><th>Pos.</th><th>Rider</th><th>Bike</th><th data-mw='{"a":"<span>Position</span>"}'><a href="./2026_Thailand">THA</a></th><th><a href="./x">BRA</a></th><th>Pts</th></tr>
-<tr><th>1</th><td><span><a href="./File:Flag.svg"><img></a></span> <a href="./Marc_M">Marc Márquez</a></td><td>Ducati</td><td style="background:#ffffbf"><b>1</b><sup>2</sup></td><td>Ret<sup>1</sup><sup class="reference"><a>[a]</a></sup></td><td>58</td></tr>
+<tr><th>1</th><td><span><a href="./File:Flag.svg"><img></a></span> <a href="./Marc_M">Marc Márquez</a></td><td>Ducati</td><td style="background:#ffffbf"><b>1</b><sup>2</sup></td><td>Ret <span>Race</span><sup>1</sup><sup class="reference"><a>[a]</a></sup></td><td>58</td></tr>
 <tr><th>2</th><td><a href="./Marco_B">Marco Bezzecchi</a></td><td>Aprilia</td><td>2<sup>1</sup></td><td>1</td><td>53</td></tr>
 <tr><th>3</th><td><a href="./JM">Jorge Martín</a></td><td>Aprilia</td><td>3</td><td>2</td><td>36</td></tr>
 <tr><th>Pos.</th><th>Rider</th><th>Bike</th><th>THA</th><th>BRA</th><th>Pts</th></tr></table>`;

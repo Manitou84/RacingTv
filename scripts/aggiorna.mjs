@@ -381,7 +381,7 @@ const CAMPIONATI = {
 };
 const PRINCIPALE = { motogp: 'MotoGP World Championship', f1: 'Formula One World Championship', sbk: 'Superbike World Championship' };
 const PRINCIPALI = Object.values(PRINCIPALE);
-const GARE_VER = 2; // da cambiare quando cambia il modo di leggere i risultati gara per gara
+const GARE_VER = 3; // da cambiare quando cambia il modo di leggere i risultati gara per gara
 const NOME_CAMPIONATO = { 'MotoGP World Championship': 'MotoGP', 'Moto2 World Championship': 'Moto2', 'Moto3 World Championship': 'Moto3', 'Superbike World Championship': 'Superbike',
   'Formula One World Championship': 'Formula 1', 'FIA Formula 2 Championship': 'Formula 2', 'FIA Formula 3 Championship': 'Formula 3', 'Super Formula Championship': 'Super Formula',
   'Supersport World Championship': 'Supersport', 'British Superbike Championship': 'BSB' };

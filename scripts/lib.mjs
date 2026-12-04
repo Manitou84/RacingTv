@@ -538,7 +538,8 @@ function cellaRound(c) {
   const senzaRif = dentro.replace(/<sup[^>]*class="[^"]*reference[\s\S]*?<\/sup>/gi, '');
   const sup = [...senzaRif.matchAll(/<sup[^>]*>([\s\S]*?)<\/sup>/gi)].map(m => htmlInTesto(m[1]).trim()).join('').replace(/\s+/g, '');
   const corpo = senzaRif.replace(/<sup[\s\S]*?<\/sup>/gi, '');
-  const testo = htmlInTesto(corpo).replace(/\s+/g, ' ').trim();
+  // solo la prima parola: «16†» (classificato senza finire) vale 16, «Ret Race» vale Ret
+  const testo = (htmlInTesto(corpo).replace(/\s+/g, ' ').trim().match(/^(\d+|[A-Za-z]+)/) || [''])[0];
   // esponente: numero = Sprint, P = pole, F = giro veloce (MotoGP e F1); senza lettere la pole è il grassetto
   const sprint = (sup.match(/\d+/) || [''])[0];
   const lettere = /[PF]/i.test(sup);
@@ -560,7 +561,7 @@ export function gareClassifica(tab) {
   const sotto = testate[1] ? testate[1].map(c => htmlInTesto(c).trim()) : [];
   let k = 0;
   const etichette = prima.map((c, i) => {
-    const t = htmlInTesto(c).replace(/\s+/g, ' ').trim();
+    const t = htmlInTesto(c).replace(/\s+/g, ' ').trim().replace(/^[^A-Za-z0-9]+/, '');
     const multipla = +((c.match(/colspan="?(\d+)/i) || [])[1] || 1) > 1;
     const rowspan = /rowspan/i.test(c);
     return { t, sub: multipla && !rowspan && sotto.length ? (sotto[k++] || '') : '' };
