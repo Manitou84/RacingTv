@@ -662,7 +662,7 @@ function statCostruttore(serie, m) {
   };
 }
 function schedeGarage() {
-  return `<div class="commuta garage-schede" role="group" aria-label="Sezioni del garage">${[['3d', '3D'], ['semafori', 'Semafori'], ['spiegoni', 'Tecnica'], ['mezzi', 'Mezzi'], ['confronto', 'Confronto'], ['glossario', 'Glossario']]
+  return `<div class="commuta garage-schede" role="group" aria-label="Sezioni del garage">${[['3d', '3D'], ['semafori', 'Semafori'], ['sorpasso', 'Sorpasso'], ['spiegoni', 'Tecnica'], ['mezzi', 'Mezzi'], ['confronto', 'Confronto'], ['glossario', 'Glossario']]
     .map(([k, t]) => `<button type="button" data-pw-garage="${k}" aria-pressed="${garage.scheda === k}">${t}</button>`).join('')}</div>`;
 }
 function disegnaGarage() {
@@ -681,6 +681,10 @@ function disegnaGarage() {
     el.innerHTML = html;
     monta3d(mezzo);
     return;
+  }
+  if (garage.scheda === 'sorpasso') {
+    if (arcade.vivo && $('#arcadeTela')) return; // non interrompo una partita
+    el.innerHTML = html + htmlSorpasso(); preparaSorpasso(); return;
   }
   if (garage.scheda === 'semafori') {
     if ((sem.fase === 'accensione' || sem.fase === 'via') && $('#semTocca')) return; // non interrompo una partenza in corso
@@ -895,3 +899,127 @@ function htmlGrigliaReazione(g, pos) {
   });
   return html + '</ol>';
 }
+
+/* ---------- Arcade: Sorpasso ----------
+   Tre corsie, la pista scorre verso il basso: tocca a sinistra o a destra per cambiare corsia ed evitare chi va più piano.
+   Le scie (frecce gialle) danno velocità e punti in più. Il punteggio sono i metri percorsi. */
+const arcade = { vivo: false, raf: 0 };
+function htmlSorpasso() {
+  const r = stato.sorpasso || {};
+  return `<section class="arcade">
+    <div class="arcade-tela-box"><canvas id="arcadeTela" class="arcade-tela" aria-label="Gioco Sorpasso: tocca a sinistra o a destra per cambiare corsia"></canvas>
+      <div class="arcade-schermo" id="arcadeSchermo"><strong>Sorpasso</strong><p>Tocca a sinistra o a destra per cambiare corsia. Evita chi va più piano, prendi le scie gialle.</p><button type="button" class="bottone" data-pw-arcade>Via!</button></div></div>
+    <div class="g-numeri sem-numeri"><div><b id="arcadeRecord">${r.record ? r.record.toLocaleString('it-IT') : '–'}</b><small>record (metri)</small></div><div><b id="arcadePartite">${r.partite || 0}</b><small>partite</small></div></div>
+  </section>`;
+}
+function preparaSorpasso() {
+  const tela = $('#arcadeTela');
+  if (!tela) return;
+  const box = tela.parentElement, dpr = Math.min(devicePixelRatio || 1, 2);
+  const W = box.clientWidth, H = Math.round(Math.min(560, Math.max(420, innerHeight * 0.62)));
+  tela.width = W * dpr; tela.height = H * dpr; tela.style.height = H + 'px';
+  const c = tela.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const moto = stato.serie !== 'f1';
+  const pref = pilotiSerie(stato.serie).find(p => stato.preferiti.has(p.id));
+  const mioColore = pref?.colore || '#e4002b';
+  const altri = pilotiSerie(stato.serie).map(p => p.colore).filter(Boolean);
+  const margine = 34, larghCorsia = (W - margine * 2) / 3;
+  const corsiaX = i => margine + larghCorsia * (i + 0.5);
+  const g = { corsia: 1, x: corsiaX(1), vel: 260, metri: 0, ostacoli: [], scie: [], scorri: 0, boost: 0, prossimo: 0.9, prossimaScia: 4, fine: false, t: 0 };
+  const lungh = moto ? 54 : 70, largh = moto ? 22 : 34;
+  function veicolo(x, y, col, mio) {
+    c.save(); c.translate(x, y);
+    if (moto) {
+      c.fillStyle = '#111'; c.fillRect(-4, -lungh / 2, 8, 14); c.fillRect(-4, lungh / 2 - 14, 8, 14);      // ruote
+      c.fillStyle = col; c.beginPath(); c.ellipse(0, 0, largh / 2, lungh / 2 - 6, 0, 0, Math.PI * 2); c.fill(); // carena
+      c.fillStyle = mio ? '#ffd23f' : '#222'; c.beginPath(); c.arc(0, -4, 7, 0, Math.PI * 2); c.fill();        // casco
+      c.fillStyle = 'rgba(255,255,255,.75)'; c.fillRect(-largh / 2 - 3, -14, largh + 6, 3);                     // spalle e manubrio
+    } else {
+      c.fillStyle = '#111'; [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sy]) => c.fillRect(sx * (largh / 2) - 5, sy * (lungh / 2 - 14) - 8, 10, 16)); // gomme
+      c.fillStyle = col; c.beginPath(); c.roundRect(-9, -lungh / 2, 18, lungh, 8); c.fill();                     // scocca
+      c.fillRect(-largh / 2, -lungh / 2, largh, 6); c.fillRect(-largh / 2 + 2, lungh / 2 - 7, largh - 4, 7);     // ali
+      c.fillStyle = mio ? '#ffd23f' : '#222'; c.beginPath(); c.arc(0, 2, 5, 0, Math.PI * 2); c.fill();          // casco
+    }
+    c.restore();
+  }
+  function pista() {
+    c.fillStyle = '#2a2d33'; c.fillRect(0, 0, W, H);
+    c.fillStyle = '#3c7a3a'; c.fillRect(0, 0, margine - 10, H); c.fillRect(W - margine + 10, 0, margine - 10, H);
+    const passo = 28, off = g.scorri % (passo * 2);
+    for (let y = -passo * 2 + off; y < H; y += passo * 2) {     // cordoli che scorrono
+      for (const [x, w] of [[margine - 10, 10], [W - margine, 10]]) { c.fillStyle = '#e4002b'; c.fillRect(x, y, w, passo); c.fillStyle = '#f2f2f2'; c.fillRect(x, y + passo, w, passo); }
+    }
+    c.fillStyle = 'rgba(255,255,255,.35)';
+    for (let i = 1; i < 3; i++) { const x = margine + larghCorsia * i; for (let y = -40 + (g.scorri % 40); y < H; y += 40) c.fillRect(x - 1.5, y, 3, 20); }
+  }
+  function disegnaTutto() {
+    pista();
+    for (const s of g.scie) { c.fillStyle = '#ffd23f'; c.save(); c.translate(corsiaX(s.corsia), s.y); for (const dy of [0, 12]) { c.beginPath(); c.moveTo(-12, dy + 8); c.lineTo(0, dy - 4); c.lineTo(12, dy + 8); c.lineTo(12, dy + 2); c.lineTo(0, dy - 10); c.lineTo(-12, dy + 2); c.fill(); } c.restore(); }
+    for (const o of g.ostacoli) veicolo(corsiaX(o.corsia), o.y, o.col, false);
+    veicolo(g.x, H - 90, mioColore, true);
+    if (g.boost > 0) { c.fillStyle = 'rgba(255,210,63,.5)'; for (let i = 0; i < 3; i++) c.fillRect(g.x - 2 + (i - 1) * 7, H - 90 + lungh / 2 + 4 + i * 3, 3, 14 + i * 4); }
+    c.fillStyle = 'rgba(0,0,0,.55)'; c.fillRect(8, 8, 150, 46);
+    c.fillStyle = '#fff'; c.font = '800 22px "Big Shoulders Display", sans-serif'; c.fillText(`${Math.floor(g.metri).toLocaleString('it-IT')} m`, 16, 32);
+    c.fillStyle = '#ffd23f'; c.font = '600 12px Archivo, sans-serif'; c.fillText(`${Math.round(g.vel * 0.9)} km/h${g.boost > 0 ? ' · scia!' : ''}`, 16, 48);
+  }
+  function passo(dt) {
+    g.t += dt;
+    g.vel = Math.min(620, g.vel + dt * 7);                       // si accelera piano piano
+    const v = g.vel + (g.boost > 0 ? 160 : 0);
+    g.boost = Math.max(0, g.boost - dt);
+    g.metri += v * dt / 3.6 * (g.boost > 0 ? 1.5 : 1);
+    g.scorri += v * dt * 0.9;
+    g.x += (corsiaX(g.corsia) - g.x) * Math.min(1, dt * 14);
+    // nuovi avversari: mai tre corsie chiuse insieme
+    g.prossimo -= dt;
+    if (g.prossimo <= 0) {
+      const libere = [0, 1, 2].filter(i => !g.ostacoli.some(o => o.corsia === i && o.y < 80));
+      if (libere.length > 1) { const k = libere[Math.floor(Math.random() * libere.length)]; g.ostacoli.push({ corsia: k, y: -lungh, vel: 140 + Math.random() * 120, col: altri[Math.floor(Math.random() * altri.length)] || '#888' }); }
+      g.prossimo = Math.max(0.35, 1.1 - g.t * 0.012) * (0.7 + Math.random() * 0.6);
+    }
+    g.prossimaScia -= dt;
+    if (g.prossimaScia <= 0) { g.scie.push({ corsia: Math.floor(Math.random() * 3), y: -30 }); g.prossimaScia = 5 + Math.random() * 5; }
+    for (const o of g.ostacoli) o.y += (v - o.vel) * dt * 0.9;
+    for (const s of g.scie) s.y += v * dt * 0.9;
+    g.ostacoli = g.ostacoli.filter(o => o.y < H + lungh);
+    const yMio = H - 90;
+    for (const s of g.scie) if (!s.presa && Math.abs(s.y - yMio) < 30 && Math.abs(corsiaX(s.corsia) - g.x) < larghCorsia / 2) { s.presa = true; g.boost = 2.5; g.metri += 50; }
+    g.scie = g.scie.filter(s => !s.presa && s.y < H + 40);
+    // tamponamento: rettangoli che si toccano
+    for (const o of g.ostacoli) if (Math.abs(o.y - yMio) < lungh - 8 && Math.abs(corsiaX(o.corsia) - g.x) < largh - 4) { g.fine = true; break; }
+  }
+  let ultimo = 0;
+  function giro(t) {
+    if (!arcade.vivo || !tela.isConnected) { arcade.vivo = false; return; }
+    if (document.hidden) { ultimo = t; arcade.raf = requestAnimationFrame(giro); return; }
+    const dt = Math.min(0.05, (t - (ultimo || t)) / 1000); ultimo = t;
+    passo(dt); disegnaTutto();
+    if (g.fine) return finePartita();
+    arcade.raf = requestAnimationFrame(giro);
+  }
+  function finePartita() {
+    arcade.vivo = false;
+    const m = Math.floor(g.metri);
+    const r = stato.sorpasso = { record: 0, partite: 0, ...(stato.sorpasso || {}) };
+    const record = m > r.record;
+    if (record) r.record = m;
+    r.partite++; salva();
+    $('#arcadeRecord').textContent = r.record.toLocaleString('it-IT'); $('#arcadePartite').textContent = r.partite;
+    const s = $('#arcadeSchermo'); s.hidden = false;
+    s.innerHTML = `<strong>${record ? 'Nuovo record!' : 'Tamponato!'}</strong><p>${m.toLocaleString('it-IT')} metri${record ? '' : ` · record ${r.record.toLocaleString('it-IT')}`}</p><button type="button" class="bottone" data-pw-arcade>Riprova</button>`;
+  }
+  disegnaTutto();
+  arcade.parti = () => {
+    Object.assign(g, { corsia: 1, x: corsiaX(1), vel: 260, metri: 0, ostacoli: [], scie: [], boost: 0, prossimo: 0.9, prossimaScia: 4, fine: false, t: 0 });
+    $('#arcadeSchermo').hidden = true;
+    arcade.vivo = true; ultimo = 0;
+    cancelAnimationFrame(arcade.raf); arcade.raf = requestAnimationFrame(giro);
+  };
+  // tocco: metà sinistra o destra della pista; anche lo scorrimento del dito
+  let x0 = null;
+  tela.addEventListener('pointerdown', e => { e.preventDefault(); x0 = e.clientX; if (!arcade.vivo) return; const r = tela.getBoundingClientRect(); g.corsia = Math.max(0, Math.min(2, g.corsia + (e.clientX - r.left < r.width / 2 ? -1 : 1))); });
+  tela.addEventListener('pointerup', () => { x0 = null; });
+}
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-pw-arcade]')) arcade.parti?.();
+});

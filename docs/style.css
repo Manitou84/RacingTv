@@ -829,3 +829,12 @@ button.matchpoint { width: 100%; border: 0; text-align: left; font: inherit; cur
 .sem-classifica .sc-ms { font-variant-numeric: tabular-nums; color: var(--grigio); }
 .sem-classifica .sem-salto { justify-content: center; color: var(--grigio); border: 0; padding: 2px; }
 .sem-io { background: var(--giallo); color: #111; display: inline-grid; place-items: center; font-weight: 800; font-size: 11px; }
+/* ---------- Arcade Sorpasso ---------- */
+.arcade { margin-top: 14px; }
+.arcade-tela-box { position: relative; border-radius: 12px; overflow: hidden; border: 3px solid #2c2f35; }
+.arcade-tela { display: block; width: 100%; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.arcade-schermo { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px; text-align: center; background: rgba(14,15,17,.78); }
+.arcade-schermo[hidden] { display: none; }
+.arcade-schermo strong { font-family: var(--display); font-weight: 900; font-size: 44px; text-transform: uppercase; line-height: 1; color: var(--giallo); }
+.arcade-schermo p { margin: 0; color: #d6d8dc; font-size: 15px; max-width: 260px; }
+.arcade-schermo .bottone { min-width: 140px; }
