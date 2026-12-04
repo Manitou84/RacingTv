@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T10:18:57.561Z",
+  "aggiornato": "2026-12-04T10:22:44.878Z",
   "motogp": [
     {
       "id": "motogp-shakedown-sepang-2026",
@@ -54,8 +54,16 @@
       "url": "https://www.motosprint.it/live/moto-gp/valencia-test-949382"
     },
     {
+      "id": "motogp-test-valencia-2026-850",
+      "nome": "Test di Valencia (prime 850)",
+      "circuito": "Circuit Ricardo Tormo",
+      "dal": "2026-12-01",
+      "al": "2026-12-01",
+      "classifiche": []
+    },
+    {
       "id": "motogp-shakedown-sepang-2027",
-      "nome": "Shakedown",
+      "nome": "Shakedown (collaudatori e debuttanti)",
       "circuito": "Sepang International Circuit",
       "dal": "2027-01-29",
       "al": "2027-01-30",
@@ -75,6 +83,15 @@
       "circuito": "Chang International Circuit",
       "dal": "2027-02-06",
       "al": "2027-02-07",
+      "classifiche": []
+    },
+    {
+      "id": "motogp-presentazione-2027",
+      "nome": "Presentazione della stagione",
+      "tipo": "presentazione",
+      "circuito": "Spiaggia di Botafogo, Rio de Janeiro",
+      "dal": "2027-02-21",
+      "al": "2027-02-21",
       "classifiche": []
     }
   ],
@@ -100,13 +117,31 @@
       "classifiche": []
     },
     {
+      "id": "f1-live-milano-2027",
+      "nome": "F1 Live Milano (presentazione)",
+      "tipo": "presentazione",
+      "circuito": "Milano",
+      "dal": "2027-02-18",
+      "al": "2027-02-20",
+      "classifiche": []
+    },
+    {
       "id": "f1-test-bahrain-2027",
-      "nome": "Test pre-stagionali",
+      "nome": "Test del Bahrain",
       "circuito": "Bahrain International Circuit, Sakhir",
       "dal": "2027-02-24",
       "al": "2027-02-27",
       "classifiche": []
     }
   ],
-  "sbk": []
+  "sbk": [
+    {
+      "id": "sbk-test-phillip-island-2027",
+      "nome": "Test ufficiale",
+      "circuito": "Phillip Island",
+      "dal": "2027-02-15",
+      "al": "2027-02-16",
+      "classifiche": []
+    }
+  ]
 }

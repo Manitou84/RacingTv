@@ -1,7 +1,27 @@
 {
-  "aggiornato": "2026-12-04T10:18:57.561Z",
+  "aggiornato": "2026-12-04T10:22:44.878Z",
   "_fonte": "Wikipedia e Wikidata",
   "circuiti": {
+    "adelaide": {
+      "wiki": "Adelaide_Street_Circuit",
+      "letto": "2026-12-04T10:22:44.878Z",
+      "nome": "Circuito di Adelaide",
+      "luogo": "Adelaide, Australia",
+      "lat": -34.9305,
+      "lon": 138.6206,
+      "record": {
+        "f1": {
+          "chi": "Damon Hill",
+          "tempo": "1:15.381",
+          "anno": 1993
+        }
+      },
+      "dal": 1985,
+      "lunghezza": 3.219,
+      "curve": 14,
+      "storia": "Il circuito di Adelaide è un circuito cittadino che si trova nell'omonima città, all'interno del Parco della Vittoria, in Australia. Ha ospitato undici edizioni del Gran Premio d'Australia di Formula 1.",
+      "fonteStoria": "https://it.wikipedia.org/wiki/Circuito_di_Adelaide"
+    },
     "aragon": {
       "wiki": "MotorLand_Aragón",
       "letto": "2026-11-24T18:59:53.990Z",
@@ -139,6 +159,26 @@
       "curve": 14,
       "storia": "Il circuito di Brno è la sede storica del Gran Premio motociclistico della Repubblica Ceca ed è situato a Brno della Repubblica Ceca.",
       "fonteStoria": "https://it.wikipedia.org/wiki/Circuito_di_Brno"
+    },
+    "buenos-aires": {
+      "wiki": "Autódromo_Oscar_y_Juan_Gálvez",
+      "letto": "2026-12-04T10:22:44.878Z",
+      "nome": "Circuito di Buenos Aires",
+      "luogo": "Buenos Aires, Argentina",
+      "lat": -34.6943,
+      "lon": -58.4593,
+      "record": {
+        "f1": {
+          "chi": "Gerhard Berger",
+          "tempo": "1:27.981",
+          "anno": 1997
+        }
+      },
+      "dal": 1952,
+      "lunghezza": 4.259,
+      "curve": 19,
+      "storia": "L'autodromo Juan e Oscar Gálvez è un circuito situato in Argentina, alla periferia sud della capitale Buenos Aires. Ha ospitato tutte le venti edizioni del Gran Premio d'Argentina di Formula 1 e dieci del Gran Premio d'Argentina del Motomondiale.",
+      "fonteStoria": "https://it.wikipedia.org/wiki/Circuito_di_Buenos_Aires"
     },
     "buriram": {
       "wiki": "Chang_International_Circuit",
@@ -303,6 +343,50 @@
       "curve": 15,
       "storia": "L'autódromo José Carlos Pace è un circuito automobilistico di San Paolo del Brasile, noto anche come circuito di Interlagos dal nome della zona cittadina in cui sorge.",
       "fonteStoria": "https://it.wikipedia.org/wiki/Circuito_di_Interlagos"
+    },
+    "istanbul": {
+      "wiki": "Istanbul_Park",
+      "letto": "2026-12-04T10:22:44.878Z",
+      "nome": "Circuito di Istanbul",
+      "luogo": "Istanbul, Turchia",
+      "lat": 40.9517,
+      "lon": 29.405,
+      "record": {
+        "f1": {
+          "chi": "Juan Pablo Montoya",
+          "tempo": "1:24.770",
+          "anno": 2005
+        },
+        "motogp": {
+          "chi": "Toni Elías",
+          "tempo": "1:52.877",
+          "anno": 2006
+        },
+        "sbk": {
+          "chi": "Tom Sykes",
+          "tempo": "1:55.673",
+          "anno": 2013
+        }
+      },
+      "dal": 2005,
+      "lunghezza": 5.338,
+      "curve": 14,
+      "storia": "Il circuito di Istanbul è un tracciato automobilistico e motociclistico sito a Tuzla, alla periferia di Istanbul, in Turchia. Sorge sul lato asiatico della città, in una zona di recente sviluppo accanto al nuovo aeroporto internazionale Sabiha Gökçen, in prossimità dello svincolo di Kurtkoy, sull'autostrada che collega Istanbul ad Ankara. Ha ospitato nove edizioni del Gran Premio di Turchia di Formula 1, tre edizioni del Gran Premio di Turchia del Motomondiale e il Gran Premio di Superbike di Istanbul nel 2013.",
+      "fonteStoria": "https://it.wikipedia.org/wiki/Circuito_di_Istanbul"
+    },
+    "jeddah": {
+      "wiki": "Jeddah_Corniche_Circuit",
+      "letto": "2026-12-04T10:22:44.878Z",
+      "nome": "Circuito di Gedda",
+      "luogo": "Gedda, Arabia Saudita",
+      "lat": 21.6319,
+      "lon": 39.1044,
+      "record": {},
+      "dal": 2021,
+      "lunghezza": 6.174,
+      "curve": 27,
+      "storia": "Il circuito di Gedda, ufficialmente Jeddah Corniche Circuit, progettato dall'ingegnere tedesco Hermann Tilke, è un tracciato urbano semipermanente situato a Gedda, in Arabia Saudita.",
+      "fonteStoria": "https://it.wikipedia.org/wiki/Circuito_di_Gedda"
     },
     "jerez": {
       "wiki": "Circuito_de_Jerez",
@@ -662,6 +746,20 @@
       "curve": 13,
       "storia": "Il Sachsenring è un circuito motoristico tedesco situato alla periferia di Hohenstein-Ernstthal, nel Land della Sassonia, a circa cento chilometri dalla capitale regionale Dresda. Fino al 1990 esso ricadeva nel territorio dell'allora Repubblica Democratica Tedesca, ospitandone il Gran Premio motociclistico per anni.",
       "fonteStoria": "https://it.wikipedia.org/wiki/Sachsenring"
+    },
+    "sakhir": {
+      "wiki": "Bahrain_International_Circuit",
+      "letto": "2026-12-04T10:22:44.878Z",
+      "nome": "Bahrain International Circuit",
+      "luogo": "Sakhir, Bahrein",
+      "lat": 26.0325,
+      "lon": 50.5106,
+      "record": {},
+      "dal": 2004,
+      "lunghezza": 5.412,
+      "curve": 15,
+      "storia": "Il Bahrain International Circuit è un circuito automobilistico costruito in località Sakhir, alla periferia di Manama, capitale del Bahrein, per ospitare a partire dal 2004 il Gran Premio del Bahrein di Formula 1 e altre competizioni.",
+      "fonteStoria": "https://it.wikipedia.org/wiki/Bahrain_International_Circuit"
     },
     "sepang": {
       "wiki": "Sepang_International_Circuit",

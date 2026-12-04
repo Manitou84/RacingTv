@@ -1,4 +1,11 @@
 {
+  "adelaide": {
+    "file": "Adelaide_(short_route).svg",
+    "via": "pageimage",
+    "immagine": "mappe/adelaide.png",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Adelaide_(short_route).svg",
+    "stile": "mappe/adelaide-stile.png"
+  },
   "aragon": {
     "file": "Motorland_Aragón_FIA.svg",
     "via": "pageimage",
@@ -47,6 +54,13 @@
     "immagine": "mappe/brno.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Brno_(formerly_Masaryk%C5%AFv_okruh).svg",
     "stile": "mappe/brno-stile.png"
+  },
+  "buenos-aires": {
+    "file": "Autódromo_Oscar_y_Juan_Gálvez_Detalles.svg",
+    "via": "pageimage",
+    "immagine": "mappe/buenos-aires.png",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Detalles.svg",
+    "stile": "mappe/buenos-aires-stile.png"
   },
   "buriram": {
     "file": "Buriram_circuit_map.svg",
@@ -103,6 +117,20 @@
     "immagine": "mappe/interlagos.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_(AKA_Interlagos)_track_map.svg",
     "stile": "mappe/interlagos-stile.png"
+  },
+  "istanbul": {
+    "file": "Istanbul_park.svg",
+    "via": "pageimage",
+    "immagine": "mappe/istanbul.png",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Istanbul_park.svg",
+    "stile": "mappe/istanbul-stile.png"
+  },
+  "jeddah": {
+    "file": "Jeddah_Corniche_Circuit_Logo.svg",
+    "via": "pageimage",
+    "immagine": "mappe/jeddah.png",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jeddah_Corniche_Circuit_Logo.svg",
+    "stile": "mappe/jeddah-stile.png"
   },
   "jerez": {
     "file": "Circuito_de_Jerez_v2.svg",
@@ -236,6 +264,13 @@
     "immagine": "mappe/sachsenring.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Sachsenring.svg",
     "stile": "mappe/sachsenring-stile.png"
+  },
+  "sakhir": {
+    "file": "Bahrain_International_Circuit--Grand_Prix_Layout.svg",
+    "via": "pageimage",
+    "immagine": "mappe/sakhir.png",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit--Grand_Prix_Layout.svg",
+    "stile": "mappe/sakhir-stile.png"
   },
   "sepang": {
     "file": "Sepang.svg",
