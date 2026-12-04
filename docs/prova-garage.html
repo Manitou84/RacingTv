@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#16181b">
+<title>Garage · prova</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&family=Big+Shoulders+Display:wght@600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="garage/garage.css">
+</head>
+<body class="garage-prova">
+<header class="g3-testa">
+  <p class="g3-occhiello">Garage · anteprima</p>
+  <h1>La moto da GP</h1>
+  <p class="g3-sotto">Ruotala col dito, avvicinati con due dita, tocca i numeri.</p>
+</header>
+<div class="g3-visore" id="visore" aria-label="Moto da GP in 3D da ruotare"></div>
+<div class="g3-comandi">
+  <div class="commuta" role="group" aria-label="Inquadratura">
+    <button type="button" data-vista="tre4" aria-pressed="true">3/4</button>
+    <button type="button" data-vista="lato" aria-pressed="false">Lato</button>
+    <button type="button" data-vista="fronte" aria-pressed="false">Fronte</button>
+    <button type="button" data-vista="alto" aria-pressed="false">Dall'alto</button>
+  </div>
+  <div class="g3-livree commuta" role="group" aria-label="Mezzo">
+    <button type="button" data-mezzo="motogp" aria-pressed="true">MotoGP</button>
+    <button type="button" data-mezzo="f1" aria-pressed="false">F1</button>
+  </div>
+</div>
+<section class="g3-scheda" id="scheda" aria-live="polite">
+  <span class="g3-num">?</span>
+  <div><strong>Tocca un numero</strong><p>Ogni punto spiega una parte e cosa cambia con le regole nuove.</p></div>
+</section>
+<ol class="g3-elenco" id="elenco"></ol>
+<p class="nota g3-crediti" id="crediti"></p>
+<script type="module" src="garage/prova.js"></script>
+</body>
+</html>
