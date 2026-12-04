@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2026-12-04T08:45:32.607Z",
+  "aggiornato": "2026-12-04T10:18:57.561Z",
   "articoli": [
+    {
+      "id": "f016f2c247bd",
+      "serie": "motogp",
+      "titolo": "Quando la MotoGP sbagliò a ridurre la cilindrata",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9358841/quando_la_motogp_sbagli_a_ridurre_la_cilindrata",
+      "fonte": "Motosprint",
+      "data": "2026-12-04T10:18:57.561Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/100618817-741c2f02-d18b-466c-9fc5-8ae5db3528ac.jpg",
+      "sommario": "Nel 2007 il passaggio da 990 a 800 cc avrebbe dovuto contenere le prestazioni, ma spinse i progettisti verso motori più sofisticati e velocità in curva superiori"
+    },
     {
       "id": "ae16f5783f35",
       "serie": "f1",
@@ -3990,16 +4000,6 @@
       "data": "2026-11-19T21:57:13.558Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/19/163051325-18698baf-488f-4e0c-9c4b-df9672a22a30.jpg",
       "sommario": "Il pilota Aston Martin aveva dichiarato che non avrebbe più preso parte a competizioni extra durante la sua permanenza in F1"
-    },
-    {
-      "id": "2585b2ab02a0",
-      "serie": "motogp",
-      "titolo": "Romagnoli risponde a Marquez: \"Martin non chiude mai il gas, per il Mondiale non è ancora finita\"",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/romagnoli-martin-non-chiude-mai-il-gas-per-il-mondiale-non-e-ancora-finita.html",
-      "fonte": "GPOne",
-      "data": "2026-11-19T18:50:21.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/romagnoli-cover-d0001.jpg?itok=gE6h_UOi",
-      "sommario": "VIDEO - Parla il capotecnico di Jorge: \"abbiamo fatto tanti errori, ma non possiamo cancellarli. Martin mi era piaciuto fin dal primo momento. Mi dispiacerà abbandonare le 1.000, sono gioielli tecnologici\""
     }
   ]
 }
