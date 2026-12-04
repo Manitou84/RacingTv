@@ -1,6 +1,56 @@
 {
-  "aggiornato": "2026-12-04T15:19:18.157Z",
+  "aggiornato": "2026-12-04T17:40:16.376Z",
   "articoli": [
+    {
+      "id": "2cfb3e4bb711",
+      "serie": "motogp",
+      "titolo": "Pedro Acosta contro Marc Marquez, il duello che non vedremo: una sfida generazionale mancata",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9359877/pedro_acosta_contro_marc_marquez_il_duello_che_non_vedremo_una_sfida_generazionale_mancata",
+      "fonte": "Motosprint",
+      "data": "2026-12-04T17:40:16.376Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/115948287-30eb28fd-5e6d-48a8-aab7-3f030e950f19.jpg",
+      "sommario": "Il test di Valencia ha offerto un piccolo assaggio di quello che avrebbe potuto essere il confronto tra i due spagnoli nel 2027. Il ritiro del nove volte iridato ci priva di una rivalità che avrebbe potuto segnare la sta"
+    },
+    {
+      "id": "ca102e44b479",
+      "serie": "motogp",
+      "titolo": "Marc Márquez-Ducati, il retroscena: come ha potuto liberarsi dal contratto senza penali?",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9360896/marc_mrquez-ducati_il_retroscena_come_ha_potuto_liberarsi_dal_contratto_senza_penali_",
+      "fonte": "Motosprint",
+      "data": "2026-12-04T17:40:16.376Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/150904560-2515c130-eea7-42c5-a173-ed20d41494c0.jpeg",
+      "sommario": "Il manager spagnolo Ricard Jové ha una teoria: \"Nel vecchio contratto era prevista una clausola di uscita senza penali, per quello ha aspettato venerdì ad annunciare il ritiro\""
+    },
+    {
+      "id": "82fe0ab77e18",
+      "serie": "f1",
+      "titolo": "Patrick Tambay, le due vittorie della Ferrari numero 27",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/04-9359881/patrick_tambay_le_due_vittorie_della_ferrari_numero_27",
+      "fonte": "Autosprint",
+      "data": "2026-12-04T17:40:16.376Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/04/152534647-583ac628-9374-483b-b157-b726de739ca0.jpeg",
+      "sommario": "4 anni fa si spegneva a 73 anni il pilota francese. Chiamato a Maranello dopo la morte dell’amico Gilles Villeneuve, contribuì a due titoli Costruttori consecutivi"
+    },
+    {
+      "id": "c57bc94a6e28",
+      "serie": "motogp",
+      "titolo": "Pol Espargaro: \"Marquez è andato oltre le moto, ha attirato anche chi non seguiva le gare\"",
+      "link": "https://www.gpone.com/it/2026/12/04/motogp/pol-espargaro-marquez-e-andato-oltre-le-moto-ha-attirato-anche-chi-non-seguiva-le-gare.html",
+      "fonte": "GPOne",
+      "data": "2026-12-04T17:19:28.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/img-8931-1.jpg?itok=TY6mwz8a",
+      "sommario": "\"Ha fatto alzare alle sei del mattino persone che non avevano mai visto una gara di moto. Dobbiamo essergli grati per quello che ha dato al motociclismo. Favoriti sulle 850? I piloti forti sanno adattarsi\""
+    },
+    {
+      "id": "b84b54b10a58",
+      "serie": "motogp",
+      "titolo": "GP d’Italia 2027 al Mugello: aperta la prevendita, biglietti da 25 euro",
+      "link": "https://www.gpone.com/it/2026/12/04/motogp/il-regalo-piu-bello-da-trovare-sotto-lalbero-un-posto-in-prima-fila-al-mugello-circuit.html",
+      "fonte": "GPOne",
+      "data": "2026-12-04T16:52:41.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/mugello001.jpg?itok=wbgzTy8S",
+      "sommario": "E' aperta la prevendita speciale per il GP d'Italia MotoGP 2027"
+    },
     {
       "id": "a457f7c9ed47",
       "serie": "motogp",
@@ -3950,56 +4000,6 @@
       "data": "2026-11-20T09:50:27.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-martin-bezzecchi.jpg?itok=BK-afSHL",
       "sommario": "Il pilota della Ducati è arrivato in Portogallo con 60 punti di vantaggio su Martin e 74 su Bezzecchi. I numeri sono tutti dalla sua parte"
-    },
-    {
-      "id": "14a0dc39eb85",
-      "serie": "motogp",
-      "titolo": "Honda promuove Stefan Bradl: dal 2027 sarà Sporting Coordinator di HRC",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/honda-promuove-stefan-bradl-dal-2027-sara-sporting-coordinator-di-hrc.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T09:08:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bradl.jpg?itok=PK09b27q",
-      "sommario": "Il tedesco, campione del mondo Moto2 nel 2011 e storico collaudatore della Casa giapponese, assumerà un nuovo incarico per affiancare i piloti e rafforzare la struttura sportiva Honda"
-    },
-    {
-      "id": "794635ba98e2",
-      "serie": "sbk",
-      "titolo": "Stretta ai test in Superbike: dal 2027 giornate ridotte!",
-      "link": "https://www.gpone.com/it/2026/11/20/wsbk/stretta-ai-test-in-superbike-dal-2027-giornate-ridotte.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T08:33:22.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/test1.jpg?itok=EvcHOy_i",
-      "sommario": "Fino ad oggi, chi non godeva delle superconcessioni, disponeva di 10 uscite. A partire dal prossimo anno il numero verrà ridotto, con un’ulteriore riduzione dal 2028. Ecco cosa cambia"
-    },
-    {
-      "id": "1844a1befaa4",
-      "serie": "motogp",
-      "titolo": "Marc Marquez, il ritiro è davvero possibile? La risposta che alimenta i dubbi sul suo futuro",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/marquez-il-ritiro-e-davvero-possibile-la-risposta-che-alimenta-i-dubbi-sul-suo-futuro.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T07:51:41.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marc-rititro.jpg?itok=BB4waVry",
-      "sommario": "A Portimão Marc non ha voluto garantire che correrà nel 2027 e 2028, nonostante il contratto con Ducati. Una risposta evasiva che lascia aperti tutti gli scenari: un addio dopo il decimo titolo oppure una raffinata strat"
-    },
-    {
-      "id": "09d1da817e37",
-      "serie": "motogp",
-      "titolo": "Eddie Lawson e l'epoca dei gladiatori: \"Non sapevamo di vivere l'età d'oro della 500\"",
-      "link": "https://www.gpone.com/it/2026/11/19/motogp/eddie-lawson-e-lepoca-dei-gladiatori-non-sapevamo-di-vivere-leta-doro-della-500.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T07:30:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2022/article/foto/11/SBK/generic/1989-lawson.jpg?itok=8kBDFuJc",
-      "sommario": "\"Roberts aveva l'intelligenza, Spencer un talento naturale incredibile, Gardner era pura forza, Rainey non sbagliava mai e Schwantz vedeva i sorpassi dove gli altri non ne vedevano\""
-    },
-    {
-      "id": "92ea29c8a8d0",
-      "serie": "f1",
-      "titolo": "F1 LIVE GP Las Vegas: segui le prove libere in diretta",
-      "link": "https://www.autosprint.it/news/formula1/f1-prove/2026/11/20-9310443/gp_las_vegas_segui_le_prove_libere_in_diretta",
-      "fonte": "Autosprint",
-      "data": "2026-11-20T02:52:10.724Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/20/003913998-ab89d623-b315-458a-a9ea-0b2a08a76631.jpg",
-      "sommario": "Prende avvio il primo appuntamento della tripletta che chiude la stagione 2026 della Formula 1. Prima bandiera verde alle 01:30 italiana"
     }
   ]
 }
