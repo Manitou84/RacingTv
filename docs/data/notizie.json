@@ -1,6 +1,26 @@
 {
-  "aggiornato": "2026-12-05T17:41:08.515Z",
+  "aggiornato": "2026-12-05T23:44:38.007Z",
   "articoli": [
+    {
+      "id": "19f67cf00b5c",
+      "serie": "motogp",
+      "titolo": "Fabio Quartararo derubato: svaligiata la casa ad Andorra quando era a Valencia",
+      "link": "https://www.gpone.com/it/2026/12/05/motogp/fabio-quartararo-derubato-svaligiata-la-casa-ad-andorra-quando-era-a-valencia.html",
+      "fonte": "GPOne",
+      "data": "2026-12-05T17:54:01.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/quartararo-sabato-valencia.JPG?itok=YBIRdg_S",
+      "sommario": "Il furto sarebbe avvenuto sabato 28 novembre. I ladri hanno preso di mira la cassaforte dell’abitazione, mentre il francese si trovava al Ricardo Tormo per l’ultimo appuntamento della stagione"
+    },
+    {
+      "id": "c2382d780715",
+      "serie": "motogp",
+      "titolo": "Marquez: “Ho imparato a essere un nuovo Marc: non serve cercare sempre il massimo”",
+      "link": "https://www.gpone.com/it/2026/12/05/motogp/marquez-ho-imparato-a-essere-un-nuovo-marc-non-serve-cercare-sempre-il-massimo.html",
+      "fonte": "GPOne",
+      "data": "2026-12-05T17:52:43.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-box-valencia-venerdi.jpg?itok=yim1_Vfh",
+      "sommario": "“Ho capito che a volte va bene il 90%. L’avversario più difficile? Lorenzo, perché mi ha battuto nel 2015. La battaglia più bella e più difficile, però, è stata contro mio fratello Alex”"
+    },
     {
       "id": "1058122abd8b",
       "serie": "motogp",
@@ -116,6 +136,16 @@
       "serie": "motogp",
       "titolo": "La bomba di Natale: Raúl Fernández vuole la Ducati, Justin Marks di Trackhouse resiste",
       "link": "https://www.gpone.com/it/2026/12/04/motogp/la-bomba-di-natale-raul-fernandez-vuole-la-ducati-trackhouse-resiste.html-0",
+      "fonte": "GPOne",
+      "data": "2026-12-04T12:22:38.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-valencia002_0.jpg?itok=09M6oM5Q",
+      "sommario": "Lo spagnolo vorrebbe liberarsi dal biennale con il team americano per prendere il posto di Márquez. Justin Marks non intende lasciarlo andare, ma una trattativa è possibile. E per Manu González potrebbe aprirsi la porta "
+    },
+    {
+      "id": "624c7caf9be6",
+      "serie": "motogp",
+      "titolo": "La bomba di Natale: Raúl Fernández vuole la Ducati, Justin Marks di Trackhouse resiste",
+      "link": "https://www.gpone.com/it/2026/12/04/motogp/la-bomba-di-natale-raul-fernandez-vuole-la-ducati-trackhouse-resiste.html",
       "fonte": "GPOne",
       "data": "2026-12-04T12:22:38.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-valencia002_0.jpg?itok=09M6oM5Q",
@@ -3970,36 +4000,6 @@
       "data": "2026-11-20T10:40:00.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/live-fp1.jpg?itok=ElScxD5z",
       "sommario": "Alle 11:45 italiane scatta il primo turno di prove libere del GP del Portogallo. Marc Marquez ha il secondo match point della stagione, Martìn e Bezzecchi vogliono rimandare la sua festa a Valencia"
-    },
-    {
-      "id": "61a62803173b",
-      "serie": "motogp",
-      "titolo": "Christian Bale non ha dubbi: “Se potessi scegliere vorrei interpretare Rossi, Agostini e Marquez”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/20-9312434/christian_bale_non_ha_dubbi_se_potessi_scegliere_vorrei_interpretare_rossi_agostini_e_marquez",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/20/145456172-47ee2928-26b0-4200-bb2b-eb10cc4d1d1c.jpg",
-      "sommario": "L’attore americano svela: “Sono dei del motociclismo. Sono stato un motociclista, ma ora ho troppo metallo in corpo”\n"
-    },
-    {
-      "id": "9bdc25d113d4",
-      "serie": "motogp",
-      "titolo": "GP Portimao, Marco Bezzecchi: \"Sono veloce ma alcune cose posso controllarle, altre no\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/20-9314119/gp_portimao_marco_bezzecchi_sono_veloce_ma_alcune_cose_posso_controllarle_altre_no",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/20/174445193-95b4276c-378c-4b98-8170-34afa2b7ab27.jpg",
-      "sommario": "L'italiano è il riferimento sul passo gara a Portimao, ma deve ancora trovare il feeling ideale nella seconda metà del tracciato e sul giro secco"
-    },
-    {
-      "id": "3cb95c920a61",
-      "serie": "motogp",
-      "titolo": "Jorge Martín schietto: “Marc è rigido? Sono io quello con le spalle al muro”",
-      "link": "https://www.motosprint.it/news/eventi/gp-portimao/2026/11/20-9314122/jorge_martn_schietto_marc_rigido_sono_io_quello_con_le_spalle_al_muro",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/20/184051875-f515487b-fe20-4d5b-b25d-b2f9b7a7c864.jpg",
-      "sommario": "Il madrileno di Aprilia entra nel Q2 per un soffio: \"Fisicamente non sono ancora al massimo, speravo meglio. Ma non è una scusa, cercherò di vincere domani\""
     }
   ]
 }
