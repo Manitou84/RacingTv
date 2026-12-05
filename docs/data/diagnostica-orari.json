@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T08:43:23.300Z",
+  "aggiornato": "2026-12-05T17:41:08.515Z",
   "articoli": [
     {
       "fonte": "Sky Sport",
@@ -111,6 +111,16 @@
     },
     {
       "fonte": "OA Sport",
+      "titolo": "A che ora la gara di F1 su TV8, GP Abu Dhabi 2026: programma in chiaro",
+      "url": "https://www.oasport.it/2026/12/a-che-ora-la-gara-di-f1-su-tv8-gp-abu-dhabi-2026-programma-in-chiaro/",
+      "gp": "GP Abu Dhabi",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Gara 2026-12-06T13:00:00.000Z TV8 diretta 2026-12-06T13:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
       "titolo": "A che ora la F1 oggi in tv, GP Abu Dhabi 2026: programma FP3 e qualifiche, streaming, differita TV8",
       "url": "https://www.oasport.it/2026/12/f1-oggi-in-tv-gp-abu-dhabi-2026-orari-fp3-e-qualifiche-programma-streaming/",
       "gp": "GP Abu Dhabi",
@@ -174,16 +184,6 @@
       "serie": "f1",
       "sessioni": [
         "F1 Gara 2026-11-29T16:00:00.000Z TV8 diretta 2026-11-29T16:00:00.000Z"
-      ]
-    },
-    {
-      "fonte": "OA Sport",
-      "titolo": "Quando la F1 domani in tv, GP Qatar 2026: orario gara, diretta Sky, differita TV8",
-      "url": "https://www.oasport.it/2026/11/quando-la-f1-domani-in-tv-gp-qatar-2026-orario-gara-diretta-sky-differita-tv8/",
-      "gp": "GP Qatar",
-      "serie": "f1",
-      "sessioni": [
-        "F1 Gara 2026-11-29T16:00:00.000Z TV8 differita 2026-11-29T20:30:00.000Z"
       ]
     }
   ]

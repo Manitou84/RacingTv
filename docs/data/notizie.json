@@ -1,6 +1,26 @@
 {
-  "aggiornato": "2026-12-05T08:43:23.300Z",
+  "aggiornato": "2026-12-05T17:41:08.515Z",
   "articoli": [
+    {
+      "id": "1058122abd8b",
+      "serie": "motogp",
+      "titolo": "FIM, Jorge Viegas rieletto presidente con il 97% dei voti: terzo mandato per il portoghese",
+      "link": "https://www.gpone.com/it/2026/12/05/motogp/fim-jorge-viegas-rieletto-presidente-con-il-97-dei-voti-terzo-mandato-per-il-portoghese.html",
+      "fonte": "GPOne",
+      "data": "2026-12-05T12:21:10.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2024/article/foto/11/MotoGP/generic/viegas-ezpeleta01-1731609157.jpg?itok=mVv8QFf-",
+      "sommario": "L'ex pilota guiderà la Federazione Motociclistica Internazionale fino al 2030. L'obiettivo è accrescere la popolarità del motociclismo, mentre resta aperta la questione dei rapporti fra FIM e MotoGP dopo il caso Qatar"
+    },
+    {
+      "id": "0faa89a2a467",
+      "serie": "motogp",
+      "titolo": "Il medico di Marquez: \"Marc corre per vincere, nella sua vita è caduto 1000 volte\"",
+      "link": "https://www.gpone.com/it/2026/12/05/motogp/il-medico-di-marquez-marc-corre-per-vincere-nella-sua-vita-e-caduto-1000-volte.html",
+      "fonte": "GPOne",
+      "data": "2026-12-05T11:11:00.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/sanchez-marquez.jpg?itok=aP0aX137",
+      "sommario": "Sánchez Dalamu ha curato la diplopia: \"se il nervo perdesse il suo equilibrio, rischierebbe un altro intervento e il risultato potrebbe non essere perfetto\""
+    },
     {
       "id": "2cfb3e4bb711",
       "serie": "motogp",
@@ -3980,26 +4000,6 @@
       "data": "2026-11-20T10:00:00Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/20/184051875-f515487b-fe20-4d5b-b25d-b2f9b7a7c864.jpg",
       "sommario": "Il madrileno di Aprilia entra nel Q2 per un soffio: \"Fisicamente non sono ancora al massimo, speravo meglio. Ma non è una scusa, cercherò di vincere domani\""
-    },
-    {
-      "id": "4da355ea20f1",
-      "serie": "motogp",
-      "titolo": "Marc Márquez calcolatore: “Oggi potevo perdere molto senza guadagnare nulla”",
-      "link": "https://www.motosprint.it/news/eventi/gp-portimao/2026/11/20-9314117/marc_mrquez_calcolatore_oggi_potevo_perdere_molto_senza_guadagnare_nulla",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/20/180730896-f92b2825-39a1-4428-9f8b-6709d7cfd6e7.jpg",
-      "sommario": "Il ducatista sicuro: \"Mi sento rigido sulla moto perché so che posso solamente perdere, non voglio che finisca come lo scorso anno: ogni piccolo errore può trasformarsi in una grande caduta\""
-    },
-    {
-      "id": "e805c1e0bb3e",
-      "serie": "motogp",
-      "titolo": "Marquez a un passo dal titolo: Marc campione dopo la Sprint di Portimao se...",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/marquez-a-un-passo-dal-titolo-marc-campione-dopo-la-sprint-di-portimao-se.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T09:50:27.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-martin-bezzecchi.jpg?itok=BK-afSHL",
-      "sommario": "Il pilota della Ducati è arrivato in Portogallo con 60 punti di vantaggio su Martin e 74 su Bezzecchi. I numeri sono tutti dalla sua parte"
     }
   ]
 }

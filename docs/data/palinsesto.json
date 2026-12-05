@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T08:43:23.300Z",
+  "aggiornato": "2026-12-05T17:41:08.515Z",
   "weekend": [
     {
       "id": "motogp-gp-valencia-2026",
@@ -147,8 +147,8 @@
           "sessione": "Gara",
           "inizio": "2026-11-29T16:00:00.000Z",
           "tv8": {
-            "tipo": "differita",
-            "inizio": "2026-11-29T20:30:00.000Z"
+            "tipo": "diretta",
+            "inizio": "2026-11-29T16:00:00.000Z"
           },
           "fonte": "OA Sport"
         }
@@ -166,11 +166,6 @@
           "nome": "OA Sport",
           "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-la-gara-in-chiaro-orario-e-programma/",
           "titolo": "F1 su TV8, GP Qatar 2026: quando la gara in chiaro, orario e programma"
-        },
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/quando-la-f1-domani-in-tv-gp-qatar-2026-orario-gara-diretta-sky-differita-tv8/",
-          "titolo": "Quando la F1 domani in tv, GP Qatar 2026: orario gara, diretta Sky, differita TV8"
         }
       ]
     },
@@ -229,13 +224,13 @@
       "fonti": [
         {
           "nome": "Sky Sport",
-          "url": "https://sport.sky.it/formula-1/2026/12/04/formula-1-orari-gp-abu-dhabi-2026",
-          "titolo": "F1, orari GP Abu Dhabi: dove vederlo su Sky e Now in tv, streaming e repliche | Sky Sport"
-        },
-        {
-          "nome": "Sky Sport",
           "url": "https://sport.sky.it/formula-1/2026/12/02/f1-orari-gp-abu-dhabi-2026-yas-marina",
           "titolo": "Formula 1, orari GP Abu Dhabi 2026 a Yas Marina: dove vedere la F1 in tv | Sky Sport"
+        },
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/12/a-che-ora-la-gara-di-f1-su-tv8-gp-abu-dhabi-2026-programma-in-chiaro/",
+          "titolo": "A che ora la gara di F1 su TV8, GP Abu Dhabi 2026: programma in chiaro"
         },
         {
           "nome": "OA Sport",

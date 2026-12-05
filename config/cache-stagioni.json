@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T08:43:23.300Z",
+  "aggiornato": "2026-12-05T17:41:08.515Z",
   "_fonte": "Wikipedia (inglese)",
   "stagioni": {
     "2021|MotoGP World Championship": {
@@ -29767,7 +29767,7 @@
           }
         ]
       },
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0,
       "gareVer": 4,
       "tentativiGare": 0
@@ -30002,7 +30002,7 @@
           "punti": 46
         }
       ],
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0
     },
     "2026|Moto3 World Championship": {
@@ -30182,12 +30182,12 @@
         {
           "pos": 1,
           "nome": "CFMoto Aspar Team",
-          "punti": 583
+          "punti": 584
         },
         {
           "pos": 2,
           "nome": "Red Bull KTM Ajo",
-          "punti": 470
+          "punti": 474
         },
         {
           "pos": 4,
@@ -30210,7 +30210,7 @@
           "punti": 75
         }
       ],
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0
     },
     "2026|Superbike World Championship": {
@@ -37099,7 +37099,7 @@
           }
         ]
       },
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0,
       "gareVer": 4,
       "tentativiGare": 0
@@ -38471,7 +38471,7 @@
               [
                 "",
                 "",
-                0,
+                1,
                 0
               ]
             ]
@@ -40943,7 +40943,7 @@
           }
         ]
       },
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0,
       "gareVer": 4,
       "tentativiGare": 0
@@ -40953,12 +40953,12 @@
         {
           "pos": 1,
           "nome": "Alex Dunne",
-          "punti": 219
+          "punti": 222
         },
         {
           "pos": 2,
           "nome": "Nikola Tsolov",
-          "punti": 213
+          "punti": 219
         },
         {
           "pos": 3,
@@ -40968,17 +40968,17 @@
         {
           "pos": 4,
           "nome": "Gabriele Minì",
-          "punti": 175
+          "punti": 183
         },
         {
           "pos": 5,
           "nome": "Noel León",
-          "punti": 157
+          "punti": 163
         },
         {
           "pos": 6,
           "nome": "Dino Beganovic",
-          "punti": 137
+          "punti": 147
         },
         {
           "pos": 7,
@@ -40988,7 +40988,7 @@
         {
           "pos": 8,
           "nome": "Joshua Dürksen",
-          "punti": 100
+          "punti": 104
         },
         {
           "pos": 9,
@@ -41013,7 +41013,7 @@
         {
           "pos": 13,
           "nome": "Oliver Goethe",
-          "punti": 55
+          "punti": 56
         },
         {
           "pos": 14,
@@ -41062,17 +41062,17 @@
         },
         {
           "pos": 23,
+          "nome": "Freddie Slater",
+          "punti": 4
+        },
+        {
+          "pos": 24,
           "nome": "Hiyu Yamakoshi",
           "punti": 2
         },
         {
-          "pos": 24,
-          "nome": "Ugo Ugochukwu",
-          "punti": 2
-        },
-        {
           "pos": 25,
-          "nome": "Freddie Slater",
+          "nome": "Ugo Ugochukwu",
           "punti": 2
         },
         {
@@ -41082,12 +41082,17 @@
         },
         {
           "pos": 27,
+          "nome": "Tuukka Taponen",
+          "punti": 0
+        },
+        {
+          "pos": 28,
           "nome": "Nico Pino",
           "punti": 0
         }
       ],
       "costruttori": [],
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0
     },
     "2026|FIA Formula 3 Championship": {
@@ -41269,7 +41274,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0
     },
     "2026|Super Formula Championship": {
@@ -41406,7 +41411,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0
     },
     "2026|Supersport World Championship": {
@@ -41689,7 +41694,7 @@
           "punti": 5
         }
       ],
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0
     },
     "2026|British Superbike Championship": {
@@ -41917,7 +41922,7 @@
           "punti": 0
         }
       ],
-      "letta": "2026-12-05T08:43:23.300Z",
+      "letta": "2026-12-05T17:41:08.515Z",
       "tentativi": 0
     }
   },
@@ -41977,7 +41982,7 @@
     "2026|Moto3 World Championship": "34 piloti, 6 costruttori",
     "2026|Superbike World Championship": "30 piloti, 0 costruttori",
     "2026|Formula One World Championship": "25 piloti, 11 costruttori",
-    "2026|FIA Formula 2 Championship": "27 piloti, 0 costruttori",
+    "2026|FIA Formula 2 Championship": "28 piloti, 0 costruttori",
     "2026|FIA Formula 3 Championship": "35 piloti, 0 costruttori",
     "2026|Super Formula Championship": "26 piloti, 0 costruttori",
     "2026|Supersport World Championship": "47 piloti, 8 costruttori",

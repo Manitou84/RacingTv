@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T08:43:23.300Z",
+  "aggiornato": "2026-12-05T17:41:08.515Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -530,30 +530,30 @@
       }
     },
     "2026": {
-      "2026_Qatar_motorcycle_Grand_Prix": {
-        "data": "2026-11-08",
-        "circuito": "lusail",
-        "luogo": "Lusail International Circuit Lusail, Qatar",
+      "2026_Portuguese_motorcycle_Grand_Prix": {
+        "data": "2026-11-22",
+        "circuito": "portimao",
+        "luogo": "Algarve International Circuit Portimão, Algarve, Portugal",
         "pole": {
           "chi": "Marco Bezzecchi",
-          "tempo": "1:50.028"
+          "tempo": "1:37.201"
         },
         "giroVeloce": {
-          "chi": "Marc Márquez",
-          "tempo": "1:52.558"
+          "chi": "Marco Bezzecchi",
+          "tempo": "1:39.121"
         },
         "podio": [
           "Marco Bezzecchi",
-          "Marc Márquez",
+          "Jorge Martín",
           "Raúl Fernández"
         ],
         "sprint": [
-          "Marc Márquez",
-          "Fabio Di Giannantonio",
-          "Jorge Martín"
+          "Marco Bezzecchi",
+          "Raúl Fernández",
+          "Álex Márquez"
         ],
         "futuro": false,
-        "letto": "2026-11-17T23:40:27.668Z"
+        "letto": "2026-12-01T13:50:05.231Z"
       },
       "2026_Italian_motorcycle_Grand_Prix": {
         "data": "2026-05-31",
@@ -921,7 +921,7 @@
           "Fabio Di Giannantonio"
         ],
         "futuro": true,
-        "letto": "2026-12-04T15:16:44.396Z"
+        "letto": "2026-12-05T17:41:08.515Z"
       },
       "2026_Malaysian_motorcycle_Grand_Prix": {
         "data": "2026-11-01",
@@ -948,30 +948,30 @@
         "futuro": false,
         "letto": "2026-11-10T23:58:20.901Z"
       },
-      "2026_Portuguese_motorcycle_Grand_Prix": {
-        "data": "2026-11-22",
-        "circuito": "portimao",
-        "luogo": "Algarve International Circuit Portimão, Algarve, Portugal",
+      "2026_Qatar_motorcycle_Grand_Prix": {
+        "data": "2026-11-08",
+        "circuito": "lusail",
+        "luogo": "Lusail International Circuit Lusail, Qatar",
         "pole": {
           "chi": "Marco Bezzecchi",
-          "tempo": "1:37.201"
+          "tempo": "1:50.028"
         },
         "giroVeloce": {
-          "chi": "Marco Bezzecchi",
-          "tempo": "1:39.121"
+          "chi": "Marc Márquez",
+          "tempo": "1:52.558"
         },
         "podio": [
           "Marco Bezzecchi",
-          "Jorge Martín",
+          "Marc Márquez",
           "Raúl Fernández"
         ],
         "sprint": [
-          "Marco Bezzecchi",
-          "Raúl Fernández",
-          "Álex Márquez"
+          "Marc Márquez",
+          "Fabio Di Giannantonio",
+          "Jorge Martín"
         ],
         "futuro": false,
-        "letto": "2026-12-01T13:50:05.231Z"
+        "letto": "2026-11-17T23:40:27.668Z"
       },
       "2026_Valencian_motorcycle_Grand_Prix": {
         "data": "2026-11-29",
@@ -996,7 +996,7 @@
           "Enea Bastianini"
         ],
         "futuro": false,
-        "letto": "2026-12-05T08:43:23.300Z"
+        "letto": "2026-12-05T17:41:08.515Z"
       },
       "2026_Thailand_motorcycle_Grand_Prix": {
         "data": "2026-03-01",
@@ -1613,7 +1613,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-04T15:16:44.396Z"
+        "letto": "2026-12-05T17:41:08.515Z"
       }
     },
     "2026": {
@@ -1668,7 +1668,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-04T15:16:44.396Z"
+        "letto": "2026-12-05T17:41:08.515Z"
       },
       "2026_Australian_Grand_Prix": {
         "data": "2026-03-08",
@@ -2091,18 +2091,21 @@
         ],
         "sprint": [],
         "futuro": false,
-        "letto": "2026-12-05T08:43:23.300Z"
+        "letto": "2026-12-05T17:41:08.515Z"
       },
       "2026_Abu_Dhabi_Grand_Prix": {
         "data": "2026-12-06",
         "circuito": "yas-marina",
         "luogo": "Yas Marina Circuit Abu Dhabi, United Arab Emirates",
-        "pole": null,
+        "pole": {
+          "chi": "Isack Hadjar",
+          "tempo": "1:23.956"
+        },
         "giroVeloce": null,
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-05T08:43:23.300Z"
+        "letto": "2026-12-05T17:41:08.515Z"
       },
       "2026_Speedway_Grand_Prix": {
         "data": null,
@@ -2112,7 +2115,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-04T15:16:44.396Z"
+        "letto": "2026-12-05T17:41:08.515Z"
       }
     }
   }
