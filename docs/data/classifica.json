@@ -1,7 +1,7 @@
 {
-  "aggiornato": "2026-12-06T14:37:36.110Z",
+  "aggiornato": "2026-12-06T22:12:47.375Z",
   "motogp": {
-    "aggiornato": "2026-12-06T14:37:36.110Z",
+    "aggiornato": "2026-12-06T22:12:47.375Z",
     "fonte": "Motosprint",
     "piloti": [
       {
@@ -347,7 +347,7 @@
     ]
   },
   "f1": {
-    "aggiornato": "2026-12-06T14:37:36.110Z",
+    "aggiornato": "2026-12-06T22:12:47.375Z",
     "fonte": "Autosprint",
     "piloti": [
       {
@@ -355,56 +355,56 @@
         "slug": "kimi-antonelli",
         "nome": "A. K. Antonelli",
         "team": "Mercedes-AMG Petronas F1 Team",
-        "punti": 427
+        "punti": 442
       },
       {
         "pos": 2,
         "slug": "max-verstappen",
         "nome": "M. Verstappen",
         "team": "Oracle Red Bull Racing",
-        "punti": 316
+        "punti": 341
       },
       {
         "pos": 3,
         "slug": "george-russell",
         "nome": "G. Russell",
         "team": "Mercedes-AMG Petronas F1 Team",
-        "punti": 282
+        "punti": 294
       },
       {
         "pos": 4,
-        "slug": "lewis-hamilton",
-        "nome": "L. Hamilton",
-        "team": "Scuderia Ferrari HP",
-        "punti": 275
-      },
-      {
-        "pos": 5,
         "slug": "lando-norris",
         "nome": "L. Norris",
         "team": "McLaren Mastercard F1 Team",
-        "punti": 274
+        "punti": 284
+      },
+      {
+        "pos": 5,
+        "slug": "lewis-hamilton",
+        "nome": "L. Hamilton",
+        "team": "Scuderia Ferrari HP",
+        "punti": 283
       },
       {
         "pos": 6,
         "slug": "charles-leclerc",
         "nome": "C. Leclerc",
         "team": "Scuderia Ferrari HP",
-        "punti": 256
+        "punti": 262
       },
       {
         "pos": 7,
         "slug": "oscar-piastri",
         "nome": "O. Piastri",
         "team": "McLaren Mastercard F1 Team",
-        "punti": 182
+        "punti": 200
       },
       {
         "pos": 8,
         "slug": "isack-hadjar",
         "nome": "I. Hadjar",
         "team": "Oracle Red Bull Racing",
-        "punti": 126
+        "punti": 130
       },
       {
         "pos": 9,
@@ -418,7 +418,7 @@
         "slug": "pierre-gasly",
         "nome": "P. Gasly",
         "team": "BWT Alpine F1 Team",
-        "punti": 52
+        "punti": 54
       },
       {
         "pos": 11,
@@ -439,7 +439,7 @@
         "slug": "oliver-bearman",
         "nome": "O. Bearman",
         "team": "Haas F1 Team",
-        "punti": 23
+        "punti": 24
       },
       {
         "pos": 14,
@@ -531,22 +531,22 @@
       {
         "pos": 1,
         "nome": "Mercedes-AMG Petronas F1 Team",
-        "punti": 709
+        "punti": 736
       },
       {
         "pos": 2,
         "nome": "Scuderia Ferrari HP",
-        "punti": 531
+        "punti": 545
       },
       {
         "pos": 3,
         "nome": "Oracle Red Bull Racing",
-        "punti": 456
+        "punti": 485
       },
       {
         "pos": 4,
         "nome": "McLaren Mastercard F1 Team",
-        "punti": 456
+        "punti": 484
       },
       {
         "pos": 5,
@@ -556,12 +556,12 @@
       {
         "pos": 6,
         "nome": "BWT Alpine F1 Team",
-        "punti": 87
+        "punti": 89
       },
       {
         "pos": 7,
         "nome": "Haas F1 Team",
-        "punti": 31
+        "punti": 32
       },
       {
         "pos": 8,
@@ -586,7 +586,7 @@
     ]
   },
   "sbk": {
-    "aggiornato": "2026-12-06T14:37:36.110Z",
+    "aggiornato": "2026-12-06T22:12:47.375Z",
     "fonte": "Wikipedia",
     "piloti": [
       {

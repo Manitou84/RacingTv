@@ -1,6 +1,26 @@
 {
-  "aggiornato": "2026-12-06T14:37:36.110Z",
+  "aggiornato": "2026-12-06T22:12:47.375Z",
   "articoli": [
+    {
+      "id": "4368afc461bc",
+      "serie": "f1",
+      "titolo": "Verstappen in lacrime, ad Abu Dhabi grande commozione per l'ultima gara con Lambiase",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/06-9365306/verstappen_in_lacrime_ad_abu_dhabi_grande_commozione_per_l_ultima_gara_con_lambiase",
+      "fonte": "Autosprint",
+      "data": "2026-12-06T22:12:47.375Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/06/191402070-47b7ed0d-fac7-4417-afde-cefe07cf9918.jpg",
+      "sommario": "Dopo 11 anni di collaborazione e 4 titoli, si è chiusa a Yas Marina l'esperienza lavorativa condivisa tra il pilota Red Bull e l'ingegnere di pista italo-inglese "
+    },
+    {
+      "id": "c4458e85c9c4",
+      "serie": "sbk",
+      "titolo": "Bruno, Dal Zotto e Cerpa alla corte del team Trasimeno nel Mondiale Femminile 2027",
+      "link": "https://www.gpone.com/it/2026/12/06/wsbk/bruno-dal-zotto-e-cerpa-alla-corte-del-team-trasimeno-nel-mondiale-femminile-2027.html",
+      "fonte": "GPOne",
+      "data": "2026-12-06T16:35:02.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/josephine-bruno-wcr.jpg?itok=NV_huSkK",
+      "sommario": "Josephine debutterà nel Mondiale di categoria dopo aver vinto il titolo nel Women's European Championship. La affiancheranno Denise e Yvonne, la neo-Campionessa del CIV Femminile"
+    },
     {
       "id": "1b3991925bf8",
       "serie": "motogp",
@@ -3980,26 +4000,6 @@
       "data": "2026-11-20T11:04:12.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/10/MotoGP/generic/tardozzi-01-1759660399.jpg?itok=6gyE1MvA",
       "sommario": "\"Spero vinca il titolo, poi potrà pensare alla prossima stagione\". Sul ritorno di Bagnaia a Valencia: \"Lunedì un altro controllo medico e sapremo la risposta\""
-    },
-    {
-      "id": "7e012a812264",
-      "serie": "motogp",
-      "titolo": "Morbidelli: “Ho letto il libro di Rossi in cinque giorni. Sul 2015...”",
-      "link": "https://www.motosprint.it/news/eventi/gp-portimao/2026/11/20-9310891/morbidelli_ho_letto_il_libro_di_rossi_in_cinque_giorni_sul_2015_",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T10:50:32.268Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/20/094255258-9bfaf91d-1f29-4c8f-a291-814121efe965.jpeg",
-      "sommario": "Il romano tra presente e futuro a Portimão: \"Affronto le ultime gare con il sorriso ma, da quando scenderò dalla Desmosedici, sarò completamente focalizzato sulla nuova avventura\""
-    },
-    {
-      "id": "1f10c84e0948",
-      "serie": "f1",
-      "titolo": "Fia, arriva il collegio permanente in F1: dal 2027 commissari a tempo pieno",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/20-9310634/fia_arriva_il_collegio_permanente_in_f1_dal_2027_commissari_a_tempo_pien0",
-      "fonte": "Autosprint",
-      "data": "2026-11-20T10:50:32.268Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/20/083051331-4db16b9f-2e09-4e00-9fd7-60c34941f636.jpg",
-      "sommario": "Una delle richieste da più tempo avanzate dai piloti trova l'impegno della Federazione, che dal prossimo anno introdurrà un gruppo di commissari a tempo pieno"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T14:37:36.110Z",
+  "aggiornato": "2026-12-06T22:12:47.375Z",
   "_fonte": "Wikipedia (inglese)",
   "stagioni": {
     "2021|MotoGP World Championship": {
@@ -29767,7 +29767,7 @@
           }
         ]
       },
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0,
       "gareVer": 4,
       "tentativiGare": 0
@@ -30002,7 +30002,7 @@
           "punti": 46
         }
       ],
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0
     },
     "2026|Moto3 World Championship": {
@@ -30210,7 +30210,7 @@
           "punti": 75
         }
       ],
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0
     },
     "2026|Superbike World Championship": {
@@ -37099,7 +37099,7 @@
           }
         ]
       },
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0,
       "gareVer": 4,
       "tentativiGare": 0
@@ -37119,12 +37119,12 @@
         {
           "pos": 3,
           "nome": "George Russell",
-          "punti": 292
+          "punti": 294
         },
         {
           "pos": 4,
           "nome": "Lando Norris",
-          "punti": 286
+          "punti": 284
         },
         {
           "pos": 5,
@@ -37236,22 +37236,22 @@
         {
           "pos": 1,
           "nome": "Mercedes",
-          "punti": 709
+          "punti": 736
         },
         {
           "pos": 2,
           "nome": "Ferrari",
-          "punti": 531
+          "punti": 545
         },
         {
           "pos": 3,
           "nome": "Red Bull Racing",
-          "punti": 456
+          "punti": 485
         },
         {
           "pos": 4,
           "nome": "McLaren",
-          "punti": 456
+          "punti": 484
         },
         {
           "pos": 5,
@@ -37261,12 +37261,12 @@
         {
           "pos": 6,
           "nome": "Alpine",
-          "punti": 87
+          "punti": 89
         },
         {
           "pos": 7,
           "nome": "Haas",
-          "punti": 31
+          "punti": 32
         },
         {
           "pos": 8,
@@ -37609,7 +37609,7 @@
           {
             "pos": 3,
             "nome": "George Russell",
-            "punti": 292,
+            "punti": 294,
             "gare": [
               [
                 "1",
@@ -37744,7 +37744,7 @@
                 0
               ],
               [
-                "5",
+                "4",
                 "",
                 0,
                 0
@@ -37754,7 +37754,7 @@
           {
             "pos": 4,
             "nome": "Lando Norris",
-            "punti": 286,
+            "punti": 284,
             "gare": [
               [
                 "5",
@@ -37889,7 +37889,7 @@
                 0
               ],
               [
-                "4",
+                "5",
                 "",
                 0,
                 0
@@ -40934,7 +40934,7 @@
                 0
               ],
               [
-                "115",
+                "15",
                 "",
                 0,
                 0
@@ -40943,7 +40943,7 @@
           }
         ]
       },
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0,
       "gareVer": 4,
       "tentativiGare": 0
@@ -40953,7 +40953,7 @@
         {
           "pos": 1,
           "nome": "Alex Dunne",
-          "punti": 237
+          "punti": 242
         },
         {
           "pos": 2,
@@ -40973,12 +40973,12 @@
         {
           "pos": 5,
           "nome": "Noel León",
-          "punti": 166
+          "punti": 168
         },
         {
           "pos": 6,
           "nome": "Dino Beganovic",
-          "punti": 159
+          "punti": 161
         },
         {
           "pos": 7,
@@ -40987,13 +40987,13 @@
         },
         {
           "pos": 8,
-          "nome": "Joshua Dürksen",
-          "punti": 105
+          "nome": "Laurens van Hoepen",
+          "punti": 106
         },
         {
           "pos": 9,
-          "nome": "Laurens van Hoepen",
-          "punti": 104
+          "nome": "Joshua Dürksen",
+          "punti": 105
         },
         {
           "pos": 10,
@@ -41003,12 +41003,12 @@
         {
           "pos": 11,
           "nome": "Ritomo Miyata",
-          "punti": 85
+          "punti": 86
         },
         {
           "pos": 12,
           "nome": "Tasanapol Inthraphuvasak",
-          "punti": 75
+          "punti": 77
         },
         {
           "pos": 13,
@@ -41018,12 +41018,12 @@
         {
           "pos": 14,
           "nome": "John Bennett",
-          "punti": 48
+          "punti": 50
         },
         {
           "pos": 15,
           "nome": "Rafael Villagómez",
-          "punti": 43
+          "punti": 44
         },
         {
           "pos": 16,
@@ -41033,7 +41033,7 @@
         {
           "pos": 17,
           "nome": "Sebastián Montoya",
-          "punti": 33
+          "punti": 34
         },
         {
           "pos": 18,
@@ -41047,32 +41047,32 @@
         },
         {
           "pos": 20,
-          "nome": "Ugo Ugochukwu",
-          "punti": 21
-        },
-        {
-          "pos": 21,
           "nome": "Mari Boya",
           "punti": 21
         },
         {
-          "pos": 22,
+          "pos": 21,
           "nome": "Nico Varrone",
           "punti": 15
         },
         {
-          "pos": 23,
+          "pos": 22,
           "nome": "Cian Shields",
           "punti": 10
         },
         {
-          "pos": 24,
+          "pos": 23,
           "nome": "Freddie Slater",
-          "punti": 6
+          "punti": 7
+        },
+        {
+          "pos": 24,
+          "nome": "Hiyu Yamakoshi",
+          "punti": 2
         },
         {
           "pos": 25,
-          "nome": "Hiyu Yamakoshi",
+          "nome": "Ugo Ugochukwu",
           "punti": 2
         },
         {
@@ -41092,7 +41092,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0
     },
     "2026|FIA Formula 3 Championship": {
@@ -41274,7 +41274,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0
     },
     "2026|Super Formula Championship": {
@@ -41411,7 +41411,7 @@
         }
       ],
       "costruttori": [],
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0
     },
     "2026|Supersport World Championship": {
@@ -41694,7 +41694,7 @@
           "punti": 5
         }
       ],
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0
     },
     "2026|British Superbike Championship": {
@@ -41922,7 +41922,7 @@
           "punti": 0
         }
       ],
-      "letta": "2026-12-06T14:37:36.110Z",
+      "letta": "2026-12-06T22:12:47.375Z",
       "tentativi": 0
     }
   },

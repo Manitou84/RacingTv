@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T14:37:36.110Z",
+  "aggiornato": "2026-12-06T22:12:47.375Z",
   "motogp": {
     "fonte": "Motosprint",
     "gare": [
@@ -446,6 +446,17 @@
           "kimi-antonelli",
           "george-russell",
           "oscar-piastri"
+        ]
+      },
+      {
+        "url": "https://www.autosprint.it/live/formula-1/gran-premio-di-abu-dhabi-900071",
+        "gp": "Gran Premio di Abu Dhabi",
+        "circuito": "Yas Marina",
+        "data": "2026-12-06",
+        "podio": [
+          "max-verstappen",
+          "oscar-piastri",
+          "kimi-antonelli"
         ]
       }
     ]
