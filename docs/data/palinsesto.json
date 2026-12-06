@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T23:44:38.007Z",
+  "aggiornato": "2026-12-06T05:26:47.765Z",
   "weekend": [
     {
       "id": "motogp-gp-valencia-2026",
@@ -147,8 +147,8 @@
           "sessione": "Gara",
           "inizio": "2026-11-29T16:00:00.000Z",
           "tv8": {
-            "tipo": "diretta",
-            "inizio": "2026-11-29T16:00:00.000Z"
+            "tipo": "differita",
+            "inizio": "2026-11-29T20:30:00.000Z"
           },
           "fonte": "OA Sport"
         }
@@ -161,11 +161,6 @@
           "nome": "OA Sport",
           "url": "https://www.oasport.it/2026/11/a-che-ora-la-f1-su-tv8-oggi-gp-qatar-2026-programma-gara-differita-in-chiaro/",
           "titolo": "Quando la F1 su TV8 oggi, GP Qatar 2026: orario gara, differita in chiaro"
-        },
-        {
-          "nome": "OA Sport",
-          "url": "https://www.oasport.it/2026/11/f1-su-tv8-gp-qatar-2026-quando-la-gara-in-chiaro-orario-e-programma/",
-          "titolo": "F1 su TV8, GP Qatar 2026: quando la gara in chiaro, orario e programma"
         }
       ]
     },
@@ -217,11 +212,17 @@
         }
       ],
       "tv8Confermati": [
+        "2026-11-29",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06"
       ],
       "fonti": [
+        {
+          "nome": "OA Sport",
+          "url": "https://www.oasport.it/2026/12/a-che-ora-la-f1-su-tv8-oggi-gp-abu-dhabi-2026-programma-gara-in-chiaro/",
+          "titolo": "A che ora la F1 su TV8 oggi, GP Abu Dhabi 2026: programma gara in chiaro"
+        },
         {
           "nome": "OA Sport",
           "url": "https://www.oasport.it/2026/12/a-che-ora-la-gara-di-f1-su-tv8-gp-abu-dhabi-2026-programma-in-chiaro/",
