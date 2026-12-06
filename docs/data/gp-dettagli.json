@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T05:26:47.765Z",
+  "aggiornato": "2026-12-06T14:37:36.110Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -996,7 +996,7 @@
           "Enea Bastianini"
         ],
         "futuro": false,
-        "letto": "2026-12-06T05:26:47.765Z"
+        "letto": "2026-12-06T14:37:36.110Z"
       },
       "2026_Thailand_motorcycle_Grand_Prix": {
         "data": "2026-03-01",
@@ -2091,7 +2091,7 @@
         ],
         "sprint": [],
         "futuro": false,
-        "letto": "2026-12-06T05:26:47.765Z"
+        "letto": "2026-12-06T14:37:36.110Z"
       },
       "2026_Abu_Dhabi_Grand_Prix": {
         "data": "2026-12-06",
@@ -2101,11 +2101,18 @@
           "chi": "Isack Hadjar",
           "tempo": "1:23.956"
         },
-        "giroVeloce": null,
-        "podio": [],
+        "giroVeloce": {
+          "chi": "Max Verstappen",
+          "tempo": "1:27.335"
+        },
+        "podio": [
+          "Max Verstappen",
+          "Oscar Piastri",
+          "Kimi Antonelli"
+        ],
         "sprint": [],
-        "futuro": true,
-        "letto": "2026-12-06T05:26:47.765Z"
+        "futuro": false,
+        "letto": "2026-12-06T14:37:36.110Z"
       },
       "2026_Speedway_Grand_Prix": {
         "data": null,

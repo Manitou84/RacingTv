@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T05:26:47.765Z",
+  "aggiornato": "2026-12-06T14:37:36.110Z",
   "fonte": "Wikipedia",
   "piloti": {
     "martin": [
@@ -1002,8 +1002,8 @@
       {
         "anno": 2026,
         "campionato": "Formula 1",
-        "pos": 5,
-        "punti": 274,
+        "pos": 4,
+        "punti": 286,
         "inCorso": true
       }
     ],
@@ -1040,7 +1040,7 @@
         "anno": 2026,
         "campionato": "Formula 1",
         "pos": 7,
-        "punti": 182,
+        "punti": 200,
         "inCorso": true
       }
     ],
@@ -1084,7 +1084,7 @@
         "anno": 2026,
         "campionato": "Formula 1",
         "pos": 6,
-        "punti": 256,
+        "punti": 262,
         "inCorso": true
       }
     ],
@@ -1127,8 +1127,8 @@
       {
         "anno": 2026,
         "campionato": "Formula 1",
-        "pos": 4,
-        "punti": 275,
+        "pos": 5,
+        "punti": 283,
         "inCorso": true
       }
     ],
@@ -1172,7 +1172,7 @@
         "anno": 2026,
         "campionato": "Formula 1",
         "pos": 3,
-        "punti": 282,
+        "punti": 292,
         "inCorso": true
       }
     ],
@@ -1195,7 +1195,7 @@
         "anno": 2026,
         "campionato": "Formula 1",
         "pos": 1,
-        "punti": 427,
+        "punti": 442,
         "inCorso": true
       }
     ],
@@ -1239,7 +1239,7 @@
         "anno": 2026,
         "campionato": "Formula 1",
         "pos": 2,
-        "punti": 316,
+        "punti": 341,
         "inCorso": true
       }
     ],
@@ -1276,7 +1276,7 @@
         "anno": 2026,
         "campionato": "Formula 1",
         "pos": 8,
-        "punti": 126,
+        "punti": 130,
         "inCorso": true
       }
     ],
@@ -1623,7 +1623,7 @@
         "anno": 2026,
         "campionato": "Formula 1",
         "pos": 10,
-        "punti": 52,
+        "punti": 54,
         "inCorso": true
       }
     ],
@@ -1741,7 +1741,7 @@
         "anno": 2026,
         "campionato": "Formula 1",
         "pos": 13,
-        "punti": 23,
+        "punti": 24,
         "inCorso": true
       }
     ],

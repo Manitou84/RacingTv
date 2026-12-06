@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T05:26:47.765Z",
+  "aggiornato": "2026-12-06T14:37:36.110Z",
   "articoli": [
     {
       "fonte": "Sky Sport",
@@ -84,13 +84,47 @@
       ]
     },
     {
+      "fonte": "Sky Sport",
+      "titolo": "F1, orari GP Abu Dhabi: dove vederlo su Sky e Now in tv, streaming e repliche | Sky Sport",
+      "url": "https://sport.sky.it/formula-1/2026/12/04/formula-1-orari-gp-abu-dhabi-2026",
+      "gp": "GP Abu Dhabi",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Gara 2026-12-06T13:00:00.000Z"
+      ]
+    },
+    {
+      "fonte": "Sky Sport",
+      "titolo": "Formula 1, orari GP Abu Dhabi 2026 a Yas Marina: dove vedere la F1 in tv | Sky Sport",
+      "url": "https://sport.sky.it/formula-1/2026/12/02/f1-orari-gp-abu-dhabi-2026-yas-marina",
+      "gp": "GP Abu Dhabi",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Prove libere 1 2026-12-04T09:30:00.000Z",
+        "F1 Prove libere 2 2026-12-04T13:00:00.000Z",
+        "F1 Prove libere 3 2026-12-05T10:30:00.000Z",
+        "F1 Qualifiche 2026-12-05T14:00:00.000Z",
+        "F1 Gara 2026-12-06T13:00:00.000Z"
+      ]
+    },
+    {
       "fonte": "OA Sport",
-      "titolo": "A che ora la F1 su TV8 oggi, GP Abu Dhabi 2026: programma gara in chiaro",
+      "titolo": "Quando la F1 su TV8 oggi, GP Abu Dhabi 2026: programma differita gara in chiaro",
       "url": "https://www.oasport.it/2026/12/a-che-ora-la-f1-su-tv8-oggi-gp-abu-dhabi-2026-programma-gara-in-chiaro/",
       "gp": "GP Abu Dhabi",
       "serie": "f1",
       "sessioni": [
-        "F1 Gara 2026-11-29T13:00:00.000Z TV8 differita 2026-11-29T16:00:00.000Z"
+        "F1 Gara 2026-11-29T13:00:00.000Z TV8 differita 2026-11-29T15:55:00.000Z"
+      ]
+    },
+    {
+      "fonte": "OA Sport",
+      "titolo": "A che ora la F1 oggi in tv, GP Abu Dhabi 2026: programma gara, streaming, differita su TV8",
+      "url": "https://www.oasport.it/2026/12/f1-oggi-in-tv-gp-abu-dhabi-2026-orario-gara-programma-streaming/",
+      "gp": "GP Abu Dhabi",
+      "serie": "f1",
+      "sessioni": [
+        "F1 Gara 2026-12-06T13:00:00.000Z TV8 differita 2026-12-06T15:55:00.000Z"
       ]
     },
     {

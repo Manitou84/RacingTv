@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-06T05:26:47.765Z",
+  "aggiornato": "2026-12-06T14:37:36.110Z",
   "articoli": [
+    {
+      "id": "1b3991925bf8",
+      "serie": "motogp",
+      "titolo": "Jorge Martin su 'Forbes' fra gli atleti più eleganti del 2026",
+      "link": "https://www.gpone.com/it/2026/12/06/motogp/jorge-martin-su-forbes-fra-gli-atleti-piu-eleganti-del-2026.html",
+      "fonte": "GPOne",
+      "data": "2026-12-06T13:11:19.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/martin-forbes.jpg?itok=jT-ZmEJ_",
+      "sommario": "L'impatto dei grandi nomi dello sport va oltre gli stadi e le piste: le cabine di vestiti e gli eventi importanti sono diventati piste globali che spostano milioni di sponsor, collaborazioni e posizionamento con marchi d"
+    },
+    {
+      "id": "37e69519b58a",
+      "serie": "motogp",
+      "titolo": "Marc Márquez, l’ultima passerella a Malaga: “L’unico modo per continuare a vincere è l’umiltà”",
+      "link": "https://www.gpone.com/it/2026/12/06/motogp/marquez-lultima-passerella-lunico-modo-per-continuare-a-vincere-e-lumilta.html",
+      "fonte": "GPOne",
+      "data": "2026-12-06T12:06:10.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-bulega-b.jpg?itok=MAAdgO-j",
+      "sommario": "E' stato questo l'insegnamento ai giovani. Ai FIM Awards di Malaga Marc ha raccontato i retroscena del ritiro e la tentazione di correre ancora un anno"
+    },
+    {
+      "id": "bf2ecf4d2eb2",
+      "serie": "motogp",
+      "titolo": "Manu Gonzalez conferma: \"Siamo in trattativa avanzata con Trackhouse\"",
+      "link": "https://www.gpone.com/it/2026/12/06/motogp/manu-gonzalez-conferma-siamo-in-trattativa-avanza-con-trackhouse.html",
+      "fonte": "GPOne",
+      "data": "2026-12-06T08:17:40.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/gonzalez.jpg?itok=d-3BradS",
+      "sommario": "\"Con Trackhouse se ne sta parlando abbastanza: al momento però non c'è nessuna firma e non voglio illudermi\""
+    },
     {
       "id": "19f67cf00b5c",
       "serie": "motogp",
@@ -3970,36 +4000,6 @@
       "data": "2026-11-20T10:50:32.268Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/20/083051331-4db16b9f-2e09-4e00-9fd7-60c34941f636.jpg",
       "sommario": "Una delle richieste da più tempo avanzate dai piloti trova l'impegno della Federazione, che dal prossimo anno introdurrà un gruppo di commissari a tempo pieno"
-    },
-    {
-      "id": "cb4973148e43",
-      "serie": "f1",
-      "titolo": "Avere le spalle coperte dalla Ferrari non basta, il 2027 di Bearman è in forse",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/20-9310272/avere_le_spalle_coperte_dalla_ferrari_non_basta_il_2027_di_bearman_in_forse",
-      "fonte": "Autosprint",
-      "data": "2026-11-20T10:50:32.268Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/19/191631703-b8de8c68-38aa-40a9-bfb9-9ab4b45ab8ce.jpg",
-      "sommario": "Malgrado alcune buone prestazioni Oliver è attualmente senza contratto per l'anno prossimo e da Las Vegas non nasconde la propria frustrazione"
-    },
-    {
-      "id": "4aa20644e373",
-      "serie": "f1",
-      "titolo": "Lawson senza filtri su Marko: \"È intimidatorio. Felice che non sia più coinvolto\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/20-9310273/lawson_senza_filtri_su_marko_intimidatorio_felice_che_non_sia_pi_coinvolto",
-      "fonte": "Autosprint",
-      "data": "2026-11-20T10:50:32.268Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/19/215144602-09fd4d8e-5047-4e9a-a514-44b33aa937ab.jpg",
-      "sommario": "Liam ha appena rinnovato con Racing Bulls per il 2027. Un accordo che a suo avviso non sarebbe arrivato se ci fosse stato ancora il talent scout austriaco in Red Bull"
-    },
-    {
-      "id": "96a41b0e2fa3",
-      "serie": "motogp",
-      "titolo": "LIVE - La diretta della FP1 del Gran Premio del Portogallo a Portimao",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/live-la-diretta-della-fp1-del-gran-premio-del-portogallo-a-portimao.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T10:40:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/live-fp1.jpg?itok=ElScxD5z",
-      "sommario": "Alle 11:45 italiane scatta il primo turno di prove libere del GP del Portogallo. Marc Marquez ha il secondo match point della stagione, Martìn e Bezzecchi vogliono rimandare la sua festa a Valencia"
     }
   ]
 }
