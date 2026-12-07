@@ -1,6 +1,106 @@
 {
-  "aggiornato": "2026-12-07T03:41:33.251Z",
+  "aggiornato": "2026-12-07T14:34:31.053Z",
   "articoli": [
+    {
+      "id": "03c9489d92be",
+      "serie": "motogp",
+      "titolo": "L'altro campionato: Bezzecchi campione senza Sprint, Márquez Re del sabato",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/07-9366145/l_altro_campionato_bezzecchi_campione_senza_sprint_mrquez_re_del_sabato",
+      "fonte": "Motosprint",
+      "data": "2026-12-07T14:34:31.053Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/07/115851612-d6c4876a-c63e-4387-ac9c-941d1e838500.jpeg",
+      "sommario": "La MotoGP 2026 avrebbe offerto un esito completamente diverso senza le gare del sabato: le due Aprilia del romagnolo e di Martín avrebbero battuto il ducatista"
+    },
+    {
+      "id": "96e68b67609e",
+      "serie": "f1",
+      "titolo": "Musk replica a Hamilton: \"Ma chi è che muore di fame? Sei milionario, aiutali\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/07-9366028/musk_replica_a_hamilton_ma_chi_che_muore_di_fame_sei_milionario_aiutali",
+      "fonte": "Autosprint",
+      "data": "2026-12-07T14:34:31.053Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/07/120225678-faa0893b-9f4a-41ac-8ddb-0186720835a2.jpg",
+      "sommario": "L'esposizione di Hamilton sui temi delle diseguaglianze e il contrasto tra chi soffre la fame e chi accumula miliardi di dollari di ricchezze non è piaciuto a qualcuno"
+    },
+    {
+      "id": "1fd8a29f3c95",
+      "serie": "sbk",
+      "titolo": "Lecuona, Morbidelli e non solo: ecco l’elenco degli iscritti al Mondiale Superbike 2027",
+      "link": "https://www.gpone.com/it/2026/12/07/wsbk/lecuona-morbidelli-e-non-solo-ecco-lelenco-degli-iscritti-al-mondiale-superbike-2027.html",
+      "fonte": "GPOne",
+      "data": "2026-12-07T13:54:30.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/superbike-action.jpg?itok=Bk52dLFl",
+      "sommario": "La FIM ha reso note le entry list delle derivate di serie. Otto gli italiani sui 22 partenti della classe Superbike. Sette quelli impegnati in Supersport, così come quelli presenti in Sportbike"
+    },
+    {
+      "id": "9f78fa0f2ed2",
+      "serie": "motogp",
+      "titolo": "Jorge Martin avverte Bagnaia: “In Aprilia troverà in Bezzecchi un rivale più forte di quanto si aspetti”",
+      "link": "https://www.gpone.com/it/2026/12/07/motogp/jorge-martin-avverte-bagnaia-in-aprilia-trovera-in-bezzecchi-un-rivale-piu-forte-di-quanto-si.html",
+      "fonte": "GPOne",
+      "data": "2026-12-07T12:14:35.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/bagnaia-aprilia.jpg?itok=Z6aOT0KS",
+      "sommario": "“Marco è a un livello incredibile. Però l’Aprilia potrebbe essere il suo posto: gli daranno la motivazione per rendere e di sicuro gli vorranno molto bene, questo a Pecco piacerà sicuramente”"
+    },
+    {
+      "id": "d706f8c17316",
+      "serie": "motogp",
+      "titolo": "Vinales: \"ho investito in azioni KTM, a Barcellona ho scoperto che c'era Di Giannantonio\"",
+      "link": "https://www.gpone.com/it/2026/12/07/motogp/vinales-ho-investito-in-azioni-ktm-a-barcellona-ho-scoperto-che-cera-di-giannantonio.html",
+      "fonte": "GPOne",
+      "data": "2026-12-07T12:13:12.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/vinales-qatar.jpg?itok=N9xWrvWZ",
+      "sommario": "\"Hanno giocato a loro favore lasciandomi fuori dal mondiale. Se me lo avessero detto lo avrei affrontato in modo diverso. Io collaudatore? Non mi vedo a provare una moto per qualcun altro\""
+    },
+    {
+      "id": "0af8ec6438fa",
+      "serie": "sbk",
+      "titolo": "Davide Giugliano piazza il colpo: Dennis Foggia sulla Ducati V2!",
+      "link": "https://www.gpone.com/it/2026/12/07/wsbk/davide-giugliano-piazza-il-colpo-dennis-foggia-sulla-ducati-v2.html",
+      "fonte": "GPOne",
+      "data": "2026-12-07T11:06:56.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/foggia.jpg?itok=Z4QVYTNc",
+      "sommario": "Il pilota romano debutterà nel Mondiale SuperSport con la Panigale del team capitanato da Davide Giugliano, segnando un nuovo capitolo della sua carriera"
+    },
+    {
+      "id": "2251e5a6abeb",
+      "serie": "sbk",
+      "titolo": "Dominique Aegerter, primo test Supersport con Triumph e Michelin: “siamo stati competitivi fin dall'inizio”",
+      "link": "https://www.gpone.com/it/2026/12/07/wsbk/supersport-aegerter-la-triumph-ha-unottima-base-ora-devo-prendere-confidenza-con-le-michelin.html",
+      "fonte": "GPOne",
+      "data": "2026-12-07T10:17:35.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2025/article/foto/10/SBK/generic/dominiqueaegerter-1759926130.jpg?itok=8yJuOrX-",
+      "sommario": "Primo test positivo a Valencia per lo svizzero con il team PTR Triumph. Buone impressioni sul motore tre cilindri inglese e sulla costanza di rendimento dei nuovi pneumatici"
+    },
+    {
+      "id": "d1373b0c5f85",
+      "serie": "motogp",
+      "titolo": "Marquez-Bulega: lo smoking di una successione mancata in Rosso",
+      "link": "https://www.gpone.com/it/2026/12/07/motogp/marquez-bulega-lo-smoking-di-una-successione-mancata-in-rosso.html",
+      "fonte": "GPOne",
+      "data": "2026-12-07T09:50:11.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez2.jpg?itok=OK9qc3FH",
+      "sommario": "Marc tirato a lucido con abito da sera stile Casinò Royale, Nicolò più contemporaneo: i FIM Awards potevano essere l’occasione giusta per il passaggio di testimone, ma Dall’Igna ha altre idee"
+    },
+    {
+      "id": "f7c237872e97",
+      "serie": "motogp",
+      "titolo": "Carlos Ezpeleta: più soldi ai team, ma nessuna partecipazione agli utili. E in futuro il budget cap",
+      "link": "https://www.gpone.com/it/2026/12/07/motogp/ezpeleta-piu-soldi-ai-team-ma-nessuna-partecipazione-agli-utili-e-in-futuro-il-budget-cap.html",
+      "fonte": "GPOne",
+      "data": "2026-12-07T09:21:53.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2023/article/foto/06/MotoGP/generic/carlos-ezpeleta-1688027076.jpg?itok=ra2d9Pol",
+      "sommario": "Il vice CEO di MotoGP Group illustra al Financial Times la strategia di Liberty Media: le squadre dovranno diventare aziende più strutturate, investire nella comunicazione e accrescere il proprio valore commerciale. L'ob"
+    },
+    {
+      "id": "5995ce4d409f",
+      "serie": "motogp",
+      "titolo": "Diogo Moreira: \"Dopo il podio di Motegi ho iniziato a credere di più in me stesso\"",
+      "link": "https://www.gpone.com/it/2026/12/07/motogp/moreira-dopo-il-podio-di-motegi-ho-iniziato-a-credere-di-piu-in-me-stesso.html",
+      "fonte": "GPOne",
+      "data": "2026-12-07T09:17:27.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/moreira-box-test.jpg?itok=c24ALZQ0",
+      "sommario": "VIDEO - Diogo è stata promosso dal team LCR a quello ufficiale HRC: \"dai momento difficili ho imparato a mantenere la calma e continuare a lavorare\""
+    },
     {
       "id": "4368afc461bc",
       "serie": "f1",
@@ -3900,106 +4000,6 @@
       "data": "2026-11-20T18:56:25.271Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/20/151443327-96015759-1c99-4529-815f-f93e0f5c3799.jpg",
       "sommario": "Il 2025 lo aveva proiettato tra i big dello schieramento, ma all'improvviso il pilota McLaren non ha più saputo vincere e anche il podio è diventata un'impresa ardua "
-    },
-    {
-      "id": "0b27f3706511",
-      "serie": "f1",
-      "titolo": "Motori V8 turbo: McLaren, idee chiare sul ruolo di motorista; Cadillac cliente anche nel '29",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/20-9311585/motori_v8_turbo_mclaren_idee_chiare_sul_ruolo_di_motorista_cadillac_cliente_anche_nel_29",
-      "fonte": "Autosprint",
-      "data": "2026-11-20T18:56:25.271Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/20/120904232-25b5c614-18cd-465b-8977-376913c8820c.jpg",
-      "sommario": "L'accordo di massima sugli otto cilindri c'è e andranno definiti i dettagli. Sarà l'opportunità per McLaren di fare tutto in proprio e lasciare Mercedes?"
-    },
-    {
-      "id": "6b3c1347afc9",
-      "serie": "motogp",
-      "titolo": "Acosta come Stoner? \"Per ora gli somiglio solo perché sono un po' scontroso\"",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/acosta-ridicolo-che-alex-sia-gia-ad-un-decimo-dal-record-della-pista-al-venerdi.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T18:32:22.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/acosta-box-indonesia.jpg?itok=B3XyJxa_",
-      "sommario": "Pedro scherza sul paragone con Casey e guarda al futuro con Gabarrini: \"Ha lavorato con tante leggende, non potevo chiedere di meglio\". Intanto la KTM continua a dargli problemi"
-    },
-    {
-      "id": "7db3410679c8",
-      "serie": "motogp",
-      "titolo": "Alex Marquez: “Il primo posto non rispecchia la realtà, Bezzecchi era più veloce”",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/alex-marquez-il-primo-posto-non-rispecchia-la-realta-bezzecchi-era-piu-veloce.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T18:27:13.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/alex-marquez-venerdi-portimao-brunetti.jpg?itok=J-Vs9U_o",
-      "sommario": "“L’Aprilia ha qualcosa in più rispetto alla Ducati e domani anche Marc e Martin saranno più competitivi. Io riesco a essere veloce sul giro singolo, ma sono preoccupato per il GP. La pioggia? Chiederò a Tardozzi: se dice"
-    },
-    {
-      "id": "8846840400cb",
-      "serie": "motogp",
-      "titolo": "Marquez: “Sono umano: ho tutto da perdere. Oggi ero rigido e ho la testa iperattiva\"",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/marquez-ho-tutto-da-perdere-domani-dovro-fare-un-punto-domenica-14.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T18:24:37.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez.jpeg?itok=gCAzHSab",
-      "sommario": "“Domani dovrò fare un punto su Bezzecchi, domenica 14 su Martin. La tensione è dettata dal fatto che devo controllare tutti i rischi che dipendono da me. Conto i giorni davanti a me”"
-    },
-    {
-      "id": "5e2f3a9a12e9",
-      "serie": "motogp",
-      "titolo": "TGPOne Portimao - Márquez: il decimo titolo fa più paura degli avversari?",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/tgpone-portimao-marquez-il-decimo-titolo-fa-piu-paura-degli-avversari.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T18:24:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-il-decimo-titolo-fa-paura.png?itok=ZeB4RLXh",
-      "sommario": "VIDEO - Marc ammette di vedere pericoli ovunque e chiude sesto un venerdì dominato dal fratello Alex. Bezzecchi è velocissimo, mentre Martín continua a soffrire per l'infortunio."
-    },
-    {
-      "id": "bdf7a811d262",
-      "serie": "motogp",
-      "titolo": "Bezzecchi: \"Avrei preferito sentire ancora il peso della lotta per il titolo\"",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/bezzecchi-avrei-preferito-sentire-ancora-il-peso-della-lotta-per-il-titolo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T17:40:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bez2-01.jpg?itok=LBYKL7q-",
-      "sommario": "\"Non mi sento affatto più leggero, posso fare il massimo solo con quello che controllo io. Il saluto in camera? Mi sono visto sul maxischermo mentre seguivo Marquez, ho pensato di fare un salutino a casa!\""
-    },
-    {
-      "id": "ffe0835457c7",
-      "serie": "motogp",
-      "titolo": "Di Giannantonio: \"Contro le Aprilia dobbiamo sfruttare tutto ciò che abbiamo\"",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/di-giannantonio-contro-le-aprilia-dobbiamo-sfrutta-tutto-cio-che-abbiamo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T17:28:45.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/diggia2.jpeg?itok=DTds8Gpu",
-      "sommario": "\"Sono contento, perché a Portimao ho sempre faticato\". Morbidelli: \"La peggior giornata in pista è molto meglio della mia miglior giornata a casa\""
-    },
-    {
-      "id": "30b8748a7952",
-      "serie": "motogp",
-      "titolo": "Alex Marquez 1° in prequalifica a Portimao, 2° Di Giannantonio davanti a Bezzecchi. Marquez 6°",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/live-la-diretta-delle-prequalifiche-del-gran-premio-del-portogallo-a-portimao.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T16:05:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/alex-marquez.jpg?itok=ynC3DeU-",
-      "sommario": "Alex torna dopo l'intervento ed è subito davanti, Acosta e Zarco in Q2 con Binder. Martìn rischia grosso ma centra la top ten, Bastianini 12°. Due cadute per Lecuona, mentre Dixon frega Marini"
-    },
-    {
-      "id": "cc2c696eaedc",
-      "serie": "motogp",
-      "titolo": "ULTIM'ORA - Vinales si ritira dal GP di Portimao, lo sostituisce Espargarò",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/ultimora-vinales-si-ritira-dal-gp-di-portimao-lo-sostituisce-espargaro.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T14:34:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/10/MotoGP/generic/vinales-sachsenring-2.jpg?itok=h_1g047N",
-      "sommario": "Pol prenderà il posto di Maverick sulla KTM del team Tech3 per il resto del weekend. \"È meglio fermarsi per evitare ulteriori danni alla spalla\""
-    },
-    {
-      "id": "04fa9c6db8c3",
-      "serie": "motogp",
-      "titolo": "Tardozzi risponde alle voci sul ritiro di Marquez: \"Nel 2027 ci sarà\"",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/tardozzi-risponde-alle-voci-sul-ritiro-di-marquez-nel-2027-ci-sara.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T11:04:12.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/10/MotoGP/generic/tardozzi-01-1759660399.jpg?itok=6gyE1MvA",
-      "sommario": "\"Spero vinca il titolo, poi potrà pensare alla prossima stagione\". Sul ritorno di Bagnaia a Valencia: \"Lunedì un altro controllo medico e sapremo la risposta\""
     }
   ]
 }
