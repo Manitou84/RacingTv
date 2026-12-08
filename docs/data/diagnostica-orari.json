@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-08T03:57:04.984Z",
+  "aggiornato": "2026-12-08T15:12:46.061Z",
   "articoli": [
     {
       "fonte": "Sky Sport",
@@ -33,38 +33,6 @@
         "Moto3 Gara 2026-11-29T10:00:00.000Z TV8 differita 2026-11-29T12:55:00.000Z",
         "Moto2 Gara 2026-11-29T11:15:00.000Z TV8 differita 2026-11-29T14:10:00.000Z",
         "MotoGP Gara 2026-11-29T13:00:00.000Z TV8 differita 2026-11-29T16:00:00.000Z"
-      ]
-    },
-    {
-      "fonte": "OA Sport",
-      "titolo": "Quando la MotoGP oggi in tv, GP Valencia 2026: orari qualifiche e Sprint, streaming, programma TV8",
-      "url": "https://www.oasport.it/2026/11/motogp-oggi-in-tv-gp-valencia-2026-orari-qualifiche-e-sprint-streaming-programma-sky-e-tv8/",
-      "gp": "GP Valencia",
-      "serie": "motogp",
-      "sessioni": [
-        "Moto3 Prove libere 2 2026-11-28T07:40:00.000Z",
-        "Moto2 Prove libere 2 2026-11-28T08:25:00.000Z",
-        "MotoGP Prove libere 2 2026-11-28T09:10:00.000Z",
-        "MotoGP Qualifiche 2026-11-28T09:50:00.000Z TV8 diretta 2026-11-28T09:50:00.000Z",
-        "Moto3 Qualifiche 2026-11-28T11:45:00.000Z TV8 diretta 2026-11-28T11:45:00.000Z",
-        "Moto2 Qualifiche 2026-11-28T12:40:00.000Z TV8 diretta 2026-11-28T12:40:00.000Z",
-        "MotoGP Sprint 2026-11-28T14:00:00.000Z TV8 diretta 2026-11-28T14:00:00.000Z"
-      ]
-    },
-    {
-      "fonte": "OA Sport",
-      "titolo": "A che ora la MotoGP su TV8 oggi, GP Valencia 2026: programma qualifiche e Sprint in chiaro",
-      "url": "https://www.oasport.it/2026/11/a-che-ora-la-motogp-su-tv8-oggi-gp-valencia-2026-programma-qualifiche-e-sprint-in-chiaro/",
-      "gp": "GP Valencia",
-      "serie": "motogp",
-      "sessioni": [
-        "Moto3 Prove libere 2 2026-11-28T07:40:00.000Z",
-        "Moto2 Prove libere 2 2026-11-28T08:25:00.000Z",
-        "MotoGP Prove libere 2 2026-11-28T09:10:00.000Z",
-        "MotoGP Qualifiche 2026-11-28T09:50:00.000Z TV8 diretta 2026-11-28T09:50:00.000Z",
-        "Moto3 Qualifiche 2026-11-28T11:45:00.000Z TV8 diretta 2026-11-28T11:45:00.000Z",
-        "Moto2 Qualifiche 2026-11-28T12:40:00.000Z TV8 diretta 2026-11-28T12:40:00.000Z",
-        "MotoGP Sprint 2026-11-28T14:00:00.000Z TV8 diretta 2026-11-28T14:00:00.000Z"
       ]
     },
     {

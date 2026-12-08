@@ -1,6 +1,86 @@
 {
-  "aggiornato": "2026-12-08T03:57:04.984Z",
+  "aggiornato": "2026-12-08T15:12:46.061Z",
   "articoli": [
+    {
+      "id": "0d7b073eea54",
+      "serie": "motogp",
+      "titolo": "Giacomo Agostini replica a Valentino Rossi: \"Parole volgari, attenti a chi invitate a cena!\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/08-9368954/giacomo_agostini_replica_a_valentino_rossi_parole_volgari_attenti_a_chi_invitate_a_cena_",
+      "fonte": "Motosprint",
+      "data": "2026-12-08T15:12:46.061Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/08/135239063-026e72d6-b7f7-43fd-a91c-d7a67603cdae.jpg",
+      "sommario": "Dopo le dure dichiarazioni del pilota di Tavullia, il 15 volte iridato ha replicato, difendendo la propria iniziativa per favorire la pace tra il Dottore e Marc Marquez"
+    },
+    {
+      "id": "79084931d346",
+      "serie": "motogp",
+      "titolo": "Valentino Rossi parla di Márquez: \"Mi avrebbero rotto i co****ni per 12 anni. Ago sempre dalla parte di Marc\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/08-9368185/valentino_rossi_parla_di_mrquez_mi_avrebbero_rotto_i_co_ni_per_12_anni_ago_sempre_dalla_parte_di_marc",
+      "fonte": "Motosprint",
+      "data": "2026-12-08T15:12:46.061Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/08/103601978-b7b05fe1-cbe2-4d4a-a532-9da59c375639.jpg",
+      "sommario": "Il Dottore: \"Quell'anno è stata un'ingiustizia sportiva incredibile che non riesco e non voglio dimenticare\""
+    },
+    {
+      "id": "347c53e197a1",
+      "serie": "f1",
+      "titolo": "Wolff svela perché i piloti di uno stesso team si fanno la guerra: \"Hanno subito un trauma\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/08-9366434/wolff_svela_perch_i_piloti_di_uno_stesso_team_si_fanno_la_guerra_hanno_subito_un_trauma",
+      "fonte": "Autosprint",
+      "data": "2026-12-08T15:12:46.061Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/08/105445333-f82df5de-d52a-450c-b0da-d701d265acc4.jpg",
+      "sommario": "Anche la stagione 2026 ha visto diversi episodi di tensione tra compagni di squadra, in particolare in Ferrari. Il boss Mercedes ha fornito una sua tesi sulle ragioni"
+    },
+    {
+      "id": "a58d01a2d001",
+      "serie": "f1",
+      "titolo": "Fuggi fuggi da Aston Martin. Via anche Krack. Alonso ha sbagliato a rinnovare?",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/08-9367827/fuggi_fuggi_da_aston_martin_via_anche_krack_alonso_ha_sbagliato_a_rinnovare_",
+      "fonte": "Autosprint",
+      "data": "2026-12-08T15:12:46.061Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/08/105217438-967c9e4d-c58c-4fa7-adfb-7470a68512ae.jpg",
+      "sommario": "Nelle ultime due stagioni il team di Silverstone ha perso diverse figure apicali a favore di un maggior spazio concesso a Newey chiamato a riportare il marchio davanti"
+    },
+    {
+      "id": "f305808d885d",
+      "serie": "sbk",
+      "titolo": "Quattro azzurre a caccia della regina Herrera: tutte le iscritte al Mondiale Femminile",
+      "link": "https://www.motosprint.it/news/sbk/2026/12/08-9367843/quattro_azzurre_a_caccia_della_regina_herrera_tutte_le_iscritte_al_mondiale_femminile",
+      "fonte": "Motosprint",
+      "data": "2026-12-08T15:12:46.061Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/07/222310494-54a60ecb-fd02-48c4-aceb-fec4925166a0.jpg",
+      "sommario": "Ponziani guida il poker tricolore con la debuttante Bruno che si aggiunge a Barale e Dal Zotto, Neila e Ramos fanno squadra per spodestare la campionessa del Mondo"
+    },
+    {
+      "id": "c41950337f18",
+      "serie": "motogp",
+      "titolo": "Agostini amaro su Rossi: \"Inviti qualcuno a cena e ti prendi anche le parolacce\"",
+      "link": "https://www.gpone.com/it/2026/12/08/motogp/agostini-amaro-su-rossi-inviti-qualcuno-a-cena-e-ti-prendi-anche-le-parolacce.html",
+      "fonte": "GPOne",
+      "data": "2026-12-08T14:13:51.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-agostini-1795441018.jpeg?itok=fMsNF42W",
+      "sommario": "In una intervista a SportMediaset in risposta al commento di Valentino Re Ago aveva immaginato di riunire attorno allo stesso tavolo lui e Marquez. La piccata risposta di Valentino ha provocato la replica del campione be"
+    },
+    {
+      "id": "809c7b755140",
+      "serie": "sbk",
+      "titolo": "Jack Miller mette il 43 sulla Yamaha R1 prima del debutto nei test Superbike a Valencia",
+      "link": "https://www.gpone.com/it/2026/12/08/wsbk/inizia-la-nuova-era-yamaha-miller-mette-il-43-sulla-r1.html",
+      "fonte": "GPOne",
+      "data": "2026-12-08T12:43:22.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/miller.jpg?itok=pSzzBXhg",
+      "sommario": "A Valencia Jack affila le armi in vista del gran debutto di domani in Superbike in sella alla Yamaha: per lui una R1 total black"
+    },
+    {
+      "id": "e15af2ac92be",
+      "serie": "sbk",
+      "titolo": "Franco Morbidelli, Jack Miller e Brad Binder al debutto in Superbike: primo test a Valencia con le moto 2027",
+      "link": "https://www.gpone.com/it/2026/12/08/wsbk/miller-morbidelli-e-binder-a-valencia-comincia-la-nuova-era-della-superbike.html",
+      "fonte": "GPOne",
+      "data": "2026-12-08T08:33:53.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/miller-morbidelli-binder.jpg?itok=zkILjWx9",
+      "sommario": "Primo assaggio della categoria per Jack, Franco e Brad nel test del 9-10 dicembre, tra gomme Michelin, freni carboceramici e benzina unica. Arenas debutta sulla Ducati di Go Eleven, Vierge su quella di Barni"
+    },
     {
       "id": "d4261f002a13",
       "serie": "sbk",
@@ -3920,86 +4000,6 @@
       "data": "2026-11-21T07:55:44.072Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/21/053508764-18edc9bc-586b-46e3-9528-219db931bf8d.jpg",
       "sommario": "Il monegasco è amareggiato dopo l'eliminazione in Q2 a Las Vegas: \"Perdiamo un secondo sui rettilinei, poi diventa difficile fare qualcosa\""
-    },
-    {
-      "id": "c048319bc9c0",
-      "serie": "motogp",
-      "titolo": "LIVE - La diretta delle Qualifiche del Gran Premio del Portogallo a Portimao",
-      "link": "https://www.gpone.com/it/2026/11/21/motogp/live-la-diretta-delle-qualifiche-del-gran-premio-del-portogallo-a-portimao.html",
-      "fonte": "GPOne",
-      "data": "2026-11-21T06:58:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-qp_0.jpg?itok=HcttgS1f",
-      "sommario": "Dopo il miglior tempo nelle prequalifiche, Alex Márquez punta alla pole davanti a Di Giannantonio e Bezzecchi. Marc non si è preso rischi ieri, mentre Martín ha conquistato la Q2 per un soffio. Alle 11:50 la battaglia pe"
-    },
-    {
-      "id": "c43c026566bc",
-      "serie": "motogp",
-      "titolo": "Pol Espargaró sostituto in corsa: “È spaventoso, è stato come lanciarsi nel vuoto”",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/pol-espargaro-sostituto-in-corsa-e-spaventoso-e-stato-come-lanciarsi-nel-vuoto.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T19:39:31.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pol-espargaro-venerdi-portimao.jpg?itok=0fd147Ge",
-      "sommario": "“Quando sai che dovrai correre ti prepari nei giorni precedenti, ma non ne ho avuto il tempo: l’ho saputo un’ora e mezza prima. È stata una situazione folle: non pensavo di correre, ero qui per DAZN”"
-    },
-    {
-      "id": "3b19d2759f22",
-      "serie": "motogp",
-      "titolo": "Martin: \"Marquez vede rischi ovunque? Lui può permettersi di essere rigido\"",
-      "link": "https://www.gpone.com/it/2026/11/20/motogp/martin-marquez-vede-rischi-ovunque-lui-puo-permettersi-di-essere-rigido.html",
-      "fonte": "GPOne",
-      "data": "2026-11-20T19:03:54.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/martin-action-portimao.jpg?itok=jILA6REz",
-      "sommario": "\"Io non mi sento pronto per vincere, mi mancano 4 decimi. Pago le conseguenze delle ultime settimane, ho male ovunque. L'incidente del 2021? Ogni volta che passo da quella curva ci ripenso\""
-    },
-    {
-      "id": "d37c6f553e8f",
-      "serie": "motogp",
-      "titolo": "Di Giannantonio veloce e sibillino: “Nelle ultime gare non c’era nulla da trovare…”",
-      "link": "https://www.motosprint.it/news/eventi/gp-portimao/2026/11/20-9313952/di_giannantonio_veloce_e_sibillino_nelle_ultime_gare_non_cera_nulla_da_trovare",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T18:56:25.271Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/20/174302597-6cd99744-b317-4393-b703-3adfed1350d9.jpeg",
-      "sommario": "Il romano chiude con il secondo tempo nel venerdì e riguardando alle ultime domeniche poco fortunate fa capire che i problemi non derivavano da lui o dalla moto"
-    },
-    {
-      "id": "05a4fa2489ba",
-      "serie": "motogp",
-      "titolo": "Morbidelli filosofo: \"La peggior giornata in pista è molto meglio della mia miglior giornata a casa\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/20-9313947/morbidelli_filosofo_la_peggior_giornata_in_pista_molto_meglio_della_mia_miglior_giornata_a_casa",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T18:56:25.271Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/20/173506854-28034ae2-6c60-4e95-b74a-d4e9710acadd.jpg",
-      "sommario": "Franco solo diciannovesimo a Portimao, ma con una fede grande così: \"Continuerò a crederci sino a Valencia: voglio sentrimi me stesso sulla moto\""
-    },
-    {
-      "id": "541bd060b369",
-      "serie": "motogp",
-      "titolo": "Il paradosso di Pedro Acosta: “Sono veloce ma non ho feeling”",
-      "link": "https://www.motosprint.it/news/eventi/gp-portimao/2026/11/20-9313946/il_paradosso_di_pedro_acosta_sono_veloce_ma_non_ho_feeling",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T18:56:25.271Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/20/172527998-83acaa49-f00a-4930-b9f1-78408343b6a5.jpg",
-      "sommario": "A Portimão il futuro compagno di Márquez chiude al 4° posto ma ammette: \"Non capisco perché non mi senta a mio agio: con il nuovo pacchetto aerodinamico, la moto è nervosa\""
-    },
-    {
-      "id": "d25b441d4102",
-      "serie": "motogp",
-      "titolo": "GP di Portimao finito per Vinales: \"Devo evitare rischi e ascoltare il mio corpo\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/20-9313699/gp_di_portimao_finito_per_vinales_devo_evitare_rischi_e_ascoltare_il_mio_corpo",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T18:56:25.271Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/20/162041133-277c0643-7482-43be-8b84-7b61ef41b8e9.jpg",
-      "sommario": "Ancora problemi alla spalla per Maverick, con Pol Espargarò a prenderne la RC16 del team Tech3"
-    },
-    {
-      "id": "937e501c911b",
-      "serie": "motogp",
-      "titolo": "Marquez al top, ma non Marc: Alex davanti a tutti nelle Practice, Bezzecchi 3°",
-      "link": "https://www.motosprint.it/news/eventi/gp-portimao/2026/11/20-9313434/marquez_al_top_ma_non_marc_alex_davanti_a_tutti_nelle_practice_bezzecchi_3",
-      "fonte": "Motosprint",
-      "data": "2026-11-20T18:56:25.271Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/20/161852224-bd7f0437-8b77-45de-8f93-a1c7d564166a.jpeg",
-      "sommario": "L’alfiere Gresini è stato il più veloce davanti a Di Giannantonio e a Marco. Sesto Marc, Martin decimo e in Q2 con il brivido, doppia caduta per Lecuona"
     }
   ]
 }
