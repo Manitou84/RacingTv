@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-09T01:22:28.822Z",
+  "aggiornato": "2026-12-09T13:09:45.768Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -921,7 +921,7 @@
           "Fabio Di Giannantonio"
         ],
         "futuro": true,
-        "letto": "2026-12-08T03:57:04.984Z"
+        "letto": "2026-12-09T13:09:45.768Z"
       },
       "2026_Malaysian_motorcycle_Grand_Prix": {
         "data": "2026-11-01",
@@ -1613,7 +1613,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-08T03:57:04.984Z"
+        "letto": "2026-12-09T13:09:45.768Z"
       }
     },
     "2026": {
@@ -1668,7 +1668,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-08T03:57:04.984Z"
+        "letto": "2026-12-09T13:09:45.768Z"
       },
       "2026_Australian_Grand_Prix": {
         "data": "2026-03-08",
@@ -2112,7 +2112,7 @@
         ],
         "sprint": [],
         "futuro": false,
-        "letto": "2026-12-09T01:22:28.822Z"
+        "letto": "2026-12-09T13:09:45.768Z"
       },
       "2026_Speedway_Grand_Prix": {
         "data": null,
@@ -2122,7 +2122,7 @@
         "podio": [],
         "sprint": [],
         "futuro": true,
-        "letto": "2026-12-08T03:57:04.984Z"
+        "letto": "2026-12-09T13:09:45.768Z"
       }
     }
   }

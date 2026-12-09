@@ -1,6 +1,96 @@
 {
-  "aggiornato": "2026-12-09T01:22:28.822Z",
+  "aggiornato": "2026-12-09T13:09:45.768Z",
   "articoli": [
+    {
+      "id": "5d3993bc7f41",
+      "serie": "motogp",
+      "titolo": "Rossi su Simoncelli: “A volte lo sogno, mi sarebbe piaciuto vederlo contro Márquez”",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/09-9369616/rossi_su_simoncelli_a_volte_lo_sogno_mi_sarebbe_piaciuto_vederlo_contro_mrquez",
+      "fonte": "Motosprint",
+      "data": "2026-12-09T13:09:45.768Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/08/203935732-af33835b-1b39-41a9-a883-77f5b3df4247.jpg",
+      "sommario": "Il nove volte iridato al Basement ricorda l'amico: \"Sarebbe stata una bella sfida perché entrambi sono aggressivi, Sic mi dice sempre che lo avrebbe fregato\""
+    },
+    {
+      "id": "928c8528588f",
+      "serie": "f1",
+      "titolo": "Test Pirelli, alla scoperta delle nuove costruzioni e mescole: più degrado nel 2027",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/09-9370409/test_pirelli_alla_scoperta_delle_nuove_costruzioni_e_mescole_pi_degrado_nel_2027",
+      "fonte": "Autosprint",
+      "data": "2026-12-09T13:09:45.768Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/09/120429556-d1abe792-3ca6-4441-9cef-85506c386338.jpg",
+      "sommario": "Il lavoro di sviluppo ha creato gomme con differenze costanti tra mescole e un degrado superiore. Due le gomme intermedie omologate, andranno prima in temperatura"
+    },
+    {
+      "id": "d4e8bbb511e3",
+      "serie": "f1",
+      "titolo": "Da Sinner ad Antonelli, il passaggio di testimone dei campioni italiani",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/09-9369762/da_sinner_ad_antonelli_il_passaggio_di_testimone_dei_campioni_italiani",
+      "fonte": "Autosprint",
+      "data": "2026-12-09T13:09:45.768Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/09/090036470-eafdd760-9111-4686-908b-9586181df2c6.jpeg",
+      "sommario": "Il giorno prima che Jannik cedesse a Zverev il numero uno ATP, Kimi conquistava con la Mercedes il suo primo Mondiale, uno \"scambio\" in cima alla vetta dello sport"
+    },
+    {
+      "id": "0ad3f4ab1952",
+      "serie": "f1",
+      "titolo": "Ella Häkkinen fa rivivere la storia: nel 2027 in F1 Academy con i colori McLaren",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/09-9369618/ella_hkkinen_fa_rivivere_la_storia_nel_2027_in_f1_academy_con_i_colori_mclaren",
+      "fonte": "Autosprint",
+      "data": "2026-12-09T13:09:45.768Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/08/212053168-9b28d0f6-f011-4ee6-8f60-badb35db71db.jpg",
+      "sommario": "Cresce il numero dei figli d'arte nelle quattro ruote e la domanda che sorge spontanea è se si meritino davvero il posto o siano semplicemente dei \"nepo baby\""
+    },
+    {
+      "id": "3f012e1fcc3b",
+      "serie": "f1",
+      "titolo": "La vendita di Cadillac diventa un caso: la F1 allerta i legali e la FIA lancia una proprosta",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/09-9369458/la_vendita_di_cadillac_diventa_un_caso_la_f1_allerta_i_legali_e_la_fia_lancia_una_proprosta",
+      "fonte": "Autosprint",
+      "data": "2026-12-09T13:09:45.768Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/09/082624933-48128882-1edc-42cc-a08b-a454a1bb9f21.jpg",
+      "sommario": "Tra il malcontento generale che si è diffuso dopo la notizia legata all'addio di TWG, è arrivata la reazione poco indulgente del presidente FIA Ben Sulayem "
+    },
+    {
+      "id": "5b17c7d5c2bf",
+      "serie": "sbk",
+      "titolo": "Valencia: Morbidelli porta al debutto il nuovo forcellone “allargato” Ducati",
+      "link": "https://www.gpone.com/it/2026/12/09/wsbk/valencia-morbidelli-porta-al-debutto-il-nuovo-forcellone-allargato-ducati.html",
+      "fonte": "GPOne",
+      "data": "2026-12-09T11:42:11.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-09-at-12-29-04-risultato.jpg?itok=3bNf6Bua",
+      "sommario": "Ecco la componente tra le più attese della Casa di Borgo Panigale, sviluppata negli ultimi mesi per ovviare alla criticità emerse nel corso della scorsa stagione"
+    },
+    {
+      "id": "809f70280d5e",
+      "serie": "sbk",
+      "titolo": "BMW M 1000 RR 2027 in pista a Valencia: il nuovo telaio riprende quello del titolo Superbike di Toprak",
+      "link": "https://www.gpone.com/it/2026/12/09/wsbk/rivoluzione-bmw-a-valencia-ecco-la-nuova-m-1000-rr.html",
+      "fonte": "GPOne",
+      "data": "2026-12-09T11:16:28.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/bmq-risultato.jpg?itok=Nb2WO3ak",
+      "sommario": "Telaio “superconcesso”, nuovo forcellone, serbatoio e codone rivisto: la Casa di Monaco sfoggia l’ultima evoluzione per Oliveira e Binder"
+    },
+    {
+      "id": "c5e0af0fac2b",
+      "serie": "motogp",
+      "titolo": "Vasco Rossi: \"Chi corre per far perdere un altro non è giustificabile tra 10 o 100 anni\"",
+      "link": "https://www.gpone.com/it/2026/12/09/motogp/vasco-rossi-chi-corre-per-far-perdere-un-altro-non-e-giustificabile-tra-10-o-100-anni.html",
+      "fonte": "GPOne",
+      "data": "2026-12-09T10:14:37.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/vasco-rossi-e-valentino-rossi.jpg?itok=LpXifGd-",
+      "sommario": "Il cantante prende le parti del Dottore: \"Capisco l'intransigenza di Valentino, gli è stato rubato un mondiale. Agostini vive sugli allori da cinquant'anni e ha sempre sofferto il successo di Valentino\""
+    },
+    {
+      "id": "60024b394c74",
+      "serie": "sbk",
+      "titolo": "LIVE Test Superbike Valencia: la diretta minuto per minuto",
+      "link": "https://www.gpone.com/it/2026/12/09/wsbk/live-test-superbike-valencia-la-diretta-minuto-per-minuto.html",
+      "fonte": "GPOne",
+      "data": "2026-12-09T06:49:31.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/live-fp1-sbk-donington-92.jpg?itok=nm-od4w2",
+      "sommario": "È già 2027 a Valencia: Morbidelli debutta sulla Ducati, V4 Miller sulla Yamaha e Binder sulla BMW. Prima volta con la Panigale anche per Vierge e Arenas in una due giorni che ci darà le prime risposte"
+    },
     {
       "id": "efc6f942d795",
       "serie": "sbk",
@@ -3910,96 +4000,6 @@
       "data": "2026-11-21T14:09:22.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/02/MotoGP/generic/motogp-start-ungheria-1771588863.jpg?itok=kKkSCcnl",
       "sommario": "Dal prossimo anno i GP partiranno alle 15, con la possibilità di slittare fino alle 16 per evitare sovrapposizioni con la Formula 1. Anche le Sprint saranno posticipate. Una scelta che rischia di penalizzare gli ascolti "
-    },
-    {
-      "id": "8d344ff1cf60",
-      "serie": "motogp",
-      "titolo": "Controlli tecnici post-gara relativi a componenti danneggiati o mancanti",
-      "link": "https://www.gpone.com/it/2026/11/21/motogp/controlli-tecnici-post-gara-relativi-a-componenti-danneggiati-o-mancanti.html",
-      "fonte": "GPOne",
-      "data": "2026-11-21T13:48:37.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/01/MotoGP/generic/ducati-aero002_0.jpg?itok=pqm-Meso",
-      "sommario": "Durante la riunione della Grand Prix Commission del 20 novembre 2026, tenutasi a Portimão, è stato approvato con effetto immediato il seguente aggiornamento regolamentare"
-    },
-    {
-      "id": "388a66dbd6ac",
-      "serie": "motogp",
-      "titolo": "Paolo Pavesio: “dell’assenza di Yamaha in Qatar parleremo dietro le quinte con MotoGP SEG”",
-      "link": "https://www.gpone.com/it/2026/11/21/motogp/pavesio-dellassenza-in-qatar-ne-parleremo-dietro-le-quinte.html",
-      "fonte": "GPOne",
-      "data": "2026-11-21T11:48:01.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/06/MotoGP/generic/paolo-pavesio.JPG?itok=nMuzT2h6",
-      "sommario": "“Ci sono aspetti che si possono chiarire e altri no. A Valencia vedrete una anticipazione di quella che sarà la moto che porteremo a Sepang”"
-    },
-    {
-      "id": "ac0c81c9e64a",
-      "serie": "motogp",
-      "titolo": "ULTIM'ORA: La sprint della MotoGP anticipata alle 15.30 ora italiana",
-      "link": "https://www.gpone.com/it/2026/11/21/motogp/ultimora-la-sprint-della-motogp-anticipata-alle-15-30.html",
-      "fonte": "GPOne",
-      "data": "2026-11-21T11:35:24.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/portimao-ambience.jpg?itok=UoXtT3YQ",
-      "sommario": "A causa della possibilità di maltempo la direzione gara ha deciso di anticipare tutte le sessioni di mezz'ora"
-    },
-    {
-      "id": "49cd2ba369c4",
-      "serie": "motogp",
-      "titolo": "VIDEO - Lo spaventoso volo di Diogo Moreira nelle qualifiche di Portimao",
-      "link": "https://www.gpone.com/it/2026/11/21/motogp/video-lo-spaventoso-volo-di-diogo-moreira-nella-qualifiche-di-portimao.html",
-      "fonte": "GPOne",
-      "data": "2026-11-21T11:08:29.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/moreira-crash-screen.JPG?itok=hfkUykbU",
-      "sommario": "Il brasiliano è stato scaraventato in aria dalla sua Honda all'uscita dell'ultima curva. Per fortuna si è rialzato senza gravi conseguenze"
-    },
-    {
-      "id": "cf926a9be159",
-      "serie": "motogp",
-      "titolo": "Alex Marquez e Aldeguer si travestono da Melandri ed Elias a Portimao",
-      "link": "https://www.gpone.com/it/2026/11/21/motogp/alex-marquez-e-aldeguer-si-travestono-da-melandri-ed-elias-a-portimao.html",
-      "fonte": "GPOne",
-      "data": "2026-11-21T09:33:50.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/gresini-fortuna.jpg?itok=rgHAJ8Dw",
-      "sommario": "FOTO - Il team Gresini celebra i suoi 30 anni con una livrea ispirata a quella usata nel 2006"
-    },
-    {
-      "id": "023a0e8723cc",
-      "serie": "f1",
-      "titolo": "Cadillac e lo sgambetto inatteso ad Herta: \"Abbiamo preferito l'esperienza\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/21-9314327/cadillac_e_lo_sgambetto_inatteso_ad_herta_abbiamo_preferito_l_esperienza",
-      "fonte": "Autosprint",
-      "data": "2026-11-21T07:55:44.072Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/21/072409020-fd1c2a96-d081-481f-a932-f1f2ed160aee.jpg",
-      "sommario": "Convinto di essersi aggiudicato il sedile del team americano grazie alla superlicenza appena ottenuta, Colton è stato scalzato da Bottas e ora il suo futuro è incerto"
-    },
-    {
-      "id": "ff67a53dad13",
-      "serie": "f1",
-      "titolo": "Vasseur ammette: \"C'era margine per fare meglio\"",
-      "link": "https://www.autosprint.it/news/formula1/f1-qualifiche/2026/11/21-9314951/vasseur_ammette_c_era_margine_per_fare_meglio",
-      "fonte": "Autosprint",
-      "data": "2026-11-21T07:55:44.072Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/21/054044511-bf7f7944-a3e9-43f0-a833-ca747a700ebb.jpg",
-      "sommario": "Il team principal del Cavallino Rampante analizza la doppia eliminazione in Q2 a Las Vegas: \"Non avevamo il passo per la pole, ma potevamo raggiungere il Q3\""
-    },
-    {
-      "id": "d3a169301c9c",
-      "serie": "f1",
-      "titolo": "Hamilton eliminato in Q2: \"Domani dovremo dare il meglio di noi\"",
-      "link": "https://www.autosprint.it/news/formula1/f1-qualifiche/2026/11/21-9314948/hamilton_eliminato_in_q2_domani_dovremo_dare_il_meglio_di_noi",
-      "fonte": "Autosprint",
-      "data": "2026-11-21T07:55:44.072Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/21/032141985-9769d57b-2369-4d6b-a734-122322c8fd86.jpg",
-      "sommario": "Il britannico della Ferrari non va oltre la dodicesima posizione. Un danno al fondo e la conseguente perdita di carico aerodinamico hanno condizionato la sua qualifica"
-    },
-    {
-      "id": "3c9f89f413fc",
-      "serie": "f1",
-      "titolo": "Russell in terza posizione: \"Una giornata molto solida\"",
-      "link": "https://www.autosprint.it/news/formula1/f1-qualifiche/2026/11/21-9314947/russell_in_terza_posizione_una_giornata_molto_solida",
-      "fonte": "Autosprint",
-      "data": "2026-11-21T07:55:44.072Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/21/053901941-6d7f318b-3303-4e93-b526-06dc41da617b.jpg",
-      "sommario": "Il britannico della Mercedes chiude alle spalle di Antonelli e Verstappen. Nonostante il rammarico per la pole mancata, guarda con fiducia alla gara"
     }
   ]
 }
