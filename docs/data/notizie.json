@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-08T15:12:46.061Z",
+  "aggiornato": "2026-12-09T01:22:28.822Z",
   "articoli": [
+    {
+      "id": "efc6f942d795",
+      "serie": "sbk",
+      "titolo": "Brad Binder sulla BMW M 1000 RR alla vigilia del debutto in Superbike a Valencia",
+      "link": "https://www.gpone.com/it/2026/12/08/wsbk/brad-binder-sulla-bmw-m-1000-rr-alla-vigilia-del-debutto-in-superbike-a-valencia.html",
+      "fonte": "GPOne",
+      "data": "2026-12-08T21:01:49.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/binder-bmw.jpg?itok=y3PfOdJe",
+      "sommario": "Il pilota sudafricano ha cominciato a prendere le misure della moto tedesca, con cui esordirà domani in Superbike. Una nuova avventura, dopo sette stagioni in MotoGP con KTM"
+    },
+    {
+      "id": "55ac1df03919",
+      "serie": "sbk",
+      "titolo": "Franco Morbidelli-Ducati V4: primo contatto a Valencia!",
+      "link": "https://www.gpone.com/it/2026/12/08/wsbk/franco-morbidelli-ducati-v4-primo-contatto-a-valencia.html",
+      "fonte": "GPOne",
+      "data": "2026-12-08T19:03:01.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-08-at-19-54-56.jpeg?itok=anfM3ib7",
+      "sommario": "Domani Franco inaugurera la nuova sfida in Superbike: intanto oggi ha iniziato a prendere le prime misure con la Panigale, sfoggiando il numero 12"
+    },
+    {
+      "id": "e4876a009bb2",
+      "serie": "motogp",
+      "titolo": "Günther Steiner, bilancio del primo anno in MotoGP: “Ho sottovalutato quanto sia importante il pilota”",
+      "link": "https://www.gpone.com/it/2026/12/08/motogp/steiner-dopo-lanno-da-rookie-in-motogp-ho-sottovalutato-limportanza-del-pilota.html",
+      "fonte": "GPOne",
+      "data": "2026-12-08T15:52:43.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/steiner-tech3.jpg?itok=0wPP2nCB",
+      "sommario": "\"E' stato del tutto nuovo per me dover gestire gli infortuni. In Formula 1 hai il pilota di riserva da chiamare, qui è tutto molto più complicato. Liberty Media? Ora comincia a fare sul serio\""
+    },
     {
       "id": "0d7b073eea54",
       "serie": "motogp",
@@ -3970,36 +4000,6 @@
       "data": "2026-11-21T07:55:44.072Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/21/053901941-6d7f318b-3303-4e93-b526-06dc41da617b.jpg",
       "sommario": "Il britannico della Mercedes chiude alle spalle di Antonelli e Verstappen. Nonostante il rammarico per la pole mancata, guarda con fiducia alla gara"
-    },
-    {
-      "id": "1bf980f75971",
-      "serie": "f1",
-      "titolo": "Verstappen in prima fila: \"La prima fila è un ottimo risultato per noi\"",
-      "link": "https://www.autosprint.it/news/formula1/f1-qualifiche/2026/11/21-9314945/verstappen_in_prima_fila_la_prima_fila_un_ottimo_risultato_per_noi",
-      "fonte": "Autosprint",
-      "data": "2026-11-21T07:55:44.072Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/21/053711072-b1f84091-d24c-4736-bd7e-a6337b3524a2.jpg",
-      "sommario": "L'olandese chiude le qualifiche al secondo posto, alle spalle di Antonelli. Dopo le difficoltà delle prove libere, la Red Bull ritrova competitività"
-    },
-    {
-      "id": "e04c6278652f",
-      "serie": "f1",
-      "titolo": "Antonelli conquista la pole ma partirà dietro: \"È stata inaspettata\"",
-      "link": "https://www.autosprint.it/news/formula1/f1-qualifiche/2026/11/21-9314943/antonelli_conquista_la_pole_ma_partir_dietro_stata_inaspettata",
-      "fonte": "Autosprint",
-      "data": "2026-11-21T07:55:44.072Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/21/053625116-05421164-5a91-4ea1-a4fe-2f8b2b15af91.jpg",
-      "sommario": " Il pilota Mercedes chiude le qualifiche davanti a tutti, ma la penalità di cinque posizioni lo farà arretrare in griglia. Resta una prestazione da ricordare"
-    },
-    {
-      "id": "39fc676bc690",
-      "serie": "f1",
-      "titolo": "Leclerc non nasconde la rabbia: \"Non ne abbiamo azzeccata una\"",
-      "link": "https://www.autosprint.it/news/formula1/f1-qualifiche/2026/11/21-9314940/leclerc_non_nasconde_la_rabbia_non_ne_abbiamo_azzeccata_una",
-      "fonte": "Autosprint",
-      "data": "2026-11-21T07:55:44.072Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/21/053508764-18edc9bc-586b-46e3-9528-219db931bf8d.jpg",
-      "sommario": "Il monegasco è amareggiato dopo l'eliminazione in Q2 a Las Vegas: \"Perdiamo un secondo sui rettilinei, poi diventa difficile fare qualcosa\""
     }
   ]
 }
