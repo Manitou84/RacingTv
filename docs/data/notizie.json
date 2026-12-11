@@ -1,6 +1,56 @@
 {
-  "aggiornato": "2026-12-10T19:58:32.558Z",
+  "aggiornato": "2026-12-11T10:01:37.780Z",
   "articoli": [
+    {
+      "id": "826f3d4efad6",
+      "serie": "f1",
+      "titolo": "F1, lo show di Milano subito sold out: presto i ticket per gli eventi gratuiti",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/11-9376059/f1_lo_show_di_milano_subito_sold_out_presto_i_ticket_per_gli_eventi_gratuiti",
+      "fonte": "Autosprint",
+      "data": "2026-12-11T10:01:37.780Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/11/094432747-2cd1d6ed-e77a-4c17-b55b-574b139384ab.jpg",
+      "sommario": "Sono andati polverizzati in poche ore (e con qualche malumore) i biglietti per F1 The Show, l'evento che si terrà a Milano a febbraio. Ma per gli appassionati ci saranno anche altri eventi collaterali"
+    },
+    {
+      "id": "6e1f2fbfc6a1",
+      "serie": "f1",
+      "titolo": "Ferrari SF-26, questione di \"prospettiva\": il futuro chiarirà la... promessa mancata",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/11-9375608/ferrari_sf-26_questione_di_prospettiva_il_futuro_chiarir_la_promessa_mancata",
+      "fonte": "Autosprint",
+      "data": "2026-12-11T10:01:37.780Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/11/090607450-050531ca-41cf-4650-bb82-84938499c8bc.jpg",
+      "sommario": "Frizzante nelle soluzioni, mirabile nelle sue speranze di primavera, poi la realtà: la SF-26 va in pensione, ma solo la \"prospettiva\" futura chiarirà la sua portata"
+    },
+    {
+      "id": "5333852cb72a",
+      "serie": "f1",
+      "titolo": "I V8 tornano in F1 dal 2030: saranno turbo da 2,1 litri e resteranno ibridi",
+      "link": "https://www.gpone.com/it/2026/12/11/formula-1/f1-finalmente-si-torna-a-ruggire-dal-2030-ritornano-i-motori-v8.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T08:18:40.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/FORMULA%201/generic/v8-engine.jpg?itok=TWt6Uajz",
+      "sommario": "Il Consiglio Mondiale della FIA approva il ritorno degli otto cilindri: motori 2.1 turbo, meno ibrido, monoposto più leggere e la volontà di restituire agli appassionati una delle componenti fondamentali dello spettacolo"
+    },
+    {
+      "id": "a8eed2caccbf",
+      "serie": "sbk",
+      "titolo": "Gonschor: “Lascio BMW avendo dato metà della mia vita: la nuova moto sarà più accessibile”",
+      "link": "https://www.gpone.com/it/2026/12/11/wsbk/gonschor-lascio-bmw-avendo-dato-meta-della-mia-vita-la-nuova-moto-sara-piu-accessibile.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T07:06:49.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-11-at-08-06-23.jpeg?itok=0eHRP7tr",
+      "sommario": "L’INTERVISTA - “La prima vittoria di Melandri l’ho vista da casa, con Toprak il momento perfetto. La M 1000 RR sarà al vertice, per me è giunta l’ora di creare nuovi ricordi in un nuovo paddock, questo è il motosport”"
+    },
+    {
+      "id": "4ca5fe285468",
+      "serie": "motogp",
+      "titolo": "Un giorno da Re: Marc Marquez alla corte di Felipe di Spagna",
+      "link": "https://www.gpone.com/it/2026/12/10/motogp/un-giorno-da-re-marc-marquez-alla-corte-di-felipe-di-spagna.html",
+      "fonte": "GPOne",
+      "data": "2026-12-10T22:55:21.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-re-felipe.jpeg?itok=j_ryXuFo",
+      "sommario": "VIDEO - Il campione è stato ricevuto in udienza al Palazzo della Zarzuela e si è presentato in moto, in sella a una Ducati Scrambler"
+    },
     {
       "id": "376db614f045",
       "serie": "motogp",
@@ -3950,56 +4000,6 @@
       "data": "2026-11-22T22:16:48.642Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/22/155739059-59a54390-7934-4c89-be16-3962922ecd51.jpg",
       "sommario": "Secondo alle spalle di Bezzecchi nel giorno del titolo iridato di Marquez, il pilota Aprilia ha lottato fino alla fine per tenere aperto il mondiale"
-    },
-    {
-      "id": "bb2a6d5a6acb",
-      "serie": "motogp",
-      "titolo": "Martin sfida Marquez: \"È il migliore dell'era MotoGP, ma il mio nome tornerà su quel trofeo\"",
-      "link": "https://www.gpone.com/it/2026/11/22/motogp/martin-sfida-marquez-e-il-migliore-dellera-motogp-ma-il-mio-nome-tornera-su-quel-trofeo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-22T17:18:47.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/martin-marquez-portimao0001.jpg?itok=1kbOZkXZ",
-      "sommario": "Jorge rende omaggio al nuovo campione del mondo, ma promette di tornare sul trono: \"Ne sono sicuro al 100%, diventerà la mia ossessione\". Dopo aver sfiorato il titolo con Aprilia, lo spagnolo guarda alla nuova avventura "
-    },
-    {
-      "id": "835cc1eafecd",
-      "serie": "motogp",
-      "titolo": "Gigi Dall'Igna: \"Ho perso dei Mondiali per colpa di Marquez, vincerne uno grazie a lui non è rubare nulla\"",
-      "link": "https://www.gpone.com/it/2026/11/22/motogp/dalligna-ho-perso-dei-mondiali-per-colpa-di-marquez-vincerne-uno-grazie-a-lui-non-e-rubare-nulla.html",
-      "fonte": "GPOne",
-      "data": "2026-11-22T17:00:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-dalligna-portimao0001.jpeg?itok=2_byGMcU",
-      "sommario": "Il direttore generale di Ducati Corse celebra il decimo titolo dello spagnolo e rivendica una scelta che aveva suscitato molte critiche: \"Non è stata una lotteria, abbiamo deciso noi di prenderlo\""
-    },
-    {
-      "id": "43433edc1dfb",
-      "serie": "motogp",
-      "titolo": "Domenicali: \"Come Marquez ce ne sono pochi, fa la differenza anche come uomo\"",
-      "link": "https://www.gpone.com/it/2026/11/22/motogp/domenicali-come-marquez-ce-ne-sono-pochi-fa-la-differenza-anche-come-uomo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-22T16:59:17.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-domenicali-titolo.jpeg?itok=c5vAPOyn",
-      "sommario": "Parla l'ad di Ducati: \"È stato il primo a non mollare e a dare a tutti la motivazione per questa rincorsa incredibile. Questa vittoria è un motivo di orgoglio per noi e per l'Italia\""
-    },
-    {
-      "id": "2dac5373edd2",
-      "serie": "motogp",
-      "titolo": "Raul Fernandez: \"Tutti vogliamo la vittoria, ma oggi non ho rotto le scatole a Martin\"",
-      "link": "https://www.gpone.com/it/2026/11/22/motogp/fernandez-tutti-vogliamo-la-vittoria-ma-oggi-non-ho-rotto-le-scatole-a-martin.html",
-      "fonte": "GPOne",
-      "data": "2026-11-22T16:53:20.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/aprilia-fernandez-portimao.jpg?itok=3WABS3KT",
-      "sommario": "\"L'ho rispettato, eravamo già al limite. Tre Aprilia sul podio, e sono il pilota indipendente con più podi, penso che in questa stagione abbiamo fatto un buon lavoro\""
-    },
-    {
-      "id": "818dbf907434",
-      "serie": "motogp",
-      "titolo": "LIVE Bar Sport alle 19:00 - Marquez, il più grande di sempre?",
-      "link": "https://www.gpone.com/it/2026/11/22/motogp/live-bar-sport-alle-19-00-marquez-il-piu-grande-di-sempre.html",
-      "fonte": "GPOne",
-      "data": "2026-11-22T16:51:25.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bar-sport-2.jpg?itok=fs3ol8WP",
-      "sommario": "Marc Márquez conquista il decimo titolo mondiale ed entra definitivamente nella leggenda. È davvero il più grande di tutti i tempi? Ne parliamo questa sera alle 19:00 con Carlo Pernat in studio, tra il trionfo di Portimã"
     }
   ]
 }
