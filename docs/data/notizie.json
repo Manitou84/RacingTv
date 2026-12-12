@@ -1,6 +1,116 @@
 {
-  "aggiornato": "2026-12-12T03:33:50.248Z",
+  "aggiornato": "2026-12-12T19:12:17.367Z",
   "articoli": [
+    {
+      "id": "4d4761aec825",
+      "serie": "f1",
+      "titolo": "La FIA boccia il ricorso McLaren, Red Bulla resta terza nel Mondiale 2026",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9379025/la_fia_boccia_il_ricorso_mclaren_red_bulla_resta_terza_nel_mondiale_2026",
+      "fonte": "Autosprint",
+      "data": "2026-12-12T19:12:17.367Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/12/144357716-dd83cd15-f6c4-461e-9d31-20850a3fccc9.jpg",
+      "sommario": "La Federazione ha respinto la richiesta di revisione della squadra Papaya, che risponde insoddisfatta: allora perché Hadjar non è stato penalizzato ad Abu Dhabi?"
+    },
+    {
+      "id": "3a774e22920f",
+      "serie": "f1",
+      "titolo": "Emerson Fittipaldi, gli 80 anni di un'icona",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9375869/emerson_fittipaldi_gli_80_anni_di_un_icona",
+      "fonte": "Autosprint",
+      "data": "2026-12-12T19:12:17.367Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/11/092025935-e2f33b74-131e-43cf-9b56-590fd2a89675.jpg",
+      "sommario": "Nato a San Paolo il 12 dicembre 1946, Emerson Fittipaldi compie 80 anni: pioniere del motorsport brasiliano, ecco la sua avventura tra vittorie, opportunità e sogni"
+    },
+    {
+      "id": "a62f045c48b3",
+      "serie": "f1",
+      "titolo": "McLaren ha venduto una F1 che (ancora) non esiste a un prezzo record",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9378664/mclaren_ha_venduto_una_f1_che_ancora_non_esiste_a_un_prezzo_record",
+      "fonte": "Autosprint",
+      "data": "2026-12-12T19:12:17.367Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/12/133622300-19b4e6aa-13fa-4326-a324-6f79db6f8313.jpg",
+      "sommario": "L'asta organizzata dal team di Woking per la MCL41 è stata un successo, malgrado la vettura venduta ancora non sia stata svelata"
+    },
+    {
+      "id": "206cb270e2df",
+      "serie": "f1",
+      "titolo": "Alpine pensa già al 2027, Briatore: \"Sarò felice solo quando saliremo sul podio\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9378124/alpine_pensa_gi_al_2027_briatore_sar_felice_solo_quando_saliremo_sul_podio",
+      "fonte": "Autosprint",
+      "data": "2026-12-12T19:12:17.367Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/11/220409217-dd749a0f-2fef-4b10-ac35-0bb003800c84.jpg",
+      "sommario": "A pochi giorni dal termine della stagione 2026, il team principal di Enstone detta già gli obiettivi per il prossimo campionato non nascondendo le proprie ambizioni"
+    },
+    {
+      "id": "97d3ad13df73",
+      "serie": "motogp",
+      "titolo": "Steiner alla ricerca di uno sponsor per Tech3: \"Dopo Red Bull staremo sulle nostre gambe\"",
+      "link": "https://www.gpone.com/it/2026/12/12/motogp/steiner-alla-ricerca-di-uno-sponsor-per-tech3-dopo-red-bull-staremo-sulle-nostre-gambe.html",
+      "fonte": "GPOne",
+      "data": "2026-12-12T18:11:04.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/steiner.jpg?itok=mZpoIfwe",
+      "sommario": "Il boss della squadra satellite di KTM è ancora alla ricerca di un title sponsor. “L’esposizione televisiva potrebbe diventare un problema. Se sei sulla moto sbagliata, questo ti crea grossi problemi”"
+    },
+    {
+      "id": "8ea3da9b5d51",
+      "serie": "motogp",
+      "titolo": "Valentino Rossi sulle doppie qualifiche: “Più spettacolo, ma maggiori rischi per i piloti”",
+      "link": "https://www.gpone.com/it/2026/12/12/motogp/valentino-rossi-sulle-doppie-qualifiche-piu-spettacolo-ma-maggiori-rischi-per-i-piloti.html",
+      "fonte": "GPOne",
+      "data": "2026-12-12T14:53:20.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/valentino-rossi-vr46.jpg?itok=Tc7UHkXa",
+      "sommario": "Vale riconosce il successo della Sprint, ma sottolinea le conseguenze. E indica Acosta, Bagnaia e Bezzecchi fra i favoriti per il titolo 2027. \"Gran parte dei migliori sono qui al Ranch\""
+    },
+    {
+      "id": "d64e28ad9e0f",
+      "serie": "motogp",
+      "titolo": "Marini e Di Giannantonio in pole alla 100 Km dei Campioni: Valentino Rossi 7°, la griglia",
+      "link": "https://www.gpone.com/it/2026/12/12/motogp/la-100-km-dei-campioni-marini-e-di-giannantonio-in-pole-position.html",
+      "fonte": "GPOne",
+      "data": "2026-12-12T13:07:34.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/100km-grid.jpg?itok=TZa1Qxh5",
+      "sommario": "Luca è il favorito: ieri ha vinto Sprint e Americana. Sullo schieramento Bezzecchi è 2° e Acosta 3°. Valentino Rossi 7° in coppia con David Alonso"
+    },
+    {
+      "id": "eaec139c5089",
+      "serie": "motogp",
+      "titolo": "Locatelli: “Miller? Non voglio alcun tipo di collaborazione in questo momento”",
+      "link": "https://www.gpone.com/it/2026/12/12/motogp/locatelli-miller-non-voglio-alcun-tipo-di-collaborazione-in-questo-momento.html",
+      "fonte": "GPOne",
+      "data": "2026-12-12T11:52:01.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/locatelli-test-valencia-2026.jpg?itok=m_PZsLCX",
+      "sommario": "“Non voglio dirgli cosa fare o non fare, anche perché ha più esperienza con le Michelin. Jack in Yamaha mette pressione, ma non mi importa. La grande differenza è che i piloti di MotoGP corrono molto più di noi”"
+    },
+    {
+      "id": "ca5a57fb28b3",
+      "serie": "motogp",
+      "titolo": "Romagnoli: “Con Martin studiavamo come battere Bagnaia, ora lo aiuterò a vincere”",
+      "link": "https://www.gpone.com/it/2026/12/12/motogp/romagnoli-con-martin-studiavamo-come-battere-bagnaia-ora-lo-aiutero-a-vincere.html",
+      "fonte": "GPOne",
+      "data": "2026-12-12T10:50:06.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/romagnoli-martin-aprilia001.jpg?itok=MCcyRwzr",
+      "sommario": "Il futuro capotecnico di Pecco in Aprilia conosce bene i segreti della sua guida: “La sua frenata in inserimento è pazzesca. Riportarlo alla vittoria varrebbe il doppio”"
+    },
+    {
+      "id": "8686d4676e6e",
+      "serie": "motogp",
+      "titolo": "Meregalli spiega le difficoltà di Yamaha nel 2026: \"Abbiamo perso tutti i dati\"",
+      "link": "https://www.gpone.com/it/2026/12/12/motogp/meregalli-spiega-le-difficolta-di-yamaha-nel-2026-abbiamo-perso-tutti-i-dati.html",
+      "fonte": "GPOne",
+      "data": "2026-12-12T10:06:43.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/meregalli.jpeg?itok=kte52Ope",
+      "sommario": "\"Anche dopo l'intero 2026, non possiamo dire di conoscere del tutto la moto col V4. Si comincerà a vedere qualcosa di quanto appreso a inizio della prossima stagione\""
+    },
+    {
+      "id": "c4d08ccee913",
+      "serie": "sbk",
+      "titolo": "Foti: \"Morbidelli ci ha sorpreso: se ritrova sorriso e fiducia può fare grandi cose\"",
+      "link": "https://www.gpone.com/it/2026/12/12/wsbk/foti-morbidelli-ci-ha-sorpreso-se-ritrova-sorriso-e-fiducia-puo-fare-grandi-cose.html",
+      "fonte": "GPOne",
+      "data": "2026-12-12T09:30:44.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-12-at-10-26-49.jpeg?itok=dmSXYk7w",
+      "sommario": "“Lui e Bulega hanno caratteristiche diverse. Il problema è che il nuovo regolamento ha tolto tantissimo a Ducati e ora gli altri si sono avvicinati”"
+    },
     {
       "id": "f957b644e1df",
       "serie": "sbk",
@@ -3890,116 +4000,6 @@
       "data": "2026-11-23T16:36:03.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-portimao-10001.jpg?itok=kUHsD3nd",
       "sommario": "Liberty Media vuole valorizzare soprattutto i titoli della classe regina, così a Portimão la Ducati ha trovato una soluzione semplice e geniale: trasformare la I e la O della maglietta celebrativa in un 1 e uno 0"
-    },
-    {
-      "id": "7aac8bfcab3c",
-      "serie": "motogp",
-      "titolo": "Pirro: “Il Gaviscon? Non era assolutamente riferito a Valentino Rossi”",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/pirro-il-gaviscon-non-era-assolutamente-riferito-a-valentino-rossi.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T15:31:48.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pirro_0.jpg?itok=zZxAtbAD",
-      "sommario": "Parla Michele: “Mi spiace per quanto ho letto sui social, è assurdo e mi domando come si possa pensare a una cosa del genere . Rossi ha fatto la storia, avvicinando milioni di persone a questo sport e creando dei campion"
-    },
-    {
-      "id": "af93b9b3fafc",
-      "serie": "sbk",
-      "titolo": "Eugene Laverty tornerà a gareggiare nel 2027: correrà nel BSB con una Ducati!",
-      "link": "https://www.gpone.com/it/2026/11/23/wsbk/eugene-laverty-riprendera-a-gareggiare-nel-2027-correra-nel-bsb-con-una-ducati.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T14:54:23.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/laverty-ducati-bsb.jpg?itok=kG5v9ZV-",
-      "sommario": "Il 40enne si rimetterà in gioco a 4 anni dal ritiro, debuttando nella Superbike britannica in sella a una delle due Panigale V4 R schierate dal team FleetSafe Ducati: “Era un’occasione che non potevo rifiutare”"
-    },
-    {
-      "id": "dcd4aa2238f9",
-      "serie": "motogp",
-      "titolo": "Marquez: \"Nessun messaggio da Tavullia, ma non me lo aspetto!\"",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/marquez-nessun-messaggio-da-tavullia-ma-non-me-lo-aspetto.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T14:43:55.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marc_1.jpg?itok=F3XjOj62",
-      "sommario": "Dopo il decimo titolo mondiale, Marc torna sul rapporto con Valentino Rossi e sulle incognite del proprio futuro: il contratto con Ducati c'è, ma la decisione dipenderà anche dalla condizione fisica e dalla motivazione"
-    },
-    {
-      "id": "c0b8760b7980",
-      "serie": "motogp",
-      "titolo": "Gran Premio di Portimao: il Bello, il Brutto e il Cattivo",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/gran-premio-di-portimao-il-bello-il-brutto-e-il-cattivo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T13:33:27.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-piscina.jpg?itok=TQU4WMkU",
-      "sommario": "Marc Marquez vince capra e cavoli. Martin lotta fino alla fine, Bezzecchi firma un successo carico di rimpianti"
-    },
-    {
-      "id": "4311f14c3864",
-      "serie": "motogp",
-      "titolo": "Le pagelle di Portimao: Marquez fa 10 nel suo GP più complicato, Bezzecchi rullo compressore, Moreira esplosivo",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9321721/le_pagelle_di_portimao_marquez_fa_10_nel_suo_gp_pi_complicato_bezzecchi_rullo_compressore_moreira_esplosivo",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T11:53:00.858Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/23/113236735-066ad405-e811-493b-b5b4-497a55224efb.jpg",
-      "sommario": "Marc chiude i giochi ma vive un weekend difficile, mentre Marco brilla ancora una volta. Martin stoico, Diogo vola ma... in tutti i sensi"
-    },
-    {
-      "id": "52d1e5931bb7",
-      "serie": "motogp",
-      "titolo": "Marc Márquez cuore blaugrana: festeggia il titolo con la 10 come Messi e Yamal",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9321621/marc_mrquez_cuore_blaugrana_festeggia_il_titolo_con_la_10_come_messi_e_yamal",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T11:53:00.858Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/23/100617652-e607711e-b055-4d68-a047-b8ab37b07334.jpg",
-      "sommario": "Il fenomeno ducatista ha sfoggiato la maglia più iconica del calcio dopo la vittoria del titolo, ripercorrendo alcuni dei giocatori più iconici della storia"
-    },
-    {
-      "id": "6eebe0fdb15c",
-      "serie": "motogp",
-      "titolo": "Lorenzo mette Marquez sopra tutti: “Ora sei il migliore della storia”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9320669/lorenzo_mette_marquez_sopra_tutti_ora_sei_il_migliore_della_storia",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T11:53:00.858Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/23/000803256-53f20223-48bb-4147-be15-de49219e31ee.jpg",
-      "sommario": "Il pentacampione con un messaggio sui social si è congratulato con Marc dopo la conquista del decimo titolo iridato, l’ottavo in MotoGP eguagliando Giacomo Agostini"
-    },
-    {
-      "id": "5f85400e4bcd",
-      "serie": "motogp",
-      "titolo": "Alex Crivillè incorona Marquez: “Mai mi sarei immaginato di vedere un pilota come te vincere dieci mondiali”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9320563/alex_crivill_incorona_marquez_mai_mi_sarei_immaginato_di_vedere_un_pilota_come_te_vincere_dieci_mondiali",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T11:53:00.858Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/23/092229087-563a83d0-3e42-404e-8e3f-ea3c28dadcd1.jpg",
-      "sommario": "Il primo iridato spagnolo della classe 500 elogia il connazionale dopo aver scritto una nuova pagina di storia del Motomondiale\n"
-    },
-    {
-      "id": "74d8c29bdac1",
-      "serie": "motogp",
-      "titolo": "La confessione di Gemma Pinto sulle vacanze con Marc",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9320671/la_confessione_di_gemma_pinto_sulle_vacanze_con_marc",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T11:53:00.858Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/23/002852398-f3bb8996-e9b5-403e-b928-ca62f8940312.jpg",
-      "sommario": "Il dieci volte campione del Mondo nelle ultime settimane aveva un solo obiettivo in mente, il titolo, tanto da proibire alla sua ragazza di programmare le ferie"
-    },
-    {
-      "id": "3d51362a77d6",
-      "serie": "motogp",
-      "titolo": "Lorenzo Gresini su Marquez: “Con Marc scritta una pagina indimenticabile della storia di Gresini Racing”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9320559/lorenzo_gresini_su_marquez_con_marc_scritta_una_pagina_indimenticabile_della_storia_di_gresini_racing",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T11:53:00.858Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/22/213438653-0fbfc782-5e3d-4c19-b460-8dc092168cc6.jpg",
-      "sommario": "In un lungo post sui social, il figlio di Fausto ricorda l’avventura nel 2024 con il campione spagnolo prima del passaggio in Ducati ufficiale\n"
-    },
-    {
-      "id": "86eab6325bc1",
-      "serie": "motogp",
-      "titolo": "Tutto quello che c’è da sapere su Valencia: l’analisi delle criticità per la MotoGP",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9320557/tutto_quello_che_c_da_sapere_su_valencia_lanalisi_delle_criticit_per_la_motogp",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T11:53:00.858Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/22/211144786-88615b2e-34df-47cf-b8a2-0ea776d01457.jpg",
-      "sommario": "Ecco tutto quello che c’è da sapere sul circuito Ricardo Tormo della omonima città spagnola, sede del ventiduesimo ed ultimo appuntamento del Motomondiale nonché gara decisiva per l’assegnazione del titolo costruttori Mo"
     }
   ]
 }
