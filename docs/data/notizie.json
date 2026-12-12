@@ -1,6 +1,76 @@
 {
-  "aggiornato": "2026-12-11T10:01:37.780Z",
+  "aggiornato": "2026-12-12T03:33:50.248Z",
   "articoli": [
+    {
+      "id": "f957b644e1df",
+      "serie": "sbk",
+      "titolo": "Aprilia all’assalto del BSB: al via con Scott Redding e Andrew Irwin nel 2027",
+      "link": "https://www.gpone.com/it/2026/12/11/wsbk/aprilia-allassalto-del-bsb-al-via-con-scott-redding-e-andrew-irwin-nel-2027.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T20:19:45.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/aprilia-bsb-2027.jpg?itok=pEcbSh2L",
+      "sommario": "La Casa di Noale tornerà a competere nel campionato britannico di Superbike con la RSV4 1100, supportando il team PBM/MET Racing in veste ufficiale"
+    },
+    {
+      "id": "891a4ec23f7c",
+      "serie": "sbk",
+      "titolo": "Jesus Torres, debutto con la Ducati V2 a Valencia a 2 decimi da Philipp Oettl",
+      "link": "https://www.gpone.com/it/2026/12/11/wsbk/torres-sorprende-al-debutto-con-la-ducati-v2-a-valencia-a-2-decimi-da-oettl.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T16:49:45.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-11-at-17-47-06.jpeg?itok=5LIbdkd8",
+      "sommario": "Inizio incoraggiante per il vincitore della Ducati V2 Future Champ con Renzi Corse, che per l’occasione è stato seguito da vicino da Pirro nel corso dell'uscita al Ricardo Tormo"
+    },
+    {
+      "id": "6035c80a58ec",
+      "serie": "sbk",
+      "titolo": "Taramasso: \"Meglio il debutto in SBK che in MotoGP per Michelin. Toprak apprezzerebbe queste gomme\"",
+      "link": "https://www.gpone.com/it/2026/12/11/wsbk/taramasso-meglio-il-debutto-in-sbk-che-in-motogp-per-michelin-toprak-apprezzerebbe-queste-gomme.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T16:43:47.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/cover-taramasso-sito.jpg?itok=hTfKmmS0",
+      "sommario": "“Morbidelli, Miller e Binder ci hanno detto che sembra di guidare una MotoGP con le gomme da pioggia. Queste Michelin sono più gentili, a fine 2027 saranno in vendita”"
+    },
+    {
+      "id": "4d0c1859a439",
+      "serie": "sbk",
+      "titolo": "Arenas dalla Supersport alla SBK: “La Ducati è più cattiva, più rigida e più potente”",
+      "link": "https://www.gpone.com/it/2026/12/11/wsbk/arenas-dalla-supersport-alla-sbk-la-ducati-e-piu-cattiva-piu-rigida-e-piu-potente.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T14:28:19.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/arenas-test-valencia.jpg?itok=IDQG5QVJ",
+      "sommario": "“Il salto è enorme, cambia tantissimo rispetto alla R9. La Panigale V4 R è un po’ più simile a una Moto2, ma è migliore in tutto. Quello che mi ha colpito di più sono la guida e la velocità”"
+    },
+    {
+      "id": "e45895c4e72b",
+      "serie": "motogp",
+      "titolo": "Manu Gonzalez: “Non c'è nulla nel mio contratto che mi impedisca di passare in MotoGP”",
+      "link": "https://www.gpone.com/it/2026/12/11/motogp/manu-gonzalez-non-ce-nulla-nel-mio-contratto-che-mi-impedisca-di-passare-in-motogp.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T14:25:29.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/09/MotoGP/generic/gonzales.jpg?itok=q11CK2Tq",
+      "sommario": "Il campione del mondo della Moto2 conferma di avere una clausola che gli consentirebbe di lasciare la categoria. Trackhouse è l'opzione più concreta, ma anche il team VR46 potrebbe rappresentare un'alternativa"
+    },
+    {
+      "id": "e5f819f68213",
+      "serie": "motogp",
+      "titolo": "Raul Fernandez verso la Ducati ufficiale nel 2027: sparisce Trackhouse dalla bio di Instagram",
+      "link": "https://www.gpone.com/it/2026/12/11/motogp/raul-fernandez-cancella-trackhouse-dalla-bio-di-instagram-ducati-manca-solo-lannuncio.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T11:08:22.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/raul.jpg?itok=iJQtYGC-",
+      "sommario": "Lo spagnolo ha rimosso dal proprio profilo social il riferimento ad Aprilia e Trackhouse. Un ulteriore indizio del suo imminente passaggio in Ducati al fianco di Pedro Acosta."
+    },
+    {
+      "id": "27d3da38490a",
+      "serie": "motogp",
+      "titolo": "MotoGP, rivoluzione anche negli orari: nel 2027 il GP scatterà alle 15",
+      "link": "https://www.gpone.com/it/2026/12/11/motogp/motogp-rivoluzione-anche-negli-orari-nel-2027-il-gp-scattera-alle-15.html",
+      "fonte": "GPOne",
+      "data": "2026-12-11T10:18:41.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/orari-mgp.jpg?itok=yxJUFINL",
+      "sommario": "La MotoGP ridisegna il programma dei weekend per andare incontro alle esigenze del pubblico. Una sfida nella sfida nell'anno del debutto delle 850cc, delle Pirelli e del primo mondiale senza Marc Marquez"
+    },
     {
       "id": "826f3d4efad6",
       "serie": "f1",
@@ -20,6 +90,56 @@
       "data": "2026-12-11T10:01:37.780Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/11/090607450-050531ca-41cf-4650-bb82-84938499c8bc.jpg",
       "sommario": "Frizzante nelle soluzioni, mirabile nelle sue speranze di primavera, poi la realtà: la SF-26 va in pensione, ma solo la \"prospettiva\" futura chiarirà la sua portata"
+    },
+    {
+      "id": "bdfefb08bbd5",
+      "serie": "motogp",
+      "titolo": "Addio appuntamento fisso, sarà una MotoGP spezzatino: 6 fasce orarie differenti in 22 GP",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/11-9376700/addio_appuntamento_fisso_sar_una_motogp_spezzatino_6_fasce_orarie_differenti_in_22_gp",
+      "fonte": "Motosprint",
+      "data": "2026-12-11T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/11/123142244-ea98bda0-4888-4c35-8c7b-85124f8ac58d.jpg",
+      "sommario": "Dalle 14 del GP di Misano, alle 20 del Qatar anche per le gare europee il nuovo orario “standard” delle 15 non varrà per tutti i Gran Premi in programma nel 2027"
+    },
+    {
+      "id": "b4924dd51074",
+      "serie": "motogp",
+      "titolo": "La polemica infinita, Agostini: \"Ho vinto più di Rossi, dovrebbe essere lui geloso di me\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/11-9375870/la_polemica_infinita_agostini_ho_vinto_pi_di_rossi_dovrebbe_essere_lui_geloso_di_me",
+      "fonte": "Motosprint",
+      "data": "2026-12-11T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/11/090406545-2df5fd39-6985-451d-8083-89de79261f95.jpg",
+      "sommario": "Il quindici volte iridato puntualizza: \"Ma l'ho sempre ammirato, gli mandavo i telegrammi quando vinceva. Vasco Rossi? Invito a cena pure lui\""
+    },
+    {
+      "id": "99e6bcffc12d",
+      "serie": "motogp",
+      "titolo": "Toni Bou: “Marquez mi reputa il più grande? Anche lui ha fatto la storia” | ESCLUSIVA",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/11-9375872/toni_bou_marquez_mi_reputa_il_pi_grande_anche_lui_ha_fatto_la_storia_esclusiva",
+      "fonte": "Motosprint",
+      "data": "2026-12-11T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/11/090507983-9a1fe489-c8eb-4d51-ae47-e390a3ac2c2f.jpg",
+      "sommario": "La leggenda del trial si è detto onorato delle parole pronunciate da Marc: “E’ incredibile che abbia parlato di me, lui è stato un grande non solo per le vittorie. Il suo annuncio mi ha stupito”"
+    },
+    {
+      "id": "8163597c3c2b",
+      "serie": "f1",
+      "titolo": "Perez e il futuro con Cadillac, ecco quando si ritirerà",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/11-9376252/perez_e_il_futuro_con_cadillac_ecco_quando_si_ritirer",
+      "fonte": "Autosprint",
+      "data": "2026-12-11T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/11/111443839-df4119ba-207a-4fce-bf6a-d3eb491b2c27.jpg",
+      "sommario": "Il messicano ha spiegato che quello con Cadillac sarà il suo ultimo contratto in Formula 1"
+    },
+    {
+      "id": "4fe527168afe",
+      "serie": "f1",
+      "titolo": "Il 2027 sarà il vero banco di prova per Antonelli. Verstappen: \"Gli sono mancati i rivali\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/11-9376243/il_2027_sar_il_vero_banco_di_prova_per_antonelli_verstappen_gli_sono_mancati_i_rivali",
+      "fonte": "Autosprint",
+      "data": "2026-12-11T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/06/193102773-7f580e35-4130-4662-bde5-1ae75f99ad7d.jpg",
+      "sommario": "Dopo aver dominato la stagione 2026, Andrea Kimi dovrà superare la difficile prova della riconferma che, ad oggi, appare tutt'altro che scontata"
     },
     {
       "id": "5333852cb72a",
@@ -3880,126 +4000,6 @@
       "data": "2026-11-23T11:53:00.858Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/22/211144786-88615b2e-34df-47cf-b8a2-0ea776d01457.jpg",
       "sommario": "Ecco tutto quello che c’è da sapere sul circuito Ricardo Tormo della omonima città spagnola, sede del ventiduesimo ed ultimo appuntamento del Motomondiale nonché gara decisiva per l’assegnazione del titolo costruttori Mo"
-    },
-    {
-      "id": "851bcf6ffbce",
-      "serie": "f1",
-      "titolo": "GP Qatar: orari TV e dove vedere la F1",
-      "link": "https://www.autosprint.it/news/formula1/f1-orari-tv/2026/11/23-9321142/gp_qatar_orari_tv_e_dove_vedere_la_f1",
-      "fonte": "Autosprint",
-      "data": "2026-11-23T11:53:00.858Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/23/084804863-9142e7f6-cf56-4976-8457-d2ac3310d8c8.jpg",
-      "sommario": "Ventunesimo appuntamento della stagione 2026 per la nuova Formula 1. Tutti gli orari di prove libere, qualifiche e gara in diretta su Sky, Now e in differita su TV8"
-    },
-    {
-      "id": "80af52f4cc02",
-      "serie": "motogp",
-      "titolo": "GP Valencia, tutti gli orari TV su Sky, NOW e TV8: Aprilia-Ducati, l'ultima sfida mondiale",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/gp-valencia-tutti-gli-orari-tv-su-sky-now-e-tv8-aprilia-ducati-lultima-sfida-mondiale.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T10:18:48.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bez-valencia.jpg?itok=KA2eEeJw",
-      "sommario": "Marquez è campione del mondo, Aprilia ha conquistato il titolo Team e ora punta a quello Costruttori contro Ducati. In Moto2 González e Guevara si giocano tutto nell'ultima gara, separati da appena 4,5 puntia"
-    },
-    {
-      "id": "cd1e6544d317",
-      "serie": "motogp",
-      "titolo": "Tutta la soddisfazione di Domenicali: \"È bello che l'era delle 1000cc si chiuda con il sigillo Ducati\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9322283/tutta_la_soddisfazione_di_domenicali_bello_che_l_era_delle_1000cc_si_chiuda_con_il_sigillo_ducati",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/23/122734486-006e8ad9-45ad-40a9-a70f-9bfb624ad6f6.jpg",
-      "sommario": "L'amministratore delegato estasiato a Portimão: \"Anche Marc si è dimostrato umano con l'errore della Sprint, ma è stato il primo a credere nella vittoria del titolo\""
-    },
-    {
-      "id": "678ce15a0df5",
-      "serie": "motogp",
-      "titolo": "Grassilli: \"Un titolo che resterà nella storia. Lavorare con Marquez è un onore\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/23-9322198/grassilli_un_titolo_che_rester_nella_storia_lavorare_con_marquez_un_onore",
-      "fonte": "Motosprint",
-      "data": "2026-11-23T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/23/120447252-c4c23e37-49f1-4da3-8d2b-fcc64e62b52e.jpg",
-      "sommario": "Il Direttore Sportivo di Ducati Corse: \"Dopo il -102 del Mugello è incredibile vincere il mondiale con una gara d'anticipo. Dopo la batosta del sabato abbiamo affrontato la domenica con più entusiasmo\""
-    },
-    {
-      "id": "fa33a9b91787",
-      "serie": "f1",
-      "titolo": "Câmara resta in Haas: non lotterà con Tsolov per il Titolo F2",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/23-9324248/cmara_resta_in_haas_non_lotter_con_tsolov_per_il_titolo_f2",
-      "fonte": "Autosprint",
-      "data": "2026-11-23T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/23/175225916-d32eced0-44e0-46a9-9ce0-371d431b570b.jpg",
-      "sommario": "Presa la decisione ufficiale sul brasilieno: resterà in F1 per accumulare esperienza, a costo di sacrificare il titolo di Campione della serie cadetta"
-    },
-    {
-      "id": "7b47627eb3e4",
-      "serie": "f1",
-      "titolo": "Wolff si gode lo show: \"Le tensioni tra Verstappen e Russell? Sono divertenti\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/23-9322287/wolff_si_gode_lo_show_le_tensioni_tra_verstappen_e_russell_sono_divertenti",
-      "fonte": "Autosprint",
-      "data": "2026-11-23T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/23/123914179-6c9b57cc-7c17-4728-a8a1-4a1d17951187.jpg",
-      "sommario": "Il paddock sembra essere dell'idea che i botta e risposta al vetriolo tra Max e George siano positivi per l'intrattenimento. Solo Steiner pare pensarla diversamente"
-    },
-    {
-      "id": "99458df55b57",
-      "serie": "motogp",
-      "titolo": "Bagnaia alla sua Ducati: “Ti ho amato follemente, regaliamoci un’ultima settimana, solo io e te”",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/bagnaia-alla-sua-ducati-ti-ho-amato-follemente-regaliamoci-unultima-settimana-solo-io-e-te.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T09:52:24.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/925296584-18650452540042463-3010565067950957893-n.jpeg?itok=FtwLgGBF",
-      "sommario": "Il giorno dopo il trionfo di Marc Marquez, Pecco pubblica un post che ripercorre tutti questi anni in sella alla Rossa in vista del gran finale di Portimao"
-    },
-    {
-      "id": "6e152ae61297",
-      "serie": "motogp",
-      "titolo": "Pirro: \"Senza Marquez non avremmo vinto il Mondiale. È stato lui a fare la differenza\"",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/pirro-senza-marquez-non-avremmo-vinto-il-mondiale-e-stato-lui-a-fare-la-differenza.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T08:51:30.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/whatsapp-image-2026-11-22-at-17-41-23.jpeg?itok=mNO3XDV7",
-      "sommario": "\"È stato Marquez a tenere in piedi la Ducati nei momenti difficili. Dopo Balaton Gigi ci disse di non mollare. Non abbiamo mai rinunciato a crederci, nulla era scontato dietro a questo trionfo\""
-    },
-    {
-      "id": "1837b967b625",
-      "serie": "motogp",
-      "titolo": "Marc Márquez, 10 titoli e bis in MotoGP con Ducati. Rigamonti: \"E' stata la più difficile\"",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/rigamonti-la-seconda-volta-la-piu-difficile-col-decimo-e-entrato-nella-storia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T07:00:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/ducati-vittoria-marc-portimao-26.jpg?itok=IKm2E-c-",
-      "sommario": "\"L'anno scorso dovevamo vincere, quest'anno ci siamo detti di viverla giorno per giorno. Lui ha commesso meno errori ed ha pagato. Una stagione meno stressante, lo stress sembra averlo messo agli altri\""
-    },
-    {
-      "id": "39261a6fd47a",
-      "serie": "motogp",
-      "titolo": "Rivola: “Marquez ha meritato il titolo, Aprilia si è confermata il team campione”",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/rivola-marquez-ha-meritato-il-titolo-aprilia-si-e-confermata-il-team-campione.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T06:55:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/rivola-aragon.jpg?itok=XXypbvB6",
-      "sommario": "“Marc ha fatto qualcosa di speciale, ma vedere l’Aprilia così forte è una grande soddisfazione. Sono ottimista per il futuro, Bezzecchi ha già trasformato gli errori di inizio anno in insegnamenti”"
-    },
-    {
-      "id": "913ee62bd408",
-      "serie": "motogp",
-      "titolo": "Pol Espargarò: “Marquez? Al posto suo sarei già alle Maldive con una caipirinha”",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/pol-espargaro-marquez-al-posto-suo-sarei-gia-alle-maldive-con-una-caipirinha.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T06:50:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez3.jpeg?itok=13FUIXC-",
-      "sommario": "“Lui ha una mentalità completamente diversa, vive sempre al limite”. Bastianini: “Marc sa come cavare sempre il ragno dal buco”. Morbidelli: “Alieno, vincere 10 titoli è impressionante, da brividi”"
-    },
-    {
-      "id": "01a93cd19a27",
-      "serie": "motogp",
-      "titolo": "GP Portimao, Jorge Martin: \"Mi è mancato un anno, sarei arrivato molto più preparato. Marquez? Il migliore\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/22-9320343/gp_portimao_jorge_martin_mi_mancato_un_anno_sarei_arrivato_molto_pi_preparato_marquez_il_migliore",
-      "fonte": "Motosprint",
-      "data": "2026-11-22T22:16:48.642Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/22/155739059-59a54390-7934-4c89-be16-3962922ecd51.jpg",
-      "sommario": "Secondo alle spalle di Bezzecchi nel giorno del titolo iridato di Marquez, il pilota Aprilia ha lottato fino alla fine per tenere aperto il mondiale"
     }
   ]
 }
