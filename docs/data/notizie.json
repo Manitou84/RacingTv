@@ -1,6 +1,106 @@
 {
-  "aggiornato": "2026-12-13T08:03:42.146Z",
+  "aggiornato": "2026-12-13T23:58:19.800Z",
   "articoli": [
+    {
+      "id": "8b903d25dc2a",
+      "serie": "motogp",
+      "titolo": "Dani Pedrosa e la paura di Marc Marquez: “Non tutto si può riparare”",
+      "link": "https://www.gpone.com/it/2026/12/13/motogp/dani-pedrosa-e-la-paura-di-marc-marquez-non-tutto-si-puo-riparare.html",
+      "fonte": "GPOne",
+      "data": "2026-12-13T16:44:00.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pedrosa-marquez.jpg?itok=uXuZrpZi",
+      "sommario": "Il tre volte campione del mondo racconta il momento in cui un pilota prende coscienza delle conseguenze permanenti degli infortuni. E spiega perché Marc è stato il più completo dei suoi avversari"
+    },
+    {
+      "id": "b86514a39617",
+      "serie": "motogp",
+      "titolo": "Marc Marquez is on fire: festa grande a Cervera...e con Ducati c'è anche una capra!",
+      "link": "https://www.gpone.com/it/2026/12/13/motogp/marc-marquez-is-on-fire-festa-grande-con-ducati-e-una-capra-a-cervera.html",
+      "fonte": "GPOne",
+      "data": "2026-12-13T13:51:39.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez4.jpg?itok=DmApoPEB",
+      "sommario": "VIDEO - Dopo essere stato ricevuto in settimana da Re Felipe VI, Marc celebra il decimo titolo a casa sua con l’affetto della propria squadra. Presenti Tardozzi e Dall’Igna"
+    },
+    {
+      "id": "a224978713e3",
+      "serie": "sbk",
+      "titolo": "Lecuona: “Miller? La realtà è che guida una Yamaha e non è pronta per vincere”",
+      "link": "https://www.gpone.com/it/2026/12/13/wsbk/lecuona-miller-la-realta-e-che-guida-una-yamaha-e-non-e-pronta-per-vincere.html",
+      "fonte": "GPOne",
+      "data": "2026-12-13T10:21:51.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/lecuona.jpg?itok=5ChPhKBx",
+      "sommario": "Parla Iker: “Jack è l’unico dei nuovi arrivati che al momento non vedo in lotta per le posizioni di vertice. Oliveira sarà molto vicino a me, ma io so che posso battere chiunque”"
+    },
+    {
+      "id": "fb2f988fb76f",
+      "serie": "motogp",
+      "titolo": "Bezzecchi su Bagnaia: “Ha già fatto “casino” quando è arrivato lunedì sera”",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/13-9379031/bezzecchi_su_bagnaia_ha_gi_fatto_casino_quando_arrivato_luned_sera",
+      "fonte": "Motosprint",
+      "data": "2026-12-13T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/12/164109863-f9b33f78-9678-4e2d-b68d-fc27e798fafe.jpg",
+      "sommario": "In occasione dell’evento “Moto d’Oro 2026” della FMI, il vice iridato 2026 ha dato il suo benvenuto al nuovo compagno di squadra in Aprilia\n"
+    },
+    {
+      "id": "4d0a29229684",
+      "serie": "f1",
+      "titolo": "Intervista ad Andrey Valerio, dal caffè con Senna alla sfida del GT4",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/13-9375493/intervista_ad_andrey_valerio_dal_caff_con_senna_alla_sfida_del_gt4",
+      "fonte": "Autosprint",
+      "data": "2026-12-13T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/11/081205366-bacec4cf-6dec-4287-b174-1d10df2323eb.jpg",
+      "sommario": "Dai rally con Wilson Fittipaldi alla fondazione della LLCA Racing, Andrey Valerio racconta 32 anni di motorsport e il progetto di tornare al volante a 50 anni\n"
+    },
+    {
+      "id": "8f060ec6e2c8",
+      "serie": "f1",
+      "titolo": "Da Schumacher a Verstappen, anche i Campioni piangono",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/13-9376608/da_schumacher_a_verstappen_anche_i_campioni_piangono",
+      "fonte": "Autosprint",
+      "data": "2026-12-13T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/13/163813461-482e8255-5f12-47b2-938b-888b64bb99cb.jpg",
+      "sommario": "Anche i piloti più imperturbabili hanno dimostrato che mostrare le proprie emozioni non è qualcosa di cui vergognarsi"
+    },
+    {
+      "id": "625a3115417f",
+      "serie": "f1",
+      "titolo": "Il campionato 2026 in numeri, le qualifiche: quanto sono state più lente le pole",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/13-9376708/il_campionato_2026_in_numeri_le_qualifiche_quanto_sono_state_pi_lente_le_pole",
+      "fonte": "Autosprint",
+      "data": "2026-12-13T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/13/163644660-f2d6da4a-8f7c-40e4-8d75-eae08fa2f168.jpg",
+      "sommario": "Il confronto con la precedente generazione di monoposto e power unit è stato in molti casi impietoso, con oscillazioni profonde a seconda della tipologia di pista"
+    },
+    {
+      "id": "56bcb53fad35",
+      "serie": "f1",
+      "titolo": "Imbarazzo al Gala FIA, Wolff sale sul palco e fa un regalo al presidente Ben Sulayem",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/13-9379886/imbarazzo_al_gala_fia_wolff_sale_sul_palco_e_fa_un_regalo_al_presidente_ben_sulayem",
+      "fonte": "Autosprint",
+      "data": "2026-12-13T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/13/162547045-4eb614a4-c7b2-46a3-9e9f-58958b181138.jpg",
+      "sommario": "Mentre tutti si aspettavano il suo discorso per aver vinto la coppa costruttori, il team principal Mercedes ha interrotto il cerimoniale per un siparietto controverso"
+    },
+    {
+      "id": "21fff5b16de7",
+      "serie": "f1",
+      "titolo": "Russell protagonista al Gala FIA, dall'alcol di Räikkönen, alla delusione del 2026",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/13-9379689/russell_protagonista_al_gala_fia_dall_alcol_di_rikknen_alla_delusione_del_2026",
+      "fonte": "Autosprint",
+      "data": "2026-12-13T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/13/162029096-b2b4ef4d-efc7-4d89-aaea-cc6d681743de.jpg",
+      "sommario": "Durante la cerimonia di premiazione per la stagione appena conclusa, George è stato protagonista di un momento diventato virale sui social"
+    },
+    {
+      "id": "149f66ac3d67",
+      "serie": "motogp",
+      "titolo": "Claudio Domenicali su Marquez “qualche anno la moto aiuta il pilota, in altri il pilota aiuta la moto”",
+      "link": "https://www.gpone.com/it/2026/12/13/motogp/claudio-domenicali-su-marquez-qualche-anno-la-moto-aiuta-il-pilota-in-altri-il-pilota-aiuta-la-moto.html",
+      "fonte": "GPOne",
+      "data": "2026-12-13T09:06:10.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-domenicali-titolo.jpeg?itok=c5vAPOyn",
+      "sommario": "Il CEO di Ducati riconosce il peso determinante dello spagnolo nella conquista del titolo. Il ritiro inatteso, la fiducia in Acosta e l'indipendenza economica della Ducati dal gruppo tedesco"
+    },
     {
       "id": "4ff64c730272",
       "serie": "motogp",
@@ -3900,106 +4000,6 @@
       "data": "2026-11-24T18:20:00.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-bradl.jpg?itok=V77_sNw4",
       "sommario": "VIDEO - A tu per tu con il nuovo coordinatore sportivo di HRC: \"non smetterò di guidare, non vedo l'ora di provare la nuova 850. La mente sta diventando sempre più importanti per i piloti\""
-    },
-    {
-      "id": "1034695e087c",
-      "serie": "sbk",
-      "titolo": "Jake Dixon torna sulla Honda CBR1000-RR nei test a Jerez, assente Somkiat Chantra",
-      "link": "https://www.gpone.com/it/2026/11/24/wsbk/jake-dixon-torna-sulla-honda-cbr1000-rr-nei-test-a-jerez-assente-somkiat-chantra.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T16:31:46.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/dixon-chantra.jpg?itok=MwwqfPNo",
-      "sommario": "Il britannico tornerà in sella alla Firblade dopo le recenti apparizioni in MotoGP in sostituzione di Mir, mentre il thailandese dovrà saltare la due giorni di test privati per sottoporsi a un intervento chirurgico"
-    },
-    {
-      "id": "9006a7e2ff7f",
-      "serie": "sbk",
-      "titolo": "Jack Miller cambia pelle: nuova Yamaha e nuovo capotecnico per il 2027",
-      "link": "https://www.gpone.com/it/2026/11/24/wsbk/jack-miller-cambia-pelle-nuova-yamaha-e-nuovo-capotecnico-per-il-2027.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T16:17:19.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/miller2.jpg?itok=koFaBQG9",
-      "sommario": "La Casa dei Tre Diapason ha sistemato tutti i tasselli per l’attesissimo debutto dell’australiano a Valencia: ecco quali saranno le novità"
-    },
-    {
-      "id": "543ac8ae98e8",
-      "serie": "motogp",
-      "titolo": "Lecuona: “Bagnaia lavora in un modo, Alex Marquez in un altro, ma la Ducati è la stessa”",
-      "link": "https://www.gpone.com/it/2026/11/24/motogp/lecuona-bagnaia-lavora-in-un-modo-alex-marquez-in-un-altro-ma-la-ducati-e-la-stessa.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T15:42:15.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/lecuona.jpg?itok=hNK2Cg-M",
-      "sommario": "“Le due GP26 sono esattamente uguali. Bulega ha detto che sono il favorito? Per me è un piacere, è in quella direzione che lavoreremo”"
-    },
-    {
-      "id": "a892489b25fd",
-      "serie": "f1",
-      "titolo": "Gran Premio del Qatar, Losail: gli orari in tv su Sky, NOW e TV8",
-      "link": "https://www.gpone.com/it/2026/11/24/formula-1/gran-premio-del-qatar-loasail-gli-orari-in-tv-su-sky-now-e-tv8.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T15:03:20.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/FORMULA%201/generic/f1-qatar.JPG?itok=nzAdhe6W",
-      "sommario": "Penultimo appuntamento stagionale per la Formula 1. Tutti i turni in diretta sulla Pay-TV, qualifiche e gara in chiaro in differita"
-    },
-    {
-      "id": "7e855b12d409",
-      "serie": "motogp",
-      "titolo": "Vinales costretto a saltare anche il GP di Valencia, lo sostituirà Espargarò",
-      "link": "https://www.gpone.com/it/2026/11/24/motogp/vinales-costretto-a-saltare-anche-il-gp-di-valencia-lo-sostituira-espargaro.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T13:11:30.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/10/MotoGP/generic/vinales-sachsenring-2.jpg?itok=h_1g047N",
-      "sommario": "Il team Tech3 ha comunicato che il recupero e la sicurezza di Maverick sono la priorità. Come a Portimao, sarà Pol e portare in pista la sua KTM"
-    },
-    {
-      "id": "35732a062723",
-      "serie": "motogp",
-      "titolo": "Valentino Rossi riceverà la Moto d'Oro 2026 a Rimini, la FMI premierà anche Nicolò Bulega",
-      "link": "https://www.gpone.com/it/2026/11/24/motogp/moto-doro-2026-valentino-rossi-e-nicolo-bulega-premiati-a-rimini-dalla-fmi.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T10:39:50.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/05/WSBK/generic/rossi.jpg?itok=2jbgXP30",
-      "sommario": "Appuntamento il 10 dicembre al teatro Galli per un evento che sarà aperto gratuitamente al pubblico. Le informazioni per ritirare i biglietti"
-    },
-    {
-      "id": "22270684ade1",
-      "serie": "motogp",
-      "titolo": "Valencia, il Gran Premio degli addi: schieramento rivoluzionato per il 2027",
-      "link": "https://www.gpone.com/it/2026/11/24/motogp/valencia-il-gran-premio-degli-addi-schieramento-rivoluzionato-per-il-2027.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T10:29:25.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/garfico-cambiamenti.jpg?itok=ZujWNjle",
-      "sommario": "Solo 5 piloti non cambieranno casacca a fine anno. Dieci quelli che inizieranno una nuova avventura, 5 quelli che andranno via e altrettanti i debuttanti"
-    },
-    {
-      "id": "840099888a9a",
-      "serie": "motogp",
-      "titolo": "Marquez non scioglie i dubbi sul futuro: \"Il prossimo anno arriverà, ci sarà un test e ne parleremo\"",
-      "link": "https://www.gpone.com/it/2026/11/24/motogp/marquez-non-scioglie-i-dubbi-sul-futuro-il-prossimo-anno-arrivera-ci-sara-un-test-e-ne-parleremo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T09:06:49.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-portimao-trionfo003.JPG?itok=_dfplTLF",
-      "sommario": "\"Lascio spazio alle interpretazioni. Ovviamente ho un contratto con Ducati. Bisogna assaporare questo mondiale. Il mondiale del 2025 lo avrei lasciato ad Alex\""
-    },
-    {
-      "id": "e0be91502299",
-      "serie": "sbk",
-      "titolo": "CFMOTO prepara lo sbarco in Superbike: Bautista nel mirino e prime wildcard nel 2027",
-      "link": "https://www.gpone.com/it/2026/11/24/wsbk/cfmoto-prepara-lo-sbarco-in-superbike-bautista-nel-mirino-e-prime-wildcard.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T08:58:46.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/cfmoto2.jpg?itok=4qCWU5Ur",
-      "sommario": "Aspar Martinez sta lavorando alacremente per allestire la squadra e Bautista sembra il principale indiziato per affiancare Matteo Ferrari nello sviluppo. Restano però alcuni nodi da sciogliere"
-    },
-    {
-      "id": "d761e678f5a8",
-      "serie": "sbk",
-      "titolo": "V2 Future Champ Ducati Academy: nel 2027 sei weekend di gara, quattro giorni di test e la tappa a Brno",
-      "link": "https://www.gpone.com/it/2026/11/23/wsbk/la-v2-future-champ-ducati-academy-alza-lasticella-per-il-2027.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T18:37:59.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/v2-future-champ-ducati.jpeg?itok=rZ9VSwP5",
-      "sommario": "Il progetto riparte con un programma ancora più ambizioso: sei Round con tappa a Brno, quattro giornate di test e un pacchetto “All Season” offerto a prezzo speciale a chi aderisce entro Natale"
     }
   ]
 }
