@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2026-12-12T19:12:17.367Z",
+  "aggiornato": "2026-12-13T08:03:42.146Z",
   "articoli": [
+    {
+      "id": "4ff64c730272",
+      "serie": "motogp",
+      "titolo": "Augusto Fernandez vince la 100 Km dei Campioni, Valentino fuori dalla Top 10",
+      "link": "https://www.gpone.com/it/2026/12/12/motogp/augusto-fernandez-vince-la-100-km-dei-campioni-valentino-fuori-dalla-top-10.html",
+      "fonte": "GPOne",
+      "data": "2026-12-12T19:41:51.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/afernandez-ranch.jpg?itok=9lFPyIUM",
+      "sommario": "Il collaudatore Yamaha si è imposto insieme a Farioli sulle coppie Marini-Di Giannantonio e Baltus-Manzi. Una caduta di Alonso costa il podio a Rossi, problemi al motore per Bezzecchi"
+    },
     {
       "id": "4d4761aec825",
       "serie": "f1",
@@ -100,6 +110,16 @@
       "data": "2026-12-12T10:06:43.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/meregalli.jpeg?itok=kte52Ope",
       "sommario": "\"Anche dopo l'intero 2026, non possiamo dire di conoscere del tutto la moto col V4. Si comincerà a vedere qualcosa di quanto appreso a inizio della prossima stagione\""
+    },
+    {
+      "id": "376fcd10c93d",
+      "serie": "f1",
+      "titolo": "Antonelli incoronato re della F1, Verstappen salta la cerimonia FIA",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9379019/antonelli_incoronato_re_della_f1_verstappen_salta_la_cerimonia_fia",
+      "fonte": "Autosprint",
+      "data": "2026-12-12T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/12/221053518-2a133715-9aa7-4e6b-85aa-9bc910245454.jpg",
+      "sommario": "A Shanghai, l'italiano ha ricevuto ufficialmente il trofeo di Campione del Mondo di Formula 1 2026, insieme a Russell giunto 3° nel Mondiale. Assente invece per motivi personali Max Verstappen"
     },
     {
       "id": "c4d08ccee913",
@@ -3980,26 +4000,6 @@
       "data": "2026-11-23T18:37:59.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/v2-future-champ-ducati.jpeg?itok=rZ9VSwP5",
       "sommario": "Il progetto riparte con un programma ancora più ambizioso: sei Round con tappa a Brno, quattro giornate di test e un pacchetto “All Season” offerto a prezzo speciale a chi aderisce entro Natale"
-    },
-    {
-      "id": "ed0d9a9ad692",
-      "serie": "motogp",
-      "titolo": "Fast By Prosecco Portimao, Pernat: “Senza Marquez la Ducati si sarebbe sognata il Mondiale!”",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/fast-by-prosecco-portimao-pernat-senza-marquez-la-ducati-si-sarebbe-sognata-il-mondiale.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T17:00:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-fast-portimao.jpg?itok=q4S0iU4p",
-      "sommario": "VIDEO - Il manager genovese celebra il decimo titolo dello spagnolo, ma esalta anche la tripletta Aprilia a PortimAo: “Oggi è probabilmente la moto migliore. Senza Marc, Ducati non avrebbe vinto il Mondiale”. E su Bezzec"
-    },
-    {
-      "id": "18d4d22cae07",
-      "serie": "motogp",
-      "titolo": "Marc Márquez, il 10 che non doveva esserci: Ducati nasconde il decimo titolo nella maglietta H1ST0RY",
-      "link": "https://www.gpone.com/it/2026/11/23/motogp/il-10-che-non-doveva-esserci-ducati-nasconde-il-decimo-titolo-di-marquez-nella-parola-history.html",
-      "fonte": "GPOne",
-      "data": "2026-11-23T16:36:03.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-portimao-10001.jpg?itok=kUHsD3nd",
-      "sommario": "Liberty Media vuole valorizzare soprattutto i titoli della classe regina, così a Portimão la Ducati ha trovato una soluzione semplice e geniale: trasformare la I e la O della maglietta celebrativa in un 1 e uno 0"
     }
   ]
 }
