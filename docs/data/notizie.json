@@ -1,6 +1,86 @@
 {
-  "aggiornato": "2026-12-13T23:58:19.800Z",
+  "aggiornato": "2026-12-14T13:07:04.941Z",
   "articoli": [
+    {
+      "id": "468b7a9c1d2d",
+      "serie": "motogp",
+      "titolo": "Valentino Rossi ed il curioso rituale per addormentarsi",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/14-9381069/valentino_rossi_ed_il_curioso_rituale_per_addormentarsi",
+      "fonte": "Motosprint",
+      "data": "2026-12-14T13:07:04.941Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/14/101027808-5adaef22-8d95-4ec9-9063-7e6dd5381586.jpg",
+      "sommario": "Il nove volte campione del mondo ha rivelato che deve sempre avere un rumore bianco per conciliare il sonno, ma è l'oggetto ad essere piuttosto particolare"
+    },
+    {
+      "id": "a016fa6043ed",
+      "serie": "f1",
+      "titolo": "F1 sempre più nelle mani delle tv a pagamento, come sta cambiando il modo di vedere i GP",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/14-9382393/f1_sempre_pi_nelle_mani_delle_tv_a_pagamento_come_sta_cambiando_il_modo_di_vedere_i_gp",
+      "fonte": "Autosprint",
+      "data": "2026-12-14T13:07:04.941Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/14/124557148-9174e211-255b-416f-ba45-e6673fe765ba.jpg",
+      "sommario": "Liberty Media alza il costo dei diritti di trasmissione e le emittenti in chiaro desistono, ma il problema non è soltanto quello e intanto si crea un monopolio"
+    },
+    {
+      "id": "b67e07de20fa",
+      "serie": "f1",
+      "titolo": "Ferrari, un altro Natale di toto-nomi: i papabili team principal dopo Vasseur",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/14-9382227/ferrari_un_altro_natale_di_toto-nomi_i_papabili_team_principal_dopo_vasseur",
+      "fonte": "Autosprint",
+      "data": "2026-12-14T13:07:04.941Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/14/120357187-6bea8729-7938-4880-98d7-e022ec0464c6.jpg",
+      "sommario": "L'azienda ha confermato la valutazione di figure esterne e interne per succedere a Vasseur, la decisione verrà presa prima dell'inizio del campionato"
+    },
+    {
+      "id": "e0914196fc11",
+      "serie": "f1",
+      "titolo": "Arrivabene, Binotto, Vasseur: tre TP in 12 anni, ecco il confronto",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/14-9380974/arrivabene_binotto_vasseur_tre_tp_in_12_anni_ecco_il_confronto",
+      "fonte": "Autosprint",
+      "data": "2026-12-14T13:07:04.941Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/14/101517185-8b0b6967-5b75-4f0e-b7ed-9b67c7cd74ec.jpg",
+      "sommario": "Uomini diversi per carattere ed estrazione sono stati chiamati ad affrontare sfide diverse: il bilancio dei tre differenti TP Ferrari negli ultimi 12 anni"
+    },
+    {
+      "id": "193f47f77a8c",
+      "serie": "f1",
+      "titolo": "Aston Martin fa marcia indietro su Ondas dopo la fronda dei dipendenti",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/14-9380196/aston_martin_fa_marcia_indietro_su_ondas_dopo_la_fronda_dei_dipendenti",
+      "fonte": "Autosprint",
+      "data": "2026-12-14T13:07:04.941Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/14/084548907-05807abc-587e-4549-9fda-73ea027f6480.jpg",
+      "sommario": "L'uscita dal team di diversi dipendenti Aston Martin in protesta con l'accordo con il produttore di droni militari (anche per Israele) ha sortito un effetto"
+    },
+    {
+      "id": "51a990550a31",
+      "serie": "f1",
+      "titolo": "Ferrari, un altro terremoto al vertice: lascia Vasseur",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/14-9380292/ferrari_un_altro_terremoto_al_vertice_lascia_vasseur",
+      "fonte": "Autosprint",
+      "data": "2026-12-14T13:07:04.941Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/14/091347717-5a5bc4e4-3414-47e5-ab78-b92ea36c573b.jpg",
+      "sommario": "Il team principal ha presentato le dimissioni alla squadra che, appena lo scorso settembre, esprimeva pubblicamente la fiducia nell'operato del tecnico"
+    },
+    {
+      "id": "99661b5ec43f",
+      "serie": "motogp",
+      "titolo": "Joan Mir: \"Il livello di fatica era così estremo da non poter aprire gli occhi\"",
+      "link": "https://www.gpone.com/it/2026/12/14/motogp/joan-mir-il-livello-di-fatica-era-cosi-estremo-da-non-poter-aprire-gli-occhi.html",
+      "fonte": "GPOne",
+      "data": "2026-12-14T11:02:14.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/mir-malesia-1793535514.jpg?itok=NmFhGM6f",
+      "sommario": "\"Si è trattato di un problema alla vista, ho compensato tutta la carriera finché non l'ho più gestito. È reversibile e sto migliorando. Da Honda un sostegno al 100%, questo li onora\""
+    },
+    {
+      "id": "954bee2670c6",
+      "serie": "f1",
+      "titolo": "Rivoluzione in Ferrari: Frederic Vasseur si dimette, l'ad Vigna team principal ad interim",
+      "link": "https://www.gpone.com/it/2026/12/14/formula-1/rivoluzione-in-ferrari-vasseur-si-dimette-lad-vigna-team-principal-ad-interim.html",
+      "fonte": "GPOne",
+      "data": "2026-12-14T10:26:36.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/FORMULA%201/generic/vasseur.jpeg?itok=oR92c4g6",
+      "sommario": "Dopo 4 anni, il manager francese lascia Maranello: \"ho deciso per ragioni personali\". Il successore sarà deciso prima dell'inizio della stagione"
+    },
     {
       "id": "8b903d25dc2a",
       "serie": "motogp",
@@ -3920,86 +4000,6 @@
       "data": "2026-11-24T18:59:53.990Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/24/131825443-187dc358-7e08-41e4-ab76-a195a9832b53.jpg",
       "sommario": "Maverick nuovamente fermo, stagione finita per lui. La RC16 del team Tech3 sarà guidata da Pol al Ricardo Tormo"
-    },
-    {
-      "id": "c646d05348cf",
-      "serie": "motogp",
-      "titolo": "Diogo Moreira nella storia del Motomondiale: ecco l’incredibile primato",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/24-9325928/diogo_moreira_nella_storia_del_motomondiale_ecco_lincredibile_primato",
-      "fonte": "Motosprint",
-      "data": "2026-11-24T18:59:53.990Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/24/121032202-dca07c3c-602d-4808-a6a1-0b3491f6281a.jpg",
-      "sommario": "Il brasiliano al debutto in MotoGP con la Honda RC213V del Team LCR nonostante il doppio zero Portimao si è laureato Rookie of the Year"
-    },
-    {
-      "id": "1ba002c875f6",
-      "serie": "motogp",
-      "titolo": "Márquez diretto: “Non mi sono arrivati i complimenti di Rossi e nemmeno me li aspetto”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/24-9323579/mrquez_diretto_non_mi_sono_arrivati_i_complimenti_di_rossi_e_nemmeno_me_li_aspetto",
-      "fonte": "Motosprint",
-      "data": "2026-11-24T18:59:53.990Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/23/154344579-8e19341e-7334-4c4d-b4fa-e3801bf29899.jpg",
-      "sommario": "Il neo-campione del mondo sul rivale: \"Ha dato tanto sia a me che al motociclismo e per questo lo rispetto. Ma non si può andare d'accordo con tutti\""
-    },
-    {
-      "id": "589cdc19833a",
-      "serie": "f1",
-      "titolo": "Nike entra nel Circus: dal 2027 al via una partnership globale",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/24-9326135/nike_entra_nel_circus_dal_2027_al_via_una_partnership_globale",
-      "fonte": "Autosprint",
-      "data": "2026-11-24T18:59:53.990Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/24/133718034-7508babb-bb47-4644-89fd-1a3245fc9387.jpeg",
-      "sommario": "Il colosso statunitense di abbigliamento diventerà partner ufficiale della Formula 1 a partire dalla prossima stagione. L’accordo coinvolgerà anche F1 Academy"
-    },
-    {
-      "id": "e408e69d9150",
-      "serie": "f1",
-      "titolo": "F1 e F2 nello stesso weekend: la norma FIA che costringe Câmara a scegliere",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/24-9325504/f1_e_f2_nello_stesso_weekend_la_norma_fia_che_costringe_cmara_a_scegliere",
-      "fonte": "Autosprint",
-      "data": "2026-11-24T18:59:53.990Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/21/211247657-20bf07d6-d8e6-4c1c-aa7a-c4b6516e2409.jpg",
-      "sommario": "Nonostante sia ancora leader del campionato di F2, Câmara dovrà rinunciare alle ultime quattro gare della stagione per proseguire la sua avventura in F1, perché?"
-    },
-    {
-      "id": "0aa6250c1685",
-      "serie": "f1",
-      "titolo": "V8 2030 \"esclusivi\": ci sarà un tetto al numero dei team clienti",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/24-9325919/v8_2030_esclusivi_ci_sar_un_tetto_al_numero_dei_team_clienti",
-      "fonte": "Autosprint",
-      "data": "2026-11-24T18:59:53.990Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/24/140148648-3938a483-84f2-4091-83a6-34dd5b1da4b0.jpg",
-      "sommario": "Il prossimo ciclo tecnico vedrà un importante cambiamento dei rapporti tra motoristi e squadre clienti, con effetti diretti anche sulle scelte decisionali"
-    },
-    {
-      "id": "570f1c1dff4b",
-      "serie": "f1",
-      "titolo": "E se Leclerc venisse mandato alla Haas? L'ipotesi impazza nel paddock",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/24-9324499/e_se_leclerc_venisse_mandato_alla_haas_l_ipotesi_impazza_nel_paddock",
-      "fonte": "Autosprint",
-      "data": "2026-11-24T18:59:53.990Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/24/092858790-b0e08f26-f847-4d64-a066-49c1d39ecc0d.jpg",
-      "sommario": "In una delle fasi più delicate degli ultimi anni della Ferrari Charles pare isolato, mentre dall'esterno Hamilton è considerato il pilota su cui puntare"
-    },
-    {
-      "id": "f5b03e819095",
-      "serie": "motogp",
-      "titolo": "Pedrosa esalta la mentalità di Marquez: “Sa che può sempre imparare e migliorare”",
-      "link": "https://www.gpone.com/it/2026/11/24/motogp/pedrosa-esalta-la-mentalita-di-marquez-sa-che-puo-sempre-imparare-e-migliorare.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T18:27:01.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pedrosa-marquez.jpg?itok=uXuZrpZi",
-      "sommario": "“Non ha dominato come in passato, ha recuperato gestendo le proprie condizioni fisiche e i rischi. Non è stato il folle che conoscevamo, che cadeva un’infinità di volte nel corso della stagione”"
-    },
-    {
-      "id": "d23823b957eb",
-      "serie": "motogp",
-      "titolo": "Bradl: \"Spero di rivedere il sorriso sul volto di Quartararo in Honda\"",
-      "link": "https://www.gpone.com/it/2026/11/24/motogp/bradl-spero-di-rivedere-il-sorriso-sul-volto-di-quartararo-in-honda.html",
-      "fonte": "GPOne",
-      "data": "2026-11-24T18:20:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-bradl.jpg?itok=V77_sNw4",
-      "sommario": "VIDEO - A tu per tu con il nuovo coordinatore sportivo di HRC: \"non smetterò di guidare, non vedo l'ora di provare la nuova 850. La mente sta diventando sempre più importanti per i piloti\""
     }
   ]
 }
