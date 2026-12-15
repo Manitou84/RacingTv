@@ -1,6 +1,126 @@
 {
-  "aggiornato": "2026-12-14T13:07:04.941Z",
+  "aggiornato": "2026-12-15T10:55:27.726Z",
   "articoli": [
+    {
+      "id": "2bfc18c4b1b7",
+      "serie": "motogp",
+      "titolo": "MotoGP, Pedrosa incorona Marquez: \"È il più completo, ha saputo imparare da tutti i suoi rivali\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/15-9383641/motogp_pedrosa_incorona_marquez_il_pi_completo_ha_saputo_imparare_da_tutti_i_suoi_rivali",
+      "fonte": "Motosprint",
+      "data": "2026-12-15T10:55:27.726Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/14/155421955-d639aef8-f534-40c3-8b54-1d67624a49b1.jpg",
+      "sommario": "L'ex pilota spagnolo ripercorre una generazione che ha segnato la storia della MotoGP, mettendo a confronto Marc con Valentino Rossi, Casey Stoner e Jorge Lorenzo"
+    },
+    {
+      "id": "8515054de67f",
+      "serie": "f1",
+      "titolo": "\"Rivali in pista ma amici fuori\", Mercedes e Red Bull fanno gli auguri a Vasseur",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/15-9384735/rivali_in_pista_ma_amici_fuori_mercedes_e_red_bull_fanno_gli_auguri_a_vasseur",
+      "fonte": "Autosprint",
+      "data": "2026-12-15T10:55:27.726Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/15/102222644-cf6d2826-3a25-4a47-9510-b81d693d597b.jpg",
+      "sommario": "Dopo l'annuncio delle dimissioni del team principal della Ferrari, le due scuderie hanno pubblicato dei post di ringraziamento a Fred Vasseur per gli anni passati insieme in pista"
+    },
+    {
+      "id": "82d2270bf28f",
+      "serie": "f1",
+      "titolo": "Massimo Rivola, l'uomo del rilancio Aprilia che potrebbe sostituire Vasseur in Ferrari",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/15-9384571/massimo_rivola_l_uomo_del_rilancio_aprilia_che_potrebbe_sostituire_vasseur_in_ferrari",
+      "fonte": "Autosprint",
+      "data": "2026-12-15T10:55:27.726Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/15/094720151-0657a419-f5bf-4b7f-b4c1-eedcde10d802.jpg",
+      "sommario": "Subito dopo le dimissioni di Frédéric Vasseur, ha iniziato a circolare il nome di Massimo Rivola come papabile nuovo team principal del Cavallino: dalla \"scoperta\" di Leclerc al rilancio di Aprilia in MotoGP, ecco chi è"
+    },
+    {
+      "id": "c66bc88b2842",
+      "serie": "f1",
+      "titolo": "Per diversi ex F1 è la soluzione. La nuova Ferrari deve davvero ripartire da Hamilton?",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/15-9384270/per_diversi_ex_f1_la_soluzione_la_nuova_ferrari_deve_davvero_ripartire_da_hamilton_",
+      "fonte": "Autosprint",
+      "data": "2026-12-15T10:55:27.726Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/14/215113013-c8fc337f-25de-4124-b01d-39fc88b73e38.jpg",
+      "sommario": "Nonostante abbia ottenuto meno del previsto e di quanto sperato, nel 2026 Lewis potrebbe aver posto le basi per diventare il nuovo punto di riferimento del team"
+    },
+    {
+      "id": "3c4e487797c2",
+      "serie": "sbk",
+      "titolo": "È già 2027! Motoxracing svela la Yamaha R1 di Rato e Smits",
+      "link": "https://www.gpone.com/it/2026/12/15/wsbk/e-gia-2027-motoxracing-svela-la-yamaha-r1-di-rato-e-smits.html",
+      "fonte": "GPOne",
+      "data": "2026-12-15T10:14:40.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/motox.jpg?itok=LoqNlFRJ",
+      "sommario": "La squadra di Sandro Carusi è stata la prima a presentarsi in vista del nuovo anno: la sfida parte da Vallelunga"
+    },
+    {
+      "id": "0d4211759cd7",
+      "serie": "sbk",
+      "titolo": "Kayla Yaakov motociclista dell’anno AMA 2026: è la prima donna sul podio della Daytona 200",
+      "link": "https://www.gpone.com/it/2026/12/15/wsbk/kayla-yaakov-motociclista-dellanno-in-america.html",
+      "fonte": "GPOne",
+      "data": "2026-12-15T09:53:55.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/kayla-yaakov-moty-2026.jpg?itok=fi34yf7J",
+      "sommario": "La giovane 19enne è stata la vincitrice dell’ambito premio. Intanto, dal paddock Superbike, un altro pilota sbarca negli States"
+    },
+    {
+      "id": "d0239d60a2a8",
+      "serie": "motogp",
+      "titolo": "Marquez: \"Da Pedrosa ho imparato a guidare, da Lorenzo a insistere, da Rossi a vincere\"",
+      "link": "https://www.gpone.com/it/2026/12/15/motogp/marquez-da-pedrosa-ho-imparato-a-guidare-da-lorenzo-a-insistere-da-rossi-a-vincere.html",
+      "fonte": "GPOne",
+      "data": "2026-12-15T09:49:34.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marc.jpg?itok=fKMqAv6Z",
+      "sommario": "Il dieci volte campione del mondo racconta l'eredità sportiva dei suoi più grandi rivali, ripercorre la propria carriera e svela i retroscena del ritiro: cinque mesi di diplopia, due anni di contratto già firmati e una p"
+    },
+    {
+      "id": "51d7a0037e6d",
+      "serie": "motogp",
+      "titolo": "Jorge Lorenzo: \"Il Mondiale 2015 l'ho meritato. La coppa è lì e ci resterà per sempre\"",
+      "link": "https://www.gpone.com/it/2026/12/15/motogp/jorge-lorenzo-il-mondiale-2015-lho-meritato-la-coppa-e-li-e-ci-restera-per-sempre.html-0",
+      "fonte": "GPOne",
+      "data": "2026-12-15T09:21:38.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/lorenzo-cover.jpg?itok=py6nqLrX",
+      "sommario": "Il maiorchino torna sulla polemica con Valentino Rossi e rivendica la legittimità del suo titolo. Poi analizza il trionfo di Marquez nel 2026, gli errori dell'Aprilia e le prospettive della MotoGP con le 850"
+    },
+    {
+      "id": "3b87391cb4cc",
+      "serie": "motogp",
+      "titolo": "Ducati, fatta per Raul Fernandez: il retroscena dei 10 milioni chiesti da Trackhouse",
+      "link": "https://www.gpone.com/it/2026/12/14/motogp/ducati-fatta-per-raul-fernandez-il-retroscena-dei-10-milioni-chiesti-da-trackhouse.html",
+      "fonte": "GPOne",
+      "data": "2026-12-14T16:47:16.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-valencia003-1796386958.jpg?itok=gSi3GyUi",
+      "sommario": "Il madrileno affiancherà Pedro Acosta per le prossime due stagioni. L'intera operazione costerebbe comunque meno del contratto di Marc Marquez"
+    },
+    {
+      "id": "81e0785bd057",
+      "serie": "motogp",
+      "titolo": "Massimo Rivola, da Aprilia alla Ferrari? È tra i candidati a sostituire Vasseur",
+      "link": "https://www.gpone.com/it/2026/12/14/motogp/suonano-le-sirene-ferrari-per-rivola-aprilia-trema.html",
+      "fonte": "GPOne",
+      "data": "2026-12-14T14:14:56.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/rivola-mugello.jpeg?itok=v_QYZwzd",
+      "sommario": "Le dimissioni di Vasseur aprono la corsa alla successione a Maranello. L'AD di Aprilia Racing è tra i candidati più interessanti, mentre le piste Horner e Coletta presentano diverse complicazioni"
+    },
+    {
+      "id": "ea3c46d45920",
+      "serie": "motogp",
+      "titolo": "Ora è ufficiale: dal 2027 paddock separati tra MotoGP e Moto2/Moto3",
+      "link": "https://www.gpone.com/it/2026/12/14/motogp/ora-e-ufficiale-dal-2027-paddock-separati-tra-motogp-e-moto2moto3.html",
+      "fonte": "GPOne",
+      "data": "2026-12-14T13:22:03.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/paddock-divisi.jpg?itok=A2LX0HfK",
+      "sommario": "Come anticipato da GPOne lo scorso settembre, la classe regina avrà un paddock esclusivo. I team delle categorie minori hanno ricevuto la comunicazione ufficiale: cambierà anche il sistema di accesso con i pass"
+    },
+    {
+      "id": "71e79967b8f9",
+      "serie": "sbk",
+      "titolo": "Jorge Navarro e Scott Ogden dal Motomondiale al British Supersport: correranno con Triumph nel 2027",
+      "link": "https://www.gpone.com/it/2026/12/14/wsbk/scott-ogden-e-jorge-navarro-in-british-supersport-nuova-sfida-con-triumph-nel-2027.html",
+      "fonte": "GPOne",
+      "data": "2026-12-14T13:18:55.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/ogden-navarro-ptr-xmt-racing.jpg?itok=ouP2Snt9",
+      "sommario": "L’inglese e lo spagnolo salutano il Mondiale per andare in cerca di rilancio nella Supersport britannica. Saranno entrambi in sella a una Street Triple 765 RS schierata da PTR XMT Racing"
+    },
     {
       "id": "468b7a9c1d2d",
       "serie": "motogp",
@@ -80,6 +200,46 @@
       "data": "2026-12-14T10:26:36.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/FORMULA%201/generic/vasseur.jpeg?itok=oR92c4g6",
       "sommario": "Dopo 4 anni, il manager francese lascia Maranello: \"ho deciso per ragioni personali\". Il successore sarà deciso prima dell'inizio della stagione"
+    },
+    {
+      "id": "47661ac5f39e",
+      "serie": "motogp",
+      "titolo": "Aprilia sull'attenti: e se il dopo-Vasseur in Ferrari fosse Rivola?",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/14-9383544/aprilia_sull_attenti_e_se_il_dopo-vasseur_in_ferrari_fosse_rivola_",
+      "fonte": "Motosprint",
+      "data": "2026-12-14T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/14/153846650-0902e861-c3c6-4919-817f-10131a477264.jpg",
+      "sommario": "La Ferrari cerca un team principal e riaprire la porta al manager romagnolo protagonista con l’Aprilia, in passato a lungo DS della Scuderia, potrebbe essere la soluzione\n "
+    },
+    {
+      "id": "2c7327f86b02",
+      "serie": "f1",
+      "titolo": "I Jalisse tornano a Sanremo. Com’era la Formula 1 quando vinsero nel 1997?",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/14-9382836/i_jalisse_tornano_a_sanremo_comera_la_formula_1_quando_vinsero_nel_1997_",
+      "fonte": "Autosprint",
+      "data": "2026-12-14T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/14/143656818-23314989-6ee5-438d-936f-872c8eaf3388.jpeg",
+      "sommario": "30 anni dopo \"Fiumi di parole\", il duo torna in gara all’Ariston. All’epoca la Williams vinceva il Mondiale, la Ferrari di Schumacher veniva squalificata e non solo"
+    },
+    {
+      "id": "6723b44721ea",
+      "serie": "f1",
+      "titolo": "Vasseur, fine di un (altro) ciclo: Fred ha mai capito la Ferrari?",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/14-9382556/vasseur_fine_di_un_altro_ciclo_fred_ha_mai_capito_la_ferrari_",
+      "fonte": "Autosprint",
+      "data": "2026-12-14T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/14/144451933-047ee2c4-7827-4b52-be5f-4bc46951ac34.jpg",
+      "sommario": "L'ostinazione nel non parlare italiano, i \"nemici\" fuori dal team, la pressione: Vasseur ha mai capito la Ferrari? Alla fine, però, contano sempre e solo i risultati"
+    },
+    {
+      "id": "97797cff336d",
+      "serie": "f1",
+      "titolo": "La profezia di Ecclestone: lo dissi a Vasseur, attento ai piloti!",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/14-9382834/la_profezia_di_ecclestone_lo_dissi_a_vasseur_attento_ai_piloti_",
+      "fonte": "Autosprint",
+      "data": "2026-12-14T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/14/140225502-c7d29da0-f6c4-4d85-a64a-1fe5312b5876.jpg",
+      "sommario": "Dietro le dimissioni del team principal, secondo Bernie Ecclestone, ci sarebbe il tentativo dei piloti di cambiare leader. E su Horner dà un consiglio a Elkann"
     },
     {
       "id": "8b903d25dc2a",
@@ -3840,166 +4000,6 @@
       "data": "2026-11-25T21:53:50.639Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/25/154008811-d26072a6-9dab-4489-b1f1-076f526bbe21.jpg",
       "sommario": "Il 15 volte iridato lancia una proposta di riappacificazione tra Valentino e Marc: \"Li invito a Bergamo, offro la cena con lo champagne e chiudiamo la storia\"."
-    },
-    {
-      "id": "b58b8035f467",
-      "serie": "motogp",
-      "titolo": "Valentino Rossi e il consiglio a Kimi Antonelli: “Era disperato”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/25-9330191/valentino_rossi_e_il_consiglio_a_kimi_antonelli_era_disperato",
-      "fonte": "Motosprint",
-      "data": "2026-11-25T21:53:50.639Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/25/134323080-bf4f2e8a-055e-4213-b4cb-56c5c29b496b.jpg",
-      "sommario": "Il Dottore racconta un aneddoto risalente a Imola 2025 nel suo libro: \"Devi imparare a dire di no: spesso ti salva, anche a costo di sembrare uno stronzo\""
-    },
-    {
-      "id": "5a05be139f42",
-      "serie": "motogp",
-      "titolo": "Aprilia tra due fuochi a Valencia: tra il primo titolo Costruttori in MotoGP e la lotta interna",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/25-9329202/aprilia_tra_due_fuochi_a_valencia_tra_il_primo_titolo_costruttori_in_motogp_e_la_lotta_interna",
-      "fonte": "Motosprint",
-      "data": "2026-11-25T21:53:50.639Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/25/114229771-e73b6ebd-fc2b-419d-beec-99f431f32616.jpg",
-      "sommario": "La Casa veneta si giocherà il Costruttori contro Ducati e arriva in Spagna con 9 punti di vantaggio. Martín e Bezzecchi, allo stesso tempo, sono separati da 2 punti per il 2° posto tra i piloti"
-    },
-    {
-      "id": "8af573b5da3f",
-      "serie": "f1",
-      "titolo": "Budget cap, la FIA notifica due violazioni: sanzioni per Williams e Alpine",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/25-9331683/budget_cap_la_fia_notifica_due_violazioni_sanzioni_per_williams_e_alpine",
-      "fonte": "Autosprint",
-      "data": "2026-11-25T21:53:50.639Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/25/170605418-f8237a1a-117e-4d51-8218-dd0587f026bd.jpg",
-      "sommario": "Le due scuderia hanno raggiunto un accordo con la FIA dopo che sono state rilevate violazioni diverse, in un caso anche di superamento del tetto di spesa"
-    },
-    {
-      "id": "2a09bfa9712d",
-      "serie": "f1",
-      "titolo": "Verstappen, GTA 6 senza segreti: 40 ore di gioco nel week end di Las Vegas",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/25-9329736/verstappen_gta_6_senza_segreti_40_ore_di_gioco_nel_week_end_di_las_vegas",
-      "fonte": "Autosprint",
-      "data": "2026-11-25T21:53:50.639Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/25/131207912-bfd2170a-1ae7-4917-8c1b-20581f0cb46f.jpg",
-      "sommario": "Max ha rivelato durante una diretta Twitch (sempre impegnato con l'ultimo titolo di GTA) di aver completato l'80% delle missioni nel fine settimana di Las Vegas"
-    },
-    {
-      "id": "1041363a10f6",
-      "serie": "motogp",
-      "titolo": "Beirer: \"Acosta ha estratto il massimo da KTM, superando ogni sfida in tempi brevissimi\"",
-      "link": "https://www.gpone.com/it/2026/11/25/motogp/beirer-acosta-ha-superato-il-massimo-superando-ogni-sfida-in-tempi-brevissimi.html",
-      "fonte": "GPOne",
-      "data": "2026-11-25T18:35:46.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/ktm.jpg?itok=rnkehiUx",
-      "sommario": "KTM saluta Acosta e Binder in vista del finale di Valencia: \"Brad ha rappresentato il metodo e lo spirito della nostra azienda\""
-    },
-    {
-      "id": "c58b9a743002",
-      "serie": "sbk",
-      "titolo": "Alex Lowes e Bimota comandano la prima giornata di test a Jerez, 2° Locatelli",
-      "link": "https://www.gpone.com/it/2026/11/25/wsbk/alex-lowes-e-bimota-comandano-la-prima-giornata-di-test-a-jerez-2deg-locatelli.html",
-      "fonte": "GPOne",
-      "data": "2026-11-25T17:15:30.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/alex-lowes-jerez.jpg?itok=DtxWGJND",
-      "sommario": "Il britannico mette tutti in fila scendendo sotto al muro dell’1’40”. Terza e quinta piazza per le Honda di Dixon e Rea, separate dalla Kawasaki di Gerloff. Seguono Bassani e van der Mark"
-    },
-    {
-      "id": "64edead5eda7",
-      "serie": "motogp",
-      "titolo": "ULTIM'ORA: Bagnaia salta anche Valencia, addio amaro alla Ducati",
-      "link": "https://www.gpone.com/it/2026/11/25/motogp/ultimora-bagnaia-salta-anche-valencia-addio-amaro-alla-ducati.html",
-      "fonte": "GPOne",
-      "data": "2026-11-25T16:06:11.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pecco.jpg?itok=BBG-Vj91",
-      "sommario": "Non ci sarà un'ultimo ballo tra Pecco Bagnaia e la Ducati a Valencia, l'ultimo controllo medico non è andato secondo i piani e Iker Lecuona dovrà sostituirlo nuovamente"
-    },
-    {
-      "id": "5d5fb638a884",
-      "serie": "motogp",
-      "titolo": "Simoncelli elogia Marquez: “Mi sarebbe piaciuto vedere Marc lottare contro Marco”",
-      "link": "https://www.gpone.com/it/2026/11/25/motogp/simoncelli-elogia-marquez-mi-sarebbe-piaciuto-vedere-marc-lottare-contro-marco.html",
-      "fonte": "GPOne",
-      "data": "2026-11-25T13:57:39.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/simoncelli-qatar.jpg?itok=dNO6E1sP",
-      "sommario": "“Un altro avrebbe lasciato dopo l’incidente in Indonesia, lui invece è tornato e sta facendo qualcosa di incredibile: corre con un braccio e lascia tutti indietro. Acosta sarà il futuro”"
-    },
-    {
-      "id": "2dd52a3af1dd",
-      "serie": "f1",
-      "titolo": "Alonso, il ritiro non è una questione d'età: \"Non vedo piloti superiori in pista\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/25-9327690/alonso_il_ritiro_non_una_questione_d_et_non_vedo_piloti_superiori_in_pista",
-      "fonte": "Autosprint",
-      "data": "2026-11-25T12:25:36.725Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/25/083520497-268d6f9a-c36e-4181-84cb-2a78494f14d0.jpg",
-      "sommario": "Fernando parla dell'impegno alla Dakar e della necessità di una stagione in F1 ad alto livello prima di decidere il ritiro: è un dovere nei confronti della carriera"
-    },
-    {
-      "id": "b3440b5c495a",
-      "serie": "f1",
-      "titolo": "A Las Vegas record di sorpassi in gara, ma Albon contesta: \"È stato un GP noioso\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/25-9327675/a_las_vegas_record_di_sorpassi_in_gara_ma_albon_contesta_stato_un_gp_noioso",
-      "fonte": "Autosprint",
-      "data": "2026-11-25T12:25:36.725Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/25/082739771-08e3a71e-36d2-4a9f-bb07-14b523462972.jpg",
-      "sommario": "Le oltre 300 manovre effettuate hanno esaltato tifosi, vertici dello sport e il boss Mercedes Wolff. Opposta invece, la reazione di alcuni piloti tra cui Verstappen"
-    },
-    {
-      "id": "6335b43465af",
-      "serie": "sbk",
-      "titolo": "All'attacco di Jerez: test SBK \"utile\" per la rivoluzione 2027",
-      "link": "https://www.motosprint.it/news/sbk/2026/11/25-9328390/all_attacco_di_jerez_test_sbk_utile_per_la_rivoluzione_2027",
-      "fonte": "Motosprint",
-      "data": "2026-11-25T12:25:36.725Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/25/090910962-4d836f9d-99ec-4302-aa5a-76930392a637.jpg",
-      "sommario": "Nonostante sia fuori dal prossimo calendario mondiale, l'Angel Nieto è tracciato attendibile per provare gomme Michelin, freni Brembo, benzina unica e un BoP sempre più invadente"
-    },
-    {
-      "id": "3f9aefc23857",
-      "serie": "motogp",
-      "titolo": "Dall'Igna: \"Questo titolo è un calice di vino pregiato. Marquez rasenta la perfezione\"",
-      "link": "https://www.gpone.com/it/2026/11/25/motogp/dalligna-questo-titolo-e-un-calice-di-vino-pregiato-marquez-rasenta-la-perfezione.html",
-      "fonte": "GPOne",
-      "data": "2026-11-25T11:00:54.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/dalligna-marquez.jpeg?itok=1JEhBmrU",
-      "sommario": "\"I miei complimenti ai nostri avversari per avere alzato l'asticella. Questo Mondiale appartiene a tutta la squadra, Marc un fenomeno rinato\""
-    },
-    {
-      "id": "7b4e10a175c7",
-      "serie": "motogp",
-      "titolo": "Giacomo Agostini prova a mettere pace tra Rossi e Marquez: \"Li invito a cena e offro io\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/25-9331272/giacomo_agostini_prova_a_mettere_pace_tra_rossi_e_marquez_li_invito_a_cena_e_offro_io",
-      "fonte": "Motosprint",
-      "data": "2026-11-25T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/25/154008811-d26072a6-9dab-4489-b1f1-076f526bbe21.jpg",
-      "sommario": "Il 15 volte iridato lancia una proposta di riappacificazione tra Valentino e Marc: \"Li invito a Bergamo, offro la cena con lo champagne e chiudiamo la storia\"."
-    },
-    {
-      "id": "70d403d40607",
-      "serie": "motogp",
-      "titolo": "Martin dice addio ad Aprilia: \"Facciamo in modo che l'ultimo GP sia speciale\"",
-      "link": "https://www.gpone.com/it/2026/11/25/motogp/martin-dice-addio-ad-aprilia-facciamo-in-modo-che-lultimo-gp-sia-speciale.html",
-      "fonte": "GPOne",
-      "data": "2026-11-25T09:09:40.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/03/MotoGP/generic/martin-viso-1774553318.jpg?itok=ujTZHKN5",
-      "sommario": "Per Jorge sarà l'ultimo weekend con la moto di Noale prima di passare alla Yamaha. Bezzecchi: \"Chiudiamo al meglio questa stagione e poi inizierà il 2027\""
-    },
-    {
-      "id": "5649277d42a9",
-      "serie": "motogp",
-      "titolo": "MotoGP, Ducati-Aprilia: a Valencia l'ultima battaglia per il Mondiale Marche",
-      "link": "https://www.gpone.com/it/2026/11/25/motogp/motogp-ducati-aprilia-a-valencia-lultima-battaglia-per-il-mondiale-marche.html",
-      "fonte": "GPOne",
-      "data": "2026-11-25T07:00:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/aprilia-ducati-marche.jpg?itok=flOIrgqz",
-      "sommario": "Nove punti separano le due Case italiane, con 37 ancora a disposizione. Ducati rischia di perdere un titolo che conquista ininterrottamente dal 2020, mentre Aprilia potrebbe centrare una storica doppietta dopo il Mondial"
-    },
-    {
-      "id": "28d16433c7e8",
-      "serie": "motogp",
-      "titolo": "Niente da fare per Vinales: Espargarò lo sostituisce anche nel GP di Valencia",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/24-9325991/niente_da_fare_per_vinales_espargar_lo_sostituisce_anche_nel_gp_di_valencia",
-      "fonte": "Motosprint",
-      "data": "2026-11-24T18:59:53.990Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/24/131825443-187dc358-7e08-41e4-ab76-a195a9832b53.jpg",
-      "sommario": "Maverick nuovamente fermo, stagione finita per lui. La RC16 del team Tech3 sarà guidata da Pol al Ricardo Tormo"
     }
   ]
 }
