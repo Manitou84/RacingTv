@@ -1,6 +1,56 @@
 {
-  "aggiornato": "2026-12-15T10:55:27.726Z",
+  "aggiornato": "2026-12-16T04:55:10.467Z",
   "articoli": [
+    {
+      "id": "a8e47f94a388",
+      "serie": "motogp",
+      "titolo": "Marquez ignora Rossi: “Parli chi vuole del 2015, io sono qui per festeggiare”",
+      "link": "https://www.gpone.com/it/2026/12/15/motogp/marquez-ignora-rossi-parli-chi-vuole-del-2015-io-sono-qui-per-festeggiare.html",
+      "fonte": "GPOne",
+      "data": "2026-12-15T18:49:36.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/cover-marc-sito.jpg?itok=9tBCO5s-",
+      "sommario": "A Bologna Marc Marquez racconta i retroscena del ritiro e scommette ancora su Ducati nell'era delle 850cc. Indica Dovizioso come il rivale più ostico e allontana l'ipotesi di un futuro da collaudatore"
+    },
+    {
+      "id": "edd7f3a25c8c",
+      "serie": "motogp",
+      "titolo": "Bulega: “Chiedere solo un consiglio a Marquez è poco: vorrei stare un mese con lui”",
+      "link": "https://www.gpone.com/it/2026/12/15/motogp/bulega-chiedere-solo-un-consiglio-a-marquez-e-poco-vorrei-stare-un-mese-con-lui.html",
+      "fonte": "GPOne",
+      "data": "2026-12-15T17:23:24.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/bulega-test-valencia.jpg?itok=0Im_v5lj",
+      "sommario": "“Vorrei fargli 200 domande per migliorare il più possibile. In MotoGP porterò la mentalità che ho avuto quest’anno in Superbike. La 850? È una moto più normale della 1000, posso guidarla in modo più istintivo”"
+    },
+    {
+      "id": "9fbdc0e7fe9d",
+      "serie": "motogp",
+      "titolo": "Domenicali: \"Il ritiro di Marquez complicato e inatteso, ma il rapporto è solido\"",
+      "link": "https://www.gpone.com/it/2026/12/15/motogp/domenicali-il-ritiro-di-marquez-complicato-e-inatteso-ma-il-rapporto-e-solido.html",
+      "fonte": "GPOne",
+      "data": "2026-12-15T17:20:15.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/domenicali-marquez.jpg?itok=CaYWoEKy",
+      "sommario": "\"Marquez-Bulega? L'impresa più grande è quella di Marc: 51% a 49%. Siamo in super ottimi rapporti e abbiamo trovato una soluzione consensuale, che ci consentirà di essere felici assieme”."
+    },
+    {
+      "id": "3b4994516a15",
+      "serie": "motogp",
+      "titolo": "Honda chiude il 2026 con due giorni di test a Sepang con Aleix Espargaró",
+      "link": "https://www.gpone.com/it/2026/12/15/motogp/motogp-honda-al-lavoro-a-sepang-per-due-giorni-di-test.html",
+      "fonte": "GPOne",
+      "data": "2026-12-15T12:25:25.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/sepang-honda-test-motogp.jpeg?itok=FziGBwpu",
+      "sommario": "Continua il lavoro di Honda in preparazione alla stagione MotoGP 2027, in pista con il proprio collaudatore Aleix Espargaro a Sepang per una due giorni di test"
+    },
+    {
+      "id": "6d9db1209945",
+      "serie": "motogp",
+      "titolo": "Due operazioni all'avambraccio desto per Guevara: ai test di Sepang sarà al 100%",
+      "link": "https://www.gpone.com/it/2026/12/15/motogp/due-operazione-allavambraccio-desto-per-guevara-ai-test-di-sepang-sara-al-100.html",
+      "fonte": "GPOne",
+      "data": "2026-12-15T11:45:21.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/guevara-operazione.jpeg?itok=lrkXRjyH",
+      "sommario": "Intervento programmato per il pilota del team Pramac che aveva sofferto di sindrome compartimentale nelle ultime gare dell'anno"
+    },
     {
       "id": "2bfc18c4b1b7",
       "serie": "motogp",
@@ -52,6 +102,96 @@
       "sommario": "La squadra di Sandro Carusi è stata la prima a presentarsi in vista del nuovo anno: la sfida parte da Vallelunga"
     },
     {
+      "id": "c9d5c2565698",
+      "serie": "motogp",
+      "titolo": "Bulega a Campioni in Festa: \"Che figata vincere nel Centenario, ora ho fame per la MotoGP\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/15-9386475/bulega_a_campioni_in_festa_che_figata_vincere_nel_centenario_ora_ho_fame_per_la_motogp",
+      "fonte": "Motosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/15/170455632-a4ebe21b-f335-4d8a-bda5-34e0056f9843.jpg",
+      "sommario": "Il campione del mondo della SBK a Bologna: \"Vincere quest'anno era importantissimo per Ducati: ora conosco poco la nuova 850, ma ho tanta voglia di dimostrare\""
+    },
+    {
+      "id": "c06c1792bbcd",
+      "serie": "motogp",
+      "titolo": "Andrea Scanzi difende Rossi: \"Valentino ha più ragione che torto e ha avuto due palle così a mostrarsi fragile\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/15-9386019/andrea_scanzi_difende_rossi_valentino_ha_pi_ragione_che_torto_e_ha_avuto_due_palle_cos_a_mostrarsi_fragile",
+      "fonte": "Motosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/15/145806427-aec45387-eaa1-48ce-a89a-17b26102d13c.jpg",
+      "sommario": "Il giornalista del Fatto Quotidiano, esperto ed appasionato di moto e motorsport, ha analizzato la vicenda del 2015 partendo dalle parole del Dottore al Basement di Gazzoli: \"Secondo me ha molta più ragione che torto\"\n"
+    },
+    {
+      "id": "4de6cd4a94e9",
+      "serie": "motogp",
+      "titolo": "Marco Materazzi categorico sulla vicenda del 2015: \"Tutti sappiamo cosa ha fatto la banda spagnola\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/15-9386133/marco_materazzi_categorico_sulla_vicenda_del_2015_tutti_sappiamo_cosa_ha_fatto_la_banda_spagnola",
+      "fonte": "Motosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/15/151058146-11320776-c535-4ae8-b84f-fe17169e319e.jpg",
+      "sommario": "L'ex difensore dell'Inter e della Nazionale, campione del mondo nel 2006 e grande amico di Valentino, torna sulla controversia con Marc Marquez\n"
+    },
+    {
+      "id": "6aefb775b22b",
+      "serie": "motogp",
+      "titolo": "Lorenzo interviene a muso duro sul 2015: \"Rossi? Era da bandiera nera. Non mi segue più su Instagram\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/15-9384286/lorenzo_interviene_a_muso_duro_sul_2015_rossi_era_da_bandiera_nera_non_mi_segue_pi_su_instagram",
+      "fonte": "Motosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/15/081108313-0246de66-5519-4667-9ad7-3d880793a83a.jpg",
+      "sommario": "Il maiorchino difende il suo quinto Mondiale: \"Ho fatto più punti, vinto più gare, conquistato più pole position e giri veloci. Che senso ha parlare di un campionato già assegnato?\""
+    },
+    {
+      "id": "7bf9815b7834",
+      "serie": "f1",
+      "titolo": "Fuori dalla Formula 1, ancora in pista. Dove sono oggi gli ex titolari?",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/15-9384942/fuori_dalla_formula_1_ancora_in_pista_dove_sono_oggi_gli_ex_titolari_",
+      "fonte": "Autosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/15/114918991-add3e700-a169-4037-9729-dd4edfea9fed.jpeg",
+      "sommario": "Da Schumacher ed Ericsson passando per de Vries, ma c'è anche chi cerca ancora un nuovo programma di gare per continuare la sua carriera"
+    },
+    {
+      "id": "72b4c27a3def",
+      "serie": "f1",
+      "titolo": "Hamilton ringrazia Vasseur: \"Per sempre grato, mi ha portato lui in Ferrari\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/15-9386128/hamilton_ringrazia_vasseur_per_sempre_grato_mi_ha_portato_lui_in_ferrari",
+      "fonte": "Autosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/15/150617681-368ac296-0cab-4760-b064-a4332c4e7da2.jpg",
+      "sommario": "Il pilota della Ferrari ha voluto ringraziare pubblicamente Fred Vasseur, ricordando i campionati di Formula 3 e GP2 vinti insieme"
+    },
+    {
+      "id": "58123338f3ff",
+      "serie": "f1",
+      "titolo": "Zak Brown scrive al popolo McLaren e rilancia: \"Puntiamo alla Tripla Corona\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/15-9386122/zak_brown_scrive_al_popolo_mclaren_e_rilancia_puntiamo_alla_tripla_corona",
+      "fonte": "Autosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/15/135738749-426188fa-d678-469e-b106-44b07e14efa3.jpg",
+      "sommario": "Al termine di una stagione ricca di alti e bassi, il CEO del team di Woking esalta i suoi piloti e alza la posta in gioco in vista del 2027"
+    },
+    {
+      "id": "c3d86ab2c32d",
+      "serie": "f1",
+      "titolo": "Verstappen punta a vincere tutte le gare endurance, ma ne esclude una: \"È pericolosa\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/15-9385749/verstappen_punta_a_vincere_tutte_le_gare_endurance_ma_ne_esclude_una_pericolosa",
+      "fonte": "Autosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/15/121233839-714050db-b39f-488b-a3dd-546af0826c34.jpg",
+      "sommario": "Già attivo nelle gare di durata, il pilota Red Bull svela i propri piani per il futuro mettendo però dei paletti al suo impegno extra F1 a causa dell'esempio di Piquet Sr"
+    },
+    {
+      "id": "e339062a3934",
+      "serie": "f1",
+      "titolo": "Clay Regazzoni, questione di cuore: il ricordo a 20 anni dalla scomparsa",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/15-9385311/clay_regazzoni_questione_di_cuore_il_ricordo_a_20_anni_dalla_scomparsa",
+      "fonte": "Autosprint",
+      "data": "2026-12-15T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/15/120603578-f6c78807-75c5-4e1c-bda2-5ff444571771.jpg",
+      "sommario": "Venti anni fa se ne andava Clay Regazzoni, vittima di un incidente stradale: ecco il ricordo di un pilota che ha caratterizzato e segnato un'epoca intramontabile "
+    },
+    {
       "id": "0d4211759cd7",
       "serie": "sbk",
       "titolo": "Kayla Yaakov motociclista dell’anno AMA 2026: è la prima donna sul podio della Daytona 200",
@@ -76,6 +216,16 @@
       "serie": "motogp",
       "titolo": "Jorge Lorenzo: \"Il Mondiale 2015 l'ho meritato. La coppa è lì e ci resterà per sempre\"",
       "link": "https://www.gpone.com/it/2026/12/15/motogp/jorge-lorenzo-il-mondiale-2015-lho-meritato-la-coppa-e-li-e-ci-restera-per-sempre.html-0",
+      "fonte": "GPOne",
+      "data": "2026-12-15T09:21:38.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/lorenzo-cover.jpg?itok=py6nqLrX",
+      "sommario": "Il maiorchino torna sulla polemica con Valentino Rossi e rivendica la legittimità del suo titolo. Poi analizza il trionfo di Marquez nel 2026, gli errori dell'Aprilia e le prospettive della MotoGP con le 850"
+    },
+    {
+      "id": "8f410b574a93",
+      "serie": "motogp",
+      "titolo": "Jorge Lorenzo: \"Il Mondiale 2015 l'ho meritato. La coppa è lì e ci resterà per sempre\"",
+      "link": "https://www.gpone.com/it/2026/12/15/motogp/jorge-lorenzo-il-mondiale-2015-lho-meritato-la-coppa-e-li-e-ci-restera-per-sempre.html",
       "fonte": "GPOne",
       "data": "2026-12-15T09:21:38.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/lorenzo-cover.jpg?itok=py6nqLrX",
@@ -3850,156 +4000,6 @@
       "data": "2026-11-26T14:29:11.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bagnaia_0.jpg?itok=aZC-H4YC",
       "sommario": "Da Claudio Domenicali a Davide Tardozzi, da Christian Gabarrini ai meccanici, tutti gli uomini della Rossa hanno voluto salutare Pecco con un toccante video. Gigi Dall'Igna fatica a trattenere l'emozione durante la lettu"
-    },
-    {
-      "id": "d2c4014635ad",
-      "serie": "motogp",
-      "titolo": "Bastianini: \"Quello con KTM è stato un capitolo turbolento, ma sono cresciuto\"",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/bastianini-quello-con-ktm-e-stato-un-capitolo-turbolento-ma-sono-cresciuto.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T14:07:25.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bastianini_0.jpg?itok=AeJWVscE",
-      "sommario": "\"Purtroppo lo scorso anno ho commesso l'errore di concentrarmi troppo sul risultato. Sono curioso per martedì, non sarà però facile assemblare tutto in una giornata\""
-    },
-    {
-      "id": "ed9602091770",
-      "serie": "motogp",
-      "titolo": "Bezzecchi: “Gli alti e bassi ci sono in ogni sport. A volte vinci, altre impari”",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/bezzecchi-gli-alti-e-bassi-ci-sono-in-ogni-sport-a-volte-vinci-altre-impari.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T13:47:46.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bezzecchi-portogallo-venerdi.jpg?itok=mOVuKywl",
-      "sommario": "“L’importante è trarre il lato positivo da ogni cosa. Io e Martin lotteremo duramente per il 2° posto in campionato, ma non lo faccio per i soldi. Mi mancherà guidare la 1000, ha un posto speciale nel mio cuore”"
-    },
-    {
-      "id": "2efcb9efacbf",
-      "serie": "motogp",
-      "titolo": "Doppio impegno per Marco Bezzecchi a Valencia: titolo costruttori e 2° posto alla portata",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/26-9333692/doppio_impegno_per_marco_bezzecchi_a_valencia_titolo_costruttori_e_2_posto_alla_portata",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T13:29:32.905Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/26/130830836-6f854466-5701-4ebc-966c-fa87a6acedb6.jpg",
-      "sommario": "Il romagnolo è reduce dalla vittoria di Portimão, in quello che è stato il suo miglior weekend del 2026: \"Contento di essere di nuovo in pista, ma c'è anche fermento per le nuove 850\""
-    },
-    {
-      "id": "8a8dfaba59be",
-      "serie": "motogp",
-      "titolo": "Ritorno e addio: Joan Mir a Valencia prima di salire sulla Ducati di Gresini Racing",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/26-9332492/ritorno_e_addio_joan_mir_a_valencia_prima_di_salire_sulla_ducati_di_gresini_racing",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T13:29:32.905Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/26/093419746-6c445edc-32ac-49a5-ab05-ea7533bf2774.jpeg",
-      "sommario": "Il maiorchino vivrà l'ultimo weekend della carriera da pilota HRC al termine di una stagione costellata da problemi fisici. Il focus, ovviamente, è sul primo approccio con la Desmosedici"
-    },
-    {
-      "id": "5c51cfd19581",
-      "serie": "motogp",
-      "titolo": "Da GTA V a GTA VI, 13 anni di MotoGP: Rossi è ancora davanti, ma Marquez lo bracca da vicino",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/26-9331380/da_gta_v_a_gta_vi_13_anni_di_motogp_rossi_ancora_davanti_ma_marquez_lo_bracca_da_vicino",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T13:29:32.905Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/25/155815942-cc58c174-0ea6-40c7-938c-0246dc38168f.jpg",
-      "sommario": "Nel 2013 il campione di Tavullia guidava la classifica delle vittorie in top class con 80 successi, mentre Marquez era a quota 6. Ecco la situazione tredici anni dopo"
-    },
-    {
-      "id": "e947ea6dc754",
-      "serie": "f1",
-      "titolo": "Brignone e il desiderio di un’ultima gara, come Grosjean dopo il Bahrain",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/26-9332677/brignone_e_il_desiderio_di_unultima_gara_come_grosjean_dopo_il_bahrain",
-      "fonte": "Autosprint",
-      "data": "2026-11-26T13:29:32.905Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/26/104830148-a95955e8-9957-48ef-a5de-d7a790fded31.jpg",
-      "sommario": "Dalla caduta ai due ori di Milano Cortina, fino al ritiro. Il desiderio di un’ultima partenza ricorda quello di Romain Grosjean dopo l’incidente del Bahrain"
-    },
-    {
-      "id": "ef7adcac4d0c",
-      "serie": "f1",
-      "titolo": "Mercato piloti, deciso il futuro di Bearman nel 2027",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/26-9332410/mercato_piloti_deciso_il_futuro_di_bearman_nel_2027",
-      "fonte": "Autosprint",
-      "data": "2026-11-26T13:29:32.905Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/26/093930505-765e8fac-997a-4131-8a00-e0063028bba4.jpg",
-      "sommario": "Un'altra tessera della griglia va al proprio posto e l'inglese sarà un osservatore interessato di quanto accadrà in Ferrari la prossima stagione, orizzonte 2028"
-    },
-    {
-      "id": "0a2ee6afd0c5",
-      "serie": "f1",
-      "titolo": "F1 senza cuore: i circuiti inutili di India e Vietnam, l'ospedale abbattuto in Rwanda",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/26-9331792/f1_senza_cuore_i_circuiti_inutili_di_india_e_vietnam_l_ospedale_abbattuto_in_rwanda",
-      "fonte": "Autosprint",
-      "data": "2026-11-26T13:29:32.905Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/26/091120323-89981fa3-18d4-42ab-b11f-dd7b8b0c23d5.jpg",
-      "sommario": "Per i propri interessi il Circus ha spesso dimostrato di non avere pietà e pure il suo ritorno in Africa programmato per il 2030 sta facendo discutere"
-    },
-    {
-      "id": "16d59dbc9a19",
-      "serie": "f1",
-      "titolo": "Vettel: era una Ferrari a cui mancavano coraggio ed efficienza",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/26-9331993/vettel_era_una_ferrari_a_cui_mancavano_coraggio_ed_efficienza",
-      "fonte": "Autosprint",
-      "data": "2026-11-26T13:29:32.905Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/26/090547281-9b7966d1-2f94-4ef1-ae09-d4f38c6a0a88.jpg",
-      "sommario": "Sebastian ricorda gli anni delle rincorse tecniche continue su Mercedes. Un coraggio a innovare tornato con il progetto e lo sviluppo 2026 ma non è bastato"
-    },
-    {
-      "id": "418ff27cb83d",
-      "serie": "motogp",
-      "titolo": "Lecuona: “È stato più bello festeggiare il titolo MotoGP che quello Superbike”",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/lecuona-e-stato-piu-bello-festeggiare-il-titolo-motogp-che-quello-superbike.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T13:23:57.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/lecuona_0.jpg?itok=QT2ZfVgm",
-      "sommario": "“Con la Ducati fatico nei circuiti veloci e nei cambi di direzione. Quando devo fidarmi maggiormente della moto, lasciandola correre, mi manca ancora un po' di fiducia”"
-    },
-    {
-      "id": "723fd9e67d6a",
-      "serie": "motogp",
-      "titolo": "Di Giannantonio: \"KTM? L'importante è non avere aspettative e pregiudizi\"",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/di-giannantonio-ktm-limportante-e-non-avere-aspettative-e-pregiudizi.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T12:43:35.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/diggia4.jpg?itok=c7ude4Ap",
-      "sommario": "\"Con le 850 torneremo a uno stile di guida simile alle moto del passato, ma la MotoGP deve essere estrema\""
-    },
-    {
-      "id": "c2fa893d6dbb",
-      "serie": "motogp",
-      "titolo": "Luca Marini: “Senna Agius? Potrà darci più consigli di quanti noi ne daremo a lui”",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/luca-marini-senna-agius-potra-darci-piu-consigli-di-quanti-noi-ne-daremo-a-lui.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T12:25:53.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marini-portimao.jpg?itok=T5BPsmn2",
-      "sommario": "“Sarà positivo dividere il box con un pilota che conosce già bene le Pirelli. Il triennio in Honda è stato fantastico. Mi sono sempre sentito ascoltato, ma che poi abbiano fatto ciò che ho detto è un’altra cosa”"
-    },
-    {
-      "id": "651cc1f486bf",
-      "serie": "motogp",
-      "titolo": "Pedrosa: \"Marquez poteva distruggere cinque moto e poi vincere. Io non potevo permettermelo\"",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/pedrosa-marquez-poteva-distruggere-cinque-moto-e-poi-vincere-io-non-potevo-permettermelo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T11:03:11.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pedrosa-marquez-cover001.jpg?itok=5JFCeBvC",
-      "sommario": "Dani racconta i due opposti approcci alle gare, il coraggio di Marc in frenata e la rivalità interna al team Repsol Honda, dove il primo avversario era il compagno di squadra"
-    },
-    {
-      "id": "b103a905ee50",
-      "serie": "motogp",
-      "titolo": "Epilogo amaro: Bagnaia non correrà l’ultima gara con la Ducati a Valencia",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/25-9331364/epilogo_amaro_bagnaia_non_correr_lultima_gara_con_la_ducati_a_valencia",
-      "fonte": "Motosprint",
-      "data": "2026-11-25T21:53:50.639Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/25/155403275-66e65f3f-0133-478d-b5a6-8554666c3984.jpg",
-      "sommario": "Pecco è stato dichiarato unfit e non prenderà parte a quello che sarebbe stato il suo ultimo weekend con la Rossa prima del passaggio in Aprilia. Al suo posto ci sarà nuovamente Lecuona"
-    },
-    {
-      "id": "815bc0024992",
-      "serie": "motogp",
-      "titolo": "Giacomo Agostini prova a fare pace tra Rossi e Marquez: \"Li invito a cena e offro io\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/25-9331272/giacomo_agostini_prova_a_fare_pace_tra_rossi_e_marquez_li_invito_a_cena_e_offro_io",
-      "fonte": "Motosprint",
-      "data": "2026-11-25T21:53:50.639Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/25/154008811-d26072a6-9dab-4489-b1f1-076f526bbe21.jpg",
-      "sommario": "Il 15 volte iridato lancia una proposta di riappacificazione tra Valentino e Marc: \"Li invito a Bergamo, offro la cena con lo champagne e chiudiamo la storia\"."
     }
   ]
 }
