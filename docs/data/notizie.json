@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-16T15:45:00.837Z",
+  "aggiornato": "2026-12-16T22:51:19.997Z",
   "articoli": [
+    {
+      "id": "f74365786bf9",
+      "serie": "f1",
+      "titolo": "Ferrari, la nuova sfida si chiama SF-27: la presentazione prima dell'evento di Milano",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9388914/ferrari_la_nuova_sfida_si_chiama_sf-27_la_presentazione_prima_dell_evento_di_milano",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T22:51:19.997Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/16/161556702-9eeb2de7-02db-4528-9e48-0be44c0c9cdc.jpg",
+      "sommario": "Il team di Maranello ha annunciato il nome della sua nuova monoposto, in linea con la recente tradizione, e svela data e luogo di lancio che anticiperanno quello collettivo di Milano"
+    },
+    {
+      "id": "a3f8aa93114f",
+      "serie": "f1",
+      "titolo": "Lambiase su Max: \"Ci unisce la ricerca della perfezione\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9388721/lambiase_su_max_ci_unisce_la_ricerca_della_perfezione",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T22:51:19.997Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/16/143111145-9d8bfa6a-eee5-490e-8363-066e85b1a85f.jpg",
+      "sommario": "Dopo oltre dieci anni insieme, Max e GP si preparano a separarsi. Un rapporto costruito sulla ricerca della perfezione e su un'intesa difficile da replicare"
+    },
+    {
+      "id": "1f14d3a67a2a",
+      "serie": "motogp",
+      "titolo": "Bulega: \"Io avvantaggiato in MotoGP? Mi viene un po' da ridere\"",
+      "link": "https://www.gpone.com/it/2026/12/16/motogp/bulega-io-avvantaggiato-in-motogp-mi-viene-un-po-da-ridere.html",
+      "fonte": "GPOne",
+      "data": "2026-12-16T17:00:02.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/bulega-sito.jpg?itok=5goxCJ3i",
+      "sommario": "Il campione del mondo Superbike respinge le teorie sul suo vantaggio con le Pirelli: \"Sono completamente diverse da quelle della SBK e non mi sono cucito addosso la Ducati durante i test\"."
+    },
     {
       "id": "7893960def48",
       "serie": "motogp",
@@ -3970,36 +4000,6 @@
       "data": "2026-11-26T22:31:35.094Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/26/164435666-d366074b-b5ad-4615-9e24-5546e9441f25.jpg",
       "sommario": "Il team di Valentino ha voluto salutare in modo geniale Di Giannantonio che da martedì sarà un pilota KTM ufficiale \n"
-    },
-    {
-      "id": "cd80e2940b8b",
-      "serie": "motogp",
-      "titolo": "Martin “stregato” da GTA VI: “Lunedì ci ho giocato per 14 ore”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/26-9334808/martin_stregato_da_gta_vi_luned_ci_ho_giocato_per_14_ore",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T22:31:35.094Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/26/160444565-331d26b6-5c20-4b8e-ae14-67adc8ebc2bf.jpg",
-      "sommario": "Anche Jorge è stato tra coloro che hanno speso del tempo sul celebre videogioco: “E’ incredibile e sapere che c’è anche la mia moto mi fa venire ancora più voglia di giocare”"
-    },
-    {
-      "id": "3b16c17bf1af",
-      "serie": "motogp",
-      "titolo": "Ducati saluta Bagnaia: il commovente omaggio del team",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/26-9334725/ducati_saluta_bagnaia_il_commovente_omaggio_del_team",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T22:31:35.094Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/26/160225732-e629250f-1319-4f39-8ec3-c9ec4fcf3f9f.jpeg",
-      "sommario": "A Valencia la squadra ha realizzato un video emozionale per i propri canali social per ringraziare il pilota di Chivasso per tutto quello che ha dato\n"
-    },
-    {
-      "id": "34411322fbee",
-      "serie": "motogp",
-      "titolo": "Bastianini e l’arrivo della radio tra box e piloti: “La proveremo qui a Valencia, ma noi parliamo poco durante la gara”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/26-9334568/bastianini_e_larrivo_della_radio_tra_box_e_piloti_la_proveremo_qui_a_valencia_ma_noi_parliamo_poco_durante_la_gara",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T22:31:35.094Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/26/155011838-c5a196ee-0371-4c25-ada1-4a643a4457c2.jpg",
-      "sommario": "Enea tra l’addio a KTM ed il futuro dietro l’angolo: “Ho vissuto due anni difficili, ma che mi hanno permesso di crescere. Curioso per le gomme e la radio\"\n"
     }
   ]
 }
