@@ -1,6 +1,156 @@
 {
-  "aggiornato": "2026-12-16T04:55:10.467Z",
+  "aggiornato": "2026-12-16T15:45:00.837Z",
   "articoli": [
+    {
+      "id": "7893960def48",
+      "serie": "motogp",
+      "titolo": "Kimi Antonelli celebra la Ducati: \"Complimenti a Marquez e Bulega, è stata un'annata incredibile\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/16-9388720/kimi_antonelli_celebra_la_ducati_complimenti_a_marquez_e_bulega_stata_un_annata_incredibile",
+      "fonte": "Motosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/16/132239905-f0ef1060-a002-429f-b86b-6971d1b87983.jpg",
+      "sommario": "Il campione del mondo di Formula 1 ha mandato un videomessaggio in occasione di \"Campioni in festa\", la serata organizzata a Bologna per celebrare i successi della Casa di Borgo Panigale\n"
+    },
+    {
+      "id": "711e692b7c94",
+      "serie": "motogp",
+      "titolo": "Aprilia, è già 2027: ecco dove e quando verrà svelata la nuova MotoGP 850",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/16-9387648/aprilia_gi_2027_ecco_dove_e_quando_verr_svelata_la_nuova_motogp_850",
+      "fonte": "Motosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/16/102653188-93b41ba1-8095-4850-bb8f-3171179c8b0b.jpg",
+      "sommario": "Il team ufficiale svelerà “in casa” la moto con cui Marco Bezzecchi e la new entry Pecco Bagnaia affronteranno la stagione della rivoluzione per la top class"
+    },
+    {
+      "id": "50683348070a",
+      "serie": "f1",
+      "titolo": "Colin Chapman, 44 anni senza il genio che rivoluzionò la Formula 1",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9388323/colin_chapman_44_anni_senza_il_genio_che_rivoluzion_la_formula_1",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/16/143348098-d1ef4742-05ce-4959-b65d-a50756d1d682.jpeg",
+      "sommario": "Il 16 dicembre 1982 scompariva il fondatore della Lotus. A distanza di 44 anni, le sue intuizioni continuano a rappresentare le fondamenta della Formula 1 moderna"
+    },
+    {
+      "id": "f3234106c10c",
+      "serie": "f1",
+      "titolo": "F1, il messaggio di Domenicali: \"2026 straordinario, avanti tutta\". E fa una promessa",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9387950/f1_il_messaggio_di_domenicali_2026_straordinario_avanti_tutta_e_fa_una_promessa",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/16/143152905-d8a7b23d-38cd-4b8a-936a-dc3c6946b117.jpg",
+      "sommario": "Il presidente e CEO della Formula 1 ha diffuso un messaggio di fine anno indirizzato ai tifosi, in cui ripercorre la stagione sottolineando i traguardi e ammettendo i momenti difficili"
+    },
+    {
+      "id": "462e7079d662",
+      "serie": "f1",
+      "titolo": "McLaren-Lambiase, ufficiale: a lavoro insieme dall'1 luglio 2027",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9387953/mclaren-lambiase_ufficiale_a_lavoro_insieme_dall_1_luglio_2027",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/16/134844276-66bc592c-7e14-47f3-a7c4-c3cf6b813c65.jpg",
+      "sommario": "Scongiurato un gardening leave di quasi un anno per l'ex ingegnere di pista di Verstappen: Lambiase prenderà servizio a Woking a partire dal 1° luglio 2027"
+    },
+    {
+      "id": "09deaaf27a89",
+      "serie": "f1",
+      "titolo": "Dalla Formula 3 alla Ferrari: Vasseur e la carriera di Hamilton",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9387951/dalla_formula_3_alla_ferrari_vasseur_e_la_carriera_di_hamilton",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/16/134553759-e0c824a7-ccae-43c9-87f4-501ebf9d2dff.jpg",
+      "sommario": "Il manager francese ha accompagnato Lewis nelle categorie prima del debutto in Formula 1, per poi ritrovarsi a Maranello a 20 anni dal titolo conquistato insieme\n"
+    },
+    {
+      "id": "033b95dbcf35",
+      "serie": "f1",
+      "titolo": "Hamilton non imiterà Alonso e Verstappen, ecco perché Lewis vuole pensare solo alla F1",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9387647/hamilton_non_imiter_alonso_e_verstappen_ecco_perch_lewis_vuole_pensare_solo_alla_f1",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/16/105041203-e82d56fa-3d00-44f4-a2bd-63f1fcddad67.jpg",
+      "sommario": "Il pilota Ferrari ha ammesso di non essere interessato per il momento a competere in altre categorie come stanno facendo invece i due blasonati colleghi"
+    },
+    {
+      "id": "c776e6a9f860",
+      "serie": "f1",
+      "titolo": "Nuove auto, c'è la prima data: ecco quando arriverà la livrea Williams 2027",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9387377/nuove_auto_c_la_prima_data_ecco_quando_arriver_la_livrea_williams_2027",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/16/084348963-1e87d086-a81a-468d-b9d3-f103939be675.jpg",
+      "sommario": "La Williams, che si appresta a celebrare i 50 anni della propria storia, ha annunciato quando svelerà la livrea della FW50, dedicata proprio al mezzo secolo del team"
+    },
+    {
+      "id": "6b29654aab7a",
+      "serie": "f1",
+      "titolo": "Vasseur, addio alla Ferrari: quale sarà la prossima sfida?",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/16-9387373/vasseur_addio_alla_ferrari_quale_sar_la_prossima_sfida_",
+      "fonte": "Autosprint",
+      "data": "2026-12-16T15:45:00.837Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/16/081917154-aa234f7f-9075-4901-a456-fa73f02fc83d.jpg",
+      "sommario": "Ingegnere per formazione, Fred in carriera è stato più manager e imprenditore che ingegnere: ecco il suo percorso tra categorie propedeutiche ed F1"
+    },
+    {
+      "id": "21be808eadde",
+      "serie": "motogp",
+      "titolo": "Gino Borsoi come Toprak Razgatlioglu: intervento alla spalla in vista del 2027",
+      "link": "https://www.gpone.com/it/2026/12/16/motogp/gino-borsoi-come-toprak-razgatlioglu-intervento-alla-spalla-in-vista-del-2027.html",
+      "fonte": "GPOne",
+      "data": "2026-12-16T14:56:56.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/operazione-borsoi.jpg?itok=V0XgkvJq",
+      "sommario": "Il Team Director di Pramac Racing ha approfittato della sosta invernale per risolvere chirurgicamente un problema alla spalla. Punta a recuperare in tempo per i test pre-stagionali"
+    },
+    {
+      "id": "7fae4318adcb",
+      "serie": "motogp",
+      "titolo": "Il caso Raúl Fernández: quando i contratti si sgretolano",
+      "link": "https://www.gpone.com/it/2026/12/16/motogp/il-caso-raul-fernandez-quando-i-contratti-si-sgretolano.html",
+      "fonte": "GPOne",
+      "data": "2026-12-16T14:41:01.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/fernandez-venerdi-qatar.jpg?itok=wKagU0H2",
+      "sommario": "Lo spagnolo è atteso in Ducati e il suo spostamento provoca un piccolo effetto domino. Non è un caso isolato: già in passato la MotoGP si è trovata in situazioni simili"
+    },
+    {
+      "id": "4c244f4082af",
+      "serie": "motogp",
+      "titolo": "Francesco Bagnaia e Marco Bezzecchi presentano l’Aprilia 850 a Noale il 10 febbraio",
+      "link": "https://www.gpone.com/it/2026/12/16/motogp/bezzecchi-e-bagnaia-svelano-laprilia-850-a-noale-ecco-la-data-della-presentazione.html",
+      "fonte": "GPOne",
+      "data": "2026-12-16T10:31:36.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/save-the-date-presentazione-aprilia.jpeg?itok=a0ZNm0tc",
+      "sommario": "Il costruttore veneto gioca in casa per la presentazione del team ufficiale, in programma a febbraio. Bezzecchi e Bagnaia toglieranno il velo alla nuova Aprilia pochi giorni dopo il test a Buriram"
+    },
+    {
+      "id": "8b5290e3d067",
+      "serie": "motogp",
+      "titolo": "Dall’Igna: “I numeri di Ducati sono incredibili: il 102 quello che mi piace di più”",
+      "link": "https://www.gpone.com/it/2026/12/16/motogp/dalligna-i-numeri-di-ducati-sono-incredibili-il-102-quello-che-mi-piace-di-piu.html",
+      "fonte": "GPOne",
+      "data": "2026-12-16T09:28:04.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/gigi.jpg?itok=a1mKdCTA",
+      "sommario": "“Dopo l’infortunio di Marquez avevamo la consapevolezza di non poter sbagliare. Bulega strepitoso, la Superbike è un Campionato fondamentale per Ducati”"
+    },
+    {
+      "id": "e8f750fe78f8",
+      "serie": "sbk",
+      "titolo": "Mondiale Superbike 2027: ecco il calendario con le date delle presentazioni",
+      "link": "https://www.gpone.com/it/2026/12/16/wsbk/mondiale-superbike-2027-ecco-il-calendario-con-le-date-delle-presentazioni.html",
+      "fonte": "GPOne",
+      "data": "2026-12-16T09:10:14.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/presentazione-1764788385.jpg?itok=Eu21j_QI",
+      "sommario": "Motoxracing è stata la prima a togliere il velo mentre BMW sarà l’ultima: Go Eleven punta sulle nevi mentre ad inizio febbraio spazio a Bimota e Ducati"
+    },
+    {
+      "id": "8d090de79e5c",
+      "serie": "motogp",
+      "titolo": "Domenicali su Raul Fernandez in Ducati: \"Siamo molto vicini\"",
+      "link": "https://www.gpone.com/it/2026/12/16/motogp/domenicali-su-raul-fernandez-in-ducati-siamo-molto-vicini.html",
+      "fonte": "GPOne",
+      "data": "2026-12-16T08:47:42.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/domenicali-ig.jpg?itok=d7TDj4hw",
+      "sommario": "L'amministratore delegato di Ducati ammette l'esistenza di una trattativa per il sostituto di Marc Marquez: \"Non tutti i dettagli sono ancora risolti, ma a breve potremo chiarire la situazione\"."
+    },
     {
       "id": "a8e47f94a388",
       "serie": "motogp",
@@ -3850,156 +4000,6 @@
       "data": "2026-11-26T22:31:35.094Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/26/155011838-c5a196ee-0371-4c25-ada1-4a643a4457c2.jpg",
       "sommario": "Enea tra l’addio a KTM ed il futuro dietro l’angolo: “Ho vissuto due anni difficili, ma che mi hanno permesso di crescere. Curioso per le gomme e la radio\"\n"
-    },
-    {
-      "id": "4f3f94c62b38",
-      "serie": "motogp",
-      "titolo": "Titolo in tasca ma concentrazione al massimo per Márquez: la missione Ducati e il messaggio a Bagnaia",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/26-9334274/titolo_in_tasca_ma_concentrazione_al_massimo_per_mrquez_la_missione_ducati_e_il_messaggio_a_bagnaia",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T22:31:35.094Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/26/152454784-c49807db-5bab-4e1d-8c00-57712bdc740f.jpg",
-      "sommario": "Il campione del mondo ricorda il 2025: \"Sono arrivato in Indonesia troppo scarico ed era quello che volevo evitare quest'anno: mi sentivo vuoto ed ho corso più rischi\""
-    },
-    {
-      "id": "a6063469d529",
-      "serie": "motogp",
-      "titolo": "Sopresa a Valencia: Rossi divide il suo murales con... Marquez",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/26-9334196/sopresa_a_valencia_rossi_divide_il_suo_murales_con_marquez",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T22:31:35.094Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/26/150307180-82e28aad-901a-493a-ad20-de7513095dbe.jpg",
-      "sommario": "Piccolo cambio di scenario al \"Ricardo Tormo\": il murales realizzato per Valentino è stato sostituito da un ledwall dove compaiono sia Marc che Valentino "
-    },
-    {
-      "id": "9782297806cd",
-      "serie": "f1",
-      "titolo": "Felipe Massa, l'ultima gara in Formula 1 e il sogno infranto del 2008",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/26-9333303/felipe_massa_l_ultima_gara_in_formula_1_e_il_sogno_infranto_del_2008",
-      "fonte": "Autosprint",
-      "data": "2026-11-26T22:31:35.094Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/26/170619078-0a50c856-8703-4971-ae40-960071674594.jpg",
-      "sommario": "Il 26 novembre 2017 Felipe Massa salutò la Formula 1 con un punto ad Abu Dhabi, nove anni dopo aver sfiorato il titolo con la Ferrari a Interlagos"
-    },
-    {
-      "id": "fcdfb9637200",
-      "serie": "f1",
-      "titolo": "Russell vicino al capolinea? Per riprendersi dalla batosta del 2026 ci vorrà tempo",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/26-9333941/russell_vicino_al_capolinea_per_riprendersi_dalla_batosta_del_2026_ci_vorr_tempo",
-      "fonte": "Autosprint",
-      "data": "2026-11-26T22:31:35.094Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/26/154030854-3678ed47-1fc9-424a-87ca-f1a44d904b2b.jpg",
-      "sommario": "Convinto di poter diventare il nuovo Hamilton, George si sta trovando in un team Mercedes più a trazione italiana per \"colpa\" di Antonelli"
-    },
-    {
-      "id": "938293270070",
-      "serie": "motogp",
-      "titolo": "Santi Hernández su Marc Márquez: “è sempre lo stesso, ma più maturo di quando era in Honda”",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/hernandez-il-dna-di-marquez-e-sempre-lo-stesso-ma-oggi-e-molto-piu-maturo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T19:00:01.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/hernandez.jpg?itok=ydaqckQ7",
-      "sommario": "VIDEO - L'ex capotecnico di Marc racconta la metamorfosi del dieci volte campione del mondo, risponde alle voci sul suo possibile ritiro e guarda al futuro con Honda e David Alonso"
-    },
-    {
-      "id": "05df0679bb0f",
-      "serie": "motogp",
-      "titolo": "Alex Marquez: \"Sarà triste salutare Nadia e Gresini, mi hanno dato una seconda vita\"",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/alex-marquez-sara-triste-salutare-nadia-e-gresini-mi-hanno-dato-una-seconda-vita.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T18:20:24.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/09/MotoGP/generic/alex-marquez-misano.jpg?itok=Pxw7EU8p",
-      "sommario": "\"E' come la mia mamma del paddock, mi hanno dato un'altra chance in MotoGP. Con Gresini sono cambiato a livello mentale, ora credo più in me stesso. KTM? hanno la mentalità giusta per vincere\""
-    },
-    {
-      "id": "49456c051625",
-      "serie": "motogp",
-      "titolo": "Valentino Rossi, a Valencia sparisce il murale: il maxischermo celebrerà anche Marc Márquez",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/valencia-cancella-il-murale-di-valentino-rossi-al-suo-posto-un-maxischermo-anche-per-marquez.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T17:57:52.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/rossi-murale006.jpeg?itok=59meHzoM",
-      "sommario": "Il circuito Ricardo Tormo giustifica la decisione con il deterioramento della parete. La tempistica, a pochi giorni dal decimo titolo di Marc, è però destinata a riaccendere la rivalità fra le due tifoserie"
-    },
-    {
-      "id": "542512b7b2a9",
-      "serie": "motogp",
-      "titolo": "Acosta: \"Al fianco di Marc? Se compari 10 titoli con 2, i numeri mi danno vergogna\"",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/acosta-al-fianco-di-marc-se-compari-10-titoli-con-2-i-numeri-mi-danno-vergogna.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T17:22:45.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/acosta-valencia-2026.jpg?itok=fj5ALwvG",
-      "sommario": "\"Non possiamo comparare chi ha vinto dieci titoli con chi ha vinto una gara in tre anni. E' lui il leader del progetto, sarà la sfida più grande della mia carriera. KTM? anche i migliori matrimoni finiscono\""
-    },
-    {
-      "id": "8459bf9d5ed4",
-      "serie": "sbk",
-      "titolo": "Bassani e la Bimota imprendibili nei test di Jerez: 6° Dixon",
-      "link": "https://www.gpone.com/it/2026/11/26/wsbk/bassani-e-la-bimota-imprendibili-nei-test-di-jerez-6deg-dixon.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T17:01:06.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/whatsapp-image-2026-11-26-at-17-48-50.jpeg?itok=s5Q7K3su",
-      "sommario": "Axel chiude in bellezza davanti ad Alex Lowes, 3° van der Mark poi la Kawasaki di Gerloff. 5° Locatelli a oltre mezzo secondo seguito dalla Honda di Dixon. In SuperSport si impone Masia"
-    },
-    {
-      "id": "5c212e3c6dac",
-      "serie": "motogp",
-      "titolo": "TGPOne Valencia - Il GP degli addii: dalle lacrime di Dall'Igna al murale di Valentino Rossi",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/tgpone-valencia-il-gp-degli-addii-dalle-lacrime-di-dalligna-al-murale-di-valentino-rossi.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T16:54:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-tg.jpg?itok=mQDA1EYB",
-      "sommario": "VIDEO - L'emozionante saluto della Ducati a Bagnaia, la scomparsa del murale di Rossi, l'ultima sfida tra Ducati e Aprilia e l'attesa per le nuove MotoGP 850cc"
-    },
-    {
-      "id": "ba17253f92e6",
-      "serie": "motogp",
-      "titolo": "Martin: “Quando commetti un errore Marquez ti mangia, come è successo a me”",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/martin-quando-commetti-un-errore-marquez-ti-mangia-come-e-successo-a-me.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T16:48:52.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/martin-valencia-conferenza.jpg?itok=Fgzwa-ZQ",
-      "sommario": "“Questa è la differenza tra contendere il titolo a Marc o a Pecco. Con Aprilia è stata una montagna russa, dentro e fuori dalla pista. Vado via più forte e consapevole di poter fare più di quanto immaginassi”"
-    },
-    {
-      "id": "b818439e0876",
-      "serie": "motogp",
-      "titolo": "Quartararo, dalla Yamaha alla Honda: “non vedo l’ora di guidare la moto martedì”",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/quartararo-avevo-bisogno-di-cambiare-non-vedo-lora-di-salire-sulla-moto-nuova.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T16:18:35.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/quartararo.jpg?itok=7KUM6lnZ",
-      "sommario": "\"Il 2019 con Yamaha è stato speciale. Vedere che riuscivo a fare cose che nessuno avrebbe immaginato potessi fare in MotoGP è stato molto bello. Voglio godermi questo momento a Valencia con la squadra\""
-    },
-    {
-      "id": "42446d98871f",
-      "serie": "motogp",
-      "titolo": "Francesco Bagnaia, addio alla Ducati a Valencia: \"ci lascio il cuore\"",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/bagnaia-con-ducati-ho-superato-i-miei-sogni-lascio-il-mio-cuore.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T15:21:14.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bagnaia-team-addio.jpeg?itok=99JcuXXH",
-      "sommario": "\"Ho avuto momenti difficili, ma quelli belli li superano di gran lunga. Dall'Igna fa la differenza con la sua tranquillità. Marquez il mio miglior rivale. Non posso correre per un versamento alla testa\""
-    },
-    {
-      "id": "7c44682c5e26",
-      "serie": "motogp",
-      "titolo": "Marquez: “Bagnaia è un gentiluomo, non ha protetto la sua posizione in Ducati”",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/marquez-bagnaia-e-un-gentiluomo-non-ha-protetto-la-sua-posizione-in-ducati.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T15:15:47.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-box-portimao.jpg?itok=Mw15W3z0",
-      "sommario": "“Era il pilota con più esperienza al mio arrivo e ha scelto di essere aperto e amichevole con me. Cosa mi rende diverso dagli alti? Rifletto sempre su come essere perfetto e sono estremo in ogni cosa”"
-    },
-    {
-      "id": "b1dc1f65a4ee",
-      "serie": "motogp",
-      "titolo": "VIDEO - Ducati saluta Bagnaia, Dall'Igna non trattiene la commozione",
-      "link": "https://www.gpone.com/it/2026/11/26/motogp/video-ducati-saluta-bagnaia-dalligna-non-trattiene-la-commozione.html",
-      "fonte": "GPOne",
-      "data": "2026-11-26T14:29:11.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bagnaia_0.jpg?itok=aZC-H4YC",
-      "sommario": "Da Claudio Domenicali a Davide Tardozzi, da Christian Gabarrini ai meccanici, tutti gli uomini della Rossa hanno voluto salutare Pecco con un toccante video. Gigi Dall'Igna fatica a trattenere l'emozione durante la lettu"
     }
   ]
 }
