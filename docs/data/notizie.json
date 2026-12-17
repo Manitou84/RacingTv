@@ -1,6 +1,46 @@
 {
-  "aggiornato": "2026-12-17T15:56:40.963Z",
+  "aggiornato": "2026-12-17T20:17:58.650Z",
   "articoli": [
+    {
+      "id": "4ac78a8b335b",
+      "serie": "motogp",
+      "titolo": "Affare Ducati-Fernández: quanto è costato? La cifra per il sostituto di Márquez",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/17-9392444/affare_ducati-fernndez_quanto_costato_la_cifra_per_il_sostituto_di_mrquez",
+      "fonte": "Motosprint",
+      "data": "2026-12-17T20:17:58.650Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/17/164043078-deff0035-a1b9-42b9-a899-2b200f202378.jpg",
+      "sommario": "Di spagnolo in spagnolo: Borgo Panigale ha trovato un sostituto per il dieci volte iridato, ma sarà all'altezza? Presto per dirlo, ma sicuramente è più economico"
+    },
+    {
+      "id": "717e362a48ea",
+      "serie": "f1",
+      "titolo": "Alonso torna al volante della Ferrari con cui sfiorò il Mondiale",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/17-9392343/alonso_torna_al_volante_della_ferrari_con_cui_sfior_il_mondiale",
+      "fonte": "Autosprint",
+      "data": "2026-12-17T20:17:58.650Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/17/164352594-bb1dd215-af21-474a-bd3f-6984fa07484a.jpg",
+      "sommario": "Il due volte Campione del Mondo spagnolo è tornato in pista con la Rossa con cui lottò per il Titolo fino all'ultimo GP con Sebastian Vettel"
+    },
+    {
+      "id": "14f65055bd38",
+      "serie": "sbk",
+      "titolo": "Honda non si ferma: ultimo test 2026 per Johnny Rea a Sepang!",
+      "link": "https://www.gpone.com/it/2026/12/17/wsbk/honda-non-si-ferma-ultimo-test-2026-per-johnny-rea-a-sepang.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T18:17:38.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/rea2.jpg?itok=Yv-oT7uj",
+      "sommario": "VIDEO - Il Cannibale è tornato in sella alla nuova CBR per affilare le armi in vista della prossima stagione. In casa HRC tante novità"
+    },
+    {
+      "id": "0337219bb6bd",
+      "serie": "motogp",
+      "titolo": "Tardozzi: “In Ducati 18 italiani in 12 anni. Abbiamo aiutato il nostro motociclismo”",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/tardozzi-risponde-a-rivola-ducati-18-italiani-aprilia-4-chi-e-la-nazionale.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T17:47:34.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/04/MotoGP/generic/tardozzi-1776016585.jpg?itok=3-cZgFkL",
+      "sommario": "\"Ditemi chi è la Nazionale Italiana. Fernandez non ha ancora espresso il suo potenziale, grazie a Marks per non averlo bloccato. Raul e Acosta sapranno gestire la pressione\""
+    },
     {
       "id": "3a3a558cab6e",
       "serie": "motogp",
@@ -3960,46 +4000,6 @@
       "data": "2026-11-27T11:01:59.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2022/article/foto/08/MotoGP/generic/marquez-puig-1661202499.jpg?itok=8QiLnF_Y",
       "sommario": "\"Non mi ha sorpreso, è molto intelligente. È il più grande si sempre e nessuno può immaginare di vederlo correre senza vincere\""
-    },
-    {
-      "id": "6048bc36ed1c",
-      "serie": "motogp",
-      "titolo": "Rivola: \"Un onore per noi lottare con Marc, una grande perdita per lo sport\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/rivola-un-onore-per-noi-lottare-con-marc-una-grande-perdita-per-lo-sport.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T10:37:22.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/rivola-aragon.jpg?itok=XXypbvB6",
-      "sommario": "\"I migliori piloti sono quelli che spingono gli altri ad alzare il livello per batterli. Ci sarebbe piaciuto avere un'altra occasione. L'aspetto mentale del campione quest'anno è stato più importante della velocità\""
-    },
-    {
-      "id": "27ebd8fc64c4",
-      "serie": "motogp",
-      "titolo": "Bezzecchi chiude 1° la FP1, ma la MotoGP è sotto shock per il ritiro di Marquez",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/live-la-diretta-della-fp1-del-gran-premio-a-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T10:33:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bezzecchi.jpg?itok=jvIXjF-C",
-      "sommario": "Marco porta l'Aprilia in vetta davanti a Marc Marquez che ha annunciato il suo ritiro dopo questo GP. Alle 12:15 la conferenza dello spagnolo"
-    },
-    {
-      "id": "d37a0ae16368",
-      "serie": "motogp",
-      "titolo": "GP Valencia, Acosta: \"Marc come Jordan e Nadal, è nella posizione di poter decidere quello che vuole\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9340294/gp_valencia_acosta_marc_come_jordan_e_nadal_nella_posizione_di_poter_decidere_quello_che_vuole",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/27/164213318-1c986856-bc5f-49e6-97b8-22fb7e07c7c1.jpg",
-      "sommario": "Quinto tempo nel venerdì di Valencia per Pedro Acosta, che si prepara a diventare il riferimento del team ufficiale Ducati dopo il ritiro annunciato da Marc Marquez"
-    },
-    {
-      "id": "02c510fe5298",
-      "serie": "motogp",
-      "titolo": "Bezzecchi: “Avrei voluto continuare ad imparare da Márquez”",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9340178/bezzecchi_avrei_voluto_continuare_ad_imparare_da_mrquez",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/170926688-5ca13276-b52a-43e2-8693-78a8a97d2ecd.jpg",
-      "sommario": "Il romagnolo sulla notizia della giornata: \"Sono un po' sorpreso, ma solo lui conosce la situazione. È un rivale difficile, ma dal quale ho avuto modo di imparare molto\""
     }
   ]
 }
