@@ -1,6 +1,146 @@
 {
-  "aggiornato": "2026-12-17T09:20:21.061Z",
+  "aggiornato": "2026-12-17T15:56:40.963Z",
   "articoli": [
+    {
+      "id": "3a3a558cab6e",
+      "serie": "motogp",
+      "titolo": "Ora è ufficiale: Raúl Fernández sarà il sostituto di Marc Márquez in Ducati",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/17-9392236/ora_ufficiale_ral_fernndez_sar_il_sostituto_di_marc_mrquez_in_ducati",
+      "fonte": "Motosprint",
+      "data": "2026-12-17T15:56:40.963Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/17/154040948-88e2c1a6-197d-40d8-894a-5d32cdc0f9ae.jpg",
+      "sommario": "Accordo biennale tra il pilota madrileno e la Casa italiana, che si ritroverà nel box due piloti spagnoli giovani e dalle grandi ambizioni"
+    },
+    {
+      "id": "7b69baaa1e42",
+      "serie": "motogp",
+      "titolo": "Dove scovare il prossimo talento per la MotoGP? Honda allarga i propri orizzonti",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/17-9391277/dove_scovare_il_prossimo_talento_per_la_motogp_honda_allarga_i_propri_orizzonti",
+      "fonte": "Motosprint",
+      "data": "2026-12-17T15:56:40.963Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/17/104501253-ce0c4d3a-8891-46f5-8fe8-e11b6d70adfd.jpeg",
+      "sommario": "La Casa giapponese, attraverso una collaborazione con il Team MSi presente in Moto3 e Moto2, crea un percorso di supporto per i giovani piloti del futuro"
+    },
+    {
+      "id": "0f18c32c935a",
+      "serie": "motogp",
+      "titolo": "Joan Mir ha corso con problemi di vista e riflessi: cosa prevede il regolamento MotoGP",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/17-9389228/joan_mir_ha_corso_con_problemi_di_vista_e_riflessi_cosa_prevede_il_regolamento_motogp",
+      "fonte": "Motosprint",
+      "data": "2026-12-17T15:56:40.963Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/16/163359674-684f9496-8b19-4cda-9e69-f99f0debc006.jpg",
+      "sommario": "Il campione del mondo 2020 ha raccontato di aver convissuto per anni con difficoltà nell'elaborazione degli stimoli visivi, continuando a gareggiare anche quando non riusciva più a controllare completamente la situazione"
+    },
+    {
+      "id": "fbf3893133c5",
+      "serie": "f1",
+      "titolo": "La FIA cambia (ancora) la regola sul limite d'età del suo presidente",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/17-9391631/la_fia_cambia_ancora_la_regola_sul_limite_d_et_del_suo_presidente",
+      "fonte": "Autosprint",
+      "data": "2026-12-17T15:56:40.963Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/17/151222734-0266063e-14a1-4699-9cdb-28377acbd5a0.jpg",
+      "sommario": "La norma, varata pochi giorni fa, non ha mancato di suscitare polemiche, mentre a giugno era stato abolito il limite dei tre mandati"
+    },
+    {
+      "id": "a07492976cc3",
+      "serie": "f1",
+      "titolo": "Dopo Musk pure Clarkson contro Hamilton: \"Sembra la Thunberg. Parla come un algoritmo\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/17-9391869/dopo_musk_pure_clarkson_contro_hamilton_sembra_la_thunberg_parla_come_un_algoritmo",
+      "fonte": "Autosprint",
+      "data": "2026-12-17T15:56:40.963Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/17/144925166-3e04d28c-fd93-4248-aa13-d5e2b6b8826c.jpg",
+      "sommario": "Il celebre presentatore di Top Gear è tornato a criticare Lewis dopo averlo già fatto pesantemente nel 2021"
+    },
+    {
+      "id": "86eb175594eb",
+      "serie": "f1",
+      "titolo": "Livree 2027: presentazioni anticipate rispetto all’evento di Milano? Cosa cambia",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/17-9390872/livree_2027_presentazioni_anticipate_rispetto_allevento_di_milano_cosa_cambia",
+      "fonte": "Autosprint",
+      "data": "2026-12-17T15:56:40.963Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/17/094440250-fbd02ba8-770a-467b-8a34-ba2d56810ea6.jpg",
+      "sommario": "Williams e Ferrari sveleranno le livree 2027 prima dell’evento di Milano: ecco cosa cambia rispetto al format inaugurato dalla Formula 1 a Londra nel 2025"
+    },
+    {
+      "id": "268afa2a3663",
+      "serie": "f1",
+      "titolo": "Red Bull saluta Lambiase: ecco la nuova struttura del team per il 2027",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/17-9390869/red_bull_saluta_lambiase_ecco_la_nuova_struttura_del_team_per_il_2027",
+      "fonte": "Autosprint",
+      "data": "2026-12-17T15:56:40.963Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/17/094031925-fbea5061-cbf1-41d1-8482-04530f3c9ff4.jpg",
+      "sommario": "\"GP\" era ingegnere di pista di Verstappen nonché \"Head of Racing\": per il 2027 Red Bull scinde i due incarichi, finiti rispettivamente a Tom Hart e Tom McCullough"
+    },
+    {
+      "id": "c918d2c167b4",
+      "serie": "motogp",
+      "titolo": "Justin Marks come Marc Marquez: il saluto a Fernandez è da incorniciare!",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/justin-marks-come-marc-marquez-il-saluto-a-fernandez-e-da-incorniciare.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T15:46:43.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/track.jpg?itok=dABGK7Si",
+      "sommario": "VIDEO - Una serie di messaggi scritti a mano su dei fogli bianchi e la domanda: \"Conoscete un pilota veloce?\""
+    },
+    {
+      "id": "eeba1b0386bf",
+      "serie": "motogp",
+      "titolo": "UFFICIALE - Raul Fernandez in Ducati al fianco di Acosta al posto di Marc Marquez",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/ufficiale-raul-fernandez-in-ducati-al-fianco-di-acosta-al-posto-di-marc-marquez.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T15:26:56.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-ducati-logo.jpg?itok=aiGxT6XS",
+      "sommario": "Un contratto biennale. Domenicali: \"ci ha convinti che sia il pilota giusto per il nostro progetto\". Dall'Igna: \"Raúl rappresenta talento, ambizione e determinazione\""
+    },
+    {
+      "id": "59c5c824d648",
+      "serie": "motogp",
+      "titolo": "Trackhouse libera Raul Fernandez, ora si attende l'annuncio del passaggio a Ducati",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/trackhouse-libera-raul-fernandez-ora-si-attende-lannuncio-del-passaggio-a-ducati.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T15:18:55.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/fernandez.jpeg?itok=jBb9XzUU",
+      "sommario": "La squadra americana ha salutato ufficialmente lo spagnolo. Justin Marks: \"anche se ci dispiace vederlo andare via, non potremmo essere più entusiasti per il nostro futuro\""
+    },
+    {
+      "id": "18f9530caecc",
+      "serie": "motogp",
+      "titolo": "Bagnaia a Márquez: «Avrò per sempre il rammarico di non essere riuscito a essere al 100% per lottare con te»",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/bagnaia-a-marquez-mi-rimarra-sempre-il-rammarico-di-non-avere-lottato-con-te.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T14:15:32.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/09/MotoGP/generic/marquez-bagnaiacopia-1788596113.jpg?itok=501KwGT5",
+      "sommario": "VIDEO - Ducati ha dedicato una puntata della sua webserie all'addio di Pecco, tra lacrime, risate, livree speciali e hot dog"
+    },
+    {
+      "id": "cfba56c21654",
+      "serie": "motogp",
+      "titolo": "Alex Crivillé: “Marc Marquez lascia un grande vuoto. Il suo carisma non si compra”",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/criville-marc-marquez-lascia-un-grande-vuoto-il-suo-carisma-non-si-compra.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T13:52:10.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-test-valencia.jpg?itok=tK9U_TFD",
+      "sommario": "“È uno dei migliori della storia e di quest’ultimo decennio. Lascerà un vuoto importante, come successe con Rossi, ma il Mondiale va avanti. La lotta al titolo? Honda potrebbe aggiungersi a Ducati e Aprilia”"
+    },
+    {
+      "id": "842dc33f6b01",
+      "serie": "motogp",
+      "titolo": "Valentino Rossi, il casco che nessuno ha mai visto era pronto per il decimo Mondiale del 2015",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/valentino-rossi-il-casco-che-nessuno-ha-mai-visto-era-pronto-per-il-decimo-mondiale-del-2015.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T13:42:04.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/vale-caschi-3.jpg?itok=Kg381yNm",
+      "sommario": "Davide degli Innocenti , l'uomo che materialmente ha realizzato i caschi di Vale disegnati da Drudi, racconta del più misterioso, quello che non si è poi mai visto"
+    },
+    {
+      "id": "b154bfe5cae8",
+      "serie": "motogp",
+      "titolo": "Rivola e il giorno in cui l'Aprilia diventò Rocky per sfidare la Ducati",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/rivola-e-il-giorno-in-cui-laprilia-divento-rocky-per-sfidare-la-ducati.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T09:41:37.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/rivola.jpg?itok=4bHEmm2o",
+      "sommario": "\"Io non sono venuto qui a prendere schiaffoni\". Dal reclamo in Qatar ai due Mondiali del 2026, passando per la telefonata di Colaninno e la scommessa su Bagnaia."
+    },
     {
       "id": "2d8e0f62d12a",
       "serie": "f1",
@@ -3860,146 +4000,6 @@
       "data": "2026-11-27T10:00:00Z",
       "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/170926688-5ca13276-b52a-43e2-8693-78a8a97d2ecd.jpg",
       "sommario": "Il romagnolo sulla notizia della giornata: \"Sono un po' sorpreso, ma solo lui conosce la situazione. È un rivale difficile, ma dal quale ho avuto modo di imparare molto\""
-    },
-    {
-      "id": "1c4f32e791c3",
-      "serie": "motogp",
-      "titolo": "GP Valencia, Fermin Aldeguer: \"Lunedi sarò con VR46, il resto non dipende da me\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339781/gp_valencia_fermin_aldeguer_lunedi_sar_con_vr46_il_resto_non_dipende_da_me",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/162152623-34439ae9-91bb-4f32-ae54-6082407f4e92.jpg",
-      "sommario": "Ottavo tempo per lo spagnolo al termine delle prove del venerdì, mentre il ritiro annunciato da Marc Marquez apre il dibattito sulla successione nel box Ducati. Il nome di Aldeguer è tra quelli in corsa insieme a Nicolò "
-    },
-    {
-      "id": "a55a63d83d75",
-      "serie": "motogp",
-      "titolo": "Marini sul ritiro di Márquez: “C'è il rischio che i prossimi Mondiali valgano meno”",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9339780/marini_sul_ritiro_di_mrquez_c_il_rischio_che_i_prossimi_mondiali_valgano_meno",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/163126897-a2681f5b-09d7-42ce-bd5c-acbf93dc50ec.jpg",
-      "sommario": "Il pilota HRC commenta: \"Non basterà vincere gare o titoli perché non puoi scontrarti contro il più forte degli ultimi anni, come è successo a Mir e Pecco in passato\""
-    },
-    {
-      "id": "fe9ca10bf2b2",
-      "serie": "motogp",
-      "titolo": "Morbidelli e il ritiro di Marquez: \"Una sella libera? Non ho la velocità per aspirare a una Ducati ufficiale\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339769/morbidelli_e_il_ritiro_di_marquez_una_sella_libera_non_ho_la_velocit_per_aspirare_a_una_ducati_ufficiale",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/162827724-6081947b-0c95-4c21-a8e5-6b917803dc0b.jpg",
-      "sommario": "Franco: \"Forse avrei potuto farlo nel 2024 e 2025, ma nel 2026 no: i miei problemi sono diventati grandi, più di quanto potessi immaginare\"\n"
-    },
-    {
-      "id": "bf681fca025e",
-      "serie": "motogp",
-      "titolo": "Pablo Nieto e il Team VR46 al centro del mercato: “Non abbiamo un piano B”",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9339518/pablo_nieto_e_il_team_vr46_al_centro_del_mercato_non_abbiamo_un_piano_b",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/27/154817478-95ce75da-e6d6-49fc-8411-7f9e65581286.jpg",
-      "sommario": "Il Team Manager della formazione di Valentino Rossi parla del futuro: \"Abbiamo una delle moto migliori e capisco che possiamo essere un'opportunità per molti\""
-    },
-    {
-      "id": "cf9e3e2331f1",
-      "serie": "motogp",
-      "titolo": "Biaggi sul ritiro di Marquez: “Lasciare da vincente è un sacrificio, non tutti sono pronti a pagarne il prezzo”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339264/biaggi_sul_ritiro_di_marquez_lasciare_da_vincente_un_sacrificio_non_tutti_sono_pronti_a_pagarne_il_prezzo",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/151050039-2f0f2845-d3c1-4c32-924e-82b51011d4a1.jpg",
-      "sommario": "Il pilota romano fece esattamente come Marc, ritirandosi al termine della stagione 2012 da campione del Mondo SBK"
-    },
-    {
-      "id": "33ebc8a1b82b",
-      "serie": "motogp",
-      "titolo": "Marquez si ritira ma non perde lo smalto: primo nelle Practice davanti a Bezzecchi",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339268/marquez_si_ritira_ma_non_perde_lo_smalto_primo_nelle_practice_davanti_a_bezzecchi",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/152656969-542b59b8-d5c3-4aa2-b097-29139373b0dd.jpeg",
-      "sommario": "Marc conquista la vetta precedendo il romagnolo e Ogura. Top per Di Giannantonio, Martin ed un sorprendente Espargarò\n"
-    },
-    {
-      "id": "e1dd6fcb354b",
-      "serie": "motogp",
-      "titolo": "Marc Marquez, il sipario cala sul fenomeno: 10 titoli mondiali, 106 vittorie e un ritiro che nessuno si aspettava",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9337761/marc_marquez_il_sipario_cala_sul_fenomeno_10_titoli_mondiali_106_vittorie_e_un_ritiro_che_nessuno_si_aspettava",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/104118802-6fb22638-c938-46c8-92db-c406d698889f.jpg",
-      "sommario": "Dal primo Mondiale in 125cc con Derbi alla conquista della MotoGP da rookie, dalle battaglie con Rossi, Lorenzo e Dovizioso agli infortuni che sembravano averlo condannato, fino alla rinascita Ducati \n\n \n"
-    },
-    {
-      "id": "9442253f6431",
-      "serie": "motogp",
-      "titolo": "Chi sostituirà Marc Márquez? Davide Tardozzi non si sbilancia",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9339035/chi_sostituir_marc_mrquez_davide_tardozzi_non_si_sbilancia",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/145802337-a8473439-060c-464f-becf-ff39ad95db11.jpg",
-      "sommario": "Il Team Manager della formazione ufficiale: \"Vincere il titolo nella sua situazione è una cosa che solo Marc avrebbe potuto fare. Il futuro? A breve la decisione\""
-    },
-    {
-      "id": "ff3e2aea0042",
-      "serie": "motogp",
-      "titolo": "Quartararo e il messaggio per Marquez: “Sei sempre stato un’ispirazione per me”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338944/quartararo_e_il_messaggio_per_marquez_sei_sempre_stato_unispirazione_per_me",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/145028034-1c9d71b7-4ad7-4c1a-b5c4-62c72e65151a.jpg",
-      "sommario": "Il francese ha speso belle parole nei confronti di Marc nel giorno del ritiro del catalano: “Il modo in cui sei tornato dopo ciò che hai passato è stato ammirevole”"
-    },
-    {
-      "id": "f6f5eaeb532b",
-      "serie": "f1",
-      "titolo": "Abu Dhabi 2016, dieci anni fa il giro più lungo di Nico Rosberg",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/27-9337561/abu_dhabi_2016_dieci_anni_fa_il_giro_pi_lungo_di_nico_rosberg",
-      "fonte": "Autosprint",
-      "data": "2026-11-27T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/27/165316905-a34700e5-7858-4e75-b60f-ddf252bfd999.jpg",
-      "sommario": "Il 27 novembre 2016 Hamilton vinse a Yas Marina. A Rosberg bastò il secondo posto per laurearsi campione del mondo. Cinque giorni dopo annunciò il ritiro"
-    },
-    {
-      "id": "acda1549019f",
-      "serie": "motogp",
-      "titolo": "Marc Márquez annuncia il ritiro in diretta: a Valencia l’ultima gara in MotoGP",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/ultimora-marc-marquez-annuncia-il-ritiro-in-diretta.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T09:40:42.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marc_2.jpg?itok=L2FHm6dc",
-      "sommario": "Marc Marquez ha appena mostrato un poster annunciando il suo ritiro dalla MotoGP in diretta a Valencia"
-    },
-    {
-      "id": "2514df7a3792",
-      "serie": "sbk",
-      "titolo": "Nicolò Bulega, festa d’addio ad Aruba dopo 5 anni: ora il test con la Ducati 850 a Valencia",
-      "link": "https://www.gpone.com/it/2026/11/27/wsbk/aruba-festeggia-e-saluta-bulega-ora-la-partenza-per-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T08:47:33.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/WSBK/generic/aruba.jpg?itok=BEixo4An",
-      "sommario": "A Ponte San Pietro Aruba ha celebrato un 2026 da record con la presenza di Iker e Nicolò, quest'ultimo atteso nel weekend a Valencia per seguire la gara, poi i test"
-    },
-    {
-      "id": "13f2bc1bc2f3",
-      "serie": "motogp",
-      "titolo": "La febbre di GTA 6 colpisce Martin: \"lunedì ci ho giocato per 14 ore di fila\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/la-febbre-di-gta-6-colpisce-martin-lunedi-ci-ho-giocato-per-14-ore-di-fila.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T08:41:50.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/martin-conferenza.jpg?itok=LIJaKUmn",
-      "sommario": "Jorge sulle orme di Verstappen, che ha passato 40 ore sul videogioco durante il GP di Las Vegas di F1 che ha vinto"
-    },
-    {
-      "id": "a9eb70778b3c",
-      "serie": "motogp",
-      "titolo": "Jorge Lorenzo: \"Ho provato a copiare Marquez, ma era impossibile\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/jorge-lorenzo-ho-provato-a-copiare-marquez-ma-era-impossibile.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T08:41:05.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-lorenzo-marquez001.jpg?itok=kKQBdLt_",
-      "sommario": "Il cinque volte campione del mondo racconta i segreti del pilotaggio di Marc, la sua superiorità nelle curve a sinistra e quella particolare abilità di Valentino Rossi in frenata che non è mai riuscito a replicare"
     }
   ]
 }
