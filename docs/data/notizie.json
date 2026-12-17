@@ -1,6 +1,26 @@
 {
-  "aggiornato": "2026-12-17T02:57:28.740Z",
+  "aggiornato": "2026-12-17T09:20:21.061Z",
   "articoli": [
+    {
+      "id": "2d8e0f62d12a",
+      "serie": "f1",
+      "titolo": "Vigna: Vasseur ha goduto di tutta l'autonomia, ora serve leadership e non grandi nomi",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/17-9390581/vigna_vasseur_ha_goduto_di_tutta_l_autonomia_ora_serve_leadership_e_non_grandi_nomi",
+      "fonte": "Autosprint",
+      "data": "2026-12-17T09:20:21.061Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/17/083241218-0448e9b3-7f45-40bd-ae92-807f31c9c516.jpg",
+      "sommario": "Aspettando l'indicazione del nuovo team principal, l'a.d. ha sottolineato l'importanza di saper gestire i personalismi in squadra e i pieni poteri avuti da Vasseur"
+    },
+    {
+      "id": "81ce4a8da93e",
+      "serie": "motogp",
+      "titolo": "Álex Márquez: “Quel Natale in cui finalmente non ereditai una moto di Marc”",
+      "link": "https://www.gpone.com/it/2026/12/17/motogp/alex-marquez-quel-natale-in-cui-finalmente-non-ereditai-una-moto-di-marc.html",
+      "fonte": "GPOne",
+      "data": "2026-12-17T09:20:12.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/07/MotoGP/generic/amarquez-box.jpg?itok=wHKc-XQJ",
+      "sommario": "Il pilota spagnolo racconta il regalo più bello della sua infanzia: la prima moto nuova di zecca portata dai Re Magi, dopo anni trascorsi a utilizzare quelle del fratello maggiore"
+    },
     {
       "id": "f74365786bf9",
       "serie": "f1",
@@ -3980,26 +4000,6 @@
       "data": "2026-11-27T08:41:05.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-lorenzo-marquez001.jpg?itok=kKQBdLt_",
       "sommario": "Il cinque volte campione del mondo racconta i segreti del pilotaggio di Marc, la sua superiorità nelle curve a sinistra e quella particolare abilità di Valentino Rossi in frenata che non è mai riuscito a replicare"
-    },
-    {
-      "id": "c05c72752c93",
-      "serie": "motogp",
-      "titolo": "Dall'Igna si commuove per l'addio a Bagnaia: \"È un pilota speciale\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/dalligna-si-commuove-per-laddio-a-bagnaia-e-un-pilota-speciale.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T08:09:17.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/dalligna-bagnaia.jpg?itok=95UN5Zsc",
-      "sommario": "\"Mi ha dato tanto, abbiamo realizzato insieme il nostro sogno. Gli auguro il meglio, ma da rivali il mio obiettivo sarà non farlo vincere\""
-    },
-    {
-      "id": "c7cb6ff4134a",
-      "serie": "motogp",
-      "titolo": "Cosa ci fanno delle arance nel box VR46?",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/26-9335187/cosa_ci_fanno_delle_arance_nel_box_vr46_",
-      "fonte": "Motosprint",
-      "data": "2026-11-26T22:31:35.094Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/26/164435666-d366074b-b5ad-4615-9e24-5546e9441f25.jpg",
-      "sommario": "Il team di Valentino ha voluto salutare in modo geniale Di Giannantonio che da martedì sarà un pilota KTM ufficiale \n"
     }
   ]
 }
