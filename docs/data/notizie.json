@@ -1,6 +1,126 @@
 {
-  "aggiornato": "2026-12-18T10:15:38.651Z",
+  "aggiornato": "2026-12-18T16:25:34.071Z",
   "articoli": [
+    {
+      "id": "f64ba8fb540a",
+      "serie": "motogp",
+      "titolo": "Botta e risposta tra Aprilia e Ducati: chi sarà la Nazionale italiana della MotoGP?",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/18-9394030/botta_e_risposta_tra_aprilia_e_ducati_chi_sar_la_nazionale_italiana_della_motogp_",
+      "fonte": "Motosprint",
+      "data": "2026-12-18T16:25:34.071Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/18/120055360-45b3787f-f438-433d-bd68-b367ac292ce3.jpeg",
+      "sommario": "Massimo Rivola parla di Noale come nuova Nazionale, ma Davide Tardozzi risponde: \"Hanno avuto solamente quattro italiani, mentre Ducati ne ha avuti diciotto\""
+    },
+    {
+      "id": "0299438cafb7",
+      "serie": "motogp",
+      "titolo": "Rivola lascia il consiglio MSMA: il nuovo Presidente sarà un vertice Honda",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/18-9393931/rivola_lascia_il_consiglio_msma_ii_nuovo_presidente_sar_un_vertice_honda",
+      "fonte": "Motosprint",
+      "data": "2026-12-18T16:25:34.071Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/18/113701175-c80b3c2b-30f0-4ee3-835c-b6bd95bf74a5.jpg",
+      "sommario": "Il CEO Aprilia Racing saluta l'associazione dei Costruttori, rappresentata per due anni. Presto all'annuncio di un ingegnere dell'Ala Dorata. La geopolitica si sposta dall'Italia al Giappone"
+    },
+    {
+      "id": "cf819e105b5a",
+      "serie": "motogp",
+      "titolo": "Valentino Rossi e Francesca Sofia Novello il primo appuntamento al compleanno di un cane",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/18-9374812/valentino_rossi_e_francesca_sofia_novello_il_primo_appuntamento_al_compleanno_di_un_cane",
+      "fonte": "Motosprint",
+      "data": "2026-12-18T16:25:34.071Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/10/151529243-5690d53d-b89f-40a0-a77c-661152a9c3b1.jpg",
+      "sommario": "Il Dottore ha raccontato il primo incontro con la compagna e il ruolo fondamentale che ha avuto nella sua vita: \"Prima di lei non ero sicuro di voler diventare padre\"\n"
+    },
+    {
+      "id": "20546862fea5",
+      "serie": "motogp",
+      "titolo": "Il mistero di Valentino Rossi: il casco mai visto per celebrare il titolo 2015",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/18-9393809/il_mistero_di_valentino_rossi_il_casco_mai_visto_per_celebrare_il_titolo_2015",
+      "fonte": "Motosprint",
+      "data": "2026-12-18T16:25:34.071Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/18/101156668-c3976380-78a9-41bb-a3ad-806b1b72e90e.jpg",
+      "sommario": "Attorno alla famosa vicenda, c'è anche un aneddoto raccontato da Davide Degli Innocenti: \"Io e Aldo Drudi avevamo convinto Vale a realizzare il casco, ma è rimasto nel cassetto\""
+    },
+    {
+      "id": "1f902c105079",
+      "serie": "f1",
+      "titolo": "Steiner come erede di Vasseur? Per Coulthard sarebbe perfetto",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/18-9394067/steiner_come_erede_di_vasseur_per_coulthard_sarebbe_perfetto",
+      "fonte": "Autosprint",
+      "data": "2026-12-18T16:25:34.071Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2024/01/15/182832606-2f9ae10d-800f-4da6-9fb7-c034f2d7d82c.jpg",
+      "sommario": "L'ex pilota McLaren ha detto la sua sulla questione del nuovo team principal Ferrari: secondo lo scozzese, l'ex capo di Haas sarebbe la scelta ideale"
+    },
+    {
+      "id": "3f9b46730009",
+      "serie": "f1",
+      "titolo": "Verstappen, meritato relax: torna in pista con la sua F3 e la Mercedes DTM",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/18-9394026/verstappen_meritato_relax_torna_in_pista_con_la_sua_f3_e_la_mercedes_dtm",
+      "fonte": "Autosprint",
+      "data": "2026-12-18T16:25:34.071Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/18/115945546-20245881-a113-4dbb-a1f4-42479070c9be.jpeg",
+      "sommario": "Due giorni di azione in Portogallo con il team, tra cui Juncadella che lo seguirà a Daytona, per occupare il tempo prima di Natale. Così Max si gode le vacanze dalla F1"
+    },
+    {
+      "id": "1cb2e72b6211",
+      "serie": "f1",
+      "titolo": "Bilanci di fine anno, le power unit: Wolff pesa pro e contro, zittiti i critici",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/18-9394062/bilanci_di_fine_anno_le_power_unit_wolff_pesa_pro_e_contro_zittiti_i_critici",
+      "fonte": "Autosprint",
+      "data": "2026-12-18T16:25:34.071Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/18/134851317-ff85c8af-c941-46dd-8d7e-0318104debb7.jpg",
+      "sommario": "Il capo di Mercedes e trionfatore del campionato comprende i puristi ma guarda al rovescio della medaglia delle power unit 2026 che hanno aumentato l'azione in pista"
+    },
+    {
+      "id": "0e0be9d92be4",
+      "serie": "f1",
+      "titolo": "Kimi Antonelli al Sant’Orsola di Bologna con la sua monoposto per incontrare i bambini ricoverati",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/18-9393810/kimi_antonelli_al_santorsola_di_bologna_con_la_sua_monoposto_per_incontrare_i_bambini_ricoverati",
+      "fonte": "Autosprint",
+      "data": "2026-12-18T16:25:34.071Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/18/110104140-e0871522-93fd-4679-bc80-ddfb1c38a40f.jpg",
+      "sommario": "Il campione del mondo ha fatto visita ai piccoli pazienti, a pochi giorni da Natale, il pilota della Mercedes ha portato allegria tra regali, fotografie e autografi\n"
+    },
+    {
+      "id": "292bbd67807d",
+      "serie": "motogp",
+      "titolo": "Aleix Espargaró: “Raul Fernandez in Ducati è una buona mossa: indebolisce l’Aprilia”",
+      "link": "https://www.gpone.com/it/2026/12/18/motogp/aleix-espargaro-raul-fernandez-in-ducati-e-una-buona-mossa-indebolisce-laprilia.html",
+      "fonte": "GPOne",
+      "data": "2026-12-18T11:41:20.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/aleix-espargaro.jpg?itok=fu2YLRCU",
+      "sommario": "“Raul ha un’ottima opportunità accanto ad Acosta, che è l’uomo da battere. Per me però sarebbe stato più logico far salire Aldeguer. Marquez mancherà molto. Nel 2027 ci saranno più equilibrio e competizione”"
+    },
+    {
+      "id": "dce801b0975f",
+      "serie": "motogp",
+      "titolo": "Mercato piloti MotoGP 2027: 19 su 22 cambiano squadra, è record",
+      "link": "https://www.gpone.com/it/2026/12/18/motogp/motogp-2027-cambiano-quasi-tutti-e-record-di-trasferimenti-in-top-class.html",
+      "fonte": "GPOne",
+      "data": "2026-12-18T11:35:00.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/gig2783-1.JPG?itok=uM9_rRIC",
+      "sommario": "Il passaggio di Raul Fernandez in Ducati e quello molto probabile di González in Trackhouse completano un mercato senza precedenti. 19 piloti su 22 cambieranno squadra e ci saranno almeno 5 rookie"
+    },
+    {
+      "id": "14f14a0cfdd0",
+      "serie": "motogp",
+      "titolo": "Pedrosa sul futuro: \"Socio in affari con Marquez e Lorenzo? Non si sa mai\"",
+      "link": "https://www.gpone.com/it/2026/12/18/motogp/pedrosa-sul-futuro-socio-in-affari-con-marquez-e-lorenzo-non-si-sa-mai.html",
+      "fonte": "GPOne",
+      "data": "2026-12-18T11:00:01.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/pedrosa-dainese-2.png?itok=d4b11wUM",
+      "sommario": "\"Non ho ancora le idee chiare. Io team manager? Con l'esperienza che ho credo di poterlo fare. Mi piace anche insegnare, ma sarei orientato più ai dilettanti\""
+    },
+    {
+      "id": "b2a6b7287f79",
+      "serie": "sbk",
+      "titolo": "Melandri: “Rivola andrà in Ferrari: sa che non può perdere quel treno”",
+      "link": "https://www.gpone.com/it/2026/12/18/wsbk/melandri-rivola-andra-in-ferrari-sa-che-non-puo-perdere-quel-treno.html",
+      "fonte": "GPOne",
+      "data": "2026-12-18T10:24:13.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/melandri.jpg?itok=u1s1sCCT",
+      "sommario": "“Secondo me hanno addirittura già definito. I team principal, in media, sono durati tre anni e Massimo non può aspettare col rischio di rimanere poi fregato. Inoltre immagino avrà un bell’ingaggio”"
+    },
     {
       "id": "2b6496485e63",
       "serie": "f1",
@@ -3880,126 +4000,6 @@
       "data": "2026-11-27T17:06:37.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/martin-marquez.jpg?itok=m0VHNdFC",
       "sommario": "\"Per me è stato sempre un'ispirazione, volevo migliorare per riuscire a batterlo. A Phillip Island sorridevo sotto il casco lottando contro di lui\""
-    },
-    {
-      "id": "1722bcac3279",
-      "serie": "motogp",
-      "titolo": "Marco Bezzecchi sul ritiro di Marquez: \"Avrei preferito un altro anno di sfida con Marc\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/bezzecchi-avrei-preferito-un-altro-anno-di-sfida-con-marquez.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T17:06:05.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/img-8618.jpg?itok=SiIGF_59",
-      "sommario": "\"Sono rimasto sorpreso, non me l'aspettavo. È una di quelle cose che possiamo provare a capire, ma alla fine chi la capisce veramente è soltanto Marc\""
-    },
-    {
-      "id": "880054e2c837",
-      "serie": "motogp",
-      "titolo": "Quartararo: \"Marquez mi ha insegnato a non accontentarsi mai\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/quartararo-marquez-mi-ha-insegnato-a-non-accontentarsi-mai.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T16:36:39.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/quartararo_0.jpg?itok=So2yBWT9",
-      "sommario": "\"In Thailandia poteva farmi vincere, aveva 15 secondi su Dovizioso, ma non si accontentò. Quello che mi ha davvero ispirato è stato il suo approccio\""
-    },
-    {
-      "id": "9f6c3e8e75d0",
-      "serie": "motogp",
-      "titolo": "LIVE Bar Sport alle 19:00 - Marquez, il coraggio di dire basta",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/live-bar-sport-alle-19-00-marquez-il-coraggio-di-dire-basta.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T15:23:24.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bs-sito.jpg?itok=WNJDRz4B",
-      "sommario": "VIDEO - Il ritiro di Marc Marquez sconvolge la MotoGP, ma il campione del mondo risponde in pista con il record di Valencia. Le ragioni dell'addio, il futuro di Ducati e quello del Mondiale: parliamone insieme in diretta"
-    },
-    {
-      "id": "19e41563d2fc",
-      "serie": "motogp",
-      "titolo": "Ducati ora che fai? Aldeguer in pole per la sella di Marquez, ma Bulega resta in scia",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338143/ducati_ora_che_fai_aldeguer_in_pole_per_la_sella_di_marquez_ma_bulega_resta_in_scia",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/27/133855451-067a7c40-2c8b-434a-a061-be43beff4d57.jpg",
-      "sommario": "Il ritiro di Marc riaccende il mercato per un posto ambito, con i due futuri piloti VR46 come nomi caldi. L’effetto domino potrebbe riguardare anche un altro italiano\n"
-    },
-    {
-      "id": "58178fe4546d",
-      "serie": "motogp",
-      "titolo": "Márquez spiega: \"L'istinto mi ha portato al ritiro, smetto perché ho iniziato ad avere paura\"",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337936/mrquez_spiega_l_istinto_mi_ha_portato_al_ritiro_smetto_perch_ho_iniziato_ad_avere_paura",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/27/124051701-1c6e4519-39ef-405c-a900-46b1e81332db.jpeg",
-      "sommario": "Il catalano si concede ai microfoni in una conferenza dedicata: \"Non c'era più equilibrio tra rischio e ricompensa. Ho avvisato solo Álex, ho parlato a Ducati solo ieri sera\""
-    },
-    {
-      "id": "b8e78686dd4f",
-      "serie": "motogp",
-      "titolo": "Ezpeleta ringrazia Marquez e lo aspetta come Manager: “Sarebbe straordinario averlo in pista come Valentino”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9337934/ezpeleta_ringrazia_marquez_e_lo_aspetta_come_manager_sarebbe_straordinario_averlo_in_pista_come_valentino",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/122401358-32386f29-7f33-4f9d-9bda-1ec4dfca8a45.jpg",
-      "sommario": "Anche il CEO di MotoGP Sports Entertainment Group, commosso nel box Ducati dopo l’addio di Marc ha parlato dell’importanza dello spagnolo e della speranza di riaverlo nel paddock"
-    },
-    {
-      "id": "e95edef86c7b",
-      "serie": "motogp",
-      "titolo": "L'omaggio di Rivola: “Márquez ci ha spinto oltre i nostri limiti, ci mancherà”",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337489/l_omaggio_di_rivola_mrquez_ci_ha_spinto_oltre_i_nostri_limiti_ci_mancher",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/103754073-b8823e07-75ad-4cce-bf2b-c2650d98430d.jpeg",
-      "sommario": "Il CEO di Aprilia Racing riconosce la grandezza dell'avversario: \"Siamo riusciti a batterlo solo in qualche gara quest'anno, mi sarebbe piaciuto riprovarci nel 2027\""
-    },
-    {
-      "id": "ebf8d9b8117a",
-      "serie": "motogp",
-      "titolo": "Puig sull'annuncio shock di Márquez: \"Verrà ricordato come il più grande di tutti i tempi\"",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337243/puig_sull_annuncio_shock_di_mrquez_verr_ricordato_come_il_pi_grande_di_tutti_i_tempi",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/101446214-073d7c87-6252-423f-b0d5-e0c1fadd22df.jpg",
-      "sommario": "Il Team Manager HRC, che ha condiviso gioie e dolori con lo spagnolo: \"Non sono sorpreso: nessuno si sarebbe aspettato di vederlo vincere quest'anno, è la scelta giusta al momento giusto\""
-    },
-    {
-      "id": "bb4c2b466c40",
-      "serie": "motogp",
-      "titolo": "Clamoroso: Marc Marquez ha annunciato il ritiro a Valencia",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9336893/clamoroso_marc_marquez_ha_annunciato_il_ritiro_a_valencia",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/095219269-bfae6a5d-7d91-43dc-825f-503113058206.jpg",
-      "sommario": "A sorpresa, prima delle FP1 il catalano ha annunciato che appenderà il casco al chiodo e che quella di questo weekend sarà la sua ultima gara in MotoGP"
-    },
-    {
-      "id": "1c0481dcbc03",
-      "serie": "motogp",
-      "titolo": "Martin saluta Aprilia in lacrime: “Siete stati incredibili, il mio team e quello di Marco come una famiglia”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9335945/martin_saluta_aprilia_in_lacrime_siete_stati_incredibili_il_mio_team_e_quello_di_marco_come_una_famiglia",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/26/213904485-f2f0d6c1-b8fc-4e94-a0ca-1e77f0ee32e0.jpg",
-      "sommario": "Lo spagnolo al passo d’addio a Valencia con la casa di Noale prima di accasarsi in Yamaha non trattiene l’emozione nel video di ringraziamento alla squadra\n"
-    },
-    {
-      "id": "18449b1b2c94",
-      "serie": "motogp",
-      "titolo": "Pedro e la visita al compagno mancato: il saluto di Acosta a Marquez sul camion Ducati",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338926/pedro_e_la_visita_al_compagno_mancato_il_saluto_di_acosta_a_marquez_sul_camion_ducati",
-      "fonte": "Motosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/142518572-a6c3f89e-db32-40b3-b67c-37e99b4369e8.jpg",
-      "sommario": "Pedro ha voluto scambiare qualche parola in privato con il connazionale. Ecco le immagini\n"
-    },
-    {
-      "id": "e30dfcf5e593",
-      "serie": "f1",
-      "titolo": "Verstappen è a meno 100 come a Barcellona: \"Nel 2027 competitivi dall'inizio\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/27-9338535/verstappen_a_meno_100_come_a_barcellona_nel_2027_competitivi_dall_inizio",
-      "fonte": "Autosprint",
-      "data": "2026-11-27T14:37:32.853Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/27/135608014-d94e2ee0-b852-44d6-9748-42bf41164530.jpg",
-      "sommario": "Colpisce come la grande progressione compiuta da Red Bull nelle ultime gare abbia ridotto il distacco di Max ai punti che, di fatto, aveva accumulato dopo i primi 7 GP"
     }
   ]
 }
