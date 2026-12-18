@@ -1,6 +1,56 @@
 {
-  "aggiornato": "2026-12-18T03:40:37.473Z",
+  "aggiornato": "2026-12-18T10:15:38.651Z",
   "articoli": [
+    {
+      "id": "2b6496485e63",
+      "serie": "f1",
+      "titolo": "Dopo Vasseur Ferrari perde un altro pezzo: fuori il capo degli ingegneri",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/18-9393258/dopo_vasseur_ferrari_perde_un_altro_pezzo_fuori_il_capo_degli_ingegneri",
+      "fonte": "Autosprint",
+      "data": "2026-12-18T10:15:38.651Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/18/093911414-668cf309-a659-4ff1-982c-8aaa9f338aa9.jpg",
+      "sommario": "Le dimissioni di Frédéric Vasseur sono seguite da un'altra uscita di scena importante ai vertici del team: è l'inizio di un effetto domino?"
+    },
+    {
+      "id": "b58ff62cff8a",
+      "serie": "f1",
+      "titolo": "Audi, all in sul 2028 per una stagione al top",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/18-9392992/audi_all_in_sul_2028_per_una_stagione_al_top",
+      "fonte": "Autosprint",
+      "data": "2026-12-18T10:15:38.651Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/18/083910741-8ff357c0-428f-4a77-8651-374f86ab47f4.jpg",
+      "sommario": "Il bilancio è complessivamente positivo dopo la prima stagione in Formula 1 e l'ambizione di lottare per vincere il titolo confermata (ma in un nuovo ciclo tecnico)"
+    },
+    {
+      "id": "c30c61396d8a",
+      "serie": "motogp",
+      "titolo": "Raul Fernandez, una scommessa vinta da Rivola e raccolta da Ducati",
+      "link": "https://www.gpone.com/it/2026/12/18/motogp/raul-fernandez-una-scommessa-vinta-da-rivola-e-raccolta-da-ducati.html",
+      "fonte": "GPOne",
+      "data": "2026-12-18T09:56:00.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/raul_0.jpg?itok=q2NxFoEs",
+      "sommario": "Al Mugello Raul ha vinto la Sprint senza avere una moto per il 2027. A dicembre Ducati ha pagato per liberarlo da Trackhouse e dargli la destinata a Marquez. Chi deve dire grazie a chi?"
+    },
+    {
+      "id": "a6c30857e281",
+      "serie": "motogp",
+      "titolo": "Da Roberts a Rossi. Padre e figlio: il talento non sempre si eredita",
+      "link": "https://www.gpone.com/it/2026/12/18/motogp/da-roberts-a-rossi-padre-e-figlio-il-talento-non-sempre-si-eredita.html",
+      "fonte": "GPOne",
+      "data": "2026-12-18T09:21:14.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/roberts-kennyjr-topaz-gigapixel-2x-scala.jpg?itok=1J2agkGU",
+      "sommario": "Roberts, Gardner, Rossi, Nieto, Bradl, Öttl: in alcune famiglie anche i figli sono diventati piloti di successo. Eppure, molti figli di grandi stelle del motociclismo non sono stati all'altezza delle aspettative"
+    },
+    {
+      "id": "e3c395eb29c4",
+      "serie": "motogp",
+      "titolo": "Valentino Rossi, Marc Márquez e Kimi Antonelli: il programma di Natale su Sky e NOW",
+      "link": "https://www.gpone.com/it/2026/12/18/motogp/su-sky-il-natale-e-con-kimi-antonelli-marc-marquez-e-valentino-rossi.html",
+      "fonte": "GPOne",
+      "data": "2026-12-18T09:01:47.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-campione.jpg?itok=V78rGZYm",
+      "sommario": "Tanti gli speciali in programma per le feste: quelli sul 2026 dei due campioni e la 100 Km del Dottore. Nell'anno nuovo torna la Dakar"
+    },
     {
       "id": "4ac78a8b335b",
       "serie": "motogp",
@@ -3950,56 +4000,6 @@
       "data": "2026-11-27T14:37:32.853Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/27/135608014-d94e2ee0-b852-44d6-9748-42bf41164530.jpg",
       "sommario": "Colpisce come la grande progressione compiuta da Red Bull nelle ultime gare abbia ridotto il distacco di Max ai punti che, di fatto, aveva accumulato dopo i primi 7 GP"
-    },
-    {
-      "id": "b561bed05aad",
-      "serie": "motogp",
-      "titolo": "Biaggi e il ritiro di Marquez: \"Lasciare da vincente è un grande sacrifico\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/biaggi-e-il-ritiro-di-marquez-lasciare-da-vincente-e-un-grande-sacrifico.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T14:34:41.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/01/MotoGP/generic/bonora-biaggi-1768154658.jpg?itok=wI5TAZeu",
-      "sommario": "Anche Max aveva chiuso la sua carriera da campione del mondo. \"Abbandonare lo sport che ami è una grande rinuncia, ma non puoi mai mostrare quanto soffri\""
-    },
-    {
-      "id": "e500302ccbb6",
-      "serie": "motogp",
-      "titolo": "LIVE - La diretta delle Prequalifiche del Gran Premio a Valencia",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/live-la-diretta-delle-prequalifiche-del-gran-premio-a-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T13:55:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-pq_0.jpg?itok=8L97TITH",
-      "sommario": "Si inizia a fare sul serio a Valencia, Marc Marquez vuole chiudere in bellezza la sua incredibile storia in MotoGP ma Bezzecchi e l'Aprilia saranno durissimi da battere"
-    },
-    {
-      "id": "5392c577606b",
-      "serie": "motogp",
-      "titolo": "Aldeguer-Bulega: è testa a testa per la Ducati di Marc Marquez",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/aldeguer-bulega-e-testa-a-testa-per-la-ducati-di-marc-marquez.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T12:39:33.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/whatsapp-image-2026-11-27-at-13-31-30.jpeg?itok=e3fu1iCg",
-      "sommario": "Entrambi hanno contratto con la Casa di Borgo Panigale e con ogni probabilità la scelta ricadrà su uno di loro. Intanto Vietti è pronto per il salto in MotoGP con VR46"
-    },
-    {
-      "id": "f8c024c90ce9",
-      "serie": "motogp",
-      "titolo": "Marquez rivela: \"Ho iniziato a sentire la paura, solo Alex sapeva del mio ritiro\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/live-la-conferenza-stampa-di-marc-marquez-le-sue-parole-in-diretta-dopo-il-ritiro.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T11:15:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/whatsapp-image-2026-11-27-at-12-06-04.jpeg?itok=5GO9aS8y",
-      "sommario": "A Valencia Marc ha annunciato all'inizio della FP1 la sua volontà di ritirarsi dalla MotoGP. Alle 12:15 la conferenza che seguiremo in diretta"
-    },
-    {
-      "id": "4fe42f1cad1e",
-      "serie": "motogp",
-      "titolo": "Alberto Puig sul ritiro di Marquez: \"la decisione giusta al momento giusto\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/alberto-puig-sul-ritiro-di-marquez-la-decisione-giusta-al-momento-giusto.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T11:01:59.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2022/article/foto/08/MotoGP/generic/marquez-puig-1661202499.jpg?itok=8QiLnF_Y",
-      "sommario": "\"Non mi ha sorpreso, è molto intelligente. È il più grande si sempre e nessuno può immaginare di vederlo correre senza vincere\""
     }
   ]
 }
