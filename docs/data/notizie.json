@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-18T16:25:34.071Z",
+  "aggiornato": "2026-12-18T20:41:43.570Z",
   "articoli": [
+    {
+      "id": "0f547c60305e",
+      "serie": "motogp",
+      "titolo": "Marc Marquez inizia la sua nuova vita dietro la scrivania",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/18-9394978/marc_marquez_inizia_la_sua_nuova_vita_dietro_la_scrivania",
+      "fonte": "Motosprint",
+      "data": "2026-12-18T20:41:43.570Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/18/163400660-138c52aa-1738-4aad-adb1-314b4ab89912.jpg",
+      "sommario": "Il dieci volte iridato ha scherzato sui propri social postando una foto dietro al PC, dedicandosi al suo nuovo lavoro a capo della società fondata col fratello Alex"
+    },
+    {
+      "id": "73bba5da1f46",
+      "serie": "motogp",
+      "titolo": "Gresini anticipa Ducati Lenovo: ecco giorno e location della presentazione",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/18-9394960/gresini_anticipa_ducati_lenovo_ecco_giorno_e_location_della_presentazione",
+      "fonte": "Motosprint",
+      "data": "2026-12-18T20:41:43.570Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/18/154033014-bf5f6ce9-3943-487e-af99-09b44771df2d.jpg",
+      "sommario": "Mir e Holgado toglieranno i veli alle proprie Desmosedici GP27 850 domenica 17 gennaio nella suggestivissima laguna di Venezia\n"
+    },
+    {
+      "id": "751e6f4191ba",
+      "serie": "f1",
+      "titolo": "Verstappen ancora in lacrime per Lambiase, si commuove durante una trasmissione tv",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/18-9394964/verstappen_ancora_in_lacrime_per_lambiase_il_pianto_durante_una_trasmissione_tv",
+      "fonte": "Autosprint",
+      "data": "2026-12-18T20:41:43.570Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/18/161225570-63745b2e-371b-4b5c-816f-98c5c7e7e7a3.jpg",
+      "sommario": "Grande commozione per Max alla vista di un video celebrativo della lunga collaborazione con il suo ormai ex ingegnere di pista. Poi, a sorpresa, un regalo sui generis"
+    },
     {
       "id": "f64ba8fb540a",
       "serie": "motogp",
@@ -3910,96 +3940,6 @@
       "data": "2026-11-28T08:43:37.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-conferenza-addio004.jpg?itok=_2B68OiA",
       "sommario": "ANATOMIA DI UN ADDIO Il dieci volte campione del mondo racconta le ragioni del suo addio: la decisione presa in Giappone, il segreto condiviso soltanto con Alex, i problemi al braccio e il ritorno della diplopia. \"Sono a"
-    },
-    {
-      "id": "3507cfbbaac3",
-      "serie": "motogp",
-      "titolo": "Nicolò Bulega, perché potrebbe prendere il posto di Marc Márquez in Ducati dopo il ritiro",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/nicolo-bulega-il-pilota-giusto-al-momento-giusto-per-sostituire-marquez-sulla-ducati.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T19:39:03.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bulega.jpg?itok=NU-Cm7fy",
-      "sommario": "Ai numeri non si sfugge e Dall’Igna conosce alla perfezione quelli di Aldeguer e Nicolò. In Superbike Bulega si è ricostruito, senza praticamente sbagliare un colpo, e adesso potrebbe avere davanti a sé la grande occasio"
-    },
-    {
-      "id": "2c7f736a0a89",
-      "serie": "motogp",
-      "titolo": "I piloti salutano Marquez: \"Batterlo è un sogno che svanisce\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/i-piloti-salutano-marquez-batterlo-e-un-sogno-che-svanisce.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T19:12:56.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marc-abbraccio-moreira.jpg?itok=SUc9gpD1",
-      "sommario": "Da Bastianini a Di Giannantonio, passando per Pol Espargarò, i piloti raccontano cosa ha significato condividere la pista con il dieci volte iridato, tra ammirazione, rispetto e il rimpianto di non poterlo più sfidare"
-    },
-    {
-      "id": "e374a39025d2",
-      "serie": "motogp",
-      "titolo": "Zarco: “Marquez è simile a Nadal per come ha continuato a soffrire e a vincere”",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/zarco-marquez-e-simile-a-nadal-per-come-ha-continuato-a-soffrire-e-a-vincere.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T19:09:53.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/zarco-portimao.jpg?itok=xhwNx7XG",
-      "sommario": "“La sua mente è molto più forte dei segnali che manda il suo corpo, ma sono felice che voglia prendersi cura di sé: non può permettersi un altro infortunio. Dopo i 30 anni capisci l’importanza del recupero”"
-    },
-    {
-      "id": "5e72f6b62e4f",
-      "serie": "motogp",
-      "titolo": "Iker Lecuona: “Penso di avere una possibilità in MotoGP per il 2027”",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/iker-lecuona-penso-di-avere-una-possibilita-in-motogp-per-il-2027.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T19:08:12.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/lecuona2.jpg?itok=wALJN9Wz",
-      "sommario": "“Non dipende da me, ma Ducati sa chi sono e conoscono tutti i miei dati. Ringrazio Marquez, so cosa significhi affrontare tanti infortuni”"
-    },
-    {
-      "id": "7d0e6729e331",
-      "serie": "motogp",
-      "titolo": "Il paddock saluta Marquez: \"Solo i grandi possono lasciare così, da migliore\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/il-paddock-saluta-marquez-solo-i-grandi-possono-lasciare-cosi-da-migliore.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T17:43:04.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-ritiro-valencia-piloti.jpg?itok=qcKH8ooy",
-      "sommario": "Da Guidotti, che lo ha conosciuto agli esordi, a Masini, che lo ha accompagnato nella rinascita. Cecchinello, Albesiano e Borsoi raccontano il campione, l'uomo e il vuoto che lascerà il suo ritiro"
-    },
-    {
-      "id": "fccf6fa1df4f",
-      "serie": "motogp",
-      "titolo": "Acosta sul ritiro di Marquez: \"dividere il box con Marc era un sogno e un obiettivo per me\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/acosta-sul-ritiro-di-marquez-dividere-il-box-con-marc-era-un-sogno-e-un-obiettivo-per-me.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T17:39:42.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/acosta-box-portimao.jpg?itok=tKC0cccM",
-      "sommario": "“È comprensibile la sua scelta, ha già sofferto abbastanza. Sono andato da lui per fargli i miei auguri. Dovrò cercarmi un nuovo rivale? Devo già tenere a bada il Pedro che è in me!”"
-    },
-    {
-      "id": "da9c774c148f",
-      "serie": "motogp",
-      "titolo": "Ducati, vietato l'ingresso ai box a Michele Pirro: tutta colpa del Gaviscon!",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/ducati-vietato-lingresso-ai-box-a-michele-pirro-tutta-colpa-del-gaviscon.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T17:34:30.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pirro-gaviscon.jpeg?itok=R-DTuDJf",
-      "sommario": "Naturalmente è stata solo una divertente presa in giro per la famosa immagine mostrata dalle TV durante la festa per il 10° titolo mondiale di Marc Marquez"
-    },
-    {
-      "id": "cfa40e2af1ef",
-      "serie": "motogp",
-      "titolo": "Luca Marini: \"Volevamo battere Marquez con le 850, non ne avremo l'occasione\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/luca-marini-volevamo-battere-marquez-con-le-850-non-ne-avremo-loccasione.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T17:10:47.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marini_0.jpg?itok=WmIENywO",
-      "sommario": "“È stato uno shock per tutti, ancora non riesco a crederci. Ogni pilota voleva dimostrare di poter essere più forte di lui con le nuove moto e le nuove gomme\""
-    },
-    {
-      "id": "989029282c66",
-      "serie": "motogp",
-      "titolo": "Martin: \"Marquez uno dei più grandi atleti della storia, lo paragono a Jordan\"",
-      "link": "https://www.gpone.com/it/2026/11/27/motogp/martin-marquez-uno-dei-piu-grandi-atleti-della-storia-lo-paragono-a-jordan.html",
-      "fonte": "GPOne",
-      "data": "2026-11-27T17:06:37.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/martin-marquez.jpg?itok=m0VHNdFC",
-      "sommario": "\"Per me è stato sempre un'ispirazione, volevo migliorare per riuscire a batterlo. A Phillip Island sorridevo sotto il casco lottando contro di lui\""
     }
   ]
 }
