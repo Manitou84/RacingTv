@@ -1,6 +1,46 @@
 {
-  "aggiornato": "2026-12-19T11:23:30.682Z",
+  "aggiornato": "2026-12-19T15:59:17.739Z",
   "articoli": [
+    {
+      "id": "b551e6980528",
+      "serie": "f1",
+      "titolo": "Kimi Live! È show ad Imola con la Mercedes",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/19-9395619/kimi_live_show_ad_imola_con_la_mercedes",
+      "fonte": "Autosprint",
+      "data": "2026-12-19T15:59:17.739Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/19/130852924-e2108de3-b64f-42fc-bc08-72337ebaefe8.jpg",
+      "sommario": "Esibizione di Antonelli ad Imola in occasione dell'evento \"From Here\" che celebra il nuovo campione del mondo tra il circuito del Santerno e San Marino"
+    },
+    {
+      "id": "c5705cec34d6",
+      "serie": "f1",
+      "titolo": "Ferrari: da Binotto a Vasseur, il mondiale resta solo una promessa",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/19-9385364/ferrari_da_binotto_a_vasseur_il_mondiale_resta_solo_una_promessa",
+      "fonte": "Autosprint",
+      "data": "2026-12-19T15:59:17.739Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/15/123622038-6bcf7e3d-e524-4505-9d33-d772ec706d87.jpg",
+      "sommario": "2019-2026: 8 Campionati del Mondo di F1, 2 Team Principal: Binotto dal 2019 al 2022 e Vasseur dal 2023 al 2026, e una somiglianza di risultati quasi sorprendente"
+    },
+    {
+      "id": "1ed4712f7ecf",
+      "serie": "f1",
+      "titolo": "Vigna: \"Tengo a tutti i tifosi. Ci tengo di cuore\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/19-9391558/vigna_tengo_a_tutti_i_tifosi_ci_tengo_di_cuore",
+      "fonte": "Autosprint",
+      "data": "2026-12-19T15:59:17.739Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/17/152855203-e695b143-c2d6-41ec-84ae-ba430231ee0c.jpg",
+      "sommario": "Nel tradizionale pranzo di Natale con i media, Benedetto Vigna ha rivolto un messaggio di stima alla stampa, promettendo una Ferrari più competitiva"
+    },
+    {
+      "id": "11ebe0c94ec1",
+      "serie": "motogp",
+      "titolo": "Martinez, il coach di Marc Marquez: \"per vincere il 10° mondiale ha imparato ad accontentarsi\"",
+      "link": "https://www.gpone.com/it/2026/12/19/motogp/martinez-il-coach-di-marc-marquez-per-vincere-il-10deg-mondiale-ha-imparato-ad-accontentarsi.html",
+      "fonte": "GPOne",
+      "data": "2026-12-19T14:39:35.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/martinez-marquez.jpg?itok=JjS4Cxvx",
+      "sommario": "José Luis Martinez, amico e compagno di allenamenti di Marc, racconta la trasformazione dello spagnolo. \"Abbiamo studiato su quali circuiti fare il massimo dei punti e su quali semplicemente sopravvivere\""
+    },
     {
       "id": "0269c657c14a",
       "serie": "motogp",
@@ -3820,116 +3860,6 @@
       "data": "2026-11-28T16:17:05.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-bs-sat.jpg?itok=vWoEx65P",
       "sommario": "La Ducati di Marquez in fiamme sulla griglia, il semaforo in tilt e una penalità che fa discutere. Intanto Bezzecchi domina e avvicina Aprilia al titolo Costruttori. Parliamone insieme questa sera con Carlo Pernat"
-    },
-    {
-      "id": "02a545879af2",
-      "serie": "motogp",
-      "titolo": "Tardozzi: “Marquez? Hanno applicato il regolamento, ma la colpa non è sua”",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/tardozzi-marquez-hanno-applicato-il-regolamento-ma-la-colpa-non-e-sua.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T15:15:54.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/tardozzi-aragon_0.jpg?itok=fI2kkw0z",
-      "sommario": "“Se non rientri con la tua moto, questa è la regola. Il fatto è che il problema non l’ha causato Marc, ma il semaforo. Aprilia? Noi abbiamo vinto 7 titoli costruttori di fila, ci sta anche perderlo un anno”"
-    },
-    {
-      "id": "dd77456593fb",
-      "serie": "motogp",
-      "titolo": "Sprint a Valencia: il semaforo non si spegne e la Ducati di Marquez va a fuoco",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/sprint-a-valencia-il-semaforo-non-si-spegne-e-la-ducati-di-marquez-va-a-fuoco.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T14:21:50.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-fuoco-screen.JPG?itok=n14wcePS",
-      "sommario": "VIDEO Un inconveniente tecnico ha ritardato la partenza e la Desmosedici si è surriscaldata. Marc potrà ripartire ma dovrà scontare 2 Long Lap"
-    },
-    {
-      "id": "174c70a0ce0b",
-      "serie": "motogp",
-      "titolo": "Diretta Sprint MotoGP Valencia: risultati Q1, Q2 e gara LIVE",
-      "link": "https://www.motosprint.it/news/eventi/gp-valencia/2026/11/28-9340908/diretta_sprint_motogp_valencia_risultati_q1_q2_e_gara_live",
-      "fonte": "Motosprint",
-      "data": "2026-11-28T13:49:15.224Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/28/113444618-ecffcc42-715e-49c5-96f2-9c9df4258305.jpg",
-      "sommario": "Seguite con noi l'ultima Sprint della stagione, nonché l'ultima della carriera per Marc Marquez, con Marco Bezzecchi che scatta dalla pole position"
-    },
-    {
-      "id": "992572dd3437",
-      "serie": "motogp",
-      "titolo": "Guidotti: “Marquez teneva tutti attaccati allo schermo, con lui succedeva sempre qualcosa. Ci ha sorpresi ancora\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9340517/guidotti_marquez_teneva_tutti_attaccati_allo_schermo_con_lui_succedeva_sempre_qualcosa_ci_ha_sorpresi_ancora",
-      "fonte": "Motosprint",
-      "data": "2026-11-28T13:49:15.224Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/28/101126150-873f9ffc-9788-44d1-ad22-8d91a933fd79.jpg",
-      "sommario": "L'attuale Team Manager Trackhouse ha lavorato con Marc nelle sue prime stagioni nel mondiale"
-    },
-    {
-      "id": "2d655a6a257a",
-      "serie": "motogp",
-      "titolo": "Bezzecchi sbriciola record e concorrenza: pole da favola a Valencia davanti a Marquez",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9340899/bezzecchi_sbriciola_record_e_concorrenza_pole_da_favola_a_valencia_davanti_a_marquez",
-      "fonte": "Motosprint",
-      "data": "2026-11-28T13:49:15.224Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/28/104210103-948ff2c7-a7f0-404e-a063-ccbfc2755353.jpg",
-      "sommario": "Marco rifila quasi mezzo secondo a Marc, prima fila completata da Fernandez. Sesto Di Giannantonio davanti a Bastianini\n"
-    },
-    {
-      "id": "2b3f3f78bd1d",
-      "serie": "motogp",
-      "titolo": "“Uccio” Salucci: “Dare un nostro pilota a Ducati? Non è come scambiare le figurine”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9340897/uccio_salucci_dare_un_nostro_pilota_a_ducati_non_come_scambiare_le_figurine",
-      "fonte": "Motosprint",
-      "data": "2026-11-28T13:49:15.224Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/28/103526304-23227650-53cc-4f19-865a-25ec6e930b14.jpg",
-      "sommario": "Il boss del VR46 Racing Team è stato chiaro: “E’ una questione di rispetto nei confronti del nostro progetto, parleremo con Ducati ma sarà difficile mettere d’accordo tutti”"
-    },
-    {
-      "id": "e3ece81fff0f",
-      "serie": "motogp",
-      "titolo": "Bastianini: “Senza decimo titolo non so se Marquez si sarebbe ritirato. Chi al suo posto? Bulega conosce bene la moto\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9340325/bastianini_senza_decimo_titolo_non_so_se_marquez_si_sarebbe_ritirato_chi_al_suo_posto_bulega_conosce_bene_la_moto",
-      "fonte": "Motosprint",
-      "data": "2026-11-28T13:49:15.224Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/27/174657867-7a0d8d95-bd94-4ed7-9dae-fb34012062cf.jpg",
-      "sommario": "Enea su Marc: \"Ad un pilota come me dispiace che si ritiri, dato che è un numero uno che se ne va. Aldeguer in rosso? E' talentuoso ma deve un po' mettere insieme i pezzi\""
-    },
-    {
-      "id": "26f9e92737f3",
-      "serie": "f1",
-      "titolo": "Marc Marquez saluta la MotoGP, quella volta in cui provò la Toro Rosso al Red Bull Ring",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/28-9340687/marc_marquez_saluta_la_motogp_quella_volta_in_cui_prov_la_toro_rosso_al_red_bull_ring",
-      "fonte": "Autosprint",
-      "data": "2026-11-28T13:49:15.224Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/28/080918118-1e30f016-abda-4c08-9e66-44af0c0c8ca4.jpg",
-      "sommario": "Come molti suoi colleghi motociclisti, anche il ducatista, ormai prossimo al ritiro, ebbe modo di guidare una monoposto di F1. L'occasione si concretizzò nel 2018 "
-    },
-    {
-      "id": "fa5747a7f893",
-      "serie": "motogp",
-      "titolo": "LIVE - La diretta della Sprint Race MotoGP del Gran Premio di Valencia",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/live-la-diretta-della-sprint-race-motogp-del-gran-premio-di-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T13:40:01.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-sr_1.jpg?itok=wBncWpMJ",
-      "sommario": "Bezzecchi dalla pole davanti a Marc Marquez, che va a caccia della vittoria nell'ultima Sprint Race della sua carriera. Aprilia e Ducati si giocano il titolo Costruttori. Si parte alle 15:00"
-    },
-    {
-      "id": "b6dd253bb14f",
-      "serie": "motogp",
-      "titolo": "Salucci: \"Il ritiro di Marquez ci complica la vita, i piloti non sono figurine\"",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/salucci-il-ritiro-di-marquez-ci-complica-la-vita-i-piloti-non-sono-figurine.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T12:57:31.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/09/MotoGP/generic/bulega-uccio-salucci.jpg?itok=9Zk4E3aV",
-      "sommario": "Il team director della VR46 vuole tenersi Aldeguer e Bulega, entrambi sotto contratto Ducati. In caso di cambiamenti, però, vorrebbe avere la formazione definitiva già per i test di martedì. Vietti tra i candidati"
-    },
-    {
-      "id": "a097bb2b9f68",
-      "serie": "motogp",
-      "titolo": "Agostini: \"Marquez mi mancherà, ma a chi fa piacere essere sorpassato?\"",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/agostini-marquez-mi-manchera-ma-a-chi-fa-piacere-essere-sorpassato.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T12:25:29.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-agostini-1795441018.jpeg?itok=fMsNF42W",
-      "sommario": "Il 15 volte iridato rende omaggio allo spagnolo, ma non nasconde la soddisfazione per il suo record rimasto intatto: \"Facciamo che qualcuno arrivi a quota 14 e poi si ritiri\""
     }
   ]
 }
