@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-19T05:33:27.572Z",
+  "aggiornato": "2026-12-19T11:23:30.682Z",
   "articoli": [
+    {
+      "id": "0269c657c14a",
+      "serie": "motogp",
+      "titolo": "Rossi racconta un Marquez minaccioso con Bezzecchi. A Mandalika ne abbiamo visto un altro",
+      "link": "https://www.gpone.com/it/2026/12/19/motogp/rossi-racconta-un-marquez-minaccioso-con-bezzecchi-a-mandalika-ne-abbiamo-visto-un-altro.html",
+      "fonte": "GPOne",
+      "data": "2026-12-19T08:38:35.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2025/article/foto/09/MotoGP/generic/bezzecchi-marquez-misano-1757873179.jpg?itok=adWVej7y",
+      "sommario": "Nel libro di Valentino il retroscena dello scontro di Valencia 2023. “Quando avrò anch’io una Ducati ti prenderò a calci nel c…”. Nel 2025, invece, a Mandalika Marc difese pubblicamente il pilota dell’Aprilia"
+    },
+    {
+      "id": "646d2a1f5b1a",
+      "serie": "motogp",
+      "titolo": "Marc Márquez, dalla pista all’ufficio: il lavoro con il fratello nell’agenzia Vertical",
+      "link": "https://www.gpone.com/it/2026/12/19/motogp/back-in-business-ecco-il-nuovo-lavoro-di-marc-marquez.html",
+      "fonte": "GPOne",
+      "data": "2026-12-19T08:30:18.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez.jpg?itok=1IISrmMN",
+      "sommario": "Dalla pista all’ufficio: la nuova vita di Marc dopo aver appeso il casco al chiodo riparte da dietro il computer"
+    },
+    {
+      "id": "b79330eaac5d",
+      "serie": "motogp",
+      "titolo": "Jorge Martin: “La MotoGP farà a meno di Marquez come ha fatto a meno di Rossi”",
+      "link": "https://www.gpone.com/it/2026/12/19/motogp/jorge-martin-la-motogp-fara-a-meno-di-marquez-come-ha-fatto-a-meno-di-rossi.html",
+      "fonte": "GPOne",
+      "data": "2026-12-19T07:49:08.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/martin1.jpg?itok=6id-4U9y",
+      "sommario": "Jorge non ha dubbi sul futuro della MotoGP: “Marc è l’avversario che ho sempre voluto battere, mi mancherà, ma il suo vuoto verrà colmato”. E glissa sulla possibile chiamata della Ducati per sostituirlo"
+    },
     {
       "id": "0f547c60305e",
       "serie": "motogp",
@@ -3900,46 +3930,6 @@
       "data": "2026-11-28T12:25:29.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-agostini-1795441018.jpeg?itok=fMsNF42W",
       "sommario": "Il 15 volte iridato rende omaggio allo spagnolo, ma non nasconde la soddisfazione per il suo record rimasto intatto: \"Facciamo che qualcuno arrivi a quota 14 e poi si ritiri\""
-    },
-    {
-      "id": "a04da6d3f9f2",
-      "serie": "motogp",
-      "titolo": "Bezzecchi batte Marc Marquez in qualifica a Valencia: pole e record, 3° Fernandez",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/live-la-diretta-delle-qualifiche-motogp-del-gran-premio-di-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T10:35:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pole-bezzecchi.jpg?itok=xXyp3A_E",
-      "sommario": "L'ultima pole delle 1000 cc è dell'Aprilia, con un tempo mostruoso. Marc ci prova, ma incassa quasi mezzo secondo. Alex in seconda fila con Martìn e Di Giannantonio. Ottimo 7° Bastianini, migliore KTM"
-    },
-    {
-      "id": "e83291c0f4c3",
-      "serie": "motogp",
-      "titolo": "Dani Pedrosa lascia KTM , finiscono i suoi giorni da collaudatore",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/dani-pedrosa-lascia-ktm-finiscono-i-suoi-giorni-da-collaudatore.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T09:22:30.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pedrosa.jpg?itok=w-9CmvN9",
-      "sommario": "Lo spagnolo si era unito alla Casa austriaca dopo il ritiro e a aveva anche avuto l'opportunità di tornare a correre, salendo sul podio nella Sprint di Jerez nel 2024"
-    },
-    {
-      "id": "c9a1f202b6a9",
-      "serie": "motogp",
-      "titolo": "Lorenzo sul ritiro di Marquez: \"E' la fine di una generazione di piloti\"",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/lorenzo-sul-ritiro-di-marquez-e-la-fine-di-una-generazione-di-piloti.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T09:09:33.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pedrosa-valentino-lorenzo-marquez.jpg?itok=JchUXrrL",
-      "sommario": "\"Capisco quella liberazione quando togli il casco, ma una tristezza non poter vedere più la sua guida. Il migliore della storia, i tuoi numeri rimarranno lì, ma il motociclismo continuerà\""
-    },
-    {
-      "id": "60668922e87f",
-      "serie": "motogp",
-      "titolo": "Marquez: \"Nessun pilota di MotoGP perde. Perdere significa non provarci\"",
-      "link": "https://www.gpone.com/it/2026/11/28/motogp/marquez-nessun-pilota-di-motogp-perde-perdere-significa-non-provarci.html",
-      "fonte": "GPOne",
-      "data": "2026-11-28T08:43:37.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-conferenza-addio004.jpg?itok=_2B68OiA",
-      "sommario": "ANATOMIA DI UN ADDIO Il dieci volte campione del mondo racconta le ragioni del suo addio: la decisione presa in Giappone, il segreto condiviso soltanto con Alex, i problemi al braccio e il ritorno della diplopia. \"Sono a"
     }
   ]
 }
