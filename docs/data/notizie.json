@@ -1,6 +1,46 @@
 {
-  "aggiornato": "2026-12-20T13:41:10.746Z",
+  "aggiornato": "2026-12-20T18:06:57.844Z",
   "articoli": [
+    {
+      "id": "9f137111655b",
+      "serie": "f1",
+      "titolo": "La Red Bull cambia musica per il 2027. Mekies: \"Ci prenderemo grossi rischi\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/20-9396358/la_red_bull_cambia_musica_per_il_2027_mekies_ci_prenderemo_grossi_rischi",
+      "fonte": "Autosprint",
+      "data": "2026-12-20T18:06:57.844Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/20/131938096-c3ae9d48-0101-4cad-8c97-8cd7eb31bcd6.jpg",
+      "sommario": "Il team principal di Milton Keynes svela un cambio di approccio della scuderia dopo che anche nel 2026 si è trovata ad essere competitiva troppo tardi"
+    },
+    {
+      "id": "64a633c57cf2",
+      "serie": "f1",
+      "titolo": "Ferrari, 8 vittorie in quattro anni con Vasseur. È davvero il bilancio peggiore?",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/20-9384738/ferrari_8_vittorie_in_quattro_anni_con_vasseur_davvero_il_bilancio_peggiore_",
+      "fonte": "Autosprint",
+      "data": "2026-12-20T18:06:57.844Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2024/05/26/194321743-08ca8136-8a10-47cf-bf9c-82ac176a03fe.jpg",
+      "sommario": "4 successi per Charles Leclerc, 3 per Carlos Sainz e 1 per Lewis Hamilton. Il 2024 è stato l’anno più vincente, con cinque Gran Premi conquistati: Vasseur e la Rossa"
+    },
+    {
+      "id": "598b16e593f9",
+      "serie": "f1",
+      "titolo": "Wolff difende l'amico Vasseur: \"Non è un politico. Ha fatto bene a lasciare la Ferrari\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/20-9396068/wolff_difende_l_amico_vasseur_non_un_politico_ha_fatto_bene_a_lasciare_la_ferrari",
+      "fonte": "Autosprint",
+      "data": "2026-12-20T18:06:57.844Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/20/171602827-9899f864-87aa-4bbf-a111-be70ae253458.jpg",
+      "sommario": "Malgrado non siano mancati i botta e risposta pungenti tra i due manager nel corso del 2026, Toto ha dedicato parole al miele all'ex collega"
+    },
+    {
+      "id": "5d7d35a81364",
+      "serie": "f1",
+      "titolo": "Da Antonelli a Hamilton: i caschi da ricordare della stagione 2026",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/20-9390876/da_antonelli_a_hamilton_i_caschi_da_ricordare_della_stagione_2026",
+      "fonte": "Autosprint",
+      "data": "2026-12-20T18:06:57.844Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/17/100851677-0f07d359-83ed-4f4d-b5b2-656bfadb11c1.jpeg",
+      "sommario": "Tra omaggi alle leggende del motorsport e grafiche originali, ripercorriamo cinque dei caschi speciali più particolari del Mondiale di Formula 1 2026"
+    },
     {
       "id": "bb6a4716f047",
       "serie": "motogp",
@@ -3590,96 +3630,6 @@
       "data": "2026-11-29T18:18:46.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/acosta-valencia-26.jpg?itok=MvVirz4I",
       "sommario": "\"E' la prima volta nella mia vita che non ho lottato all'ultimo giro. Marc può sedere al tavolo con leggende come Jordan e Phelps. Ha preso la decisione giusta, dieci titoli non sono uno scherzo, merita di riposarsi\""
-    },
-    {
-      "id": "fca023ec753e",
-      "serie": "motogp",
-      "titolo": "Marquez: \"L'avevo promesso a mio nonno, non avrei tirato la corda fino a spezzarla\"",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/marquez-lavevo-promesso-a-mio-nonno-non-avrei-tirato-la-corda-fino-a-spezzarla.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T17:24:54.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-ambience.jpg?itok=_FVvizUA",
-      "sommario": "\"Ero al limite e avevo paura di farmi ancora male. Possibilità che ritorni? Zero. Abbracciare mio fratello Alex dopo la gara il momento più bello della mia carriera\""
-    },
-    {
-      "id": "12882527817c",
-      "serie": "motogp",
-      "titolo": "Fernandez: “Sognavo di lottare con Marquez prima della fine della stagione”",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/fernandez-sognavo-di-lottare-con-marquez-prima-della-fine-della-stagione.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T16:56:39.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/fernandez-podio-valencia.jpg?itok=fBzm4ha2",
-      "sommario": "“Nel 2013 ho visto Marc vincere il suo primo titolo e oggi ho duellato con lui per la vittoria: è incredibile! Se mi avesse ripreso e superato l’avrei accettato, perché non avevo altro da dare”"
-    },
-    {
-      "id": "8053a5c4ed8a",
-      "serie": "motogp",
-      "titolo": "Domenicali: “Non è scontato che Marquez faccia i test martedì con Ducati”",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/domenicali-non-e-scontato-che-marquez-faccia-i-test-martedi-con-ducati.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T16:24:59.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/09/MotoGP/generic/domenicali-marquez.jpg?itok=I3qFAIhz",
-      "sommario": "“Vedremo se entro martedì riusciremo a trovare un sostituto. Di certo Marc può fare anche un giro e mezzo. Lui avrà un posto speciale in Ducati”"
-    },
-    {
-      "id": "0dfa429328be",
-      "serie": "motogp",
-      "titolo": "Martin: \"Nel 2025 avrei voluto ammazzare Boselli e Rivola! Ora mi mancheranno\"",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/martin-nel-2025-avrei-voluto-ammazzare-boselli-e-rivola-ora-mi-mancheranno.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T16:20:03.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/img-8734.jpg?itok=HDtyQ4Ei",
-      "sommario": "\"Con Aprilia siamo riusciti a cambiare le cose. Tornare a lotta per il titolo per me è già stata una vittoria. Yamaha? Sono impaziente, ma so che soffriremo un pò\""
-    },
-    {
-      "id": "b5f8f6a48474",
-      "serie": "motogp",
-      "titolo": "Bastianini: \"Un posto in più sul podio senza Marquez? È la realtà dei fatti\"",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/bastianini-un-posto-in-piu-sul-podio-senza-marquez-e-la-realta-dei-fatti.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T16:17:37.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/enea_0.jpg?itok=2OdBVssb",
-      "sommario": "Enea saluta la KTM e si prepara al debutto sull'Aprilia: \"È sempre stato un onore poter sfidare Marc. Sarà diverso senza di lui. Martedì sarà come un nuovo debutto per tanti piloti, cambia tutto\""
-    },
-    {
-      "id": "75f45fb89677",
-      "serie": "motogp",
-      "titolo": "Fabio Quartararo saluta la Yamaha e cita la lezione di Marc Márquez: «puoi sempre tornare al vertice»",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/quartararo-yamaha-la-piu-grande-lezione-lho-imparata-da-marc-marquez.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T15:40:17.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/quartararo_1.jpg?itok=3wwRvzbm",
-      "sommario": "\"Guardando i suoi video ho imparato a non arrendermi, soprattutto nei momenti difficili. A fine gara volevo solo fare il burnout più bello\""
-    },
-    {
-      "id": "0ba06d53be16",
-      "serie": "motogp",
-      "titolo": "LIVE Bar Sport alle 19:00 - Marquez, l'ultimo spettacolo",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/live-bar-sport-alle-19-00-marquez-lultimo-spettacolo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T14:54:13.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-bs-sito.jpg?itok=yU_qI1X4",
-      "sommario": "VIDEO - Marc saluta la MotoGP con un secondo posto e una gara da protagonista. Aprilia conquista il Mondiale Costruttori grazie alla vittoria di Raul Fernandez. Ne parliamo questa sera con Carlo Pernat."
-    },
-    {
-      "id": "44acd650b92f",
-      "serie": "motogp",
-      "titolo": "Carlos Ezpeleta: \"Il ritiro di Marquez ci ha sorpreso, ma non temiamo un calo della MotoGP\"",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/carlos-ezpeleta-il-ritiro-di-marquez-ci-ha-sorpreso-ma-non-temiamo-un-calo-della-motogp.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T14:18:36.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/carlos-ezpeleta.jpeg?itok=q7bCFyGt",
-      "sommario": "Il numero due della MotoGP guarda al futuro del campionato dopo l'addio di Marc: \"È successo anche con Valentino Rossi. Il nostro compito è creare nuovi personaggi\""
-    },
-    {
-      "id": "f5b35cdb3855",
-      "serie": "motogp",
-      "titolo": "Aprilia, titolo Costruttori MotoGP a Valencia: Raúl Fernández firma il 56° mondiale di Noale",
-      "link": "https://www.gpone.com/it/2026/11/29/motogp/aprilia-sul-tetto-del-mondo-a-valencia-conquista-anche-il-titolo-costruttori.html",
-      "fonte": "GPOne",
-      "data": "2026-11-29T14:14:48.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/whatsapp-image-2026-11-29-at-14-57-58.jpeg?itok=AR3J0sb4",
-      "sommario": "La vittoria di Raul Fernandez regala alla Casa di Noale il 56° titolo mondiale della sua storia. Rivola: “Chiudere l'era delle 1.000cc con la consapevolezza di aver progettato la moto migliore ha un valore enorme”"
     }
   ]
 }
