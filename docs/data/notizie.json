@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2026-12-21T16:31:10.649Z",
+  "aggiornato": "2026-12-21T23:24:06.576Z",
   "articoli": [
+    {
+      "id": "854e2ed7adfc",
+      "serie": "sbk",
+      "titolo": "Bimota KB998 Rimini Elite ‘Nero’: solo 10 esemplari per l’edizione limitata 2027",
+      "link": "https://www.gpone.com/it/2026/12/21/wsbk/bimota-kb998-rimini-elite-nero-solo-10-esemplari-per-ledizione-limitata-2027.html",
+      "fonte": "GPOne",
+      "data": "2026-12-21T18:47:55.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/kb998-rimini-elite-2027-1-g7ibsi.jpg?itok=S-UWJxac",
+      "sommario": "La nuova versione dell’edizione Elite della KB998 Rimini sfoggia l’iconica livrea utilizzata da Bassani e Lowes nell’ultima gara a Jerez. Disponibile solo online, è venduta al prezzo di 99.800€ (IVA esclusa)"
+    },
     {
       "id": "3582c5ac3d1a",
       "serie": "motogp",
@@ -120,6 +130,16 @@
       "data": "2026-12-21T10:23:09.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/marc1.jpg?itok=zRb-4kVl",
       "sommario": "Nel 2027 la squadra del compianto Marc van der Straten concentrerà i propri sforzi solo sul Mondiale Superbike con Lowes unico pilota in sella alla Ducati V4"
+    },
+    {
+      "id": "fbb957bdd3a9",
+      "serie": "f1",
+      "titolo": "Un 2026 da record per la F1. Ma il business corre più veloce dello sport",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9399659/un_2026_da_record_per_la_f1_ma_il_business_corre_pi_veloce_dello_sport",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T10:00:00Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/21/150604590-764d7389-ddd2-4242-878d-d4810cd48018.jpg",
+      "sommario": "Tra record di pubblico, nuovi circuiti e obiettivi commerciali, la F1 continua a crescere. Ma a quale prezzo per lo sport?"
     },
     {
       "id": "7918cd5c82cd",
@@ -3380,86 +3400,6 @@
       "data": "2026-12-01T07:00:01.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-test.jpg?itok=SDY7Wpb7",
       "sommario": "Dalle 10:00 seguite in diretta i primi test ufficiali della MotoGP 2027. Debuttano le 850cc e le gomme Pirelli, Bagnaia sale sull'Aprilia, Acosta sulla Ducati, Quartararo sulla Honda e Martin sulla Yamaha. In pista, per "
-    },
-    {
-      "id": "615326cfb0b1",
-      "serie": "motogp",
-      "titolo": "Tardozzi: \"Il sostituto di Marquez lo valuteremo dopo i test: sul tavolo tanti nomi\"",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/tardozzi-il-sostituto-di-marquez-lo-valuteremo-dopo-i-test-sul-tavolo-tanti-nomi.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T18:17:25.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/tardozzi-aragon-0.jpg?itok=ZNQpRJYI",
-      "sommario": "\"È una cosa che va ponderata, io credo che a Borgo Panigale se ne parlerà dalla settimana prossima. L'esplosività di Acosta ci conforta\""
-    },
-    {
-      "id": "2cffb9e82088",
-      "serie": "motogp",
-      "titolo": "Fast By Prosecco Valencia, Pernat: \"Marquez come Maradona e Pelé, il suo ritiro deve far riflettere\"",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/fast-by-prosecco-valencia-pernat-marquez-come-maradona-e-pele-il-suo-ritiro-deve-far-riflettere.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T18:00:02.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-fast-valencia-ita.jpg?itok=UG2hf6iv",
-      "sommario": "VIDEO - Il manager celebra lo spagnolo tra i grandissimi dello sport e denuncia i rischi della nuova MotoGP: \"I piloti corrono sempre con la morte come passeggero\""
-    },
-    {
-      "id": "6a338b4c386d",
-      "serie": "motogp",
-      "titolo": "Rins: “A dicembre motoslitta, ma sarà dura quando gli altri andranno a Sepang”",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/rins-a-dicembre-motoslitta-ma-sara-dura-quando-gli-altri-andranno-a-sepang.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T17:33:35.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/rins-domenica-valencia.jpg?itok=epQSXBaX",
-      "sommario": "Alex saluta la MotoGP: “Lo sport cambia, come tutto nella vita. Sono arrivato qui da ragazzo e vado via da padre. Sono felice di aver fatto parte di questa epoca. Potrei scrivere un libro, ma non credo lo farò”"
-    },
-    {
-      "id": "c9ecfd2d366d",
-      "serie": "motogp",
-      "titolo": "MotoGP Awards 2026, le foto della serata con Marc Marquez, Manu Gonzales e Maximo Quiles",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/motogp-awards-2026-le-foto-della-serata.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T17:31:46.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/awards-1.jpg?itok=S_cxdnHo",
-      "sommario": "FOTO - La MotoGP chiude il sipario sul 2026 con la consueta serata di gala per festeggiare i protagonisti della stagione"
-    },
-    {
-      "id": "9e1d79a751ee",
-      "serie": "motogp",
-      "titolo": "Quanto vale Marc Marquez? Il patrimonio di follower che Liberty rischia di perdere",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/quanto-vale-marc-marquez-il-patrimonio-di-follower-che-liberty-rischia-di-perdere.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T17:26:06.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-premiazione.jpeg?itok=dB7JsdgU",
-      "sommario": "Il ritiro del dieci volte campione del mondo non rappresenta soltanto una perdita sportiva. Marquez è un asset mediatico e commerciale di dimensioni internazionali, paragonabile alle grandi stelle della Formula 1"
-    },
-    {
-      "id": "a20eb737a470",
-      "serie": "motogp",
-      "titolo": "Nicolò Bulega, debutto in MotoGP a Valencia con la Ducati VR46: ha scelto il numero 16",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/bulega-ha-scelto-portera-il-16-sulla-ducati-di-vr46-a-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T16:47:14.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bulega4.jpg?itok=0GFEyqA8",
-      "sommario": "Ecco le prime immagini di Nicolò, arrivato oggi in pista per conoscere la sua nuova squadra e ritrovare la GP27. Resta però da capire se la sua Desmosedici sarà gialla o rossa il prossimo anno"
-    },
-    {
-      "id": "c262fa7b3ec1",
-      "serie": "motogp",
-      "titolo": "Guida ai test di Valencia: come e dove vederli, anche in TV",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/guida-ai-test-di-valencia-come-e-dove-vederli-anche-in-tv.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T16:45:06.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-valencia-test-b001.jpg?itok=qBHDv-pz",
-      "sommario": "La MotoGP toglie il velo sulla nuova era 2027. In pista le nuove 850cc con Pirelli ed il nuovo regolamento, cinque rookies e tanti avvicendamenti tra i piloti"
-    },
-    {
-      "id": "06df12eea40d",
-      "serie": "motogp",
-      "titolo": "Ora è ufficiale: Marc Marquez sarà sulla Ducati 850 nei test di Valencia",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/ora-e-ufficiale-marc-marquez-sara-sulla-ducati-850-nei-test-di-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T16:39:57.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-test-annuncio.jpeg?itok=N82deK3S",
-      "sommario": "Il campione del mondo affiancherà Pedro Acosta. Si dovrà attendere per scoprire chi sarà il secondo pilota del team ufficiale"
     }
   ]
 }
