@@ -1,6 +1,146 @@
 {
-  "aggiornato": "2026-12-21T06:45:54.410Z",
+  "aggiornato": "2026-12-21T16:31:10.649Z",
   "articoli": [
+    {
+      "id": "3582c5ac3d1a",
+      "serie": "motogp",
+      "titolo": "MotoGP, la sfida di Liberty Media è sugli sponsor: il divario con la Formula 1 è enorme",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/21-9398827/motogp_la_sfida_di_liberty_media_sugli_sponsor_il_divario_con_la_formula_1_enorme",
+      "fonte": "Motosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/21/114157895-eaac47a1-b8ac-48eb-b3f9-d929baddcbf3.jpg",
+      "sommario": "Il Motomondiale ha raccolto 73 milioni di dollari dalle sponsorizzazioni nel 2025, contro gli 840 milioni della F1\n"
+    },
+    {
+      "id": "7aad4953e6df",
+      "serie": "motogp",
+      "titolo": "MotoGP 2027, Valentino Rossi fa i pronostici: \"Bagnaia, Bezzecchi e...\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/21-9399014/motogp_2027_valentino_rossi_fa_i_pronostici_bagnaia_bezzecchi_e_",
+      "fonte": "Motosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/21/115726651-e3440d0e-e343-44ec-a956-10a776487585.jpg",
+      "sommario": "Il Dottore guarda alla nuova era delle 850cc e indica i possibili protagonisti della prossima stagione. Secondo il nove volte iridato, anche Fermín Aldeguer, Nicolò Bulega e Raúl Fernández potranno inserirsi nella lotta\n"
+    },
+    {
+      "id": "9f737d9b9cec",
+      "serie": "motogp",
+      "titolo": "Domenicali ricorda: \"Rossi in Ducati? Abbiamo avuto sfortuna, la moto era veramente difficile\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/21-9398585/domenicali_ricorda_rossi_in_ducati_abbiamo_avuto_sfortuna_la_moto_era_veramente_difficile",
+      "fonte": "Motosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/21/103210028-9db3ad03-295e-4a91-a7db-d30aa20e3785.jpg",
+      "sommario": "Il CEO di Borgo Panigale: \"Vale si è fatto male poco dopo aver firmato con noi. Casey Stoner, un talento pazzesco, aveva sviluppato una moto tanto performante quanto complicata\""
+    },
+    {
+      "id": "19011eac8264",
+      "serie": "f1",
+      "titolo": "Antonelli va dal Papa: regala un casco a Leone e lui lo invita a Chicago",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9399574/antonelli_va_dal_papa_regala_un_casco_a_leone_e_lui_lo_invita_a_chicago",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/21/150529872-53f21341-fa84-4479-ada9-515ce67aa5f2.jpg",
+      "sommario": "sss"
+    },
+    {
+      "id": "aea22ebb5878",
+      "serie": "f1",
+      "titolo": "Aston Martin saluta Cowell, ecco chi conosce bene Honda e sarà a capo dell'integrazione",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9399455/aston_martin_saluta_cowell_ecco_chi_conosce_bene_honda_e_sar_a_capo_dell_integrazione",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/21/135129527-2a86a420-1b83-4910-90e4-081fbe195bfb.jpg",
+      "sommario": "David George, ingegnere statunitense, si è formato e ha lavorato con Honda ai tempi di Red Bull, poi un passaggio in Ferrari (con Cardile) prima di finire in Aston"
+    },
+    {
+      "id": "21e0a836758f",
+      "serie": "f1",
+      "titolo": "Kimi Antonelli conquista anche il Senato: ospite d’onore al Concerto di Natale",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9398158/kimi_antonelli_conquista_anche_il_senato_ospite_donore_al_concerto_di_natale",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/21/113918864-6674bc53-8673-487f-9a4e-f130487c6b69.jpg",
+      "sommario": "Il campione del mondo di F1 premiato da Ignazio La Russa con la campanella dorata di Palazzo Madama. Il giovane pilota bolognese continua a far sognare l’Italia"
+    },
+    {
+      "id": "e3ce3ea62dc2",
+      "serie": "f1",
+      "titolo": "Chi sacrificare tra Hamlton e Leclerc? Ecco la prima grana per il nuovo boss Ferrari",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9398516/chi_sacrificare_tra_hamlton_e_leclerc_ecco_la_prima_grana_per_il_nuovo_boss_ferrari",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/21/110803330-0245fea6-f7f8-4e52-bb6b-5def35302c9c.jpg",
+      "sommario": "Dopo un 2026 fallimentare in regime di par condicio, determinare da subito la prima guida potrebbe essere una soluzione"
+    },
+    {
+      "id": "7792ad8337fa",
+      "serie": "f1",
+      "titolo": "Cadillac, ecco GMPPU: prende vita la nuova sede dove nascerà il V8 americano per la F1 2030",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9397128/cadillac_ecco_gmppu_prende_vita_la_nuova_sede_dove_nascer_il_v8_americano_per_la_f1_2030",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/21/101942402-3f333413-c812-455a-8b84-44a0f9342af5.jpg",
+      "sommario": "Cadillac, come detto già in occasione del suo debutto, in futuro avrà un proprio motore: inaugurata la sede nel Nord Carolina, dove nascerà la PU del futuro"
+    },
+    {
+      "id": "33872aba9b9c",
+      "serie": "f1",
+      "titolo": "Antonelli si prende Imola: una festa che vale come un attestato",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9397123/antonelli_si_prende_imola_una_festa_che_vale_come_un_attestato",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/21/101436430-0eac7382-1eaf-45f5-8f27-3ff47a1f4718.jpg",
+      "sommario": "Sta cambiando il paradigma del tifo in Italia? Forse. Di sicuro, Antonelli ha bucato i contorni dello sport e adesso è mito nazionalpopolare, come Imola ha dimostrato"
+    },
+    {
+      "id": "43e601527d04",
+      "serie": "f1",
+      "titolo": "Byd in F1 è un'ipotesi che torna, con due possibili soluzioni verso il 2030",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9397121/byd_in_f1_un_ipotesi_che_torna_con_due_possibili_soluzioni_verso_il_2030",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/21/100804903-1df49891-f305-4915-a466-af4f0d325b77.jpg",
+      "sommario": "I rumours vorrebbero un'operazione di persuasione per rilevare una squadra anziché puntare al ruolo di 12° team"
+    },
+    {
+      "id": "512beef8f51b",
+      "serie": "f1",
+      "titolo": "Altro che Cina: per Schumacher il 12esimo team di F1 dovrebbe essere solo per giovani",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/21-9396157/altro_che_cina_per_schumacher_il_12esimo_team_di_f1_dovrebbe_essere_solo_per_giovani",
+      "fonte": "Autosprint",
+      "data": "2026-12-21T16:31:10.649Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/21/080103787-09e7bd96-9da3-49e2-9e72-0c40ffb3b676.jpg",
+      "sommario": "Mentre la FIA pensa alla Cina per rimpolpare la griglia, Ralf lancia una proposta molto particolare aperta a tutti coloro che possiedono talento e voglia di emergere"
+    },
+    {
+      "id": "9318c11b1b89",
+      "serie": "sbk",
+      "titolo": "Marc VDS lascia anche il Mondiale Endurance dopo la Moto2: resta solo la Superbike con Ducati",
+      "link": "https://www.gpone.com/it/2026/12/21/wsbk/non-solo-la-moto2-marc-vds-chiude-anche-il-progetto-endurance.html",
+      "fonte": "GPOne",
+      "data": "2026-12-21T10:23:09.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/marc1.jpg?itok=zRb-4kVl",
+      "sommario": "Nel 2027 la squadra del compianto Marc van der Straten concentrerà i propri sforzi solo sul Mondiale Superbike con Lowes unico pilota in sella alla Ducati V4"
+    },
+    {
+      "id": "7918cd5c82cd",
+      "serie": "sbk",
+      "titolo": "Il team Grillini prepara il ritorno in Superbike con Kawasaki: due wild card nel programma 2027",
+      "link": "https://www.gpone.com/it/2026/12/21/wsbk/a-volte-ritornano-grillini-sara-al-via-della-superbike-con-la-kawasaki.html",
+      "fonte": "GPOne",
+      "data": "2026-12-21T09:49:16.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/unnamed-13.jpg?itok=19-pXYfI",
+      "sommario": "La squadra parteciperà a cinque round nella prossima stagione: il primo sarà Portimao, l’ultimo invece Cremona. Resta però da definire il pilota"
+    },
+    {
+      "id": "bcd9c017dbb9",
+      "serie": "motogp",
+      "titolo": "Marc Marquez e Ducati: sono loro il re e la regina dell'era delle 1000",
+      "link": "https://www.gpone.com/it/2026/12/21/motogp/marc-marquez-e-ducati-sono-loro-il-re-e-la-regina-dellera-delle-1000.html",
+      "fonte": "GPOne",
+      "data": "2026-12-21T08:03:49.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/mille-piloti.jpg?itok=9-jfzAka",
+      "sommario": "I NUMERI - Otto titoli e 80 vittorie per lo spagnolo, con Bagnaia al 2° posto e Lorenzo sul podio. La Rossa riesce a battere Honda per vittorie, ma non per titoli"
+    },
     {
       "id": "9f137111655b",
       "serie": "f1",
@@ -3320,226 +3460,6 @@
       "data": "2026-11-30T16:39:57.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-test-annuncio.jpeg?itok=N82deK3S",
       "sommario": "Il campione del mondo affiancherà Pedro Acosta. Si dovrà attendere per scoprire chi sarà il secondo pilota del team ufficiale"
-    },
-    {
-      "id": "56ef8d36a2a5",
-      "serie": "motogp",
-      "titolo": "Marc Márquez torna in pista con Ducati nei test di Valencia, ma nella bio è già un ex pilota di MotoGP",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/ducati-ritrova-marquez-nei-test-di-valencia-ma-lui-non-lascia-dubbi-sul-suo-futuro.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T16:28:18.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez.jpg?itok=_iaJOb3X",
-      "sommario": "Nell’ultima ora il dieci volte campione del mondo ha aggiornato la propria bio: una modifica che non è passata certo inosservata"
-    },
-    {
-      "id": "824f9a165ef2",
-      "serie": "motogp",
-      "titolo": "Julià Marquez: “Ciò che ha fatto Marc, rompersi, tornare e vincere, non accadrà più”",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/julia-marquez-cio-che-ha-fatto-marc-rompersi-tornare-e-vincere-non-accadra-piu.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T15:43:56.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-domenica-valencia.jpg?itok=nvd1nBDp",
-      "sommario": "Il papà del dieci volte iridato commenta il suo ritiro: “Ha le idee molto chiare e questa è la cosa bella. Mercoledì mi ha colto di sorpresa. Aveva già pensato a tutto. Era molto allegro e felice”"
-    },
-    {
-      "id": "ece749a39a56",
-      "serie": "motogp",
-      "titolo": "Pirelli debutta in MotoGP nei test di Valencia: nella gamma Diablo GP c’è anche l’intermedia",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/inizia-lera-pirelli-la-gamma-diablo-gp-per-i-test-a-valencia-e-ce-lintermedia.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T14:51:18.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/gamma-pneumatici-pirelli-diablo-gp.jpg?itok=cIaHHtwP",
-      "sommario": "Il primo ufficiale 2027 vedrà in pista i nuovi pneumatici realizzati per le 850. La gamma è composta da tre slick per asciutto, l’Intermediate e la Wet, con fianchi colorati e gomma naturale certificata FSC"
-    },
-    {
-      "id": "79752494dc55",
-      "serie": "motogp",
-      "titolo": "Francesco Bagnaia, via libera dei medici: potrà debuttare sull’Aprilia nei test di Valencia",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/bagnaia-potra-provare-laprilia-nei-test-di-valencia-ce-lok-dei-medici.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T11:37:54.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bagnaia-conferenza.jpg?itok=aB8XV_vo",
-      "sommario": "Pecco domani avrà la possibilità di salire per la prima volta sulla RS-GP 850 gommata Pirelli dopo essere stato costretto a saltare il GP per un'emorragia cerebrale"
-    },
-    {
-      "id": "4fd01c93f40e",
-      "serie": "motogp",
-      "titolo": "Gran Premio di Valencia: il Bello, il Brutto e il Cattivo",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/gran-premio-di-valencia-il-bello-il-brutto-e-il-cattivo.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T11:09:23.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bbc-marquez-addio.jpg?itok=L3MQGsQw",
-      "sommario": "Marquez infiamma la folla e lascia a modo suo. Aprilia si porta a casa il premio di consolazione. Gonzalez è campione con i brividi"
-    },
-    {
-      "id": "365f26348a15",
-      "serie": "motogp",
-      "titolo": "Acosta favorito per il 2027: riuscirà a raccogliere l'eredità di Márquez in MotoGP?",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9344682/acosta_favorito_per_il_2027_riuscir_a_raccogliere_l_eredit_di_mrquez_in_motogp_",
-      "fonte": "Motosprint",
-      "data": "2026-11-30T10:56:05.069Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/30/094605018-80e00e4e-9558-4408-8e1e-ac79fd62fbbf.jpg",
-      "sommario": "L'ex pilota KTM, che ieri non ha attaccato quello che sarebbe dovuto essere il futuro compagno di box, ora si ritrova sulla moto campione del mondo con i gradi di caposquadra"
-    },
-    {
-      "id": "1fbb45581bea",
-      "serie": "f1",
-      "titolo": "Kimi e Bono: svelato il rito \"segreto\" pre gara",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/30-9344852/kimi_e_bono_svelato_il_rito_segreto_pre_gara",
-      "fonte": "Autosprint",
-      "data": "2026-11-30T10:56:05.069Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/30/102315219-e96d29c3-d121-479d-870f-854d2afc439c.jpg",
-      "sommario": "Kimi Antonelli lascia le pellicole della visiera sotto la tastiera di Bono. Dai primi test Mercedes, quel gesto è diventato una tradizione"
-    },
-    {
-      "id": "73807ee99bd3",
-      "serie": "f1",
-      "titolo": "Wolff cambia idea: perché dopo il via libera, il boss Mercedes ha congelato le posizioni",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/30-9344280/wolff_cambia_idea_perch_dopo_il_via_libera_il_boss_mercedes_ha_congelato_le_posizioni",
-      "fonte": "Autosprint",
-      "data": "2026-11-30T10:56:05.069Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/29/213711559-f7f81137-f831-4072-9382-ccc371ad2d55.jpg",
-      "sommario": "Prima della partenza del GP del Qatar il responsabile delle Frecce d'Argento aveva dato l'ok a Russell e Antonelli di combattere tra loro, salvo poi ripensarci durante la corsa"
-    },
-    {
-      "id": "c1dd685351bc",
-      "serie": "motogp",
-      "titolo": "Barbier: “La regola sulle pressioni resterà: non possiamo arrivare in un mondo nuovo e risolvere tutto in un attimo\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9347347/barbier_la_regola_sulle_pressioni_rester_non_possiamo_arrivare_in_un_mondo_nuovo_e_risolvere_tutto_in_un_attimo",
-      "fonte": "Motosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/30/162535110-29c80d0c-8ac3-4321-8a90-b1afd9472241.jpeg",
-      "sommario": "Il Direttore Racing Moto Pirelli: \"Offriamo però ai team una finestra di utilizzo più ampia. C'è collaborazione con il comparto F1. I colori sulle gomme? Una richiesta delle tv\""
-    },
-    {
-      "id": "2ba1db2da4c2",
-      "serie": "motogp",
-      "titolo": "Márquez e Ducati, non è ancora finita: Marc sulla nuova Desmosedici 850 ai test di Valencia",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9347352/mrquez_e_ducati_non_e_ancora_finita_marc_sulla_nuova_desmosedici_850_ai_test_di_valencia",
-      "fonte": "Motosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/30/163523925-178191b0-b62d-409e-b1d4-6af7d54fabab.jpeg",
-      "sommario": "Il pilota catalano, che si era messo a disposizione della Casa durante il weekend, sarà in pista domani per fornire sensazioni utili agli ingegneri di Borgo Panigale"
-    },
-    {
-      "id": "7710c8934598",
-      "serie": "motogp",
-      "titolo": "MotoGP, il grande trasloco: cambia davvero tutto per il 2027!",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9345894/19_cambi_su_22_nella_motogp_2027_cambia_davvero_tutto_",
-      "fonte": "Motosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/30/122109641-0e8feef6-79a5-4e03-93af-583554f31954.jpg",
-      "sommario": "Saranno solo tre i piloti che non cambieranno box domani durante i test, mai visti così tanti cambiamenti in un solo anno: Bezzecchi unico ufficiale confermato"
-    },
-    {
-      "id": "46408473bd99",
-      "serie": "motogp",
-      "titolo": "Verstappen sul ritiro di Marquez: “Smettere è sempre difficile, ma non ha nulla da dimostrare”",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9345818/verstappen_e_il_ritiro_di_marquez_smettere_sempre_difficile_ma_non_ha_nulla_da_dimostrare",
-      "fonte": "Motosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/30/115641521-19c1803b-0838-400b-8f7b-56e65e148338.jpg",
-      "sommario": "Il quattro volte campione F1 ha commentato la decisione di Marc: “E’ un pilota impressionante, rispetto tutti ma lui in particolare. Basta guardare il suo braccio per comprendere tale scelta”"
-    },
-    {
-      "id": "cc0317c2f979",
-      "serie": "motogp",
-      "titolo": "Bagnaia, semaforo verde: ai test di Valencia il primo assaggio della Aprilia 850",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9345522/da_fermo_con_la_ducati_ad_abile_e_arruolato_per_l_aprilia_pecco_c_nel_test_di_valencia",
-      "fonte": "Motosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/30/114403440-6d7c04f9-e0b4-4bf4-9c15-559c27f8a407.jpg",
-      "sommario": "Pecco non ha corso il Gran Premio con la Desmosedici, ma proverà la RS-GP appena dopo. Dal Rosso al Nero in una... visita di controllo"
-    },
-    {
-      "id": "506bdee681c1",
-      "serie": "motogp",
-      "titolo": "Fuori Marquez, dentro 5 (+1) rookie: la MotoGP 2027 dalla griglia più vecchia a una delle più giovani della storia",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9345337/fuori_marquez_dentro_5_1_rookie_la_motogp_2027_dalla_griglia_pi_vecchia_a_una_delle_pi_giovani_della_storia",
-      "fonte": "Motosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/11/30/105037170-9ee401e3-6c05-44b9-907a-a54b93e21e27.jpg",
-      "sommario": "L’uscita del dieci volte iridato rende Zarco l’unico pilota nato nella prima metà degli anni ’90, salgono a nove i piloti nati negli anni 2000"
-    },
-    {
-      "id": "a017cdad7cf3",
-      "serie": "motogp",
-      "titolo": "Dal 2027 nuova era in MotoGP con le 850, ma che fine faranno le 1000?",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9345346/dal_2027_nuova_era_in_motogp_con_le_850_ma_che_fine_faranno_le_1000_",
-      "fonte": "Motosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/11/30/110744416-faeff2d8-5e0f-4dff-8bf9-d9c31f644598.jpg",
-      "sommario": "Con il passaggio regolamentare, i prototipi che hanno animato la Top Class negli ultimi anni escono di scena. Quale destino attende questi gioielli della tecnologia?"
-    },
-    {
-      "id": "c4680f025d3e",
-      "serie": "f1",
-      "titolo": "Stroll, da enfant prodige a recordman al contrario: e ora rischia di saltare Abu Dhabi",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/30-9346570/stroll_da_enfant_prodige_a_recordman_al_contrario_e_ora_rischia_di_saltare_abu_dhabi",
-      "fonte": "Autosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/30/152312064-1b14396b-f6c8-412f-a7b4-16980a2202b0.jpg",
-      "sommario": "Protagonista di una stagione da dimenticare, il canadese potrebbe non essere a Yas Marina per probemi fisici ,con sguardo già rivolto all'Aston Martin del 2027"
-    },
-    {
-      "id": "4ff155bba09d",
-      "serie": "f1",
-      "titolo": "Troppi ordini di scuderia in F1, così si uccidono l'azione e le abilità del pilota",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/30-9346569/troppi_ordini_di_scuderia_in_f1_cos_si_uccidono_l_azione_e_le_abilit_del_pilota",
-      "fonte": "Autosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/11/30/144308986-a8b77f2f-8db7-4f13-ba78-82c8c2dd5c54.jpg",
-      "sommario": "Se un tempo i messaggi erano criptici, ora i vari muretti non si fanno problemi a fornire indicazioni a chi è al volante facendo soltanto il gioco delle Case "
-    },
-    {
-      "id": "c3eaa0680610",
-      "serie": "f1",
-      "titolo": "Hamilton dà i numeri sui cavalli che mancano alla power unit Ferrari",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/30-9346485/hamilton_d_i_numeri_sui_cavalli_che_mancano_alla_power_unit_ferrari",
-      "fonte": "Autosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/30/143613006-1f35701c-e183-4575-89f6-e82f3b9c72c2.jpg",
-      "sommario": "Il progetto SF-26 è stato sempre difeso dal pilota inglese, a tessere le lodi di telaio e aerodinamica. Altre le valutazioni sul motore: quanti cv mancano ancora"
-    },
-    {
-      "id": "12f5b327d5ae",
-      "serie": "f1",
-      "titolo": "Antonelli e Verstappen compagni di squadra? Al Nürburgring potrebbe succedere",
-      "link": "https://www.autosprint.it/news/formula1/2026/11/30-9345428/antonelli_e_verstappen_compagni_di_squadra_al_nrburgring_potrebbe_succedere",
-      "fonte": "Autosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/30/132941408-4ef0df39-9d48-4041-bf6d-16b4780ae92f.jpg",
-      "sommario": "I piloti hanno parlato della possibilità di condividere una vettura in una gara endurance sul Nordschleife. Wolff ha dato il suo benestare, li vedremo insieme?"
-    },
-    {
-      "id": "71908bff7ef2",
-      "serie": "f1",
-      "titolo": "GP Abu Dhabi: orari TV e dove vedere la F1",
-      "link": "https://www.autosprint.it/news/formula1/f1-orari-tv/2026/11/30-9345322/gp_abu_dhabi_orari_tv_e_dove_vedere_la_f1",
-      "fonte": "Autosprint",
-      "data": "2026-11-30T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/11/30/104027417-5e5567f4-7d87-46ff-9b15-c66fbdbb287c.jpg",
-      "sommario": "Ultimo appuntamento della stagione 2026 per la nuova Formula 1. Tutti gli orari di prove libere, qualifiche e gara in diretta su Sky, Now e in differita su TV8"
-    },
-    {
-      "id": "3389eface590",
-      "serie": "motogp",
-      "titolo": "Un altro giorno sulla Ducati per Marquez: farà i test di Valencia sulla 850",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/un-altro-giorno-sulla-ducati-per-marquez-fara-i-test-di-valencia-sulla-850.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T09:47:36.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-gala-ducati.jpg?itok=VJ1YSfFG",
-      "sommario": "Marc scenderà in pista domani sulla MotoGP 2027. Per Acosta un'occasione unica di condividere il box con il campione, ma significa anche che il sostituto non è ancora stato deciso"
-    },
-    {
-      "id": "fd6dcaebc592",
-      "serie": "motogp",
-      "titolo": "Caro Marc Marquez, anche gli extraterrestri hanno un cuore: la lettera di Carlo Pernat",
-      "link": "https://www.gpone.com/it/2026/11/30/motogp/caro-marc-marquez-anche-gli-extraterrestri-hanno-un-cuore-la-lettera-di-carlo-pernat.html",
-      "fonte": "GPOne",
-      "data": "2026-11-30T08:13:39.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/carlo-marc-2.jpg?itok=vSNJzAsZ",
-      "sommario": "L'ultimo giro d'onore di Márquez a Valencia diventa lo spunto per ripercorrere la storia di un campione che ha saputo sfidare i limiti umani. Tra gratitudine, emozione e un pizzico di amarezza, ecco le parole di Carlo"
     }
   ]
 }
