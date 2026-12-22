@@ -1,6 +1,106 @@
 {
-  "aggiornato": "2026-12-22T04:01:57.293Z",
+  "aggiornato": "2026-12-22T11:55:14.154Z",
   "articoli": [
+    {
+      "id": "d265c9243265",
+      "serie": "motogp",
+      "titolo": "Fernández in Ducati, il manager punzecchia Aprilia e svela le verità nascoste",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/22-9401619/fernndez_in_ducati_il_manager_punzecchia_aprilia_e_svela_le_verit_nascoste",
+      "fonte": "Motosprint",
+      "data": "2026-12-22T11:55:14.154Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/22/102627786-c3699d3f-a439-4c1c-9ae6-0bc0d3bc7a18.jpeg",
+      "sommario": "Paco Sánchez, che cura gli interessi del nuovo pilota ufficiale di Borgo Panigale, precisa: \"Dall'Igna lo tiene d'occhio da anni, in Aprilia è stato sottovalutato\""
+    },
+    {
+      "id": "4442aff8c20c",
+      "serie": "motogp",
+      "titolo": "Cassano: \"Agostini correva come mia madre, invece tutti conoscono Rossi\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/22-9400909/cassano_agostini_correva_come_mia_madre_invece_tutti_conoscono_rossi",
+      "fonte": "Motosprint",
+      "data": "2026-12-22T11:55:14.154Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/22/101603633-996f3f6d-20c5-40cf-a6df-c4f71aec2905.jpg",
+      "sommario": "Antonio, ex calciatore, a Viva el Futbol parla di moto: \"Nomini Valentino e Michael Jordan, la gente li riconosce. Mentre Giacomo...Iannone e Dovizioso sono normali\""
+    },
+    {
+      "id": "e4dd6c51b899",
+      "serie": "motogp",
+      "titolo": "Valentino Rossi ha svelato la sua nuova auto",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/22-9400314/valentino_rossi_ha_svelato_la_sua_nuova_auto",
+      "fonte": "Motosprint",
+      "data": "2026-12-22T11:55:14.154Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/21/233935360-b1df2e99-ac8b-41a6-8868-96c5661dfb47.jpeg",
+      "sommario": "In occasione del fine settimana della 100km dei Campioni al suo Ranch di Tavullia, il Dottore è arrivato con la sua BMW M5 Touring totalmente gialla\n"
+    },
+    {
+      "id": "49c0bfd00a27",
+      "serie": "f1",
+      "titolo": "Il dato: Hamilton unico poleman con due team diversi in tutta l'era ibrida",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/22-9400501/il_dato_hamilton_unico_poleman_con_due_team_diversi_in_tutta_l_era_ibrida",
+      "fonte": "Autosprint",
+      "data": "2026-12-22T11:55:14.154Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/22/085159000-be53f315-1d07-4410-83d8-b565e6aeb8b2.jpg",
+      "sommario": "Dal 2014 ad oggi, cioò dall'avvento dell'era ibrida, Hamilton è l'unico ad aver messo a segno una pole position con due team diversi"
+    },
+    {
+      "id": "0e50fb4b6ca3",
+      "serie": "f1",
+      "titolo": "Parola d'ordine: \"integrazione\". Come Aston Martin e Honda provano a costruire il futuro",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/22-9400417/parola_d_ordine_integrazione_come_aston_martin_e_honda_provano_a_costruire_il_futuro",
+      "fonte": "Autosprint",
+      "data": "2026-12-22T11:55:14.154Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/22/084701938-1837fea9-e021-43cf-82a1-ebb3ee2da914.jpg",
+      "sommario": "David George ed una carica creata ad hoc: Aston Martin e Honda si sono prese ciascuna le proprie responsabilità e ora provano a costruire un futuro insieme"
+    },
+    {
+      "id": "19da91a92a79",
+      "serie": "f1",
+      "titolo": "Calendario F1, tra le critiche dei piloti e chi lo considera un buon modello",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/22-9400822/calendario_f1_tra_le_critiche_dei_piloti_e_chi_lo_considera_un_buon_modello",
+      "fonte": "Autosprint",
+      "data": "2026-12-22T11:55:14.154Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/22/111149863-e8ee0997-fce6-4e7e-91b1-43ee6b2d4f24.jpg",
+      "sommario": "Il calendario del tennis è sempre più fitto e Daniil Medvedev individua nella Formula 1 un modello alternativo per tutelare la carriera e la salute degli atleti"
+    },
+    {
+      "id": "d7e64f0c6a08",
+      "serie": "sbk",
+      "titolo": "Meno due mesi al via del Mondiale, ma il regolamento Superbike dov’è?",
+      "link": "https://www.gpone.com/it/2026/12/22/wsbk/meno-due-mesi-al-via-del-mondiale-ma-il-regolamento-superbike-dove.html",
+      "fonte": "GPOne",
+      "data": "2026-12-22T10:17:03.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/morbidelli-test-valencia-2026.jpg?itok=rw4iFaRI",
+      "sommario": "L’ANALISI - Quale sarà il taglio dei giri motore? Quale invece la portata della benzina? Ducati rischia di essere castrata e BMW? Intanto le Case attendono tra dubbi e interrogativi"
+    },
+    {
+      "id": "446552762c1b",
+      "serie": "motogp",
+      "titolo": "Parla Paco Sanchez: dalla riunione segreta in Leopard alla Ducati, così Aprilia ha perso Fernandez",
+      "link": "https://www.gpone.com/it/2026/12/22/motogp/parla-paco-sanchez-dalla-riunione-segreta-in-leopard-alla-ducati-cosi-laprilia-ha-perso-fernandez.html",
+      "fonte": "GPOne",
+      "data": "2026-12-22T08:42:47.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-valencia002_0.jpg?itok=09M6oM5Q",
+      "sommario": "Raul ha rinunciato a parte dell’ingaggio per ereditare la moto di Marquez. “Cifre assurde, gonfiate da chi lo ha perso. Dall’Igna raramente sbaglia nella scelta dei piloti”"
+    },
+    {
+      "id": "c5d6e5968811",
+      "serie": "motogp",
+      "titolo": "Le pagelle di Carlo Pernat: 10 senza bacio all’Aprilia, 9 alla Ducati e 3 alla Yamaha",
+      "link": "https://www.gpone.com/it/2026/12/22/motogp/le-pagelle-di-carlo-pernat-10-senza-bacio-allaprilia-9-alla-ducati-e-3-alla-yamaha.html",
+      "fonte": "GPOne",
+      "data": "2026-12-22T08:08:44.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/cover-pagelle-sito.jpg?itok=FrUjI04Q",
+      "sommario": "VIDEO – \"C’è una grande battaglia personale fra Gigi e Massimo Rivola\". Pernat promuove solo le italiane. Sul 5 a KTM e Honda, Aglio non ci sta. Ecco le pagelle ai Costruttori per il 2026"
+    },
+    {
+      "id": "ad51bda595a1",
+      "serie": "motogp",
+      "titolo": "Valera: “Martin dovrà avere molta pazienza: se ce l'ha fatta con Aprilia, ce la farà anche con Yamaha”",
+      "link": "https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html",
+      "fonte": "GPOne",
+      "data": "2026-12-22T06:48:25.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/valera3.jpg?itok=81Jr3uMP",
+      "sommario": "L’INTERVISTA – 1^ PARTE “In Australia mi è caduto il mondo addosso. Con Bezzecchi sarebbe stato il dream team, ma Jorge voleva altro e ha fatto una scommessa, consapevole che sarà dura. Honda l’ha cercato, Yamaha è stata"
+    },
     {
       "id": "854e2ed7adfc",
       "serie": "sbk",
@@ -3340,66 +3440,6 @@
       "data": "2026-12-01T12:04:28.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/marks.jpg?itok=B2qzHZ-X",
       "sommario": "Ai test di Valencia, il proprietario del team Trackhouse chiarisce la voce circolata su Raul e spiega che non intende rinunciare allo spagnolo: \"abbiamo costruito la squadra attorno a lui\"."
-    },
-    {
-      "id": "1b266824cc7b",
-      "serie": "motogp",
-      "titolo": "Bagnaia: “Con Aprilia ho molta voglia di fare il culo a tutti”",
-      "link": "https://www.gpone.com/it/2026/12/01/motogp/bagnaia-con-aprilia-ho-molta-voglia-di-fare-il-culo-a-tutti.html",
-      "fonte": "GPOne",
-      "data": "2026-12-01T10:00:38.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/pecco1-risultato.jpg?itok=ZEHI8Qhd",
-      "sommario": "VIDEO - Pecco lancia la sfida sulle note di Jovanotti: “Sono estremamente contento e orgoglioso. Ho sempre e solo parlato bene con Bezzecchi di questo team. C'è tantissima voglia per ricominciare da capo”"
-    },
-    {
-      "id": "edfbe67bf981",
-      "serie": "motogp",
-      "titolo": "Moreira: \"La velocità di Quartaro dimostra che base è buona. Honda e Honda, prima o poi torna\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9352280/moreira_la_velocit_di_quartaro_dimostra_che_base_buona_honda_e_honda_prima_o_poi_torna",
-      "fonte": "Motosprint",
-      "data": "2026-12-01T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/01/191032006-67a05753-05dc-4fcf-8807-0d7ee6e397f6.jpeg",
-      "sommario": "Il brasiliano soddisfatto: \"Magari la moto non sarà da titolo l'anno prossimo, ma succederà. Con la 850 il pilota può fare più la differenza. Marquez? Abbiamo condiviso un momento speciale a Motegi\"\n"
-    },
-    {
-      "id": "01e8f013d017",
-      "serie": "motogp",
-      "titolo": "Bulega dopo i test di Valencia: \"Volevo fare bene ed evitare stupidate. La Ducati ufficiale? Ora parlo solo di VR46\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9352277/bulega_dopo_i_test_di_valencia_volevo_fare_bene_ed_evitare_stupidate_la_ducati_ufficiale_ora_parlo_solo_di_vr46",
-      "fonte": "Motosprint",
-      "data": "2026-12-01T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/01/183558798-483a0823-a4c7-49d8-a8e0-14fc6998c3f7.jpeg",
-      "sommario": "Nicolò dopo il suo primo giorno da titolare in MotoGP: \"Stamattina ero emozionato, ma ho avuto un bell'approccio. In questo 2026 ho realizzato tanti sogni, ora ho la possibilità di realizzarne altri\""
-    },
-    {
-      "id": "9f8f72811afd",
-      "serie": "motogp",
-      "titolo": "Test Valencia, Marco Bezzecchi: \"La moto è cambiata ma il DNA resta quello di Aprilia\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9352279/test_valencia_marco_bezzecchi_la_moto_cambiata_ma_il_dna_resta_quello_di_aprilia",
-      "fonte": "Motosprint",
-      "data": "2026-12-01T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/01/175927118-cf1f665d-f526-48b4-a156-9628ae8efec3.jpeg",
-      "sommario": "Il riminese ha iniziato a prendere confidenza con la MotoGP del futuro. Nel test di Valencia, che ha aperto simbolicamente il percorso verso il 2027, il vice-campione del mondo ha chiuso la giornata con il nono tempo\n\n \n"
-    },
-    {
-      "id": "d8fb577e6db6",
-      "serie": "motogp",
-      "titolo": "Pedrosa: \"La storia di Marquez merita un film, magari con Keanu Reeves. Non è stato soltanto un pilota veloce\"",
-      "link": "https://www.gpone.com/it/2026/12/01/motogp/pedrosa-la-storia-di-marquez-merita-un-film-non-e-stato-soltanto-un-pilota-veloce.html",
-      "fonte": "GPOne",
-      "data": "2026-12-01T08:47:44.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/pedrosa.jpg?itok=w-9CmvN9",
-      "sommario": "L'ex collaudatore KTM, legato a Marc da una grande amicizia, racconta l'addio del dieci volte campione del mondo: \"Chi riuscirà ad avvicinarsi ai suoi risultati sarà qualcuno di davvero speciale\""
-    },
-    {
-      "id": "292996525449",
-      "serie": "motogp",
-      "titolo": "LIVE - MotoGP, la diretta dei test di Valencia: inizia l'era delle 850",
-      "link": "https://www.gpone.com/it/2026/12/01/motogp/live-motogp-la-diretta-dei-test-di-valencia-inizia-lera-delle-850.html",
-      "fonte": "GPOne",
-      "data": "2026-12-01T07:00:01.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/cover-test.jpg?itok=SDY7Wpb7",
-      "sommario": "Dalle 10:00 seguite in diretta i primi test ufficiali della MotoGP 2027. Debuttano le 850cc e le gomme Pirelli, Bagnaia sale sull'Aprilia, Acosta sulla Ducati, Quartararo sulla Honda e Martin sulla Yamaha. In pista, per "
     }
   ]
 }
