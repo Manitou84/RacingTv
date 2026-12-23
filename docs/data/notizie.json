@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2026-12-23T18:45:11.776Z",
+  "aggiornato": "2026-12-23T23:38:05.757Z",
   "articoli": [
+    {
+      "id": "cb8e89db1d5d",
+      "serie": "motogp",
+      "titolo": "I rituali pre-gara dei piloti di MotoGP. Aldeguer: “Metto il guanto destro, poi lo stivale destro”",
+      "link": "https://www.gpone.com/it/2026/12/23/motogp/fede-scaramanzia-e-routine-tutti-i-rituali-pre-gara-dei-piloti-di-motogp.html",
+      "fonte": "GPOne",
+      "data": "2026-12-23T19:31:09.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/bezzecchi-valencia-griglia.jpg?itok=yCInvOGk",
+      "sommario": "C’è chi parla con la propria moto, chi invoca una protezione dall’alto e chi scherza nel box per allentare la pressione: ecco cosa fanno i piloti della classe regina per concentrarsi prima del via"
+    },
     {
       "id": "8e2d5e9ad53b",
       "serie": "motogp",
