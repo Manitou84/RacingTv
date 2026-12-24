@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-24T12:03:51.226Z",
+  "aggiornato": "2026-12-24T19:03:37.386Z",
   "articoli": [
+    {
+      "id": "621a67627ba5",
+      "serie": "f1",
+      "titolo": "Russell deve telefonare a Rosberg e rovinare la vita a Kimi: il consiglio di Irvine",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/24-9406759/russell_deve_telefonare_a_rosberg_e_rovinare_la_vita_a_kimi_il_consiglio_di_irvine",
+      "fonte": "Autosprint",
+      "data": "2026-12-24T19:03:37.386Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/24/122104988-450367df-3863-461e-ae4f-159b30d1d0db.jpg",
+      "sommario": "L'ex pilota Ferrari ha le idee chiare: George deve fare come Rosberg nel 2016 per cercare di battere Antonelli come Nico fece con Hamilton"
+    },
+    {
+      "id": "9ff56e7b892c",
+      "serie": "motogp",
+      "titolo": "Domenicali vuole Marc Marquez in Ducati anche dopo il ritiro: “Cerchiamo un modo per collaborare”",
+      "link": "https://www.gpone.com/it/2026/12/24/motogp/domenicali-apre-a-un-futuro-con-marc-marquez-cerchiamo-un-modo-per-collaborare.html",
+      "fonte": "GPOne",
+      "data": "2026-12-24T15:25:38.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marc-marquez-e-domenicali.jpg?itok=y5UaBp0R",
+      "sommario": "L’ad Ducati non vuole dire addio al dieci volte iridato: “Con un po’ di fortuna, avremo un piano. Senza Bagnaia, Martin e Marquez non avremmo avuto i risultati che abbiamo ottenuto in MotoGP”"
+    },
+    {
+      "id": "b365b54b2131",
+      "serie": "sbk",
+      "titolo": "Bassani il migliore con solo 2 cadute, 39 in meno in Superbike nel 2026",
+      "link": "https://www.gpone.com/it/2026/12/24/wsbk/40-cadute-in-meno-nel-2026-in-superbike-bassani-il-migliore.html",
+      "fonte": "GPOne",
+      "data": "2026-12-24T13:35:44.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/bimota.jpg?itok=rFSV9dtO",
+      "sommario": "Dorna ha diramato il report di fine stagione: due sole cadute in tutta la stagione per Axel mentre Bulega e Petrucci ne fanno 4. Il peggiore 14, ecco di chi si tratta"
+    },
     {
       "id": "447748d4a6e0",
       "serie": "f1",
@@ -3140,136 +3170,6 @@
       "data": "2026-12-03T21:11:57.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/img-8925.jpg?itok=E1G9-Ehh",
       "sommario": "\"Ultimi 2 anni difficili: ho provato ad adattare il mio stile aggressivo, ma con una guida più dolce facevo fatica. SBK rispetto a MotoGP? Il livello delle moto non è lo stesso\""
-    },
-    {
-      "id": "165fe1b61bbf",
-      "serie": "motogp",
-      "titolo": "Verstappen: “Marquez va rispettato: il suo ritiro non mi ha scioccato”",
-      "link": "https://www.gpone.com/it/2026/12/03/motogp/verstappen-marquez-va-rispettato-il-suo-ritiro-non-mi-ha-scioccato.html",
-      "fonte": "GPOne",
-      "data": "2026-12-03T16:59:19.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/max.jpg?itok=dA0NKLNL",
-      "sommario": "“Tutte le volte che ho parlato con Marc si è rivelato aperto e cordiale: è fantastico, lui merita enorme rispetto per quello che ha fatto”"
-    },
-    {
-      "id": "1e5f1dbeff7f",
-      "serie": "motogp",
-      "titolo": "Marc Márquez-Ducati, quanto può costare rompere un contratto milionario?",
-      "link": "https://www.gpone.com/it/2026/12/03/motogp/marquez-ducati-quanto-puo-costare-rompere-un-contratto-milionario.html",
-      "fonte": "GPOne",
-      "data": "2026-12-03T16:01:59.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/cover-marquez-ritiro001.jpg?itok=Nl4XPLSB",
-      "sommario": "Il ritiro dello spagnolo, con un contratto valido sino al 2028, apre un interessante interrogativo giuridico. Un pilota può liberarsi unilateralmente da un contratto? Esaminiamo i possibili scenari"
-    },
-    {
-      "id": "40192a5e83f1",
-      "serie": "motogp",
-      "titolo": "A Valencia debuttano i team radio: rivoluzioneranno la MotoGP?",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9356008/a_valencia_debuttano_i_team_radio_rivoluzioneranno_la_motogp_",
-      "fonte": "Motosprint",
-      "data": "2026-12-03T15:12:50.213Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/03/095431736-d7f51788-0a56-4de1-b070-c107500ad5f1.jpg",
-      "sommario": "Nei test post-Gran Premio piloti e team hanno imparato a conoscere le comunicazioni via radio. Il primo impatto è stato positivo, sebbene le comunicazioni siano ancora brevi e concise"
-    },
-    {
-      "id": "1537aaaa76db",
-      "serie": "motogp",
-      "titolo": "Fogarty sostituto di Marquez in Ducati: \"Non ti preoccupare Marc, ho preso il tuo posto\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9355310/fogarty_sostituto_di_marquez_in_ducati_non_ti_preoccupare_marc_ho_preso_il_tuo_posto",
-      "fonte": "Motosprint",
-      "data": "2026-12-03T15:12:50.213Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/03/073730630-95e9cfb6-fb1b-4dd9-85da-842b652dbc70.jpg",
-      "sommario": "Carl sui social con divisa ufficiale del team Lenovo: quanto sarebbe bello vederlo in MotoGP..."
-    },
-    {
-      "id": "71e632081ed4",
-      "serie": "f1",
-      "titolo": "Max Verstappen sarà papà per la seconda volta: l’annuncio con Kelly Piquet",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/03-9356910/max_verstappen_sar_pap_per_la_seconda_volta_lannuncio_con_kelly_piquet",
-      "fonte": "Autosprint",
-      "data": "2026-12-03T15:12:50.213Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/03/142218183-b89a0f58-9d66-4eb4-a9bf-29af5648642a.jpeg",
-      "sommario": "La famiglia Verstappen si allarga: il 4 volte campione del mondo e la compagna Kelly Piquet hanno annunciato sui social di essere in attesa del loro secondo figlio"
-    },
-    {
-      "id": "3e7e0700b0a8",
-      "serie": "f1",
-      "titolo": "F1 test Abu Dhabi: date, orari e piloti coinvolti (con tanti rookie)",
-      "link": "https://www.autosprint.it/news/formula1/in-diretta/2026/12/03-9356921/f1_test_abu_dhabi_date_orari_e_piloti_coinvolti_con_tanti_rookie_",
-      "fonte": "Autosprint",
-      "data": "2026-12-03T15:12:50.213Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/03/141450593-2e440246-583d-4ad8-a08f-beeac30332ce.jpg",
-      "sommario": "Dopo l'ultimo GP della stagione Yas Marina ospiterà i test post season che daranno la possibilità ai titolari di provare le nuove gomme Pirelli 2027 e ai giovani piloti di fare esperienza"
-    },
-    {
-      "id": "eb3c35944c57",
-      "serie": "f1",
-      "titolo": "Abu Dhabi 2009, il primo GP di Formula 1 dal tramonto alla notte",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/03-9354449/abu_dhabi_2009_il_primo_gp_di_formula_1_dal_tramonto_alla_notte",
-      "fonte": "Autosprint",
-      "data": "2026-12-03T15:12:50.213Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/02/141842992-43529e25-5fc3-45bb-b79d-b666a7dc323b.jpg",
-      "sommario": "Il 1° novembre 2009 la Formula 1 debuttò a Yas Marina. Hamilton partì dalla pole, ma fu Vettel a tagliare per primo il traguardo sotto i riflettori"
-    },
-    {
-      "id": "8fff9e2e3725",
-      "serie": "f1",
-      "titolo": "\"Oltre la bandiera a scacchi\": dall’incontro con Senna al progetto di tornare in pista a 50 anni",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/03-9356634/oltre_la_bandiera_a_scacchi_dallincontro_con_senna_al_progetto_di_tornare_in_pista_a_50_anni",
-      "fonte": "Autosprint",
-      "data": "2026-12-03T15:12:50.213Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/03/113707563-81954de6-d01b-45e6-8371-ef0d8ae22868.jpg",
-      "sommario": "Dai rally con Wilson Fittipaldi al ritorno al volante, in Oltre la bandiera a scacchi, Andrey Valerio ripercorre la sua vita tra gare, box e il trasferimento in Italia"
-    },
-    {
-      "id": "b8140f5ac4c5",
-      "serie": "f1",
-      "titolo": "Verstappen emoziona l'America. Earnhardt Jr.: \"Daytona? Sarà un evento da record\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/03-9356244/verstappen_emoziona_l_america_earnhardt_jr_daytona_sar_un_evento_da_record",
-      "fonte": "Autosprint",
-      "data": "2026-12-03T15:12:50.213Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/03/101553900-2691009c-6675-48ef-a717-b5f8421fec21.jpg",
-      "sommario": "L'annuncio della partecipazione di Max all'edizione 2027 della storica 24 Ore che si disputa in Florida non ha lasciato indifferente la comunità del motorsport statunitense"
-    },
-    {
-      "id": "97129497ae61",
-      "serie": "f1",
-      "titolo": "Aston Martin in piena crisi, ma Alonso esalta Newey: \"Fa cose mai viste prima\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/03-9355241/aston_martin_in_piena_crisi_ma_alonso_esalta_newey_fa_cose_mai_viste_prima",
-      "fonte": "Autosprint",
-      "data": "2026-12-03T15:12:50.213Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2024/09/10/145527539-2846a194-c603-4433-86f6-707be0b147f3.jpg",
-      "sommario": "Solitamente molto critico, Fernando si sta mostrando decisamente indulgente verso la squadra inglese, in particolare verso il team principal e progettista "
-    },
-    {
-      "id": "c5972a60c336",
-      "serie": "motogp",
-      "titolo": "VIDEO - L'ultimo saluto di Marquez alla Ducati: \"Voglio ringraziarvi e scusarmi\"",
-      "link": "https://www.gpone.com/it/2026/12/03/motogp/video-lultimo-saluta-di-marquez-alla-ducati-voglio-ringraziarvi-e-scusarmi.html",
-      "fonte": "GPOne",
-      "data": "2026-12-03T14:58:30.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-cartello.jpeg?itok=KMhKhtX2",
-      "sommario": "L'ultima puntata dell'anno di Inside Ducati Team racconta il dietro le quinte dell'addio di Marc nel Gran Premio di Valencia"
-    },
-    {
-      "id": "c5cb6cd9c676",
-      "serie": "motogp",
-      "titolo": "LIVE Bar Sport alle 18:00 - Cercasi erede di Marquez disperatamente",
-      "link": "https://www.gpone.com/it/2026/12/03/motogp/live-bar-sport-alle-18-00-cercasi-erede-di-marquez-disperatamente.html",
-      "fonte": "GPOne",
-      "data": "2026-12-03T14:31:41.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/cover-bs-sito.jpg?itok=kCfJF5XN",
-      "sommario": "VIDEO - Ducati alle prese con il rebus del sostituto di Marc, Quartararo fa sorridere la Honda e la rivoluzione delle 850cc entra nel vivo. Analizziamo il futuro della MotoGP nel nostro Bar Sport"
-    },
-    {
-      "id": "5563e35e9a88",
-      "serie": "motogp",
-      "titolo": "“Un altro anno di Marc!”: la richiesta impossibile di Alex Marquez a Babbo Natale",
-      "link": "https://www.gpone.com/it/2026/12/03/motogp/un-altro-anno-di-marc-la-richiesta-impossibile-di-alex-marquez-a-babbo-natale.html",
-      "fonte": "GPOne",
-      "data": "2026-12-03T12:28:07.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/lettera-alex-marquez.jpg?itok=oF464ROR",
-      "sommario": "Un’anticipazione del video natalizio realizzato da DAZN ha rivelato il desiderio più toccante espresso dal minore dei fratelli Marquez: condividere la pista con Marc per un altro anno"
     }
   ]
 }
