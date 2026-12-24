@@ -1,6 +1,46 @@
 {
-  "aggiornato": "2026-12-24T04:37:46.056Z",
+  "aggiornato": "2026-12-24T12:03:51.226Z",
   "articoli": [
+    {
+      "id": "447748d4a6e0",
+      "serie": "f1",
+      "titolo": "La letterina a Babbo Natale delle scuderie: i desideri per il 2027 (Parte 1)",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/24-9402023/la_letterina_a_babbo_natale_delle_scuderie_i_desideri_per_il_2027_parte_1_",
+      "fonte": "Autosprint",
+      "data": "2026-12-24T12:03:51.226Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/24/110054503-0f11d4f9-9127-4447-8ee9-63c414a65403.jpg",
+      "sommario": "Dal sogno iridato della Ferrari alla voglia di conferme della Mercedes, passando per le ambizioni delle squadre del centro gruppo: cosa chiederebbero i team di F1 a Babbo Natale?"
+    },
+    {
+      "id": "2da816b84e0b",
+      "serie": "f1",
+      "titolo": "Antonelli-Ferrari, per Domenicali sono mondi che prima o poi dovranno incontrarsi",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/24-9406755/antonelli-ferrari_per_domenicali_sono_mondi_che_prima_o_poi_dovranno_incontrarsi",
+      "fonte": "Autosprint",
+      "data": "2026-12-24T12:03:51.226Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/24/105818709-64aa179f-9fec-4995-99a3-87323807dd19.jpg",
+      "sommario": "Secondo il grande capo della F1, il pilota bolognese e il team di Maranello sono due mondi destinati a incrociare le loro strade"
+    },
+    {
+      "id": "7233a4552cbd",
+      "serie": "motogp",
+      "titolo": "Le pagelle di Carlo Pernat: “Bagnaia è un capitale nostro”, ma gli dà 4. Márquez 10 e lode, Acosta 9",
+      "link": "https://www.gpone.com/it/2026/12/24/motogp/le-pagelle-di-carlo-pernat-10-e-lode-a-marquez-9-ad-acosta-e-4-a-bagnaia.html",
+      "fonte": "GPOne",
+      "data": "2026-12-24T08:00:01.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/cover-pagelle-sito-2.jpg?itok=uSAJwlZH",
+      "sommario": "VIDEO – \"Bagnaia è un capitale nostro\". Per Carletto il più veloce di tutti è stato Bezzecchi. E nel 2028 vede Marc con una squadra sua, \"come ha fatto Valentino\""
+    },
+    {
+      "id": "139de18f7ef7",
+      "serie": "sbk",
+      "titolo": "Zambenedetti: “Ducati non è contenta delle nuove regole Superbike 2027: serve maggiore chiarezza”",
+      "link": "https://www.gpone.com/it/2026/12/24/wsbk/zambenedetti-ducati-non-e-contenta-delle-nuove-regole-serve-maggiore-chiarezza.html",
+      "fonte": "GPOne",
+      "data": "2026-12-24T07:09:41.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/zambenedetti.jpg?itok=KBlTjG7c",
+      "sommario": "L’INTERVISTA - “Abbiamo dovuto accettare le limitazioni e siamo ancora in attesa di un regolamento, la cui assenza non è la normalità. Michelin? Temevamo di riscontrare problemi, invece siamo sorpresi”"
+    },
     {
       "id": "cb8e89db1d5d",
       "serie": "motogp",
@@ -3230,56 +3270,6 @@
       "data": "2026-12-03T12:28:07.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/lettera-alex-marquez.jpg?itok=oF464ROR",
       "sommario": "Un’anticipazione del video natalizio realizzato da DAZN ha rivelato il desiderio più toccante espresso dal minore dei fratelli Marquez: condividere la pista con Marc per un altro anno"
-    },
-    {
-      "id": "8276b3e06d55",
-      "serie": "motogp",
-      "titolo": "Marc Marquez: ecco il momento in cui ha comunicato il ritiro a Ducati a Valencia",
-      "link": "https://www.gpone.com/it/2026/12/03/motogp/marc-marquez-ecco-il-momento-in-cui-ha-comunicato-il-ritiro-a-ducati.html",
-      "fonte": "GPOne",
-      "data": "2026-12-03T11:15:29.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez1.jpg?itok=Pj5ueMsn",
-      "sommario": "VIDEO - Un video pubblicato sui social mostra l’esatto momento in cui Marc annuncia la propria decisione, scusando per lo scarso preavviso"
-    },
-    {
-      "id": "5c660c055322",
-      "serie": "motogp",
-      "titolo": "Come ha annunciato Marquez a Ducati il suo ritiro dalle competizioni? La confessione dello spagnolo",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9357605/come_ha_annunciato_marquez_a_ducati_il_suo_ritiro_dalle_competizioni_al_team_la_confessione_dello_spagnolo",
-      "fonte": "Motosprint",
-      "data": "2026-12-03T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/03/164437298-a3011440-0de9-4029-a0f7-5a9125f24b16.jpg",
-      "sommario": "In un estratto per i social del video sul canale YouTube di Ducati, Marc ha riunito tutta la sua squadra prima dei famosi cartelli in mondovisione\n"
-    },
-    {
-      "id": "d7306b5d15cf",
-      "serie": "motogp",
-      "titolo": "Il buongiorno alla MotoGP si vede dal mattino: test Pirelli incoraggiante a Valencia",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9357038/il_buongiorno_alla_motogp_si_vede_dal_mattino_test_pirelli_incoraggiante_a_valencia",
-      "fonte": "Motosprint",
-      "data": "2026-12-03T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/03/155540519-a3c99305-262f-478d-9b4e-6d1a4bdfe268.jpg",
-      "sommario": "Commenti, sensazioni e tempi positivi da team e piloti al Ricardo Tormo. La Casa milanese comincia l'era 850 con modalità... indiavolata"
-    },
-    {
-      "id": "59cf5bd5a3b1",
-      "serie": "motogp",
-      "titolo": "Quanto sono veloci le MotoGP 850? Honda la più rapida, ma la differenza con le 1000 è evidente",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9357473/quanto_sono_veloci_le_motogp_850_honda_la_pi_rapida_ma_la_differenza_con_le_1000_evidente",
-      "fonte": "Motosprint",
-      "data": "2026-12-03T10:00:00Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/600/9999/2026/12/03/163422925-3648b327-af00-4475-bb6d-86d481f68106.jpeg",
-      "sommario": "Cilindrata e aerodinamica ridotte e abolizione degli abbassatori: il passaggio tra 1000 e 850 porta in dote anche una differenza sostanziale delle velocità sul dritto"
-    },
-    {
-      "id": "617b312cd1a2",
-      "serie": "motogp",
-      "titolo": "Fogarty si candida al posto di Marquez: \"Tranquillo Marc, ci penso io!\"",
-      "link": "https://www.gpone.com/it/2026/12/03/motogp/fogarty-si-candida-al-posto-di-marquez-tranquillo-marc-ci-penso-io.html",
-      "fonte": "GPOne",
-      "data": "2026-12-03T07:53:44.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fogarty.jpg?itok=DeoMlLrZ",
-      "sommario": "Il quattro volte campione del mondo Superbike indossa la tuta dello spagnolo e si propone ironicamente come suo sostituto. A 61 anni, King Carl non ha perso il senso dell'umorismo e, soprattutto, la voglia di Ducati"
     }
   ]
 }
