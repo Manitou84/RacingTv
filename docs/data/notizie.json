@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-25T04:17:49.616Z",
+  "aggiornato": "2026-12-25T11:42:27.387Z",
   "articoli": [
+    {
+      "id": "f8afd2777c9d",
+      "serie": "motogp",
+      "titolo": "MotoGP, Ezpeleta vuole il mercato come nel calcio. Ma si può vietare a un pilota di firmare?",
+      "link": "https://www.gpone.com/it/2026/12/25/motogp/motogp-ezpeleta-vuole-il-mercato-come-nel-calcio-ma-si-puo-vietare-a-un-pilota-di-firmare.html",
+      "fonte": "GPOne",
+      "data": "2026-12-25T08:53:45.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/mercato-piloti.jpg?itok=Oz-29niN",
+      "sommario": "Tutti i team sono favorevoli all'introduzione di una finestra di mercato. Nel calcio esiste già, ma c'è una differenza sostanziale fra la firma di un contratto e il tesseramento di un giocatore. E la FIFA ha una regola c"
+    },
+    {
+      "id": "5f539777410e",
+      "serie": "motogp",
+      "titolo": "Alberto Vergani: “Ho vinto il Mondiale della mia vita: Dall’Igna l’aveva intuito di Marquez”",
+      "link": "https://www.gpone.com/it/2026/12/25/motogp/vergani-ho-vinto-il-mondiale-della-mia-vita-dalligna-laveva-intuito-di-marquez.html",
+      "fonte": "GPOne",
+      "data": "2026-12-25T08:43:46.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/verga1.jpg?itok=VlaQWicF",
+      "sommario": "L’INTERVISTA - “Gigi l’ho sentito recentemente e dopo l’Indonesia qualcosa aveva iniziato a capire. Marc si è ritirato da figo, se avesse continuato sarebbe diventata una galera. Sterlacchini è l'asso di Aprilia\""
+    },
+    {
+      "id": "db8ce75675ee",
+      "serie": "motogp",
+      "titolo": "Márc Márquez: fra genio e follia, senza istinto di conservazione ma con la dignità di lasciare da Re",
+      "link": "https://www.gpone.com/it/2026/12/25/motogp/marc-marquez-fra-genio-e-follia-senza-istinto-di-conservazione-ma-con-la-dignita-di-lasciare-da-re.html",
+      "fonte": "GPOne",
+      "data": "2026-12-25T07:51:04.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez0003.jpg?itok=Sdecq_bD",
+      "sommario": "Wiesinger ripercorre la carriera del dieci volte iridato, dagli eccessi impuniti in Honda alla straordinaria rinascita in Ducati. “Lo considero superiore a Valentino Rossi. Di fronte alla sua decisione mi tolgo il cappel"
+    },
     {
       "id": "621a67627ba5",
       "serie": "f1",
@@ -3110,56 +3140,6 @@
       "data": "2026-12-04T12:22:38.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-valencia002_0.jpg?itok=09M6oM5Q",
       "sommario": "Lo spagnolo vorrebbe liberarsi dal biennale con il team americano per prendere il posto di Márquez. Justin Marks non intende lasciarlo andare, ma una trattativa è possibile. E per Manu González potrebbe aprirsi la porta "
-    },
-    {
-      "id": "43170363ce44",
-      "serie": "motogp",
-      "titolo": "Sterlacchini: \"In 3 o 4 anni le 850 saranno veloci quanto le 1000 in tutti i circuiti\"",
-      "link": "https://www.gpone.com/it/2026/12/04/motogp/sterlacchini-in-3-o-4-anni-le-850-saranno-veloci-quanto-le-1000-in-tutti-i-circuiti.html",
-      "fonte": "GPOne",
-      "data": "2026-12-04T11:30:01.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/04/MotoGP/generic/sterlacchini.jpg?itok=sTHL2e8w",
-      "sommario": "Il dt di Aprilia: \"Nelle piste più lente succederà già nel 2027. Bagnaia ha l'energia della novità\". De Luca: \"abbiamo portato il DNA della RS-GP 2026 nella nuova moto\""
-    },
-    {
-      "id": "3a794a006876",
-      "serie": "motogp",
-      "titolo": "Marc Marquez: \"Dopo l'incidente di Alex a Barcellona ho lottato contro la paura\"",
-      "link": "https://www.gpone.com/it/2026/12/04/motogp/marc-marquez-dopo-lincidente-di-alex-a-barcellona-ho-lottato-contro-la-paura.html",
-      "fonte": "GPOne",
-      "data": "2026-12-04T10:33:29.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marc-marquez-celebrato-a-el-hormiguero.png?itok=O_7kKxhN",
-      "sommario": "Il campione a 'El Hormiguero': \"Impossibile passare a zero dopo aver vissuto a 300 all'ora, aiuterò mio fratello e Quiles\""
-    },
-    {
-      "id": "f016f2c247bd",
-      "serie": "motogp",
-      "titolo": "Quando la MotoGP sbagliò a ridurre la cilindrata",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9358841/quando_la_motogp_sbagli_a_ridurre_la_cilindrata",
-      "fonte": "Motosprint",
-      "data": "2026-12-04T10:18:57.561Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/100618817-741c2f02-d18b-466c-9fc5-8ae5db3528ac.jpg",
-      "sommario": "Nel 2007 il passaggio da 990 a 800 cc avrebbe dovuto contenere le prestazioni, ma spinse i progettisti verso motori più sofisticati e velocità in curva superiori"
-    },
-    {
-      "id": "ae16f5783f35",
-      "serie": "f1",
-      "titolo": "I piloti di F1 hanno paura di Ben Sulayem? Ecco le parole di Russell sul caso Qatar",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/04-9358037/i_piloti_di_f1_hanno_paura_di_ben_sulayem_ecco_le_parole_di_russell_sul_caso_qatar",
-      "fonte": "Autosprint",
-      "data": "2026-12-04T08:45:32.607Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/03/222349820-8c75d7c0-16b4-4aee-9925-796c2e88a5df.jpg",
-      "sommario": "Ad Abu Dhabi George è tornato sulla battuta del presidente FIA circa la maggior pericolosità di Messico e Brasile. Intanto sbucano le immagini di un incontro privato "
-    },
-    {
-      "id": "5371e95f37f1",
-      "serie": "motogp",
-      "titolo": "Jorge Martin torna sotto i ferri dopo i test di Valencia",
-      "link": "https://www.gpone.com/it/2026/12/04/motogp/jorge-martin-torna-sotto-i-ferri-dopo-i-test-di-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-12-04T08:06:39.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/936709679-18659430799053162-1847086474927155516-n.jpeg?itok=eIlXYwr5",
-      "sommario": "Il nuovo portacolori Yamaha si è sottoposto a intervento chirurgico per rimuovere la placca inserita nella clavicola"
     }
   ]
 }
