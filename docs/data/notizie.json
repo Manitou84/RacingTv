@@ -1,6 +1,26 @@
 {
-  "aggiornato": "2026-12-25T11:42:27.387Z",
+  "aggiornato": "2026-12-25T18:13:58.579Z",
   "articoli": [
+    {
+      "id": "f8de8216b809",
+      "serie": "f1",
+      "titolo": "La letterina a Babbo Natale delle scuderie: i desideri per il 2027 (Parte 2)",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/25-9403314/la_letterina_a_babbo_natale_delle_scuderie_i_desideri_per_il_2027_parte_2_",
+      "fonte": "Autosprint",
+      "data": "2026-12-25T18:13:58.579Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/23/080404279-c7f3e6f1-11f6-4d94-a17c-fe4a3c48fa00.jpg",
+      "sommario": "Dalla voglia di riscatto della McLaren alle grandi ambizioni di Aston Martin e Audi: prosegue il nostro viaggio tra i desideri natalizi delle scuderie di Formula 1"
+    },
+    {
+      "id": "2765fe221950",
+      "serie": "motogp",
+      "titolo": "Il segreto delle flessioni di Marquez, da necessità fisica ad arma psicologica",
+      "link": "https://www.gpone.com/it/2026/12/25/motogp/il-segreto-delle-flessioni-di-marquez-da-necessita-fisica-ad-arma-psicologica.html",
+      "fonte": "GPOne",
+      "data": "2026-12-25T14:00:02.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-flessioni0001.jpg?itok=To1NVZsI",
+      "sommario": "Prima le faceva di nascosto nel retrobox, poi davanti alle telecamere, sotto gli occhi degli avversari. Un rituale per preparare il fisico alla gara, diventato quasi un messaggio ai rivali, come a dire: \"Vi batto anche r"
+    },
     {
       "id": "f8afd2777c9d",
       "serie": "motogp",
@@ -3030,116 +3050,6 @@
       "data": "2026-12-05T11:11:00.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/sanchez-marquez.jpg?itok=aP0aX137",
       "sommario": "Sánchez Dalamu ha curato la diplopia: \"se il nervo perdesse il suo equilibrio, rischierebbe un altro intervento e il risultato potrebbe non essere perfetto\""
-    },
-    {
-      "id": "2cfb3e4bb711",
-      "serie": "motogp",
-      "titolo": "Pedro Acosta contro Marc Marquez, il duello che non vedremo: una sfida generazionale mancata",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9359877/pedro_acosta_contro_marc_marquez_il_duello_che_non_vedremo_una_sfida_generazionale_mancata",
-      "fonte": "Motosprint",
-      "data": "2026-12-04T17:40:16.376Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/115948287-30eb28fd-5e6d-48a8-aab7-3f030e950f19.jpg",
-      "sommario": "Il test di Valencia ha offerto un piccolo assaggio di quello che avrebbe potuto essere il confronto tra i due spagnoli nel 2027. Il ritiro del nove volte iridato ci priva di una rivalità che avrebbe potuto segnare la sta"
-    },
-    {
-      "id": "ca102e44b479",
-      "serie": "motogp",
-      "titolo": "Marc Márquez-Ducati, il retroscena: come ha potuto liberarsi dal contratto senza penali?",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9360896/marc_mrquez-ducati_il_retroscena_come_ha_potuto_liberarsi_dal_contratto_senza_penali_",
-      "fonte": "Motosprint",
-      "data": "2026-12-04T17:40:16.376Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/150904560-2515c130-eea7-42c5-a173-ed20d41494c0.jpeg",
-      "sommario": "Il manager spagnolo Ricard Jové ha una teoria: \"Nel vecchio contratto era prevista una clausola di uscita senza penali, per quello ha aspettato venerdì ad annunciare il ritiro\""
-    },
-    {
-      "id": "82fe0ab77e18",
-      "serie": "f1",
-      "titolo": "Patrick Tambay, le due vittorie della Ferrari numero 27",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/04-9359881/patrick_tambay_le_due_vittorie_della_ferrari_numero_27",
-      "fonte": "Autosprint",
-      "data": "2026-12-04T17:40:16.376Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/04/152534647-583ac628-9374-483b-b157-b726de739ca0.jpeg",
-      "sommario": "4 anni fa si spegneva a 73 anni il pilota francese. Chiamato a Maranello dopo la morte dell’amico Gilles Villeneuve, contribuì a due titoli Costruttori consecutivi"
-    },
-    {
-      "id": "c57bc94a6e28",
-      "serie": "motogp",
-      "titolo": "Pol Espargaro: \"Marquez è andato oltre le moto, ha attirato anche chi non seguiva le gare\"",
-      "link": "https://www.gpone.com/it/2026/12/04/motogp/pol-espargaro-marquez-e-andato-oltre-le-moto-ha-attirato-anche-chi-non-seguiva-le-gare.html",
-      "fonte": "GPOne",
-      "data": "2026-12-04T17:19:28.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/img-8931-1.jpg?itok=TY6mwz8a",
-      "sommario": "\"Ha fatto alzare alle sei del mattino persone che non avevano mai visto una gara di moto. Dobbiamo essergli grati per quello che ha dato al motociclismo. Favoriti sulle 850? I piloti forti sanno adattarsi\""
-    },
-    {
-      "id": "b84b54b10a58",
-      "serie": "motogp",
-      "titolo": "GP d’Italia 2027 al Mugello: aperta la prevendita, biglietti da 25 euro",
-      "link": "https://www.gpone.com/it/2026/12/04/motogp/il-regalo-piu-bello-da-trovare-sotto-lalbero-un-posto-in-prima-fila-al-mugello-circuit.html",
-      "fonte": "GPOne",
-      "data": "2026-12-04T16:52:41.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/mugello001.jpg?itok=wbgzTy8S",
-      "sommario": "E' aperta la prevendita speciale per il GP d'Italia MotoGP 2027"
-    },
-    {
-      "id": "a457f7c9ed47",
-      "serie": "motogp",
-      "titolo": "MotoGP, la grande occasione di Bulega: perché Nicolò merita la Ducati ufficiale",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9359243/motogp_la_grande_occasione_di_bulega_perch_nicol_merita_la_ducati_ufficiale",
-      "fonte": "Motosprint",
-      "data": "2026-12-04T15:16:44.396Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/103455363-805573ed-2903-4caf-b333-a38068403443.jpg",
-      "sommario": "Il ritiro a sorpresa di Marc Marquez ha lasciato libero uno dei posti più ambiti della MotoGP. Tra i candidati spuntano diversi nomi, ma il pilota romagnolo ha argomenti importanti per convincere Ducati\n\n \n"
-    },
-    {
-      "id": "a62f6f05f4f4",
-      "serie": "motogp",
-      "titolo": "Márquez incorona Lorenzo come rivale più ostico: \"Se gli lasciavi un secondo, era imbattibile\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9359246/mrquez_incorona_lorenzo_come_rivale_pi_ostico_se_gli_lasciavi_un_secondo_era_imbattibile",
-      "fonte": "Motosprint",
-      "data": "2026-12-04T15:16:44.396Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/04/105713624-6408fe28-89b2-44fc-9fd7-02d98fe8b7cd.jpg",
-      "sommario": "Il catalano ammette: \"I miei rivali più grandi sono quelli dei primi titoli: Lorenzo, Rossi e Pedrosa; ho imparato molto da loro. Per il futuro...\""
-    },
-    {
-      "id": "3d0e7ac06446",
-      "serie": "f1",
-      "titolo": "La Ferrari fa ridere, ecco perché il 2026 sarà ricordato come un annus horribilis",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/04-9360531/la_ferrari_fa_ridere_ecco_perch_il_2026_sar_ricordato_come_un_annus_horribilis",
-      "fonte": "Autosprint",
-      "data": "2026-12-04T15:16:44.396Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/04/140440641-4f36208d-d803-488a-a2cd-3c6f914dd9cb.jpg",
-      "sommario": "A tratti poco competitiva e con due piloti in lite, la Scuderia sta per archiviare una delle stagioni più complesse, mentre i rivali ed ex F1 non risparmiano battute"
-    },
-    {
-      "id": "4fec18d2dc4b",
-      "serie": "motogp",
-      "titolo": "Il retroscena sul ritiro di Marquez: poteva rescindere il vecchio contratto senza penali",
-      "link": "https://www.gpone.com/it/2026/12/04/motogp/il-retroscena-sul-ritiro-di-marquez-poteva-rescindere-il-vecchio-contratto-senza-penali.html",
-      "fonte": "GPOne",
-      "data": "2026-12-04T13:32:19.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-box-valencia.jpg?itok=DzFfnu46",
-      "sommario": "Ricard Jové ha spiegato come potrebbe aver fatto Marc a liberarsi dall’ultimo biennale siglato con Ducati: “È sempre due passi avanti e, venerdì scorso, il vecchio contratto era ancora in vigore”"
-    },
-    {
-      "id": "46a50c665132",
-      "serie": "motogp",
-      "titolo": "La bomba di Natale: Raúl Fernández vuole la Ducati, Justin Marks di Trackhouse resiste",
-      "link": "https://www.gpone.com/it/2026/12/04/motogp/la-bomba-di-natale-raul-fernandez-vuole-la-ducati-trackhouse-resiste.html-0",
-      "fonte": "GPOne",
-      "data": "2026-12-04T12:22:38.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-valencia002_0.jpg?itok=09M6oM5Q",
-      "sommario": "Lo spagnolo vorrebbe liberarsi dal biennale con il team americano per prendere il posto di Márquez. Justin Marks non intende lasciarlo andare, ma una trattativa è possibile. E per Manu González potrebbe aprirsi la porta "
-    },
-    {
-      "id": "624c7caf9be6",
-      "serie": "motogp",
-      "titolo": "La bomba di Natale: Raúl Fernández vuole la Ducati, Justin Marks di Trackhouse resiste",
-      "link": "https://www.gpone.com/it/2026/12/04/motogp/la-bomba-di-natale-raul-fernandez-vuole-la-ducati-trackhouse-resiste.html",
-      "fonte": "GPOne",
-      "data": "2026-12-04T12:22:38.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/fernandez-valencia002_0.jpg?itok=09M6oM5Q",
-      "sommario": "Lo spagnolo vorrebbe liberarsi dal biennale con il team americano per prendere il posto di Márquez. Justin Marks non intende lasciarlo andare, ma una trattativa è possibile. E per Manu González potrebbe aprirsi la porta "
     }
   ]
 }
