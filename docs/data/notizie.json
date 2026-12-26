@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-26T10:27:30.102Z",
+  "aggiornato": "2026-12-26T16:35:23.061Z",
   "articoli": [
+    {
+      "id": "b8d0dbfa1af5",
+      "serie": "f1",
+      "titolo": "Vasseur si è pentito di aver portato Hamilton in Ferrari, secondo Steiner",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/26-9407844/vasseur_si_pentito_di_aver_portato_hamilton_in_ferrari_secondo_steiner",
+      "fonte": "Autosprint",
+      "data": "2026-12-26T16:35:23.061Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/15/150617681-368ac296-0cab-4760-b064-a4332c4e7da2.jpg",
+      "sommario": "L'ex team principal di Haas crede che Vasseur volesse fare di Lewis il suo Schumacher, ma le cose sono andate diversamente"
+    },
+    {
+      "id": "9195f7e593a3",
+      "serie": "motogp",
+      "titolo": "Il caso Raúl Fernández mette già in dubbio la finestra di mercato",
+      "link": "https://www.gpone.com/it/2026/12/26/motogp/il-caso-raul-fernandez-mette-gia-in-dubbio-la-finestra-di-mercato.html",
+      "fonte": "GPOne",
+      "data": "2026-12-26T13:58:39.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marks-cover.jpg?itok=5I3o7spo",
+      "sommario": "Con una richiesta di 5-6 milioni di euro per liberare in anticipo lo spagnolo, alcuni team principal hanno già dei ripensamenti sulle regole proposte. \"I 22 piloti della MotoGP e i loro legali non accetteranno queste nuo"
+    },
+    {
+      "id": "3c81567edbb9",
+      "serie": "motogp",
+      "titolo": "Pierfrancesco Chili: \"Nel 2015 Rossi sbagliò con Márquez, fu un boomerang. Ma a Valencia Marc difese Lorenzo\"",
+      "link": "https://www.gpone.com/it/2026/12/26/motogp/pierfrancesco-chili-nel-2015-rossi-sbaglio-con-marquez-fu-un-boomerang-ma-a-valencia-marc-difese.html",
+      "fonte": "GPOne",
+      "data": "2026-12-26T13:23:42.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2012/article/foto/08-Agosto/chiliapertura_0.jpg?itok=SQD3KyFb",
+      "sommario": "Frankie torna sul Mondiale più discusso della MotoGP: \"A Phillip Island Marc tolse punti a Jorge, a Sepang Valentino non andò più forte dopo la sua caduta. La Direzione Gara sbagliò a farlo partire ultimo a Valencia\""
+    },
     {
       "id": "21eb982de1f9",
       "serie": "sbk",
@@ -3050,26 +3080,6 @@
       "data": "2026-12-05T17:52:43.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-box-valencia-venerdi.jpg?itok=yim1_Vfh",
       "sommario": "“Ho capito che a volte va bene il 90%. L’avversario più difficile? Lorenzo, perché mi ha battuto nel 2015. La battaglia più bella e più difficile, però, è stata contro mio fratello Alex”"
-    },
-    {
-      "id": "1058122abd8b",
-      "serie": "motogp",
-      "titolo": "FIM, Jorge Viegas rieletto presidente con il 97% dei voti: terzo mandato per il portoghese",
-      "link": "https://www.gpone.com/it/2026/12/05/motogp/fim-jorge-viegas-rieletto-presidente-con-il-97-dei-voti-terzo-mandato-per-il-portoghese.html",
-      "fonte": "GPOne",
-      "data": "2026-12-05T12:21:10.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2024/article/foto/11/MotoGP/generic/viegas-ezpeleta01-1731609157.jpg?itok=mVv8QFf-",
-      "sommario": "L'ex pilota guiderà la Federazione Motociclistica Internazionale fino al 2030. L'obiettivo è accrescere la popolarità del motociclismo, mentre resta aperta la questione dei rapporti fra FIM e MotoGP dopo il caso Qatar"
-    },
-    {
-      "id": "0faa89a2a467",
-      "serie": "motogp",
-      "titolo": "Il medico di Marquez: \"Marc corre per vincere, nella sua vita è caduto 1000 volte\"",
-      "link": "https://www.gpone.com/it/2026/12/05/motogp/il-medico-di-marquez-marc-corre-per-vincere-nella-sua-vita-e-caduto-1000-volte.html",
-      "fonte": "GPOne",
-      "data": "2026-12-05T11:11:00.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/sanchez-marquez.jpg?itok=aP0aX137",
-      "sommario": "Sánchez Dalamu ha curato la diplopia: \"se il nervo perdesse il suo equilibrio, rischierebbe un altro intervento e il risultato potrebbe non essere perfetto\""
     }
   ]
 }
