@@ -1,6 +1,26 @@
 {
-  "aggiornato": "2026-12-26T03:13:45.983Z",
+  "aggiornato": "2026-12-26T10:27:30.102Z",
   "articoli": [
+    {
+      "id": "21eb982de1f9",
+      "serie": "sbk",
+      "titolo": "Petrucci: “Volevo smettere, avevo paura ad andare alle gare: la Yamaha è un giocattolo”",
+      "link": "https://www.gpone.com/it/2026/12/26/wsbk/petrucci-volevo-smettere-avevo-paura-ad-andare-alle-gare-la-yamaha-e-un-giocattolo.html",
+      "fonte": "GPOne",
+      "data": "2026-12-26T08:41:40.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/petrucci.jpg?itok=t-aYvtp3",
+      "sommario": "L’INTERVISTA - “In BMW è stata come con KTM: doveva essere il matrimonio dell'anno ed invece sono caduto nel baratro. Pensavo di essere finito, con la R1 mi sono riscoperto pilota in America. Gonschor? Sorpreso del suo a"
+    },
+    {
+      "id": "a89101e1499c",
+      "serie": "motogp",
+      "titolo": "MotoGP, ad Adelaide anche i medici contro il GP: \"A rischio la fertilità e la qualità dello sperma\"",
+      "link": "https://www.gpone.com/it/2026/12/26/motogp/motogp-ad-adelaide-anche-i-medici-contro-il-gp-a-rischio-la-fertilita-e-la-qualita-dello-sperma.html",
+      "fonte": "GPOne",
+      "data": "2026-12-26T08:20:03.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/adelaide3.jpg?itok=NmCDsKgU",
+      "sommario": "Oltre 200 professionisti della sanità chiedono uno studio indipendente sull'impatto del circuito cittadino che dal 2027 sostituirà Phillip Island. Intanto sono già 43.000 le firme raccolte contro il progetto."
+    },
     {
       "id": "f8de8216b809",
       "serie": "f1",
