@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-27T06:15:34.078Z",
+  "aggiornato": "2026-12-27T13:47:39.163Z",
   "articoli": [
+    {
+      "id": "8a7b6900a6e7",
+      "serie": "motogp",
+      "titolo": "Diogo Moreira denunciato: positivo all’alcool test dopo aver provocato un incidente",
+      "link": "https://www.gpone.com/it/2026/12/27/motogp/diogo-moreira-denunciato-positivo-allalcool-test-dopo-aver-provocato-un-incidente.html",
+      "fonte": "GPOne",
+      "data": "2026-12-27T11:49:52.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/moreira.jpg?itok=2H11uWn_",
+      "sommario": "Il fatto è successo alla vigilia di Natale, a Lleida: il portacolori Honda ha urtato diverse vetture e in seguito è risultato positivo all’etilometro"
+    },
+    {
+      "id": "9aa4ea4c455f",
+      "serie": "motogp",
+      "titolo": "Melandri: \"L'urlo di Marquez a Portimao significava il suo addio, Acosta? Attenzione a Fernandez\"",
+      "link": "https://www.gpone.com/it/2026/12/27/motogp/melandri-lurlo-di-marquez-a-portimao-significava-il-suo-addio-acosta-attenzione-a-fernandez.html",
+      "fonte": "GPOne",
+      "data": "2026-12-27T09:57:20.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/melandri4-1766066385.jpg?itok=1gtOrbbD",
+      "sommario": "L’INTERVISTA – 1^ PARTE: “Quell'urlo di Marc a Portimao non era felicità, ma la liberazione verso il suo ritiro. Acosta è il favorito ma Raul è al pari di Bezzecchi. In Aprilia tutti sapevano cosa poteva fare”"
+    },
+    {
+      "id": "ef6a129ca341",
+      "serie": "motogp",
+      "titolo": "Sei rookie a caccia di gloria in MotoGP nel 2027: Bulega favorito, ma occhio a Holgado e Alonso",
+      "link": "https://www.gpone.com/it/2026/12/27/motogp/sei-rookie-a-caccia-di-gloria-in-motogp-nel-2027-bulega-favorito-ma-occhio-a-holgado-e-alonso.html",
+      "fonte": "GPOne",
+      "data": "2026-12-27T09:20:35.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/rookie-2027.jpg?itok=JhpU5NTe",
+      "sommario": "Quattro campioni del mondo, cinque piloti provenienti dalla Moto2 e uno dalla Superbike. Mai come stavolta il cambiamento dei regolamenti potrebbe favorire i debuttanti. Nicolò conosce già le Pirelli e la Ducati 850, ma "
+    },
     {
       "id": "b8d0dbfa1af5",
       "serie": "f1",
@@ -3030,36 +3060,6 @@
       "data": "2026-12-06T16:35:02.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/josephine-bruno-wcr.jpg?itok=NV_huSkK",
       "sommario": "Josephine debutterà nel Mondiale di categoria dopo aver vinto il titolo nel Women's European Championship. La affiancheranno Denise e Yvonne, la neo-Campionessa del CIV Femminile"
-    },
-    {
-      "id": "1b3991925bf8",
-      "serie": "motogp",
-      "titolo": "Jorge Martin su 'Forbes' fra gli atleti più eleganti del 2026",
-      "link": "https://www.gpone.com/it/2026/12/06/motogp/jorge-martin-su-forbes-fra-gli-atleti-piu-eleganti-del-2026.html",
-      "fonte": "GPOne",
-      "data": "2026-12-06T13:11:19.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/martin-forbes.jpg?itok=jT-ZmEJ_",
-      "sommario": "L'impatto dei grandi nomi dello sport va oltre gli stadi e le piste: le cabine di vestiti e gli eventi importanti sono diventati piste globali che spostano milioni di sponsor, collaborazioni e posizionamento con marchi d"
-    },
-    {
-      "id": "37e69519b58a",
-      "serie": "motogp",
-      "titolo": "Marc Márquez, l’ultima passerella a Malaga: “L’unico modo per continuare a vincere è l’umiltà”",
-      "link": "https://www.gpone.com/it/2026/12/06/motogp/marquez-lultima-passerella-lunico-modo-per-continuare-a-vincere-e-lumilta.html",
-      "fonte": "GPOne",
-      "data": "2026-12-06T12:06:10.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-bulega-b.jpg?itok=MAAdgO-j",
-      "sommario": "E' stato questo l'insegnamento ai giovani. Ai FIM Awards di Malaga Marc ha raccontato i retroscena del ritiro e la tentazione di correre ancora un anno"
-    },
-    {
-      "id": "bf2ecf4d2eb2",
-      "serie": "motogp",
-      "titolo": "Manu Gonzalez conferma: \"Siamo in trattativa avanzata con Trackhouse\"",
-      "link": "https://www.gpone.com/it/2026/12/06/motogp/manu-gonzalez-conferma-siamo-in-trattativa-avanza-con-trackhouse.html",
-      "fonte": "GPOne",
-      "data": "2026-12-06T08:17:40.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/gonzalez.jpg?itok=d-3BradS",
-      "sommario": "\"Con Trackhouse se ne sta parlando abbastanza: al momento però non c'è nessuna firma e non voglio illudermi\""
     }
   ]
 }
