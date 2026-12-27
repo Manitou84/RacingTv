@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2026-12-27T13:47:39.163Z",
+  "aggiornato": "2026-12-27T18:40:50.136Z",
   "articoli": [
+    {
+      "id": "2df6b6b20a38",
+      "serie": "motogp",
+      "titolo": "Quando la moglie di Luigi Taveri scrisse a Soichiro Honda: \"Faccia correre mio marito per lei\"",
+      "link": "https://www.gpone.com/it/2026/12/27/motogp/quando-la-moglie-di-luigi-taveri-scrisse-a-soichiro-honda-faccia-correre-mio-marito-per-lei.html",
+      "fonte": "GPOne",
+      "data": "2026-12-27T17:30:56.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/taveri.jpg?itok=hRx1SfyW",
+      "sommario": "Svizzera: niente circuiti, niente gare motoristiche, eppure terra di moto vincenti e campioni del mondo! Merito anche di Suter Industries, che ha costruito telai per Ducati e per le moto di Keanu Reeves"
+    },
+    {
+      "id": "aa6c4d7cf06b",
+      "serie": "motogp",
+      "titolo": "Diogo Moreira si scusa dopo l’incidente: “Mi assumo la responsabilità delle mie azioni”",
+      "link": "https://www.gpone.com/it/2026/12/27/motogp/moreira-si-scusa-dopo-lincidente-mi-assumo-la-responsabilita-delle-mie-azioni.html",
+      "fonte": "GPOne",
+      "data": "2026-12-27T16:38:40.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/moreira-valencia.jpg?itok=_FQa-b4R",
+      "sommario": "Diogo ha parlato sui social di quanto avvenuto a Lleida: “Sono consapevole dell’errore che ho commesso. Non ci sono scuse né giustificazioni. Ho imparato dall’accaduto e chiedo scusa a tutti”"
+    },
+    {
+      "id": "700d41e1aa2c",
+      "serie": "motogp",
+      "titolo": "Mick Doohan: “Marc Marquez avrebbe conquistato più titoli senza gli infortuni”",
+      "link": "https://www.gpone.com/it/2026/12/27/motogp/mick-doohan-marc-marquez-avrebbe-conquistato-piu-titoli-senza-gli-infortuni.html",
+      "fonte": "GPOne",
+      "data": "2026-12-27T16:32:52.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/04/MotoGP/generic/marquez-doohan-1775853697.jpg?itok=k7qa9HvG",
+      "sommario": "L’australiano riflette su quanto i problemi fisici abbiano condizionato la carriera dello spagnolo, tracciando un parallelismo con la propria esperienza: “Non sono sicuro sia forte quanto sarebbe potuto esserlo”"
+    },
     {
       "id": "8a7b6900a6e7",
       "serie": "motogp",
@@ -3050,16 +3080,6 @@
       "data": "2026-12-06T22:12:47.375Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/06/191402070-47b7ed0d-fac7-4417-afde-cefe07cf9918.jpg",
       "sommario": "Dopo 11 anni di collaborazione e 4 titoli, si è chiusa a Yas Marina l'esperienza lavorativa condivisa tra il pilota Red Bull e l'ingegnere di pista italo-inglese "
-    },
-    {
-      "id": "c4458e85c9c4",
-      "serie": "sbk",
-      "titolo": "Bruno, Dal Zotto e Cerpa alla corte del team Trasimeno nel Mondiale Femminile 2027",
-      "link": "https://www.gpone.com/it/2026/12/06/wsbk/bruno-dal-zotto-e-cerpa-alla-corte-del-team-trasimeno-nel-mondiale-femminile-2027.html",
-      "fonte": "GPOne",
-      "data": "2026-12-06T16:35:02.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/josephine-bruno-wcr.jpg?itok=NV_huSkK",
-      "sommario": "Josephine debutterà nel Mondiale di categoria dopo aver vinto il titolo nel Women's European Championship. La affiancheranno Denise e Yvonne, la neo-Campionessa del CIV Femminile"
     }
   ]
 }
