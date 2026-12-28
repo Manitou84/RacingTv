@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 47;
+const VERSIONE_APP = 48;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall' };
 
@@ -1316,8 +1316,8 @@ const ICONE_SCHEDE = {
   tv8: '<path d="M3 11l9-7 9 7v9H3zM9 20v-6h6v6"/>',
   calendario: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h2M14 14h2M8 17h2"/>',
   notizie: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/>',
-  // casco integrale visto di lato, con la visiera
-  paddock: '<path d="M4 18.5V15a10 10 0 0 1 10-10c4 0 7 3 7 7v3.5a2 2 0 0 1-2 2h-8l-1.5 2.5H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M12.5 9h8.3l.2 4.5h-7a1.5 1.5 0 0 1-1.5-1.5z" fill="currentColor" stroke="none"/><path d="M6 11c1.5-2.5 3.8-3.8 6.5-4"/>',
+  // podio con la stella del vincitore
+  paddock: '<path d="M9 21V11h6v10M3 21v-6h6M15 21v-4h6v4M2 21h20"/><path d="M12 3.5l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z" fill="currentColor" stroke-width="1"/>',
   pitwall: '<path d="M3 5h18v10H3zM7 19h10M12 15v4M6.5 11l3-3 2.5 2.5L17 7"/>'
 };
 const SCHEDE = [['tv8', 'Home'], ['calendario', 'Calendario'], ['notizie', 'Notizie'], ['paddock', 'Paddock'], ['pitwall', 'Pit wall']];
