@@ -1,6 +1,86 @@
 {
-  "aggiornato": "2026-12-28T02:37:23.002Z",
+  "aggiornato": "2026-12-28T10:45:26.620Z",
   "articoli": [
+    {
+      "id": "496c335988aa",
+      "serie": "motogp",
+      "titolo": "Petrucci risponde a Lorenzo sul caso 2015: \"Rossi mi ha aiutato, gli ho restituito il favore\"",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/28-9409505/petrucci_risponde_a_lorenzo_sul_caso_2015_rossi_mi_ha_aiutato_gli_ho_restituito_il_favore",
+      "fonte": "Motosprint",
+      "data": "2026-12-28T10:45:26.620Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/28/090611622-23973375-58b1-4452-b7b8-fbc7382a8c2d.jpg",
+      "sommario": "Il ternano ricorda: \"Vale mi ha dato una mano sia dentro che fuori dalla pista, penso che mi abbia aiutato di più lui di quanto abbia fatto io\""
+    },
+    {
+      "id": "0ad05dbd1bf9",
+      "serie": "motogp",
+      "titolo": "Gli infortuni \"rovinano\" la MotoGP, nel 2027 sarà pure peggio",
+      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/28-9408813/gli_infortuni_rovinano_la_motogp_nel_2027_sar_pure_peggio",
+      "fonte": "Motosprint",
+      "data": "2026-12-28T10:45:26.620Z",
+      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/26/164455733-f89e408b-6ddc-4e55-8fac-885456100922.jpg",
+      "sommario": "Quest'anno i 22 piloti sono stati in pista contemporaneamente in un solo weekend, con ben 49 assenze tra tutta la griglia: il nuovo format, sotto questo aspetto, non sembrerebbe aiutare"
+    },
+    {
+      "id": "0b59242ef14c",
+      "serie": "f1",
+      "titolo": "Dalla Bugatti incidentata di Schumacher alla McLaren di Brown, le aste da non perdere",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/28-9408827/dalla_bugatti_incidentata_di_schumacher_alla_mclaren_di_brown_le_aste_da_non_perdere",
+      "fonte": "Autosprint",
+      "data": "2026-12-28T10:45:26.620Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/27/102636182-eb976fa8-fdfa-4d59-b3f9-d167762646a5.jpg",
+      "sommario": "Le prime settimane del 2027 saranno occasione per acquisti esclusivi legati al mondo della F1"
+    },
+    {
+      "id": "4f0e871c93e1",
+      "serie": "f1",
+      "titolo": "Problemi Cadillac, Perez è sicuro: \"Più progressi nel corso del 2027\"",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/28-9409247/problemi_cadillac_perez_sicuro_pi_progressi_nel_corso_del_2027",
+      "fonte": "Autosprint",
+      "data": "2026-12-28T10:45:26.620Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/28/091017115-90cb377b-812c-472e-999b-5d6a3a508bca.jpg",
+      "sommario": "Checo ha spiegato quanto sia stato complicato risolvere i guai ai freni nel corso del 2026: nel prossimo campionato, dice, il potenziale di crescita sarà maggiore"
+    },
+    {
+      "id": "051dc923b574",
+      "serie": "f1",
+      "titolo": "Il Natale dei piloti: da Verstappen in famiglia a Bottas in Australia, il meglio dei social",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/28-9409248/il_natale_dei_piloti_da_verstappen_in_famiglia_a_bottas_in_australia_il_meglio_dei_social",
+      "fonte": "Autosprint",
+      "data": "2026-12-28T10:45:26.620Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/28/084242598-921f56d0-3caf-48d9-85e9-8ef72a218665.jpeg",
+      "sommario": "Tra affetti familiari, vacanze al sole e passioni sportive, ecco come i protagonisti della Formula 1 hanno trascorso il Natale 2026"
+    },
+    {
+      "id": "3008a32de8cd",
+      "serie": "motogp",
+      "titolo": "Dovizioso: \"Marquez ha vinto il suo 10° titolo in modo unico, come mai prima\"",
+      "link": "https://www.gpone.com/it/2026/12/28/motogp/dovizioso-marquez-ha-vinto-il-suo-10deg-in-modo-unico-come-mai-prima.html",
+      "fonte": "GPOne",
+      "data": "2026-12-28T10:27:25.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/andrea-dovizioso.JPG?itok=Srko9i6R",
+      "sommario": "\"Forse è stato meno emozionante da vedere, con più strategia. Come vivrà il suo ritiro? Non può ancora saperlo, a volte servono anni per capirlo\""
+    },
+    {
+      "id": "5fa3fa1b1d6b",
+      "serie": "sbk",
+      "titolo": "La delusione di Jack Miller: «Non capisco perché la SBK non continui a correre a Phillip Island»",
+      "link": "https://www.gpone.com/it/2026/12/28/wsbk/la-delusione-di-miller-non-capisco-perche-la-sbk-non-continui-a-correre-a-phillip-island.html",
+      "fonte": "GPOne",
+      "data": "2026-12-28T09:26:49.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/10/MotoGP/generic/bbc-miller-pi.jpg?itok=NC7iP_AM",
+      "sommario": "Dal 2028 la Superbike si trasferirà a The Bend. \"La pista è bella ma lontana da Adelaide. Mai stato coinvolto nelle discussioni\""
+    },
+    {
+      "id": "4c4e2eb01bd1",
+      "serie": "motogp",
+      "titolo": "Scusate, ma che fine ha fatto Marco Bezzecchi? Senza le Sprint sarebbe campione del mondo",
+      "link": "https://www.gpone.com/it/2026/12/28/motogp/scusate-ma-che-fine-ha-fatto-marco-bezzecchi-senza-le-sprint-sarebbe-campione-del-mondo.html",
+      "fonte": "GPOne",
+      "data": "2026-12-28T08:04:34.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/use-this-ita-whatsapp-image-2026-12-28-at-09-34-08.jpeg?itok=Dhbnhf8D",
+      "sommario": "Ha vinto 7 Gran Premi, tanti quanti Marc Márquez, ha battuto Jorge Martín ed è vicecampione del mondo. Eppure da Valencia ci siamo dimenticati di lui. Numeri alla mano, dovrebbe essere il favorito per il Mondiale 2027"
+    },
     {
       "id": "2df6b6b20a38",
       "serie": "motogp",
@@ -3030,46 +3110,6 @@
       "data": "2026-12-07T11:06:56.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/foggia.jpg?itok=Z4QVYTNc",
       "sommario": "Il pilota romano debutterà nel Mondiale SuperSport con la Panigale del team capitanato da Davide Giugliano, segnando un nuovo capitolo della sua carriera"
-    },
-    {
-      "id": "2251e5a6abeb",
-      "serie": "sbk",
-      "titolo": "Dominique Aegerter, primo test Supersport con Triumph e Michelin: “siamo stati competitivi fin dall'inizio”",
-      "link": "https://www.gpone.com/it/2026/12/07/wsbk/supersport-aegerter-la-triumph-ha-unottima-base-ora-devo-prendere-confidenza-con-le-michelin.html",
-      "fonte": "GPOne",
-      "data": "2026-12-07T10:17:35.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2025/article/foto/10/SBK/generic/dominiqueaegerter-1759926130.jpg?itok=8yJuOrX-",
-      "sommario": "Primo test positivo a Valencia per lo svizzero con il team PTR Triumph. Buone impressioni sul motore tre cilindri inglese e sulla costanza di rendimento dei nuovi pneumatici"
-    },
-    {
-      "id": "d1373b0c5f85",
-      "serie": "motogp",
-      "titolo": "Marquez-Bulega: lo smoking di una successione mancata in Rosso",
-      "link": "https://www.gpone.com/it/2026/12/07/motogp/marquez-bulega-lo-smoking-di-una-successione-mancata-in-rosso.html",
-      "fonte": "GPOne",
-      "data": "2026-12-07T09:50:11.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez2.jpg?itok=OK9qc3FH",
-      "sommario": "Marc tirato a lucido con abito da sera stile Casinò Royale, Nicolò più contemporaneo: i FIM Awards potevano essere l’occasione giusta per il passaggio di testimone, ma Dall’Igna ha altre idee"
-    },
-    {
-      "id": "f7c237872e97",
-      "serie": "motogp",
-      "titolo": "Carlos Ezpeleta: più soldi ai team, ma nessuna partecipazione agli utili. E in futuro il budget cap",
-      "link": "https://www.gpone.com/it/2026/12/07/motogp/ezpeleta-piu-soldi-ai-team-ma-nessuna-partecipazione-agli-utili-e-in-futuro-il-budget-cap.html",
-      "fonte": "GPOne",
-      "data": "2026-12-07T09:21:53.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2023/article/foto/06/MotoGP/generic/carlos-ezpeleta-1688027076.jpg?itok=ra2d9Pol",
-      "sommario": "Il vice CEO di MotoGP Group illustra al Financial Times la strategia di Liberty Media: le squadre dovranno diventare aziende più strutturate, investire nella comunicazione e accrescere il proprio valore commerciale. L'ob"
-    },
-    {
-      "id": "5995ce4d409f",
-      "serie": "motogp",
-      "titolo": "Diogo Moreira: \"Dopo il podio di Motegi ho iniziato a credere di più in me stesso\"",
-      "link": "https://www.gpone.com/it/2026/12/07/motogp/moreira-dopo-il-podio-di-motegi-ho-iniziato-a-credere-di-piu-in-me-stesso.html",
-      "fonte": "GPOne",
-      "data": "2026-12-07T09:17:27.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/moreira-box-test.jpg?itok=c24ALZQ0",
-      "sommario": "VIDEO - Diogo è stata promosso dal team LCR a quello ufficiale HRC: \"dai momento difficili ho imparato a mantenere la calma e continuare a lavorare\""
     }
   ]
 }
