@@ -162,3 +162,7 @@ Ogni utente ha i suoi piloti preferiti e le sue impostazioni: anti-spoiler, gare
 - Per vedere com'è l'app in un altro momento aggiungi `?ora=` all'indirizzo, per esempio `?ora=2026-10-25T07:00:00Z&serie=f1`.
 
 Se un aggiornamento non trova dati, il registro in **Actions** dice quale fonte ha risposto male. L'app intanto continua a mostrare gli ultimi dati validi.
+
+## Nuove versioni dell'app
+
+Quando pubblichi una modifica all'app aumenta di uno `VERSIONE_APP` in `docs/app.js` e `versione` in `docs/versione.json` (con una riga di novità), e la versione della cache in `docs/sw.js`. Chi ha l'app aperta con i file vecchi vede il banner «Nuova versione di RacingTv · Aggiorna».

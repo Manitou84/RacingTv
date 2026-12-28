@@ -22,7 +22,10 @@ const eQualifica = nome => /^Qualifiche/.test(nome) || nome === 'Superpole';
 const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
-const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', test: 'pitwall', gioco: 'pitwall', duello: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall' };
+// versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
+const VERSIONE_APP = 47;
+const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
+const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall' };
 
 /* ---------- Memoria locale (può mancare: l'app funziona lo stesso) ---------- */
 const memoria = {
@@ -32,14 +35,14 @@ const memoria = {
 // Preferenze personali: salvate sul telefono e, con la multi utenza attiva, anche nel profilo dell'utente.
 const stato = {
   serie: 'motogp', vista: 'tv8', preferiti: new Set(), visti: new Set(), antiSpoiler: tutteLeSerie(true), soloTv8: true,
-  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, reazione: { migliore: null, ultimi: [], partenze: 0 }, sorpasso: { record: 0, partite: 0 }, paddock: 'classifiche',
+  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, paddock: 'classifiche', tutti: false, aspetto: { barra: 1, spoiler: 'riga', pitwall: 'monitor' },
   tabella: 'piloti', filtro: 'tutte', scoperte: new Set(), aperto: null, pilotiVista: 'attivi', hofFiltro: 'tutti'   // queste valgono solo per la sessione
 };
 let chiavePreferenze = 'pref-locale';
 const preferenzeAttuali = () => ({
   serie: stato.serie, vista: stato.vista, preferiti: [...stato.preferiti], visti: [...stato.visti].slice(-300),
   antiSpoiler: { ...stato.antiSpoiler }, soloTv8: stato.soloTv8, griglieViste: [...stato.griglieViste].slice(-50), ultimaVisitaNotizie: stato.ultimaVisitaNotizie,
-  pronostici: stato.pronostici, quiz: stato.quiz, reazione: stato.reazione, sorpasso: stato.sorpasso, paddock: stato.paddock
+  pronostici: stato.pronostici, quiz: stato.quiz, paddock: stato.paddock, tutti: stato.tutti, aspetto: { ...stato.aspetto }
 });
 function applicaPreferenze(p) {
   if (!p) return;
@@ -55,9 +58,14 @@ function applicaPreferenze(p) {
   if (p.ultimaVisitaNotizie) stato.ultimaVisitaNotizie = p.ultimaVisitaNotizie;
   if (p.pronostici && typeof p.pronostici === 'object') stato.pronostici = p.pronostici;
   if (p.quiz && typeof p.quiz === 'object') stato.quiz = p.quiz;
-  if (p.sorpasso && typeof p.sorpasso === 'object') stato.sorpasso = { record: +p.sorpasso.record || 0, partite: +p.sorpasso.partite || 0 };
-  if (p.reazione && typeof p.reazione === 'object') stato.reazione = { migliore: p.reazione.migliore ?? null, ultimi: Array.isArray(p.reazione.ultimi) ? p.reazione.ultimi.slice(-20) : [], partenze: p.reazione.partenze || 0 };
-  if (p.paddock === 'piloti' || p.paddock === 'classifiche') stato.paddock = p.paddock;
+  if (['piloti', 'classifiche', 'duello'].includes(p.paddock)) stato.paddock = p.paddock;
+  if (typeof p.tutti === 'boolean') stato.tutti = p.tutti;
+  if (p.aspetto && typeof p.aspetto === 'object') {
+    const a = p.aspetto;
+    if ([1, 2, 3, 4].includes(+a.barra)) stato.aspetto.barra = +a.barra;
+    if (['riga', 'icona'].includes(a.spoiler)) stato.aspetto.spoiler = a.spoiler;
+    if (STILI_PITWALL[a.pitwall]) stato.aspetto.pitwall = a.pitwall;
+  }
 }
 // prima versione dell'app: preferenze salvate in chiavi separate
 const vecchiePreferenze = () => {
@@ -264,7 +272,7 @@ function impostaVisto(serie, fino) {
   tappe.forEach((x, i) => x.ids.forEach(id => i < fino ? stato.visti.add(id) : stato.visti.delete(id)));
   salva(); disegna();
 }
-function avvisoSpoiler() { return barraSpoiler(); }
+function avvisoSpoiler() { return stato.tutti ? ELENCO_SERIE.map(k => barraSpoiler(k)).join('') : barraSpoiler(); }
 function svelaParziale(tipo) {
   const attive = finestreAttive(stato.serie);
   let scelte;
@@ -1014,7 +1022,7 @@ function disegnaTv8() {
 /* ---------- Vista Notizie ---------- */
 function disegnaNotizie() {
   const el = $('#vista-notizie');
-  const tutte = D.notizie.articoli.filter(a => a.serie === stato.serie);
+  const tutte = D.notizie.articoli.filter(a => stato.tutti || a.serie === stato.serie);
   const fonti = [...new Set(tutte.map(a => a.fonte))];
   const filtri = [['tutte', 'Tutte'], ['preferiti', '★ I miei piloti'], ...fonti.map(f => ['fonte:' + f, f])];
   if (!filtri.some(([k]) => k === stato.filtro)) stato.filtro = 'tutte';
@@ -1023,7 +1031,7 @@ function disegnaNotizie() {
   else if (stato.filtro.startsWith('fonte:')) lista = lista.filter(a => a.fonte === stato.filtro.slice(6));
   let html = avvisoSpoiler();
   html += `<div class="filtri" role="group" aria-label="Filtra notizie">${filtri.map(([k, t]) => `<button type="button" data-filtro="${esc(k)}" aria-pressed="${stato.filtro === k}">${esc(t)}</button>`).join('')}</div>`;
-  const preferitiQui = pilotiSerie().some(p => stato.preferiti.has(p.id));
+  const preferitiQui = (stato.tutti ? D.piloti : pilotiSerie()).some(p => stato.preferiti.has(p.id));
   if (stato.filtro === 'preferiti' && !preferitiQui) {
     html += `<div class="vuoto"><strong>Non hai ancora scelto i tuoi piloti di ${esc(SERIE[stato.serie])}</strong>Tocca la stella accanto ai piloti che segui: qui troverai solo le notizie su di loro.<br><br><button class="bottone" data-vai="piloti">Scegli i piloti</button></div>`;
   } else if (!lista.length) {
@@ -1038,7 +1046,7 @@ function disegnaNotizie() {
       const apertura = i === 0 && a.immagine && stato.filtro === 'tutte';
       const tags = a.piloti.map(pilota).filter(Boolean).map(targa).join('');
       html += `<li class="notizia${apertura ? ' apertura' : ''}${a.immagine ? '' : ' senza-foto'}"><a href="${esc(urlSicuro(a.link))}" target="_blank" rel="noopener noreferrer">
-        <div><h3>${esc(a.titolo)}</h3><div class="meta"><span class="fonte">${esc(a.fonte)}</span><span>${quandoRelativo(a.data)}</span>${tags}</div></div>
+        <div><h3>${esc(a.titolo)}</h3><div class="meta">${stato.tutti ? `<span class="tag-serie ts-${esc(a.serie)}">${esc(CORTO[a.serie] || '')}</span>` : ''}<span class="fonte">${esc(a.fonte)}</span><span>${quandoRelativo(a.data)}</span>${tags}</div></div>
         ${a.immagine ? `<img src="${esc(urlSicuro(a.immagine))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}
       </a></li>`;
     });
@@ -1295,21 +1303,93 @@ function disegnaTest() {
   el.innerHTML = html;
 }
 
+
+/* ---------- Barra in basso a pillola, selettore dei campionati e anti-spoiler in alto ---------- */
+const SIGLA = { motogp: 'MotoGP', f1: 'F1', sbk: 'SBK', tutti: 'Tutti' };
+const CORTO = { motogp: 'MGP', f1: 'F1', sbk: 'SBK', tutti: 'Tutti' };
+const LUNGO = { ...SERIE, tutti: 'Tutti i campionati' };
+const COLORE = { motogp: '#e4002b', f1: '#ffd23f', sbk: '#eceae4', tutti: '#4cc9f0' };
+const SCELTE = [...ELENCO_SERIE, 'tutti'];
+const serieAttiva = () => stato.tutti ? 'tutti' : stato.serie;
+const ico = d => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ICONE_SCHEDE = {
+  tv8: '<path d="M3 11l9-7 9 7v9H3zM9 20v-6h6v6"/>',
+  calendario: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h2M14 14h2M8 17h2"/>',
+  notizie: '<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/>',
+  // casco integrale visto di lato, con la visiera
+  paddock: '<path d="M4 18.5V15a10 10 0 0 1 10-10c4 0 7 3 7 7v3.5a2 2 0 0 1-2 2h-8l-1.5 2.5H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M12.5 9h8.3l.2 4.5h-7a1.5 1.5 0 0 1-1.5-1.5z" fill="currentColor" stroke="none"/><path d="M6 11c1.5-2.5 3.8-3.8 6.5-4"/>',
+  pitwall: '<path d="M3 5h18v10H3zM7 19h10M12 15v4M6.5 11l3-3 2.5 2.5L17 7"/>'
+};
+const SCHEDE = [['tv8', 'Home'], ['calendario', 'Calendario'], ['notizie', 'Notizie'], ['paddock', 'Paddock'], ['pitwall', 'Pit wall']];
+const SCUDO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+let menuSerie = false;
+const pallinoSerie = k => `<i class="pallino-serie ps-${k}" aria-hidden="true"></i>`;
+function disegnaBarra() {
+  const el = $('#barraBasso');
+  if (!el) return;
+  const n = stato.aspetto.barra, attiva = serieAttiva();
+  const scheda = SCHEDA_DI[stato.vista] || stato.vista;
+  const solo = n === 2 || n === 3;
+  const tabs = SCHEDE.map(([k, t]) => `<button type="button" ${k === 'pitwall' ? 'data-pitwall aria-haspopup="dialog"' : `data-vista="${k}"`} ${k === scheda ? 'aria-current="page"' : ''}${solo ? ` aria-label="${t}"` : ''}>${ico(ICONE_SCHEDE[k])}<span>${t}</span>${k === 'notizie' ? '<b class="pallino" id="badgeNotizie" hidden></b>' : ''}</button>`).join('');
+  const bottoni = SCELTE.map(k => `<button type="button" class="bb-ser" data-serie-scelta="${k}" aria-pressed="${attiva === k}">${pallinoSerie(k)}${SIGLA[k]}</button>`).join('');
+  let html = '';
+  if (n === 1) html = `<div class="bb-serie vetro" role="group" aria-label="Campionato">${bottoni}</div><nav class="schede vetro" aria-label="Sezioni">${tabs}</nav>`;
+  if (n === 2) html = `<nav class="schede vetro solo-icone" aria-label="Sezioni"><button type="button" class="bb-cicla" data-serie-cicla style="--c:${COLORE[attiva]}" aria-label="Campionato: ${LUNGO[attiva]}. Tocca per cambiare">${attiva === 'tutti' ? pallinoSerie('tutti') : ''}${SIGLA[attiva]}${ico('<path d="M7 10l5-5 5 5M7 14l5 5 5-5"/>')}</button><span class="bb-sep" aria-hidden="true"></span>${tabs}</nav>`;
+  if (n === 3) html = `<div class="bb-velo${menuSerie ? ' on' : ''}" data-serie-menu></div>
+    <div class="bb-menu vetro${menuSerie ? ' on' : ''}" role="group" aria-label="Campionato">${SCELTE.map(k => `<button type="button" data-serie-scelta="${k}" aria-pressed="${attiva === k}">${pallinoSerie(k)}${LUNGO[k]}</button>`).join('')}</div>
+    <div class="bb-fila"><nav class="schede vetro solo-icone" aria-label="Sezioni">${tabs}</nav><button type="button" class="bb-tondo vetro" data-serie-menu aria-expanded="${menuSerie}" aria-label="Campionato: ${LUNGO[attiva]}">${pallinoSerie(attiva)}<span>${CORTO[attiva]}</span></button></div>`;
+  if (n === 4) html = `<div class="bb-doppia vetro"><nav class="schede" aria-label="Sezioni">${tabs}</nav><div class="bb-serie" role="group" aria-label="Campionato">${bottoni}</div></div>`;
+  el.innerHTML = html;
+  document.body.dataset.barra = n;
+}
+function disegnaSpoiler() {
+  const riga = stato.aspetto.spoiler === 'riga';
+  const accesi = ELENCO_SERIE.filter(k => stato.antiSpoiler[k]).length;
+  const r = $('#spoilerRiga'), i = $('#asIcona'), pop = $('#asPop');
+  r.hidden = !riga; i.hidden = riga;
+  if (riga) {
+    r.innerHTML = `<span class="sr-scudo">${SCUDO}</span>${ELENCO_SERIE.map(k => `<button type="button" data-spoiler="${k}" aria-pressed="${stato.antiSpoiler[k]}" aria-label="Anti-spoiler ${SERIE[k]}: ${stato.antiSpoiler[k] ? 'acceso' : 'spento'}"><i></i>${SIGLA[k]}</button>`).join('')}<span class="sr-info">${accesi ? 'anti-spoiler' : 'spoiler visibili'}</span>`;
+    pop.hidden = true;
+  } else {
+    i.classList.toggle('on', accesi > 0);
+    i.innerHTML = `${SCUDO}<span class="as-pallini">${ELENCO_SERIE.map(k => `<i class="${stato.antiSpoiler[k] ? 'on' : ''}"></i>`).join('')}</span>`;
+    i.setAttribute('aria-expanded', !pop.hidden);
+    pop.innerHTML = `<p>Anti-spoiler</p>${ELENCO_SERIE.map(k => `<button type="button" data-spoiler="${k}" aria-pressed="${stato.antiSpoiler[k]}"><span>${SERIE[k]}</span><span class="interruttore" aria-hidden="true"></span></button>`).join('')}<small>Nasconde risultati, punti e notizie nel weekend di gara.</small>`;
+  }
+}
+function disegnaAspetto() {
+  const a = stato.aspetto;
+  const gruppo = (titolo, chiave, voci) => `<div class="riga-opzione colonna"><span><strong>${titolo}</strong></span>
+    <div class="aspetto-scelte${voci.length > 3 ? ' tre' : ''}">${voci.map(([v, t, d]) => `<button type="button" data-aspetto="${chiave}|${v}" aria-pressed="${String(a[chiave]) === String(v)}"><span class="radio" aria-hidden="true"></span><span><b>${t}</b><small>${d}</small></span></button>`).join('')}</div></div>`;
+  $('#aspettoOpzioni').innerHTML =
+    gruppo('Barra in basso', 'barra', [[1, 'Campionati sopra', 'Pillolina sopra le schede'], [2, 'Dentro la barra', 'Bottone che cambia campionato'], [3, 'Bottone tondo', 'Apre il menu dei campionati'], [4, 'Due piani', 'Schede sopra, campionati sotto']]) +
+    gruppo('Anti-spoiler in alto', 'spoiler', [['riga', 'In riga', 'Tre interruttori sotto il logo'], ['icona', 'Icona', 'Scudo accanto all\'ingranaggio']]) +
+    gruppo('Grafica del Pit wall', 'pitwall', Object.entries(STILI_PITWALL).map(([k, [t, d]]) => [k, t, d]));
+}
+function cambiaSerie(serie) {
+  menuSerie = false;
+  if (serie === 'tutti') { if (stato.tutti) return disegna(); stato.tutti = true; }
+  else {
+    if (!SERIE[serie] || (serie === stato.serie && !stato.tutti)) return disegna();
+    stato.tutti = false; stato.serie = serie;
+  }
+  stato.filtro = 'tutte'; stato.aperto = null; salva(); disegna(); window.scrollTo(0, 0);
+}
+
 /* ---------- Navigazione ed eventi ---------- */
-const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Il mio gioco', duello: 'Testa a testa', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage' };
+const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage' };
 // Paddock: classifiche e piloti nella stessa scheda, con un selettore in cima
 const commutaPaddock = () => `<div class="commuta paddock-commuta" role="group" aria-label="Paddock">
   <button type="button" data-vai="classifiche" aria-pressed="${stato.vista === 'classifiche'}">Classifiche</button>
-  <button type="button" data-vai="piloti" aria-pressed="${stato.vista === 'piloti'}">Piloti</button></div>`;
+  <button type="button" data-vai="piloti" aria-pressed="${stato.vista === 'piloti'}">Piloti</button>
+  <button type="button" data-vai="duello" aria-pressed="${stato.vista === 'duello'}">Testa a testa</button></div>`;
 function mostra(vista) {
   if (vista === 'paddock') vista = stato.paddock;
   if (!VISTE.includes(vista)) vista = 'tv8';
   stato.vista = vista;
-  if (vista === 'piloti' || vista === 'classifiche') stato.paddock = vista;
+  if (['piloti', 'classifiche', 'duello'].includes(vista)) stato.paddock = vista;
   salva();
   for (const v of VISTE) $(`#vista-${v}`).hidden = v !== vista;
-  const scheda = SCHEDA_DI[vista] || vista;
-  document.querySelectorAll('.schede button').forEach(b => b.dataset.vista === scheda || b.dataset.pitwall !== undefined && scheda === 'pitwall' ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   if (vista === 'notizie') { stato.ultimaVisitaNotizie = adesso().getTime(); salva(); }
   disegna();
   window.scrollTo(0, 0);
@@ -1320,23 +1400,25 @@ function aggiornaBadge() {
   b.hidden = !nuove || stato.vista === 'notizie'; b.textContent = nuove > 9 ? '9+' : nuove;
 }
 function disegna() {
-  document.querySelectorAll('[data-serie-scelta]').forEach(b => b.setAttribute('aria-pressed', b.dataset.serieScelta === stato.serie));
-  document.body.dataset.serie = stato.serie;
-  document.querySelectorAll('[data-spoiler]').forEach(b => { const on = stato.antiSpoiler[b.dataset.spoiler]; b.setAttribute('aria-pressed', on); b.querySelector('em').textContent = on ? 'ON' : 'OFF'; });
-  if (stato.vista === 'tv8') disegnaTv8();
-  else {
+  document.body.dataset.serie = serieAttiva();
+  disegnaBarra(); disegnaSpoiler();
+  if (stato.vista === 'tv8') {
+    if (stato.tutti && typeof disegnaDashboard === 'function') disegnaDashboard();
+    else disegnaTv8();
+    if (typeof bannerPronostici === 'function') $('#vista-tv8').insertAdjacentHTML('afterbegin', bannerPronostici());
+  } else if (stato.tutti && ['piloti', 'classifiche', 'duello', 'calendario'].includes(stato.vista) && typeof disegnaTuttiVista === 'function') {
+    $('#etichettaGp').hidden = true; document.querySelector('.testata').classList.remove('annullato');
+    $('#titoloGp').textContent = TITOLI[stato.vista]; $('#dateGp').textContent = LUNGO.tutti;
+    disegnaTuttiVista(stato.vista);
+  } else {
     $('#etichettaGp').hidden = true; document.querySelector('.testata').classList.remove('annullato');
     $('#titoloGp').textContent = TITOLI[stato.vista];
     const w = weekendCorrente();
-    $('#dateGp').textContent = SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
+    $('#dateGp').textContent = stato.tutti && stato.vista === 'notizie' ? LUNGO.tutti : SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
     ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest,
       gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage() })[stato.vista]();
   }
   aggiornaBadge();
-}
-function cambiaSerie(serie) {
-  if (!SERIE[serie] || serie === stato.serie) return;
-  stato.serie = serie; stato.filtro = 'tutte'; stato.aperto = null; salva(); disegna(); window.scrollTo(0, 0);
 }
 
 // immagini che non si caricano: le tolgo (senza gestori inline, compatibile con la CSP)
@@ -1353,6 +1435,9 @@ document.addEventListener('change', e => {
   if (r) impostaVisto(r.dataset.serieBarra, +r.value);
 });
 document.addEventListener('click', e => {
+  // tocco fuori: chiudo il menu dei campionati e la finestrella dell'anti-spoiler
+  if (!$('#asPop').hidden && !e.target.closest('#asPop, #asIcona')) { $('#asPop').hidden = true; disegnaSpoiler(); }
+  if (e.target.closest('.bb-velo')) { menuSerie = false; return disegnaBarra(); }
   const t = e.target.closest('button, a[data-scopri]');
   if (!t) return;
   const d = t.dataset;
@@ -1360,6 +1445,10 @@ document.addEventListener('click', e => {
   if (d.hofFiltro) { stato.hofFiltro = d.hofFiltro; return disegna(); }
   if (d.spoiler) { stato.antiSpoiler[d.spoiler] = !stato.antiSpoiler[d.spoiler]; salva(); return disegna(); }
   if (d.serieScelta) return cambiaSerie(d.serieScelta);
+  if (d.serieCicla !== undefined) return cambiaSerie(SCELTE[(SCELTE.indexOf(serieAttiva()) + 1) % SCELTE.length]);
+  if (d.serieMenu !== undefined) { menuSerie = !menuSerie; return disegnaBarra(); }
+  if (d.asApri !== undefined) { $('#asPop').hidden = !$('#asPop').hidden; return disegnaSpoiler(); }
+  if (d.aspetto) { const [k, v] = d.aspetto.split('|'); stato.aspetto[k] = k === 'barra' ? +v : v; salva(); disegnaAspetto(); return disegna(); }
   if (d.serie) return cambiaSerie(d.serie);
   if (d.vista || d.vai) return mostra(d.vista || d.vai);
   if (d.solo !== undefined) { stato.soloTv8 = d.solo === '1'; salva(); return disegna(); }
@@ -1387,16 +1476,38 @@ $('#apriImpostazioni').addEventListener('click', () => {
   if (profilo) $('#nomeAccount').textContent = profilo.nome;
   const base = location.href.replace(/[?#].*$/, '').replace(/[^/]*$/, '');
   $('#linkCalendario').href = base.replace(/^https?:/, 'webcal:') + 'tv8.ics';
+  disegnaAspetto();
   $('#infoAggiornamento').textContent = `Dati aggiornati ${quandoRelativo(D.palinsesto.aggiornato || new Date().toISOString())}. L'app si aggiorna da sola ogni mezz'ora.`;
   $('#impostazioni').showModal();
 });
 $('#svelaTutto').addEventListener('click', () => { finestre().forEach(f => { if (f.via <= adesso()) stato.visti.add(f.id); }); salva(); $('#impostazioni').close(); disegna(); });
-document.addEventListener('visibilitychange', async () => { if (!document.hidden) { await caricaTutto(); disegna(); } });
+document.addEventListener('visibilitychange', async () => { if (!document.hidden) { await caricaTutto(); disegna(); controllaVersione(); } });
+// nuova versione pubblicata: lo dico con un banner (l'app aperta da tempo può avere ancora i file vecchi in memoria)
+async function controllaVersione() {
+  if (oraFinta) return;
+  try {
+    const r = await fetch('versione.json', { cache: 'no-store' });
+    if (!r.ok) return;
+    const v = await r.json();
+    const b = $('#bannerAggiorna');
+    if (+v.versione > VERSIONE_APP) {
+      b.querySelector('small').textContent = v.novita || 'Tocca «Aggiorna» per avere le ultime novità.';
+      b.hidden = false;
+    } else b.hidden = true;
+  } catch { /* senza rete riprovo la prossima volta */ }
+}
+document.addEventListener('click', e => {
+  if (!e.target.closest('[data-aggiorna]')) return;
+  const ricarica = () => location.reload();
+  navigator.serviceWorker?.getRegistration().then(r => r?.update()).then(ricarica, ricarica) ?? ricarica();
+});
 
 $('#esci').addEventListener('click', () => { if (confirm('Uscire da RacingTv su questo dispositivo?')) window.Account.esci(); });
 $('#apriAdmin').addEventListener('click', () => { $('#impostazioni').close(); window.Account.apriAdmin(); });
 
 (async () => {
+  // aspetto che siano caricati tutti gli script (pitwall.js compreso)
+  if (document.readyState === 'loading') await new Promise(r => document.addEventListener('DOMContentLoaded', r, { once: true }));
   // utente: con la multi utenza attiva chiedo l'accesso una sola volta, poi la sessione resta salvata
   const accesso = window.Account?.configurato ? await window.Account.avvia() : null;
   chiavePreferenze = accesso?.profilo ? `pref-${accesso.profilo.id}` : 'pref-locale';
@@ -1404,9 +1515,11 @@ $('#apriAdmin').addEventListener('click', () => { $('#impostazioni').close(); wi
   if (accesso?.preferenze) { applicaPreferenze(accesso.preferenze); memoria.set(chiavePreferenze, preferenzeAttuali()); }
   else if (accesso?.profilo) salva(); // primo accesso: creo il profilo con le impostazioni di partenza
   await caricaTutto();
-  if (SERIE[parametri.get('serie')]) stato.serie = parametri.get('serie');
+  if (SERIE[parametri.get('serie')]) { stato.serie = parametri.get('serie'); stato.tutti = false; }
+  if (parametri.get('serie') === 'tutti') stato.tutti = true;
   mostra(VISTE.includes(parametri.get('vista')) ? parametri.get('vista') : VISTE.includes(stato.vista) ? stato.vista : 'tv8');
   if ('serviceWorker' in navigator && !oraFinta) navigator.serviceWorker.register('sw.js').catch(() => {});
+  controllaVersione();
 })();
 
 /* ---------- Lente d'ingrandimento sulla mappa del tracciato ---------- */

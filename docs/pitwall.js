@@ -19,7 +19,9 @@ const ICONA = {
   hof: '<path d="M5 21h14M7 21V10M17 21V10M12 21V10M3 10l9-6 9 6z"/>',
   garage: '<path d="M3 21V9l9-6 9 6v12M7 21v-8h10v8M7 17h10"/>',
   calendario: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M12 13v5M9.5 15.5h5"/>',
-  impostazioni: '<circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>'
+  impostazioni: '<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',
+  bandiera: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
+  chiudi: '<path d="M6 6l12 12M18 6L6 18"/>'
 };
 const icona = k => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONA[k]}</svg>`;
 
@@ -117,6 +119,24 @@ function bloccoAndamento(serie) {
   </section>`;
 }
 
+// distacco tra due piloti dopo ogni gara: barre sopra (avanti il primo) o sotto lo zero (avanti il secondo)
+function svgDistacco(dati, A, B, ca, cb, alto = 190) {
+  const L = 340, M = { s: 34, d: 6, a: 8, b: 20 }, n = dati.corse;
+  if (n < 2) return '';
+  const diff = A.round.slice(0, n).map((r, i) => r.tot - B.round[i].tot);
+  const max = Math.max(10, ...diff.map(Math.abs));
+  const X = i => M.s + (L - M.s - M.d) * ((i + .5) / n);
+  const Y = v => M.a + (alto - M.a - M.b) * (1 - (v + max) / (2 * max));
+  const passo = max > 150 ? 100 : max > 60 ? 50 : max > 25 ? 20 : 10;
+  let g = '';
+  for (let v = -Math.floor(max / passo) * passo; v <= max; v += passo) g += `<line x1="${M.s}" x2="${L - M.d}" y1="${Y(v)}" y2="${Y(v)}" class="gr-riga"${v === 0 ? ' style="stroke:#6b717a"' : ''}/><text x="${M.s - 5}" y="${Y(v) + 4}" class="gr-asse" text-anchor="end">${v > 0 ? '+' : ''}${v}</text>`;
+  const ogni = n > 16 ? 4 : n > 8 ? 2 : 1;
+  dati.round.slice(0, n).forEach((r, i) => { if (i % ogni === 0) g += `<text x="${X(i)}" y="${alto - 5}" class="gr-asse" text-anchor="middle">${esc(r.slice(0, 3))}</text>`; });
+  const w = Math.max(3, (L - M.s - M.d) / n - 3);
+  diff.forEach((v, i) => { const y0 = Y(0), y1 = Y(v); g += `<rect x="${(X(i) - w / 2).toFixed(1)}" y="${Math.min(y0, y1).toFixed(1)}" width="${w.toFixed(1)}" height="${Math.max(1, Math.abs(y1 - y0)).toFixed(1)}" rx="1.5" fill="${v >= 0 ? ca : cb}"/>`; });
+  return `<svg class="grafico" viewBox="0 0 ${L} ${alto}" role="img" aria-label="Distacco in punti dopo ogni gara">${g}</svg>`;
+}
+
 /* ---------- Riepilogo della stagione: una pagina da scorrere ---------- */
 let testoRiepilogo = '';
 function apriRiepilogo() { mostra('riepilogo'); }
@@ -166,12 +186,12 @@ function disegnaRiepilogo() {
 }
 
 /* ---------- Testa a testa ---------- */
-const duello = { a: null, b: null, anno: null };
+const duello = { a: null, b: null, anno: null, grafico: 'punti' };
 function disegnaDuello() {
   const el = $('#vista-duello');
-  if (finestreAttive(stato.serie).length) { el.innerHTML = `<div class="vuoto coperta-grande"><strong>Testa a testa coperto</strong>C'è una sessione di questo weekend che non hai ancora visto: i numeri potrebbero svelare il risultato.<br><br></div>` + barraSpoiler(); return; }
+  if (finestreAttive(stato.serie).length) { el.innerHTML = commutaPaddock() + `<div class="vuoto coperta-grande"><strong>Testa a testa coperto</strong>C'è una sessione di questo weekend che non hai ancora visto: i numeri potrebbero svelare il risultato.<br><br></div>` + barraSpoiler(); return; }
   const anni = [annoStagione(stato.serie), annoStagione(stato.serie) - 1].filter(a => datiStagione(stato.serie, a));
-  if (!anni.length) { el.innerHTML = `<div class="vuoto"><strong>Dati non ancora pronti</strong>I risultati gara per gara arrivano con il prossimo aggiornamento automatico.</div>`; return; }
+  if (!anni.length) { el.innerHTML = commutaPaddock() + `<div class="vuoto"><strong>Dati non ancora pronti</strong>I risultati gara per gara arrivano con il prossimo aggiornamento automatico.</div>`; return; }
   if (!anni.includes(duello.anno)) duello.anno = anni[0];
   const dati = datiStagione(stato.serie, duello.anno);
   const elenco = [...dati.piloti].sort((x, y) => x.pos - y.pos);
@@ -180,7 +200,7 @@ function disegnaDuello() {
   if (!trova(duello.a)) duello.a = (pref[0] || elenco[0]).nomeCompleto;
   if (!trova(duello.b) || duello.b === duello.a) duello.b = (pref.find(x => x.nomeCompleto !== duello.a) || elenco.find(x => x.nomeCompleto !== duello.a)).nomeCompleto;
   const A = trova(duello.a), B = trova(duello.b);
-  const scelta = (lato, val) => `<label class="duello-scelta lato-${lato}"><span class="nascosto">Pilota ${lato === 'a' ? 'rosso' : 'giallo'}</span>
+  const scelta = (lato, val) => `<label class="duello-scelta lato-${lato}"><span class="nascosto">Pilota ${lato === 'a' ? 'giallo' : 'azzurro'}</span>
     <select data-pw-duello="${lato}">${elenco.map(x => `<option value="${esc(x.nomeCompleto)}"${x.nomeCompleto === val ? ' selected' : ''}>${x.pos}. ${esc(x.nomeCompleto)}</option>`).join('')}</select></label>`;
   // gare in cui sono arrivati entrambi: chi è stato davanti
   let davantiA = 0, davantiB = 0;
@@ -198,11 +218,15 @@ function disegnaDuello() {
     const qa = !basso && tot ? Math.round(na / tot * 100) : 50;
     return `<li><span class="dv-a${vinceA ? ' vince' : ''}">${a}</span><span class="dv-t">${esc(t)}${!basso && tot ? `<i class="dv-barra"><b style="width:${qa}%"></b></i>` : ''}</span><span class="dv-b${vinceB ? ' vince' : ''}">${b}</span></li>`;
   };
-  el.innerHTML = `${anni.length > 1 ? `<div class="commuta" role="group" aria-label="Stagione">${anni.map(a => `<button type="button" data-pw-duello-anno="${a}" aria-pressed="${a === duello.anno}">${a}</button>`).join('')}</div>` : ''}
+  const CA = '#ffd23f', CB = '#4cc9f0';
+  const grafico = duello.grafico === 'distacco' ? svgDistacco(dati, A, B, CA, CB) : svgAndamento(dati, [{ p: B, colore: CB, spesso: true }, { p: A, colore: CA, spesso: true }]);
+  el.innerHTML = `${commutaPaddock()}${anni.length > 1 ? `<div class="commuta" role="group" aria-label="Stagione">${anni.map(a => `<button type="button" data-pw-duello-anno="${a}" aria-pressed="${a === duello.anno}">${a}</button>`).join('')}</div>` : ''}
     <div class="duello-scelte">${scelta('a', duello.a)}<span class="duello-vs">VS</span>${scelta('b', duello.b)}</div>
+    <div class="duello-punti"><span style="color:${CA}">${A.punti}</span><small>punti</small><span style="color:${CB}">${B.punti}</span></div>
+    <section class="andamento"><div class="and-testa"><strong>Grafico</strong><div class="mini-commuta" role="group" aria-label="Tipo di grafico"><button type="button" data-pw-grafico="punti" aria-pressed="${duello.grafico !== 'distacco'}">Punti</button><button type="button" data-pw-grafico="distacco" aria-pressed="${duello.grafico === 'distacco'}">Distacco</button></div></div>
+      ${grafico}
+      <div class="and-legenda statica">${duello.grafico === 'distacco' ? `<span><i style="background:${CA}"></i>avanti ${esc(A.nome)}</span><span><i style="background:${CB}"></i>avanti ${esc(B.nome)}</span>` : `<span><i style="background:${CA}"></i>${esc(A.nome)}</span><span><i style="background:${CB}"></i>${esc(B.nome)}</span>`}</div></section>
     <ul class="duello">${righe.map(riga).join('')}</ul>
-    <section class="andamento"><div class="and-testa"><strong>Punti gara dopo gara</strong><small>${duello.anno}</small></div>
-      ${svgAndamento(dati, [{ p: A, colore: '#e4002b', spesso: true }, { p: B, colore: '#ffd23f', spesso: true }])}</section>
     <p class="nota">Risultati gara per gara dalla classifica di Wikipedia; i punti del grafico sono calcolati dai piazzamenti.</p>`;
 }
 
@@ -325,42 +349,64 @@ const anello = (perc, testo) => `<svg class="anello" viewBox="0 0 96 96" role="i
   <circle cx="48" cy="48" r="40" fill="none" stroke="var(--riga)" stroke-width="10"/>
   <circle cx="48" cy="48" r="40" fill="none" stroke="var(--giallo)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(perc / 100 * 251.3).toFixed(1)} 251.3" transform="rotate(-90 48 48)"/>
   <text x="48" y="54" text-anchor="middle">${testo}</text></svg>`;
-// Il mio gioco: pronostici e quiz, più i due giochi (semafori della partenza e Sorpasso)
-const giochi = { scheda: 'pronostici' };
+// Pronostici e quiz: i pronostici di tutti i campionati che corrono nello stesso weekend, poi statistiche e quiz
+function weekendPronostici() {
+  const voci = ELENCO_SERIE.map(serie => ({ serie, g: prossimoGpGioco(serie) })).filter(x => x.g).sort((x, y) => x.g.data.localeCompare(y.g.data));
+  if (!voci.length) return null;
+  const d0 = voci[0].g.data;
+  const qui = voci.filter(x => giorniTra(d0, x.g.data) <= 3);
+  const chiude = new Date(Math.min(...qui.map(x => chiusuraPronostico(x.serie, x.g))));
+  const fatti = qui.reduce((n, x) => { const pr = stato.pronostici[chiavePron(x.serie, x.g)]; return n + (pr ? pr.podio.filter(Boolean).length + (pr.pole ? 1 : 0) : 0); }, 0);
+  return { data: d0, voci: qui, chiude, fatti, tot: qui.length * 4 };
+}
+const nomiSerie = voci => voci.map(x => SIGLA[x.serie]).join(' + ');
+function traQuanto(d) {
+  const ms = d - adesso(), h = Math.floor(ms / 36e5);
+  if (ms <= 0) return 'chiuso';
+  return h >= 24 ? `${Math.floor(h / 24)}g ${h % 24}h` : h >= 1 ? `${h}h ${Math.floor(ms % 36e5 / 6e4)}m` : `${Math.max(1, Math.floor(ms / 6e4))} min`;
+}
+// banner in Home (e nella Dashboard) quando si avvicina un weekend di gara
+function bannerPronostici() {
+  const wk = weekendPronostici();
+  if (!wk) return '';
+  const gg = giorniTra(oggiIso(), wk.data);
+  if (gg > 10 || gg < 0) return '';
+  const titolo = wk.voci.length > 1 ? (wk.voci.length === 3 ? 'Weekend tris: fai i pronostici' : 'Weekend doppio: fai i pronostici') : `Pronostici: ${wk.voci[0].g.gp}`;
+  return `<button type="button" class="banner-pron" data-pw-vai="gioco">
+    <span class="bp-icona">${icona('bandiera')}</span>
+    <span class="bp-testo"><small>${wk.fatti === wk.tot ? 'Pronostici fatti' : `Gara in arrivo · ${wk.fatti}/${wk.tot} fatti`}</small><strong>${esc(titolo)}</strong>
+      <span class="bp-chips">${wk.voci.map(x => `<span class="chip-serie">${pallinoSerie(x.serie)}${SIGLA[x.serie]}</span>`).join('')}<span class="chip-serie">chiude tra ${traQuanto(wk.chiude)}</span></span></span>
+    <span class="freccia" aria-hidden="true">›</span></button>`;
+}
 function disegnaGioco() {
   const el = $('#vista-gioco');
   const serie = stato.serie;
-  const schede = `<div class="commuta" role="group" aria-label="Giochi">${[['pronostici', 'Pronostici'], ['semafori', 'Semafori'], ['sorpasso', 'Sorpasso']].map(([k, t]) => `<button type="button" data-pw-giochi="${k}" aria-pressed="${giochi.scheda === k}">${t}</button>`).join('')}</div>`;
-  if (giochi.scheda === 'sorpasso') {
-    if (arcade.vivo && $('#arcadeTela')) return; // non interrompo una partita
-    el.innerHTML = schede + htmlSorpasso(); preparaSorpasso(); return;
-  }
-  if (giochi.scheda === 'semafori') {
-    if ((sem.fase === 'accensione' || sem.fase === 'via') && $('#semTocca')) return; // non interrompo una partenza in corso
-    sem.fase = 'pronto'; semFine(); el.innerHTML = schede + htmlSemafori(); return;
-  }
-  const g = prossimoGpGioco(serie);
-  let html = schede;
-  if (g) {
-    const k = chiavePron(serie, g), pr = stato.pronostici[k];
-    const chiude = chiusuraPronostico(serie, g);
-    const slot = (i, etichetta) => { const x = i === 'pole' ? pr?.pole : pr?.podio?.[i];
-      return `<button type="button" class="pr-slot${x ? ' pieno' : ''}" data-pw-scegli="${i}"><b>${etichetta}</b><span>${x ? esc(x.cog) : 'scegli'}</span></button>`; };
-    html += `<section class="pronostico">
-      <div class="pr-testa"><span>Pronostico</span><strong>${esc(g.gp)}</strong><small>${esc(capital(fGiorno.format(new Date(g.data + 'T12:00:00Z'))))} · si chiude ${esc(fGiornoBreve.format(chiude))} alle ${ora(chiude.toISOString())}</small></div>
-      <div class="pr-slot-riga">${slot(0, '1°')}${slot(1, '2°')}${slot(2, '3°')}${slot('pole', 'Pole')}</div>
-      <p class="nota piccola">${pr?.podio?.every(Boolean) && pr?.pole ? 'Pronostico salvato: puoi cambiarlo fino alla chiusura.' : 'Tocca una casella per scegliere il pilota. Vincitore esatto 10 punti, 2° o 3° esatto 5, pilota sul podio ma in un\'altra posizione 2, pole 5, podio perfetto +5.'}</p>
-    </section>`;
+  const wk = weekendPronostici();
+  let html = '';
+  if (wk) {
+    html += `<section class="pr-weekend"><p class="pr-wk-kick">Pronostici del weekend · ${esc(nomiSerie(wk.voci))}</p>
+      <div class="pr-avanz"><i style="width:${Math.round(wk.fatti / wk.tot * 100)}%"></i></div><small class="pr-avanz-testo">${wk.fatti} di ${wk.tot} pronostici · tocca una casella e scegli il pilota</small></section>`;
+    for (const { serie: s, g } of wk.voci) {
+      const pr = stato.pronostici[chiavePron(s, g)];
+      const chiude = chiusuraPronostico(s, g);
+      const slot = (i, etichetta, cl) => { const x = i === 'pole' ? pr?.pole : pr?.podio?.[i];
+        return `<button type="button" class="pr-riga${x ? ' pieno' : ''}" data-pw-scegli="${s}|${i}"><span class="pr-pos ${cl}">${etichetta}</span><span class="pr-nome">${x ? esc(x.nome || x.cog) : `${i === 'pole' ? 'Pole position' : ['Vincitore', 'Secondo', 'Terzo'][i]}: scegli`}</span><span class="freccia" aria-hidden="true">›</span></button>`; };
+      html += `<section class="pr-serie" style="--c:${COLORE[s]}">
+        <div class="pr-serie-testa">${pallinoSerie(s)}<strong>${esc(SERIE[s])}</strong><span>${esc(g.gp)}</span>
+          <small>${esc(capital(fGiorno.format(new Date(g.data + 'T12:00:00Z'))))} · si chiude ${esc(fGiornoBreve.format(chiude))} alle ${ora(chiude.toISOString())}</small></div>
+        ${slot('pole', 'P', '')}${slot(0, '1', 'oro')}${slot(1, '2', 'argento')}${slot(2, '3', 'bronzo')}</section>`;
+    }
+    html += `<p class="nota piccola">Vincitore esatto 10 punti, 2° o 3° esatto 5, pilota sul podio ma in un'altra posizione 2, pole 5, podio perfetto +5. Puoi cambiare fino alla chiusura.</p>`;
   } else html += `<div class="vuoto"><strong>Nessun GP in arrivo</strong>Il prossimo pronostico si apre quando esce il calendario.</div>`;
-  const s = statistichePronostici(serie);
-  html += `<h2 class="sezione-titolo">Le tue statistiche · ${esc(SERIE[serie])}</h2>`;
-  if (s.giocati) html += `<section class="gioco-stat">${anello(s.percentuale, s.percentuale + '%')}
-      <dl><div><dt>Punti</dt><dd class="giallo">${s.punti}</dd></div><div><dt>GP giocati</dt><dd>${s.giocati}</dd></div>
-      <div><dt>Vincitori indovinati</dt><dd>${s.vincitori} / ${s.giocati}</dd></div><div><dt>Podi perfetti</dt><dd>${s.perfetti}</dd></div>
-      <div><dt>Pole indovinate</dt><dd>${s.pole} / ${s.polePossibili || s.giocati}</dd></div><div><dt>Media a GP</dt><dd>${(s.punti / s.giocati).toFixed(1)}</dd></div></dl></section>`;
-  else html += `<p class="nota">Le statistiche compaiono dopo il primo GP che hai pronosticato: percentuale di piloti a podio indovinati, vincitori, pole e punti.</p>`;
+  const st_ = statistichePronostici(serie);
+  html += `<h2 class="sezione-titolo">Le tue statistiche</h2><div class="commuta" role="group" aria-label="Campionato delle statistiche">${ELENCO_SERIE.map(k => `<button type="button" data-pw-stat-serie="${k}" aria-pressed="${k === serie}">${SIGLA[k]}</button>`).join('')}</div>`;
+  if (st_.giocati) html += `<section class="gioco-stat">${anello(st_.percentuale, st_.percentuale + '%')}
+      <dl><div><dt>Punti</dt><dd class="giallo">${st_.punti}</dd></div><div><dt>GP giocati</dt><dd>${st_.giocati}</dd></div>
+      <div><dt>Vincitori indovinati</dt><dd>${st_.vincitori} / ${st_.giocati}</dd></div><div><dt>Podi perfetti</dt><dd>${st_.perfetti}</dd></div>
+      <div><dt>Pole indovinate</dt><dd>${st_.pole} / ${st_.polePossibili || st_.giocati}</dd></div><div><dt>Media a GP</dt><dd>${(st_.punti / st_.giocati).toFixed(1)}</dd></div></dl></section>`;
+  else html += `<p class="nota">Le statistiche di ${esc(SERIE[serie])} compaiono dopo il primo GP che hai pronosticato: percentuale di piloti a podio indovinati, vincitori, pole e punti.</p>`;
   const storico = esitiPronostici(serie).filter(x => x.g.data < oggiIso() || x.esito || x.coperto);
-  if (storico.length) html += `<h2 class="sezione-titolo">I tuoi pronostici</h2><ul class="pr-storico">${storico.slice(0, 12).map(x => `<li>
+  if (storico.length) html += `<h2 class="sezione-titolo">I tuoi pronostici · ${esc(SERIE[serie])}</h2><ul class="pr-storico">${storico.slice(0, 12).map(x => `<li>
       <span><strong>${esc(x.g.gp)} ${x.g.data.slice(0, 4)}</strong><small>${x.pr.podio.map(p => p ? esc(p.cog) : '–').join(' · ')}${x.pr.pole ? ` · pole ${esc(x.pr.pole.cog)}` : ''}</small></span>
       <em>${x.coperto ? 'coperto' : x.esito ? `+${x.esito.punti}` : 'in attesa'}</em></li>`).join('')}</ul>`;
   const q = statisticheQuiz();
@@ -372,23 +418,23 @@ function disegnaGioco() {
 }
 // scelta del pilota per una casella del pronostico
 let sceltaAperta = null;
-function apriScelta(casella) {
-  const serie = stato.serie, g = prossimoGpGioco(serie);
+function apriScelta(serie, casella) {
+  const g = prossimoGpGioco(serie);
   if (!g) return;
-  sceltaAperta = { casella, k: chiavePron(serie, g), g };
+  sceltaAperta = { serie, casella, k: chiavePron(serie, g), g };
   const pr = stato.pronostici[sceltaAperta.k] || { podio: [null, null, null], pole: null };
   const usati = new Set(pr.podio.map((x, i) => x && i !== casella ? x.nome : null).filter(Boolean));
   const lista = pilotiGioco(serie, g);
   const squadre = [...new Set(lista.map(x => x.team))];
-  $('#sceltaPilota').innerHTML = `<div class="foglio-testa"><h2>${casella === 'pole' ? 'Chi fa la pole?' : `Chi arriva ${casella + 1}°?`}</h2><button type="button" class="testo-btn" data-pw-chiudi-scelta>Annulla</button></div>
+  $('#sceltaPilota').innerHTML = `<div class="foglio-testa"><h2>${SIGLA[serie]} · ${casella === 'pole' ? 'chi fa la pole?' : `chi arriva ${casella + 1}°?`}</h2><button type="button" class="testo-btn" data-pw-chiudi-scelta>Annulla</button></div>
     <div class="scelta-lista">${squadre.map(t => `<h3>${esc(t)}</h3>${lista.filter(x => x.team === t).map(x => `<button type="button" class="scelta-pilota" data-pw-pilota="${esc(x.nome)}"${casella !== 'pole' && usati.has(x.nome) ? ' disabled' : ''}>${x.p ? piastra(x.p, ' piccola') : '<span class="piastra piccola vuota"></span>'}<span>${esc(x.nome)}</span></button>`).join('')}`).join('')}</div>`;
   $('#sceltaPilota').showModal();
 }
 function scegliPilota(nome) {
   if (!sceltaAperta) return;
-  const { casella, k, g } = sceltaAperta;
-  if (adesso() >= chiusuraPronostico(stato.serie, g)) { $('#sceltaPilota').close(); return disegna(); }
-  const x = pilotiGioco(stato.serie, g).find(p => p.nome === nome);
+  const { serie, casella, k, g } = sceltaAperta;
+  if (adesso() >= chiusuraPronostico(serie, g)) { $('#sceltaPilota').close(); return disegna(); }
+  const x = pilotiGioco(serie, g).find(p => p.nome === nome);
   const pr = stato.pronostici[k] || { gp: g.gp, data: g.data, podio: [null, null, null], pole: null };
   const v = x ? { nome: x.nome, cog: x.cog, id: x.id } : null;
   if (casella === 'pole') pr.pole = v; else pr.podio[casella] = v;
@@ -555,33 +601,107 @@ function homeInverno(serie) {
   const g = prossimoGpGioco(serie), pr = g && stato.pronostici[chiavePron(serie, g)];
   const q = statisticheQuiz();
   html += `<div class="inv-tasselli">
-    <button type="button" data-pw-vai="gioco"><small>Il mio gioco</small><strong>Pronostico</strong><span>${g ? (pr?.podio?.every(Boolean) ? `Fatto per il ${esc(g.gp)}` : `Apri il ${esc(g.gp)}`) : 'In attesa del calendario'}</span></button>
+    <button type="button" data-pw-vai="gioco"><small>Pronostici e quiz</small><strong>Pronostico</strong><span>${g ? (pr?.podio?.every(Boolean) ? `Fatto per il ${esc(g.gp)}` : `Apri il ${esc(g.gp)}`) : 'In attesa del calendario'}</span></button>
     <button type="button" data-pw-quiz><small>Quiz del giorno</small><strong>${q.oggi ? `${q.oggi.punti} su 5` : '5 domande'}</strong><span>${q.oggi ? 'Allenati ancora' : 'Gioca'} ›</span></button></div>`;
   if (inv?.novita?.length) html += `<button type="button" class="inv-riga" data-pw-vai="novita"><span><strong>Cosa cambia nel ${esc(String(D.inverno.anno))}</strong><small>${inv.novita.slice(0, 3).map(n => esc(n.titolo)).join(' · ')}</small></span><span class="freccia" aria-hidden="true">›</span></button>`;
   return html;
 }
 
+
+/* ---------- Dashboard condivisa: tutti e tre i campionati ---------- */
+const domenicaDi = d => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + (7 - x.getUTCDay()) % 7); return x.toISOString().slice(0, 10); };
+// le prossime gare di tutti i campionati, raggruppate per weekend
+function agendaTutti(max = 8) {
+  const oggi = oggiIso();
+  const gare = ELENCO_SERIE.flatMap(serie => calendarioGioco(serie).filter(g => g.data >= oggi).map(g => ({ serie, g }))).sort((a, b) => a.g.data.localeCompare(b.g.data) || ELENCO_SERIE.indexOf(a.serie) - ELENCO_SERIE.indexOf(b.serie));
+  const per = new Map();
+  for (const x of gare) { const k = domenicaDi(x.g.data); if (!per.has(k)) { if (per.size >= max) break; per.set(k, []); } per.get(k).push(x); }
+  return [...per.entries()];
+}
+function htmlAgenda(gruppi) {
+  return `<div class="agenda">${gruppi.map(([d, ev]) => { const dt = new Date(d + 'T12:00:00Z');
+    return `<div class="ag${ev.length > 1 ? ' multi' : ''}"><div class="ag-gg">${dt.getUTCDate()}<small>${esc(fmt({ month: 'short', timeZone: 'UTC' }).format(dt))}</small></div><div class="ag-ev">${ev.length > 1 ? `<span class="ag-tag">Weekend ${ev.length === 3 ? 'tris' : 'doppio'}</span>` : ''}${ev.map(x => `<button type="button" data-serie-scelta="${x.serie}"><i style="background:${COLORE[x.serie]}"></i><span><b>${SIGLA[x.serie]}</b> · ${esc(x.g.gp)}${D.circuiti[x.g.circuito]?.nome ? ` <small>${esc(D.circuiti[x.g.circuito].nome)}</small>` : ''}</span></button>`).join('')}</div></div>`; }).join('')}</div>`;
+}
+function disegnaDashboard() {
+  const el = $('#vista-tv8');
+  clearInterval(timer);
+  $('#etichettaGp').hidden = true; document.querySelector('.testata').classList.remove('annullato');
+  $('#titoloGp').textContent = 'Dashboard'; $('#dateGp').textContent = 'MotoGP, Formula 1 e Superbike in un colpo d’occhio';
+  const oggi = oggiIso();
+  let html = `<div class="sez-titolo"><h2>Al via</h2><small>il prossimo appuntamento di ogni campionato</small></div><div class="dash-via">${ELENCO_SERIE.map(serie => {
+    const w = weekendCorrente(serie), e = prossimoAppuntamento(serie)[0];
+    const gg = e ? giorniTra(oggi, e.data) : null;
+    return `<button type="button" class="dash-lav" data-serie-scelta="${serie}" style="--c:${COLORE[serie]}"><small>${SIGLA[serie]}</small>${w ? `<b class="ora">Ora</b><span>${esc(w.gp)}</span>` : e ? `<b>${gg <= 0 ? 'Oggi' : gg}</b><span>${esc(e.nome)}</span><em>${gg > 0 ? (gg === 1 ? 'giorno' : 'giorni') + ' · ' : ''}${esc(fGiornoMeseBreve(e.data))}</em>` : '<b>–</b><span>Date in arrivo</span>'}</button>`; }).join('')}</div>`;
+  const ag = agendaTutti(6);
+  if (ag.length) html += `<div class="sez-titolo"><h2>Prossimi weekend</h2><button type="button" class="testo-btn" data-vista="calendario">Tutti ›</button></div>${htmlAgenda(ag)}`;
+  html += `<div class="sez-titolo"><h2>Classifiche</h2><small>rispettano l’anti-spoiler</small></div><div class="dash-camp">${ELENCO_SERIE.map(serie => {
+    const righe = [...(D.classifica?.[serie]?.piloti || [])].sort((a, b) => b.punti - a.punti);
+    const r = righe[0], p = r && trovaPilota(r, serie);
+    const coperto = finestreAttive(serie).length > 0;
+    return `<button type="button" class="dash-c" data-serie-scelta="${serie}" style="--c:${COLORE[serie]}"><small>${SIGLA[serie]}</small><small>${stagioneFinita(serie) ? 'Campione' : 'In testa'}</small>${coperto ? `<span class="nasc">${SCUDO} Coperto</span>` : r ? `<b>${esc(p ? p.cognome : r.nome)}</b><em>${r.punti} punti${righe[1] ? ` · +${r.punti - righe[1].punti}` : ''}</em>` : '<em>In arrivo</em>'}</button>`; }).join('')}</div>`;
+  const notizie = D.notizie.articoli.filter(a => SERIE[a.serie] && !copertaNotizia(a)).slice(0, 6);
+  if (notizie.length) html += `<div class="sez-titolo"><h2>Notizie</h2><button type="button" class="testo-btn" data-vista="notizie">Tutte ›</button></div><ul class="dash-notizie">${notizie.map(a => `<li><a href="${esc(urlSicuro(a.link))}" target="_blank" rel="noopener noreferrer"><span class="tag-serie ts-${esc(a.serie)}">${CORTO[a.serie]}</span><span><strong>${esc(a.titolo)}</strong><small>${esc(a.fonte)} · ${quandoRelativo(a.data)}</small></span></a></li>`).join('')}</ul>`;
+  el.innerHTML = html;
+}
+// Calendario e Paddock quando è scelto «Tutti»
+function disegnaTuttiVista(vista) {
+  const el = $(`#vista-${vista}`);
+  if (vista === 'calendario') {
+    const ag = agendaTutti(60);
+    el.innerHTML = ag.length ? `<p class="nota">Le prossime gare di MotoGP, Formula 1 e Superbike insieme. Tocca una gara per aprire il calendario di quel campionato.</p>${htmlAgenda(ag)}` : `<div class="vuoto"><strong>Calendari in arrivo</strong>Le date compaiono appena vengono pubblicate.</div>`;
+    return;
+  }
+  el.innerHTML = `<div class="vuoto"><strong>${vista === 'duello' ? 'Il testa a testa' : vista === 'piloti' ? 'I piloti' : 'Le classifiche'} sono per campionato</strong>Scegli quale vedere:<br><br><div class="tutti-scegli">${ELENCO_SERIE.map(k => `<button type="button" class="bottone secondario" data-serie-scelta="${k}">${pallinoSerie(k)}${SERIE[k]}</button>`).join('')}</div></div>`;
+}
+
 /* ---------- Il foglio Pit wall ---------- */
+const SETTORI = [['#b28dff', '#2fbf71', '#ffd23f'], ['#2fbf71', '#2fbf71', '#b28dff'], ['#ffd23f', '#b28dff', '#2fbf71']];
+const COLORI_VOLANTE = ['#e4002b', '#ffd23f', '#4cc9f0', '#2fbf71', '#ff8c42', '#b28dff'];
 function disegnaPitwall() {
-  const serie = stato.serie;
+  const serie = stato.serie, stile = stato.aspetto.pitwall, c = COLORE[serie];
   const anno = annoStagione(serie), prossimo = D.inverno?.anno || anno + 1;
   const cal = D.calendario?.[serie];
   const annoIcs = cal?.prossimoCalendario?.anno || (cal?.gare?.[0]?.data || '').slice(0, 4);
   const q = statisticheQuiz();
   const tess = [
     ['garage', 'Garage', 'Mezzi in 3D e tecnica', 'data-pw-vai="garage"'],
-    ['gioco', 'Il mio gioco', 'Pronostici, quiz e giochi', 'data-pw-vai="gioco"'],
-    ['quiz', 'Quiz', q.oggi ? `Oggi ${q.oggi.punti} su 5` : 'Il quiz del giorno', 'data-pw-quiz'],
+    ['gioco', 'Pronostici e quiz', q.oggi ? `Quiz di oggi: ${q.oggi.punti} su 5` : 'Il tuo gioco e il quiz del giorno', 'data-pw-vai="gioco"'],
     ['riepilogo', `Riepilogo ${anno}`, 'Numeri e record della stagione', 'data-pw-riepilogo'],
-    ['duello', 'Testa a testa', 'Due piloti a confronto', 'data-pw-vai="duello"'],
     ['mercato', `Schieramenti ${prossimo}`, 'Chi va dove', 'data-pw-vai="mercato"'],
     ['novita', `Cosa cambia nel ${prossimo}`, 'Regole e calendario', 'data-pw-vai="novita"'],
     ['test', 'Test e presentazioni', 'Il precampionato', 'data-pw-vai="test"'],
-    ['hof', 'Hall of Fame', 'Le leggende', 'data-pw-hof']
+    ['hof', 'Hall of Fame', 'Le leggende di MotoGP, F1 e Superbike', 'data-pw-hof']
   ];
-  $('#pwGriglia').innerHTML = `<p class="pw-serie">${esc(SERIE[serie])}</p>${tess.map(([ic, t, s, attr]) => `<button type="button" class="pw-tassello" ${attr}>${icona(ic)}<strong>${esc(t)}</strong><small>${esc(s)}</small></button>`).join('')}
-    ${annoIcs ? `<a class="pw-tassello largo" href="${esc(linkIcs(serie, annoIcs))}">${icona('calendario')}<strong>Calendario ${esc(String(annoIcs))} sull'iPhone</strong><small>Tutti i weekend di ${esc(SERIE[serie])}, aggiornati da soli</small></a>` : ''}
-    <button type="button" class="pw-tassello largo" data-pw-impostazioni>${icona('impostazioni')}<strong>Impostazioni</strong><small>Anti-spoiler, avvisi, account</small></button>`;
+  const extra = [
+    ...(annoIcs ? [['calendario', 'Calendario sull\'iPhone', `Tutti i weekend ${annoIcs} di ${SERIE[serie]}, aggiornati da soli`, `href="${esc(linkIcs(serie, annoIcs))}"`, 'a']] : []),
+    ['impostazioni', 'Impostazioni', 'Anti-spoiler, aspetto, avvisi, account', 'data-pw-impostazioni']
+  ];
+  const chiudi = `<button type="button" class="pw-x" data-pw-chiudi aria-label="Chiudi">${icona('chiudi')}</button>`;
+  const testa = {
+    monitor: `<div class="pw-testa"><h2>Pit wall <span class="pw-live"><i></i>${esc(SIGLA[serie])}</span></h2>${chiudi}</div><div class="pw-sottot"><span>Pos · Sezione</span><span>Settori</span></div>`,
+    lavagna: `<div class="pw-cordolo"></div><div class="pw-testa"><h2>Pit <span>wall</span></h2>${chiudi}</div><p class="pw-sottot">Box ${esc(SERIE[serie])}</p>`,
+    griglia: `<div class="pw-scacchi"></div><div class="pw-testa"><h2>Pit wall</h2>${chiudi}</div><p class="pw-sottot"><i></i>Griglia ${esc(SERIE[serie])}</p>`,
+    tv: `<div class="pw-testa"><h2><span class="a">Pit</span><span class="b">Wall</span></h2>${chiudi}</div>`,
+    volante: `<div class="pw-testa pw-lcd"><div class="pw-lcd-tx"><b>PIT WALL</b><small>${esc(SERIE[serie].toUpperCase())} · BOX</small><span class="pw-led">${['#2fbf71', '#2fbf71', '#2fbf71', '#ffd23f', '#ffd23f', '#e4002b', '#e4002b', '#4cc9f0'].map(x => `<i style="background:${x};color:${x}"></i>`).join('')}</span></div>${chiudi}</div>`,
+    pitlane: `<div class="pw-testa"><span class="pw-limite">60</span><h2>Pit wall</h2>${chiudi}</div>`
+  }[stile];
+  const tassello = ([ic, t, sub, attr, tag = 'button'], i, largo) => {
+    const hof = ic === 'hof', cl = `pw-t${largo ? ' largo' : ''}${hof ? ' hof' : ''}${i === 0 && !largo ? ' p1' : ''}`;
+    const apri = tag === 'a' ? `<a class="${cl}" ${attr}>` : `<button type="button" class="${cl}" ${attr}>`, fine = tag === 'a' ? '</a>' : '</button>';
+    const testo = `<span class="tt"><b>${esc(t)}</b><small>${esc(sub)}</small></span>`;
+    let n = '', dopo = '';
+    if (stile === 'monitor') { n = `<span class="n">${largo ? '·' : String(i + 1).padStart(2, '0')}</span><span class="bar"></span>`; if (!largo) dopo = `<span class="sett">${SETTORI[i % 3].map(x => `<i style="background:${x}"></i>`).join('')}</span>`; }
+    else if (stile === 'pitlane') n = largo ? '' : `<span class="n">${hof ? '<em>Parc</em>fermé' : `box<em>${i + 1}</em>`}</span>`;
+    else if (stile === 'volante') return `${apri}${largo ? icona(ic) : `<span class="bt" style="--c:${hof ? '#ffd23f' : COLORI_VOLANTE[i % 6]}">${icona(ic)}</span>`}${testo}${fine}`;
+    else if (!largo) n = `<span class="n">${stile === 'tv' ? i + 1 : `P${i + 1}`}</span>`;
+    return `${apri}${n}${icona(ic)}${testo}${dopo}${fine}`;
+  };
+  const griglia = tess.map((x, i) => tassello(x, i, false)).join(''), sotto = extra.map((x, i) => tassello(x, i, true)).join('');
+  const d = $('#pitwall');
+  d.dataset.s = stile; d.style.setProperty('--acc', c);
+  $('#pwIn').innerHTML = `<div class="pw-maniglia" aria-hidden="true"></div>${testa}` + (stile === 'pitlane'
+    ? `<div class="pw-corsia"><div class="pw-g">${griglia}</div></div><p class="pw-uscita">Uscita box</p><div class="pw-g">${sotto}</div>`
+    : `<div class="pw-g">${griglia}${sotto}</div>`);
 }
 function apriPitwall() {
   disegnaPitwall();
@@ -630,7 +750,9 @@ document.addEventListener('click', e => {
   }
   if (d.pwLinea) { nascosti.has(d.pwLinea) ? nascosti.delete(d.pwLinea) : nascosti.add(d.pwLinea); return disegna(); }
   if (d.pwDuelloAnno) { duello.anno = +d.pwDuelloAnno; return disegna(); }
-  if (d.pwScegli !== undefined) return apriScelta(d.pwScegli === 'pole' ? 'pole' : +d.pwScegli);
+  if (d.pwScegli) { const [se, c] = d.pwScegli.split('|'); return apriScelta(se, c === 'pole' ? 'pole' : +c); }
+  if (d.pwStatSerie) { stato.serie = d.pwStatSerie; salva(); return disegna(); }
+  if (d.pwGrafico) { duello.grafico = d.pwGrafico; return disegna(); }
   if (d.pwPilota) return scegliPilota(d.pwPilota);
   if (d.pwChiudiScelta !== undefined) return $('#sceltaPilota').close();
   if (d.pwChiudiQuiz !== undefined) return $('#quiz').close();
@@ -791,7 +913,6 @@ document.addEventListener('click', e => {
   const t = e.target.closest('button');
   if (!t) return;
   const d = t.dataset;
-  if (d.pwGiochi) { giochi.scheda = d.pwGiochi; return disegna(); }
   if (d.pwGarage) { garage.scheda = d.pwGarage; garage.spiegone = null; return disegna(); }
   if (d.pwSpiegone !== undefined) { garage.spiegone = d.pwSpiegone || null; disegna(); return window.scrollTo(0, 0); }
   if (d.pwMezzo3d) { garage.mezzo3d = d.pwMezzo3d; return disegna(); }
@@ -810,261 +931,4 @@ document.addEventListener('input', e => {
   if (!s) return;
   const q = compatto(s.value);
   document.querySelectorAll('.glossario > div').forEach(v => { v.hidden = !!q && !v.dataset.voce.includes(q); });
-});
-
-/* ---------- Gioco: i semafori della partenza ----------
-   Si accendono le cinque luci rosse, una al secondo; dopo una pausa a caso si spengono: tocca il più in fretta possibile.
-   Se tocchi prima che si spengano è partenza anticipata. Migliore tempo e ultime prove restano nel profilo. */
-const sem = { fase: 'pronto', timer: [], t0: 0 };
-const VOTI_REAZIONE = [[180, 'Da campione del mondo'], [220, 'Da pole position'], [260, 'Da zona punti'], [320, 'Da metà griglia'], [450, 'Partenza lenta'], [Infinity, 'Ti hanno passato tutti']];
-const votoReazione = ms => VOTI_REAZIONE.find(([lim]) => ms < lim)[1];
-function htmlSemafori() {
-  const r = stato.reazione || {};
-  const media = r.ultimi?.length ? Math.round(r.ultimi.reduce((a, b) => a + b, 0) / r.ultimi.length) : null;
-  return `<section class="semafori-gioco">
-    <div class="sem-portale" aria-hidden="true">${Array.from({ length: 5 }, (_, i) => `<div class="sem-colonna"><i></i><i class="sem-luce" data-luce="${i}"></i></div>`).join('')}</div>
-    <button type="button" class="sem-tocca" id="semTocca" aria-live="polite"><strong>Tocca per iniziare</strong><small>Quando le luci rosse si spengono, tocca qui il più in fretta possibile</small></button>
-    <div class="g-numeri sem-numeri"><div><b>${r.migliore ? r.migliore : '–'}</b><small>miglior tempo (ms)</small></div><div><b>${media ?? '–'}</b><small>media ultime ${r.ultimi?.length || 0}</small></div><div><b>${r.partenze || 0}</b><small>partenze</small></div></div>
-    <div class="g-numeri sem-numeri sem-numeri2"><div><b>${r.migliorPosizione && r.migliorPosizione < 99 ? 'P' + r.migliorPosizione : '–'}</b><small>miglior posizione</small></div><div><b>${r.vittorie || 0}</b><small>partenze vinte</small></div></div>
-    <div id="semGriglia" class="sem-griglia"></div>
-    <p class="nota">Dopo ogni partenza valida ti metto in classifica con i piloti di ${esc(SERIE[stato.serie])}. I loro tempi sono simulati a ogni partenza, attorno ai valori reali: in F1 una partenza tipica è tra 0,2 e 0,3 secondi. Sotto i 100 ms il tempo non vale: è partenza anticipata.</p>
-  </section>`;
-}
-function semFine() { sem.timer.forEach(clearTimeout); sem.timer = []; }
-function semLuci(n) { document.querySelectorAll('.sem-luce').forEach((l, i) => l.classList.toggle('accesa', i < n)); }
-function semScrivi(titolo, sotto, classe = '') {
-  const b = $('#semTocca'); if (!b) return;
-  b.className = 'sem-tocca ' + classe;
-  b.innerHTML = `<strong>${titolo}</strong><small>${sotto}</small>`;
-}
-function semTocco() {
-  if (sem.fase === 'pronto' || sem.fase === 'finito') {
-    semFine(); semLuci(0); sem.fase = 'accensione';
-    semScrivi('Attento…', 'Aspetta che si spengano tutte', 'attesa');
-    for (let i = 1; i <= 5; i++) sem.timer.push(setTimeout(() => { if (sem.fase === 'accensione') semLuci(i); }, i * 900));
-    const buio = 5 * 900 + 400 + Math.random() * 2600;
-    sem.timer.push(setTimeout(() => { if (sem.fase !== 'accensione') return; semLuci(0); sem.fase = 'via'; sem.t0 = performance.now(); semScrivi('VIA!', 'Tocca adesso', 'via'); }, buio));
-    return;
-  }
-  if (sem.fase === 'accensione') {
-    semFine(); sem.fase = 'finito'; semLuci(0);
-    return semScrivi('Partenza anticipata', 'Hai toccato prima che le luci si spegnessero. Tocca per riprovare', 'anticipata');
-  }
-  if (sem.fase === 'via') {
-    const ms = Math.round(performance.now() - sem.t0);
-    sem.fase = 'finito';
-    if (ms < 100) return semScrivi('Partenza anticipata', `${ms} ms è troppo poco per essere vero. Tocca per riprovare`, 'anticipata');
-    const r = stato.reazione = { migliore: null, ultimi: [], partenze: 0, ...(stato.reazione || {}) };
-    const record = !r.migliore || ms < r.migliore;
-    if (record) r.migliore = ms;
-    r.ultimi = [...(r.ultimi || []), ms].slice(-10); r.partenze = (r.partenze || 0) + 1;
-    salva();
-    // la partenza contro i piloti della serie: i loro tempi sono simulati attorno ai valori reali (0,2-0,3 secondi)
-    const griglia = grigliaSimulata(ms);
-    const pos = griglia.findIndex(x => x.io) + 1;
-    r.vittorie = (r.vittorie || 0) + (pos === 1 ? 1 : 0);
-    r.migliorPosizione = Math.min(r.migliorPosizione || 99, pos);
-    salva();
-    const media = Math.round(r.ultimi.reduce((a, b) => a + b, 0) / r.ultimi.length);
-    const g = $('#semGriglia');
-    if (g) g.innerHTML = htmlGrigliaReazione(griglia, pos);
-    const n = document.querySelectorAll('.sem-numeri b');
-    if (n.length >= 5) {
-      n[0].textContent = r.migliore; n[1].textContent = media; n[2].textContent = r.partenze; n[1].nextElementSibling.textContent = `media ultime ${r.ultimi.length}`;
-      n[3].textContent = 'P' + r.migliorPosizione; n[4].textContent = r.vittorie;
-    }
-    return semScrivi(`${ms} ms · P${pos}`, `${pos === 1 ? 'Sei scattato meglio di tutti!' : votoReazione(ms)}${record ? ' · nuovo record!' : ''} · tocca per riprovare`, record || pos === 1 ? 'record' : 'fatto');
-  }
-}
-// pointerdown invece di click: risponde subito al dito, senza il ritardo del tocco
-document.addEventListener('pointerdown', e => {
-  if (!e.target.closest('#semTocca')) return;
-  e.preventDefault();
-  semTocco();
-});
-
-function grigliaSimulata(mio) {
-  // tempi a caso con distribuzione normale (media 235 ms, deviazione 28), mai sotto i 150
-  const normale = () => { let u = 0, v = 0; while (!u) u = Math.random(); while (!v) v = Math.random(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
-  const piloti = pilotiSerie(stato.serie).slice(0, 24);
-  const lista = piloti.map(p => ({ nome: `${p.nome[0]}. ${p.cognome}`, p, ms: Math.max(150, Math.round(235 + 28 * normale())) }));
-  lista.push({ nome: 'Tu', io: true, ms: mio });
-  return lista.sort((a, b) => a.ms - b.ms || (a.io ? -1 : 1));
-}
-function htmlGrigliaReazione(g, pos) {
-  // mostro i primi 3, poi chi ti sta intorno
-  const vicini = new Set([0, 1, 2, pos - 3, pos - 2, pos - 1, pos, pos + 1].filter(i => i >= 0 && i < g.length));
-  let html = '<h3 class="pal-titolo">Classifica della partenza</h3><ol class="sem-classifica">', prima = -1;
-  [...vicini].sort((a, b) => a - b).forEach(i => {
-    if (i > prima + 1) html += '<li class="sem-salto" aria-hidden="true">…</li>';
-    const x = g[i];
-    html += `<li class="${x.io ? 'io' : ''}"><span class="sc-pos">${i + 1}</span>${x.p ? piastra(x.p, ' piccola') : '<span class="piastra piccola sem-io">TU</span>'}<span class="sc-nome">${esc(x.nome)}</span><span class="sc-ms">${x.ms} ms</span></li>`;
-    prima = i;
-  });
-  return html + '</ol>';
-}
-
-/* ---------- Arcade: Sorpasso ----------
-   Tre corsie, la pista scorre verso il basso: tocca a sinistra o a destra per cambiare corsia ed evitare chi va più piano.
-   Le scie (frecce gialle) danno velocità e punti in più. Il punteggio sono i metri percorsi. */
-const arcade = { vivo: false, raf: 0 };
-function htmlSorpasso() {
-  const r = stato.sorpasso || {};
-  return `<section class="arcade">
-    <div class="arcade-tela-box"><canvas id="arcadeTela" class="arcade-tela" aria-label="Gioco Sorpasso: tocca a sinistra o a destra per cambiare corsia"></canvas>
-      <div class="arcade-schermo" id="arcadeSchermo"><strong>Sorpasso</strong><p>Guidi una Formula 1: tocca a sinistra o a destra per cambiare corsia. Evita chi va più piano, prendi le scie gialle.</p><button type="button" class="bottone" data-pw-arcade>Via!</button></div></div>
-    <div class="g-numeri sem-numeri"><div><b id="arcadeRecord">${r.record ? r.record.toLocaleString('it-IT') : '–'}</b><small>record (metri)</small></div><div><b id="arcadePartite">${r.partite || 0}</b><small>partite</small></div></div>
-  </section>`;
-}
-function preparaSorpasso() {
-  const tela = $('#arcadeTela');
-  if (!tela) return;
-  const box = tela.parentElement, dpr = Math.min(devicePixelRatio || 1, 2);
-  // la pista deve stare tutta nello schermo, sopra la barra delle schede: altezza calcolata dallo spazio libero
-  const barra = document.querySelector('.schede')?.offsetHeight || 84;
-  const sopra = box.getBoundingClientRect().top + scrollY;
-  const W = box.clientWidth, H = Math.round(Math.max(300, Math.min(480, innerHeight - barra - 16 - Math.min(sopra, innerHeight * 0.45))));
-  tela.width = W * dpr; tela.height = H * dpr; tela.style.height = H + 'px';
-  const c = tela.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0);
-  // sempre monoposto di F1, con i colori delle squadre; la mia ha il colore del mio pilota F1 preferito
-  const grigliaF1 = pilotiSerie('f1');
-  const pref = grigliaF1.find(p => stato.preferiti.has(p.id));
-  const mioColore = pref?.colore || '#e4002b';
-  const altri = [...new Set(grigliaF1.map(p => p.colore).filter(Boolean))];
-  const margine = 34, larghCorsia = (W - margine * 2) / 3;
-  const corsiaX = i => margine + larghCorsia * (i + 0.5);
-  const g = { corsia: 1, x: corsiaX(1), vel: 260, metri: 0, ostacoli: [], scie: [], scorri: 0, boost: 0, prossimo: 0.9, prossimaScia: 4, fine: false, t: 0 };
-  const lungh = Math.min(92, larghCorsia * 0.95), largh = lungh * 0.42;
-  // ogni monoposto la disegno una volta su una tela a parte, poi la copio: più fluido
-  const sprite = new Map();
-  function monoposto(col, mio) {
-    const k = col + (mio ? '*' : '');
-    if (sprite.has(k)) return sprite.get(k);
-    const t = document.createElement('canvas'), sc = lungh / 92;
-    t.width = Math.ceil(44 * sc * dpr); t.height = Math.ceil(96 * sc * dpr);
-    const x = t.getContext('2d');
-    x.setTransform(dpr * sc, 0, 0, dpr * sc, 22 * dpr * sc, 48 * dpr * sc);
-    const scuro = '#15171b', seconda = mio ? '#ffd23f' : '#f2f2f2';
-    const rr = (px, py, w, h, r) => { x.beginPath(); x.roundRect(px, py, w, h, r); x.fill(); };
-    // bracci delle sospensioni
-    x.strokeStyle = '#2b2e34'; x.lineWidth = 1.6;
-    x.beginPath(); x.moveTo(-5, -30); x.lineTo(-15, -26); x.moveTo(5, -30); x.lineTo(15, -26); x.moveTo(-5, -20); x.lineTo(-15, -24); x.moveTo(5, -20); x.lineTo(15, -24);
-    x.moveTo(-7, 24); x.lineTo(-15, 27); x.moveTo(7, 24); x.lineTo(15, 27); x.stroke();
-    // gomme con la spalla colorata
-    x.fillStyle = '#0d0e10';
-    rr(-20, -34, 8, 16, 2.5); rr(12, -34, 8, 16, 2.5); rr(-21.5, 18, 10, 19, 3); rr(11.5, 18, 10, 19, 3);
-    x.fillStyle = 'rgba(255,255,255,.18)'; x.fillRect(-19.2, -26.5, 6.4, 1.2); x.fillRect(12.8, -26.5, 6.4, 1.2); x.fillRect(-20.7, 27, 8.4, 1.4); x.fillRect(12.3, 27, 8.4, 1.4);
-    // ala anteriore con le paratie
-    x.fillStyle = seconda; rr(-19, -46, 38, 4, 1.5);
-    x.fillStyle = scuro; rr(-19, -47, 2.5, 7, 1); rr(16.5, -47, 2.5, 7, 1); x.fillRect(-17, -42.5, 34, 1.4);
-    // muso
-    x.fillStyle = col; x.beginPath(); x.moveTo(-3, -44); x.lineTo(3, -44); x.lineTo(5.5, -14); x.lineTo(-5.5, -14); x.closePath(); x.fill();
-    // pance laterali e scocca
-    x.beginPath(); x.moveTo(-6, -16); x.quadraticCurveTo(-16, -12, -15, 4); x.quadraticCurveTo(-14, 18, -7, 26); x.lineTo(7, 26); x.quadraticCurveTo(14, 18, 15, 4); x.quadraticCurveTo(16, -12, 6, -16); x.closePath(); x.fill();
-    // ombra delle pance e prese d'aria
-    x.fillStyle = 'rgba(0,0,0,.28)'; x.beginPath(); x.ellipse(-11, 4, 2.2, 9, 0, 0, Math.PI * 2); x.ellipse(11, 4, 2.2, 9, 0, 0, Math.PI * 2); x.fill();
-    x.fillStyle = scuro; x.fillRect(-13.5, -11, 4, 2.2); x.fillRect(9.5, -11, 4, 2.2);
-    // cofano motore con la striscia
-    x.fillStyle = col; x.beginPath(); x.moveTo(-7, 6); x.lineTo(7, 6); x.lineTo(3.5, 36); x.lineTo(-3.5, 36); x.closePath(); x.fill();
-    x.fillStyle = seconda; x.beginPath(); x.moveTo(-1.6, -40); x.lineTo(1.6, -40); x.lineTo(2.2, -14); x.lineTo(-2.2, -14); x.closePath(); x.fill();
-    x.fillRect(-1.2, 8, 2.4, 26);
-    // abitacolo, casco e halo
-    x.fillStyle = '#0b0c0e'; x.beginPath(); x.ellipse(0, -6, 4.2, 7.5, 0, 0, Math.PI * 2); x.fill();
-    x.fillStyle = mio ? '#ffd23f' : '#e8e8e8'; x.beginPath(); x.arc(0, -4.5, 3.3, 0, Math.PI * 2); x.fill();
-    x.strokeStyle = '#2b2e34'; x.lineWidth = 1.8; x.beginPath(); x.moveTo(-4.5, 1); x.quadraticCurveTo(-5, -12, 0, -13.5); x.quadraticCurveTo(5, -12, 4.5, 1); x.stroke();
-    x.beginPath(); x.moveTo(0, -13.5); x.lineTo(0, -10); x.stroke();
-    // ala posteriore
-    x.fillStyle = scuro; rr(-15, 37, 30, 3, 1); x.fillStyle = seconda; rr(-14, 40.5, 28, 4, 1.2);
-    x.fillStyle = col; rr(-16, 36, 2.5, 10, 1); rr(13.5, 36, 2.5, 10, 1);
-    // luce posteriore
-    x.fillStyle = '#ff3b3b'; x.fillRect(-1.2, 45, 2.4, 1.6);
-    sprite.set(k, t);
-    return t;
-  }
-  function veicolo(px, py, col, mio) {
-    const t = monoposto(col, mio);
-    c.drawImage(t, px - t.width / dpr / 2, py - t.height / dpr / 2, t.width / dpr, t.height / dpr);
-  }
-  function pista() {
-    c.fillStyle = '#2a2d33'; c.fillRect(0, 0, W, H);
-    c.fillStyle = '#3c7a3a'; c.fillRect(0, 0, margine - 10, H); c.fillRect(W - margine + 10, 0, margine - 10, H);
-    const passo = 28, off = g.scorri % (passo * 2);
-    for (let y = -passo * 2 + off; y < H; y += passo * 2) {     // cordoli che scorrono
-      for (const [x, w] of [[margine - 10, 10], [W - margine, 10]]) { c.fillStyle = '#e4002b'; c.fillRect(x, y, w, passo); c.fillStyle = '#f2f2f2'; c.fillRect(x, y + passo, w, passo); }
-    }
-    c.fillStyle = 'rgba(255,255,255,.35)';
-    for (let i = 1; i < 3; i++) { const x = margine + larghCorsia * i; for (let y = -40 + (g.scorri % 40); y < H; y += 40) c.fillRect(x - 1.5, y, 3, 20); }
-  }
-  function disegnaTutto() {
-    pista();
-    for (const s of g.scie) { c.fillStyle = '#ffd23f'; c.save(); c.translate(corsiaX(s.corsia), s.y); for (const dy of [0, 12]) { c.beginPath(); c.moveTo(-12, dy + 8); c.lineTo(0, dy - 4); c.lineTo(12, dy + 8); c.lineTo(12, dy + 2); c.lineTo(0, dy - 10); c.lineTo(-12, dy + 2); c.fill(); } c.restore(); }
-    for (const o of g.ostacoli) veicolo(corsiaX(o.corsia), o.y, o.col, false);
-    veicolo(g.x, H - 70, mioColore, true);
-    if (g.boost > 0) { c.fillStyle = 'rgba(255,210,63,.55)'; for (let i = 0; i < 3; i++) c.fillRect(g.x - 1.5 + (i - 1) * 8, H - 70 + lungh / 2 + 2 + (i === 1 ? 4 : 0), 3, 18 + (i === 1 ? 8 : 0)); }
-    c.fillStyle = 'rgba(0,0,0,.55)'; c.fillRect(8, 8, 150, 46);
-    c.fillStyle = '#fff'; c.font = '800 22px "Big Shoulders Display", sans-serif'; c.fillText(`${Math.floor(g.metri).toLocaleString('it-IT')} m`, 16, 32);
-    c.fillStyle = '#ffd23f'; c.font = '600 12px Archivo, sans-serif'; c.fillText(`${Math.round(g.vel * 0.9)} km/h${g.boost > 0 ? ' · scia!' : ''}`, 16, 48);
-  }
-  function passo(dt) {
-    g.t += dt;
-    g.vel = Math.min(620, g.vel + dt * 7);                       // si accelera piano piano
-    const v = g.vel + (g.boost > 0 ? 160 : 0);
-    g.boost = Math.max(0, g.boost - dt);
-    g.metri += v * dt / 3.6 * (g.boost > 0 ? 1.5 : 1);
-    g.scorri += v * dt * 0.9;
-    g.x += (corsiaX(g.corsia) - g.x) * Math.min(1, dt * 14);
-    // nuovi avversari: mai tre corsie chiuse insieme
-    g.prossimo -= dt;
-    if (g.prossimo <= 0) {
-      const libere = [0, 1, 2].filter(i => !g.ostacoli.some(o => o.corsia === i && o.y < 80));
-      if (libere.length > 1) { const k = libere[Math.floor(Math.random() * libere.length)]; g.ostacoli.push({ corsia: k, y: -lungh, vel: 140 + Math.random() * 120, col: altri[Math.floor(Math.random() * altri.length)] || '#888' }); }
-      g.prossimo = Math.max(0.35, 1.1 - g.t * 0.012) * (0.7 + Math.random() * 0.6);
-    }
-    g.prossimaScia -= dt;
-    if (g.prossimaScia <= 0) { g.scie.push({ corsia: Math.floor(Math.random() * 3), y: -30 }); g.prossimaScia = 5 + Math.random() * 5; }
-    for (const o of g.ostacoli) o.y += (v - o.vel) * dt * 0.9;
-    for (const s of g.scie) s.y += v * dt * 0.9;
-    g.ostacoli = g.ostacoli.filter(o => o.y < H + lungh);
-    const yMio = H - 70;
-    for (const s of g.scie) if (!s.presa && Math.abs(s.y - yMio) < 30 && Math.abs(corsiaX(s.corsia) - g.x) < larghCorsia / 2) { s.presa = true; g.boost = 2.5; g.metri += 50; }
-    g.scie = g.scie.filter(s => !s.presa && s.y < H + 40);
-    // tamponamento: rettangoli che si toccano
-    for (const o of g.ostacoli) if (Math.abs(o.y - yMio) < lungh - 10 && Math.abs(corsiaX(o.corsia) - g.x) < largh - 2) { g.fine = true; break; }
-  }
-  let ultimo = 0;
-  function giro(t) {
-    if (!arcade.vivo || !tela.isConnected) { arcade.vivo = false; return; }
-    if (document.hidden) { ultimo = t; arcade.raf = requestAnimationFrame(giro); return; }
-    const dt = Math.min(0.05, (t - (ultimo || t)) / 1000); ultimo = t;
-    passo(dt); disegnaTutto();
-    if (g.fine) return finePartita();
-    arcade.raf = requestAnimationFrame(giro);
-  }
-  function finePartita() {
-    arcade.vivo = false;
-    const m = Math.floor(g.metri);
-    const r = stato.sorpasso = { record: 0, partite: 0, ...(stato.sorpasso || {}) };
-    const record = m > r.record;
-    if (record) r.record = m;
-    r.partite++; salva();
-    $('#arcadeRecord').textContent = r.record.toLocaleString('it-IT'); $('#arcadePartite').textContent = r.partite;
-    const s = $('#arcadeSchermo'); s.hidden = false;
-    s.innerHTML = `<strong>${record ? 'Nuovo record!' : 'Tamponato!'}</strong><p>${m.toLocaleString('it-IT')} metri${record ? '' : ` · record ${r.record.toLocaleString('it-IT')}`}</p><button type="button" class="bottone" data-pw-arcade>Riprova</button>`;
-  }
-  disegnaTutto();
-  arcade.parti = () => {
-    Object.assign(g, { corsia: 1, x: corsiaX(1), vel: 260, metri: 0, ostacoli: [], scie: [], boost: 0, prossimo: 0.9, prossimaScia: 4, fine: false, t: 0 });
-    $('#arcadeSchermo').hidden = true;
-    // porto la pista in vista, intera
-    const r = box.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight - barra) window.scrollBy({ top: r.top - Math.max(8, (innerHeight - barra - r.height) / 2), behavior: 'smooth' });
-    arcade.vivo = true; ultimo = 0;
-    cancelAnimationFrame(arcade.raf); arcade.raf = requestAnimationFrame(giro);
-  };
-  // tocco: metà sinistra o destra della pista; anche lo scorrimento del dito
-  let x0 = null;
-  tela.addEventListener('pointerdown', e => { e.preventDefault(); x0 = e.clientX; if (!arcade.vivo) return; const r = tela.getBoundingClientRect(); g.corsia = Math.max(0, Math.min(2, g.corsia + (e.clientX - r.left < r.width / 2 ? -1 : 1))); });
-  tela.addEventListener('pointerup', () => { x0 = null; });
-}
-document.addEventListener('click', e => {
-  if (e.target.closest('[data-pw-arcade]')) arcade.parti?.();
 });
