@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 48;
+const VERSIONE_APP = 49;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall' };
 
@@ -1481,6 +1481,9 @@ $('#apriImpostazioni').addEventListener('click', () => {
   $('#impostazioni').showModal();
 });
 $('#svelaTutto').addEventListener('click', () => { finestre().forEach(f => { if (f.via <= adesso()) stato.visti.add(f.id); }); salva(); $('#impostazioni').close(); disegna(); });
+// blocco lo zoom con due dita sulla pagina (Safari ignora user-scalable=no); il visore 3D gestisce i suoi gesti da solo
+['gesturestart', 'gesturechange'].forEach(t => document.addEventListener(t, e => { if (!e.target.closest?.('canvas')) e.preventDefault(); }, { passive: false }));
+document.addEventListener('touchmove', e => { if (e.touches.length > 1 && !e.target.closest?.('canvas')) e.preventDefault(); }, { passive: false });
 document.addEventListener('visibilitychange', async () => { if (!document.hidden) { await caricaTutto(); disegna(); controllaVersione(); } });
 // nuova versione pubblicata: lo dico con un banner (l'app aperta da tempo può avere ancora i file vecchi in memoria)
 async function controllaVersione() {

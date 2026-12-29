@@ -1101,3 +1101,8 @@ body[data-serie="f1"] .pitwall[data-s="tv"] .pw-testa h2 .a, body[data-serie="sb
 .pitwall[data-s="pitlane"] .pw-t.largo svg { margin-left: 14px; color: var(--grigio); }
 .pitwall[data-s="pitlane"] .pw-t.largo b { font-size: 16px; }
 .pw-uscita { margin: 10px 0 8px 30px; font: 800 11px var(--testo); letter-spacing: .14em; color: var(--grigio); text-transform: uppercase; }
+
+/* ---------- Niente zoom e niente selezione del testo (come un'app) ---------- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; touch-action: manipulation; }
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; }
