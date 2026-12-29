@@ -796,11 +796,17 @@ export function parseIscrittiWiki(html) {
     for (const r of g.slice(ih + 1)) {
       if (!r[cTeam] || !r[cPil] || r[cTeam] === g[ih][cTeam]) continue;
       const team = cellaIscr(r[cTeam]).replace(/^[A-Z]{3}\s+/, ''); // tolgo la sigla della nazione
-      const nome = linkIscr(r[cPil]);
-      if (!team || !nome || /^(tba|tbc|tbd|to be announced)$/i.test(nome)) continue;
+      // in F1 una cella può contenere più piloti (uno per riga, con i loro round accanto)
+      const link = [...r[cPil].matchAll(/<a[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)].filter(m => !/File:|Image:|cite_note|#/i.test(m[1]) && htmlInTesto(m[2]).trim()).map(m => decodifica(htmlInTesto(m[2])).replace(/\s+/g, ' ').trim());
+      const nomi = link.length ? link : [linkIscr(r[cPil])];
+      const round = cRound >= 0 ? (r[cRound] || '').split(/<br\s*\/?>/i).map(cellaIscr) : [];
+      if (!team) continue;
       let s = squadre.find(x => x.team === team);
-      if (!s) squadre.push(s = { team, costruttore: cCos >= 0 ? cellaIscr(r[cCos]) : '', piloti: [] });
-      if (!s.piloti.some(p => p.nome === nome)) s.piloti.push({ nome: nome.slice(0, 50), round: cRound >= 0 ? cellaIscr(r[cRound]) : '' });
+      nomi.forEach((nome, k) => {
+        if (!nome || /^(tba|tbc|tbd|to be announced)$/i.test(nome)) return;
+        if (!s) squadre.push(s = { team, costruttore: cCos >= 0 ? cellaIscr(r[cCos]) : '', piloti: [] });
+        if (!s.piloti.some(p => p.nome === nome)) s.piloti.push({ nome: nome.slice(0, 50), round: round[k] ?? round[0] ?? '' });
+      });
     }
     if (squadre.reduce((n, s) => n + s.piloti.length, 0) >= 10) return squadre;
   }

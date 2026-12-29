@@ -172,3 +172,11 @@ console.log('Notti ok');
   assert.equal(sq[2].costruttore, 'Ducati');
   console.log('Iscritti Wikipedia ok');
 }
+{
+  // F1: due piloti nella stessa cella
+  const html = f('iscritti-wiki.html').split('<h2>Entries</h2>')[1].replace('</tbody>', Array.from({ length: 5 }, (_, i) => `<tr><td>Team ${i}</td><td>X</td><td>Y</td><td>Z</td><td>1<br>2</td><td><a href="./A${i}">Alfa${i} A</a><br><a href="./B${i}">Beta${i} B</a></td><td>TBA<br>TBA</td></tr>`).join('') + '</tbody>');
+  const sq = L.parseIscrittiWiki(html);
+  assert.deepEqual(sq[0].piloti.map(p => p.nome), ['Charles Leclerc', 'Lewis Hamilton']);
+  assert.equal(sq.length, 6);
+  console.log('Iscritti F1 ok');
+}
