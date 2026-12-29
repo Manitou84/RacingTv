@@ -1,6 +1,56 @@
 {
-  "aggiornato": "2026-12-29T11:56:59.651Z",
+  "aggiornato": "2026-12-29T19:39:23.883Z",
   "articoli": [
+    {
+      "id": "fab9134d635c",
+      "serie": "f1",
+      "titolo": "I colpi di scena del 2026: Ocon fuori dalla F1 e Haas lo ignora anche nel video tributo",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/29-9413701/i_colpi_di_scena_del_2026_ocon_fuori_dalla_f1_e_haas_lo_ignora_anche_nel_video_tributo",
+      "fonte": "Autosprint",
+      "data": "2026-12-29T19:39:23.883Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/29/150746571-be92991a-2af6-4dc3-ace1-45d3877e7d9a.jpg",
+      "sommario": "Il licenziamento in tronco di Esteban, per cause mai del tutto chiarite, è stata una delle sorprese dello scorso Mondiale e ancora sta facendo discutere"
+    },
+    {
+      "id": "18ad049f6f00",
+      "serie": "f1",
+      "titolo": "Michael Schumacher, 13 anni dall’incidente di Méribel: il tempo passa, la leggenda resta",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/29-9410409/michael_schumacher_13_anni_dallincidente_di_mribel_il_tempo_passa_la_leggenda_resta",
+      "fonte": "Autosprint",
+      "data": "2026-12-29T19:39:23.883Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/28/150716469-8e9f4a67-bd56-4e7c-b988-3918e6f4e0ed.jpg",
+      "sommario": "Il 29 dicembre 2013 cambiava per sempre la vita del sette volte campione del mondo. La F1 costituisce il ricordo tra nostalgia, speranza e rispetto per la famiglia"
+    },
+    {
+      "id": "9623c333acb0",
+      "serie": "f1",
+      "titolo": "Antonelli sul tetto del mondo ma per i team principal non è il miglior pilota del 2026",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/29-9412877/antonelli_sul_tetto_del_mondo_ma_per_i_team_principal_non_il_miglior_pilota_del_2026",
+      "fonte": "Autosprint",
+      "data": "2026-12-29T19:39:23.883Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/29/135721263-f7a53fdb-2c32-4b41-993d-8718e507ae84.jpg",
+      "sommario": "L'annuale classifica stilata con i voti dei team principal conta 4 new entry rispetto al 2025 e una conferma al vertice, nonostante non vinca il titolo da due anni"
+    },
+    {
+      "id": "6dc7104c1aa7",
+      "serie": "f1",
+      "titolo": "Verstappen ha seriamente pensato di lasciare la F1",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/29-9412213/verstappen_ha_seriamente_pensato_di_lasciare_la_f1",
+      "fonte": "Autosprint",
+      "data": "2026-12-29T19:39:23.883Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/29/120227199-245b0a16-eba8-4f1c-8685-5c2b5dafab3a.jpg",
+      "sommario": "Le critiche alle nuove power unit, alla Formula 1 snaturata, erano lo specchio di un reale malcontento, che ha portato Max a chiedersi se davvero volesse continuare"
+    },
+    {
+      "id": "980f9f8425c9",
+      "serie": "motogp",
+      "titolo": "Francesco Guidotti: \"Fernandez aveva declinato la prima offerta di Ducati\"",
+      "link": "https://www.gpone.com/it/2026/12/29/motogp/francesco-guidotti-fernandez-aveva-declinato-la-prima-offerta-di-ducati.html",
+      "fonte": "GPOne",
+      "data": "2026-12-29T14:00:02.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/francesco-guidotti.jpg?itok=ImPZqaqe",
+      "sommario": "Il team manager di Trackhouse: \"non volevamo trattenerlo e fargli perdere una possibilità. Gonzalez non è un ripiego, da tempo non vedevo un pilota così entusiasta\""
+    },
     {
       "id": "dcb3e5e3a3c7",
       "serie": "f1",
@@ -3050,96 +3100,6 @@
       "data": "2026-12-08T21:01:49.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/binder-bmw.jpg?itok=y3PfOdJe",
       "sommario": "Il pilota sudafricano ha cominciato a prendere le misure della moto tedesca, con cui esordirà domani in Superbike. Una nuova avventura, dopo sette stagioni in MotoGP con KTM"
-    },
-    {
-      "id": "55ac1df03919",
-      "serie": "sbk",
-      "titolo": "Franco Morbidelli-Ducati V4: primo contatto a Valencia!",
-      "link": "https://www.gpone.com/it/2026/12/08/wsbk/franco-morbidelli-ducati-v4-primo-contatto-a-valencia.html",
-      "fonte": "GPOne",
-      "data": "2026-12-08T19:03:01.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-08-at-19-54-56.jpeg?itok=anfM3ib7",
-      "sommario": "Domani Franco inaugurera la nuova sfida in Superbike: intanto oggi ha iniziato a prendere le prime misure con la Panigale, sfoggiando il numero 12"
-    },
-    {
-      "id": "e4876a009bb2",
-      "serie": "motogp",
-      "titolo": "Günther Steiner, bilancio del primo anno in MotoGP: “Ho sottovalutato quanto sia importante il pilota”",
-      "link": "https://www.gpone.com/it/2026/12/08/motogp/steiner-dopo-lanno-da-rookie-in-motogp-ho-sottovalutato-limportanza-del-pilota.html",
-      "fonte": "GPOne",
-      "data": "2026-12-08T15:52:43.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/steiner-tech3.jpg?itok=0wPP2nCB",
-      "sommario": "\"E' stato del tutto nuovo per me dover gestire gli infortuni. In Formula 1 hai il pilota di riserva da chiamare, qui è tutto molto più complicato. Liberty Media? Ora comincia a fare sul serio\""
-    },
-    {
-      "id": "0d7b073eea54",
-      "serie": "motogp",
-      "titolo": "Giacomo Agostini replica a Valentino Rossi: \"Parole volgari, attenti a chi invitate a cena!\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/08-9368954/giacomo_agostini_replica_a_valentino_rossi_parole_volgari_attenti_a_chi_invitate_a_cena_",
-      "fonte": "Motosprint",
-      "data": "2026-12-08T15:12:46.061Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/08/135239063-026e72d6-b7f7-43fd-a91c-d7a67603cdae.jpg",
-      "sommario": "Dopo le dure dichiarazioni del pilota di Tavullia, il 15 volte iridato ha replicato, difendendo la propria iniziativa per favorire la pace tra il Dottore e Marc Marquez"
-    },
-    {
-      "id": "79084931d346",
-      "serie": "motogp",
-      "titolo": "Valentino Rossi parla di Márquez: \"Mi avrebbero rotto i co****ni per 12 anni. Ago sempre dalla parte di Marc\"",
-      "link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/08-9368185/valentino_rossi_parla_di_mrquez_mi_avrebbero_rotto_i_co_ni_per_12_anni_ago_sempre_dalla_parte_di_marc",
-      "fonte": "Motosprint",
-      "data": "2026-12-08T15:12:46.061Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/08/103601978-b7b05fe1-cbe2-4d4a-a532-9da59c375639.jpg",
-      "sommario": "Il Dottore: \"Quell'anno è stata un'ingiustizia sportiva incredibile che non riesco e non voglio dimenticare\""
-    },
-    {
-      "id": "347c53e197a1",
-      "serie": "f1",
-      "titolo": "Wolff svela perché i piloti di uno stesso team si fanno la guerra: \"Hanno subito un trauma\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/08-9366434/wolff_svela_perch_i_piloti_di_uno_stesso_team_si_fanno_la_guerra_hanno_subito_un_trauma",
-      "fonte": "Autosprint",
-      "data": "2026-12-08T15:12:46.061Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/08/105445333-f82df5de-d52a-450c-b0da-d701d265acc4.jpg",
-      "sommario": "Anche la stagione 2026 ha visto diversi episodi di tensione tra compagni di squadra, in particolare in Ferrari. Il boss Mercedes ha fornito una sua tesi sulle ragioni"
-    },
-    {
-      "id": "a58d01a2d001",
-      "serie": "f1",
-      "titolo": "Fuggi fuggi da Aston Martin. Via anche Krack. Alonso ha sbagliato a rinnovare?",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/08-9367827/fuggi_fuggi_da_aston_martin_via_anche_krack_alonso_ha_sbagliato_a_rinnovare_",
-      "fonte": "Autosprint",
-      "data": "2026-12-08T15:12:46.061Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/08/105217438-967c9e4d-c58c-4fa7-adfb-7470a68512ae.jpg",
-      "sommario": "Nelle ultime due stagioni il team di Silverstone ha perso diverse figure apicali a favore di un maggior spazio concesso a Newey chiamato a riportare il marchio davanti"
-    },
-    {
-      "id": "f305808d885d",
-      "serie": "sbk",
-      "titolo": "Quattro azzurre a caccia della regina Herrera: tutte le iscritte al Mondiale Femminile",
-      "link": "https://www.motosprint.it/news/sbk/2026/12/08-9367843/quattro_azzurre_a_caccia_della_regina_herrera_tutte_le_iscritte_al_mondiale_femminile",
-      "fonte": "Motosprint",
-      "data": "2026-12-08T15:12:46.061Z",
-      "immagine": "https://cdn-motosprint.corrieredellosport.it/img/1200/9999/2026/12/07/222310494-54a60ecb-fd02-48c4-aceb-fec4925166a0.jpg",
-      "sommario": "Ponziani guida il poker tricolore con la debuttante Bruno che si aggiunge a Barale e Dal Zotto, Neila e Ramos fanno squadra per spodestare la campionessa del Mondo"
-    },
-    {
-      "id": "c41950337f18",
-      "serie": "motogp",
-      "titolo": "Agostini amaro su Rossi: \"Inviti qualcuno a cena e ti prendi anche le parolacce\"",
-      "link": "https://www.gpone.com/it/2026/12/08/motogp/agostini-amaro-su-rossi-inviti-qualcuno-a-cena-e-ti-prendi-anche-le-parolacce.html",
-      "fonte": "GPOne",
-      "data": "2026-12-08T14:13:51.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-agostini-1795441018.jpeg?itok=fMsNF42W",
-      "sommario": "In una intervista a SportMediaset in risposta al commento di Valentino Re Ago aveva immaginato di riunire attorno allo stesso tavolo lui e Marquez. La piccata risposta di Valentino ha provocato la replica del campione be"
-    },
-    {
-      "id": "809c7b755140",
-      "serie": "sbk",
-      "titolo": "Jack Miller mette il 43 sulla Yamaha R1 prima del debutto nei test Superbike a Valencia",
-      "link": "https://www.gpone.com/it/2026/12/08/wsbk/inizia-la-nuova-era-yamaha-miller-mette-il-43-sulla-r1.html",
-      "fonte": "GPOne",
-      "data": "2026-12-08T12:43:22.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/miller.jpg?itok=pSzzBXhg",
-      "sommario": "A Valencia Jack affila le armi in vista del gran debutto di domani in Superbike in sella alla Yamaha: per lui una R1 total black"
     }
   ]
 }
