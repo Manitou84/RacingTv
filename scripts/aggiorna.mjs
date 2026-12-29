@@ -348,7 +348,8 @@ async function aggiornaSchieramenti() {
   const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)' };
   const parola = t => L.pulisci(t).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 3 && !/^(team|racing|motogp|worldsbk|formula|official|factory|motorrad)$/.test(w));
   const cognome = n => compN(String(n).split(' ').slice(-1)[0]);
-  const stesso = (a, b) => compN(a) === compN(b) || (cognome(a) === cognome(b) && compN(a)[0] === compN(b)[0]);
+  const parole = n => L.pulisci(n).replace(/[^a-z ]/g, ' ').split(/\s+/).filter(Boolean);
+  const stesso = (a, b) => compN(a) === compN(b) || (cognome(a) === cognome(b) && (compN(a)[0] === compN(b)[0] || parole(a).slice(0, -1).some(w => parole(b).includes(w))));
   let cambiato = false;
   for (const s of SERIE) {
     const blocco = inv[s.id];
@@ -366,6 +367,7 @@ async function aggiornaSchieramenti() {
       if (!tit.length) continue;
       let sq = blocco.squadre.find(x => x.piloti.some(p => tit.some(t => stesso(p.nome, t.nome))));
       if (!sq) { const pw = parola(w.team); sq = blocco.squadre.find(x => parola(x.team).some(t => pw.includes(t)) && (!w.costruttore || L.pulisci(x.moto || '').includes(L.pulisci(w.costruttore).split(' ')[0]))); }
+      if (!sq && !/\p{L}{3,}/u.test(w.team)) continue;
       if (!sq) {
         blocco.squadre.push({ team: w.team, moto: w.costruttore, piloti: tit.map(t => ({ nome: t.nome })) });
         note.push(`nuova squadra ${w.team}`); continue;

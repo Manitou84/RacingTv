@@ -180,3 +180,10 @@ console.log('Notti ok');
   assert.equal(sq.length, 6);
   console.log('Iscritti F1 ok');
 }
+{
+  const html = f('iscritti-wiki.html').split('<h2>Entries</h2>')[1].replace('</tbody>', Array.from({ length: 5 }, (_, i) => `<tr><td>Team ${i}</td><td>X</td><td>Y</td><td>Z</td><td>1<br>2</td><td><a href="./A${i}">Alfa${i} A</a><br><a href="./B${i}">Carlos Sainz Jr.</a></td><td>TBA<br>TBA</td></tr>`).join('') + '<tr><td colspan="7">Source: <a href="#cite_note-31">[31]</a></td></tr></tbody>');
+  const sq = L.parseIscrittiWiki(html);
+  assert.ok(!sq.some(s => /source/i.test(s.team)));
+  assert.equal(sq[1].piloti[1].nome, 'Carlos Sainz');
+  console.log('Iscritti note e Jr. ok');
+}
