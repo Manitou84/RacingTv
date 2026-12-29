@@ -1,6 +1,56 @@
 {
-  "aggiornato": "2026-12-29T03:52:33.273Z",
+  "aggiornato": "2026-12-29T11:56:59.651Z",
   "articoli": [
+    {
+      "id": "dcb3e5e3a3c7",
+      "serie": "f1",
+      "titolo": "Team Principal e AD Ferrari, che fare? Ecco come è organizzata la concorrenza",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/29-9411094/team_principal_e_ad_ferrari_che_fare_ecco_come_organizzata_la_concorrenza",
+      "fonte": "Autosprint",
+      "data": "2026-12-29T11:56:59.651Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/29/091018462-2721d504-f7af-45d0-9f22-ade0ac1eb6b1.jpg",
+      "sommario": "Mercedes, Red Bull e McLaren, hanno tutte strutture organizzative differenti da Ferrari: da qui, uno spunto di riflessione doveroso sulla top 4 dell'attuale F1"
+    },
+    {
+      "id": "344bc804a31b",
+      "serie": "f1",
+      "titolo": "Aspettando la Ferrari, è Red Bull a dare l'annuncio di due importanti rinnovi",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/29-9411097/aspettando_la_ferrari_red_bull_a_dare_l_annuncio_di_due_importanti_rinnovi",
+      "fonte": "Autosprint",
+      "data": "2026-12-29T11:56:59.651Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/29/090931064-85df0fbd-6d0f-4147-bdfd-32deb8514981.jpg",
+      "sommario": "Dopo aver puntellato i ruoli nell'area tecnica lo scorso aprile, Red Bull rinnova i contratti di due ingegneri fondamentali, direttori tecnici su fronti diversi"
+    },
+    {
+      "id": "03888d21ef2d",
+      "serie": "motogp",
+      "titolo": "Marc Marquez: \"Se avessi un figlio, lo dissuaderei da fare il pilota\"",
+      "link": "https://www.gpone.com/it/2026/12/29/motogp/marc-marquez-se-avessi-un-figlio-lo-dissuaderei-da-fare-il-pilota.html",
+      "fonte": "GPOne",
+      "data": "2026-12-29T10:26:01.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-estrella.jpg?itok=72LjNC0b",
+      "sommario": "VIDEO - \"Il motociclismo comporta sofferenza e il mio cognome non lo aiuterebbe. La gara che scelgo? Jerez 2020, anche se è finita male. Il sogno? Provare tutte le MotoGP\""
+    },
+    {
+      "id": "2844e82fa2f5",
+      "serie": "motogp",
+      "titolo": "Vosse, con Marquez come con Valentino? \"Non so se mi divertirei allo stesso modo\"",
+      "link": "https://www.gpone.com/it/2026/12/29/motogp/vosse-con-marquez-come-con-valentino-non-so-se-mi-divertirei-allo-stesso-modo.html",
+      "fonte": "GPOne",
+      "data": "2026-12-29T09:31:51.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/rossi-vosse.jpeg?itok=grrrECYr",
+      "sommario": "Il team principal di WRT racconta un Rossi che a 47 anni va ancora a caccia di decimi con la BMW. \"Chi altri può avere queste stesse motivazioni, dopo una carriera come la sua?\""
+    },
+    {
+      "id": "69d5b621bc84",
+      "serie": "sbk",
+      "titolo": "Bautista: “Non so se guarderò ancora la Superbike: in America guiderò libero come voglio la Ducati”",
+      "link": "https://www.gpone.com/it/2026/12/29/wsbk/bautista-non-so-se-guardero-ancora-la-superbike-in-america-guidero-libero-come-voglio-la-ducati.html",
+      "fonte": "GPOne",
+      "data": "2026-12-29T07:43:44.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/bautista-estoril.jpg?itok=_F-pZowP",
+      "sommario": "L’INTERVISTA - “La Superbike non mi voleva più, l’unico modo era pagare. Rainey era gasato, Petrucci invece mi ha sorpreso: aveva paura a correre e adesso è in Brasile a lanciarsi nel vuoto”"
+    },
     {
       "id": "215ae38958db",
       "serie": "motogp",
@@ -3090,16 +3140,6 @@
       "data": "2026-12-08T12:43:22.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/miller.jpg?itok=pSzzBXhg",
       "sommario": "A Valencia Jack affila le armi in vista del gran debutto di domani in Superbike in sella alla Yamaha: per lui una R1 total black"
-    },
-    {
-      "id": "e15af2ac92be",
-      "serie": "sbk",
-      "titolo": "Franco Morbidelli, Jack Miller e Brad Binder al debutto in Superbike: primo test a Valencia con le moto 2027",
-      "link": "https://www.gpone.com/it/2026/12/08/wsbk/miller-morbidelli-e-binder-a-valencia-comincia-la-nuova-era-della-superbike.html",
-      "fonte": "GPOne",
-      "data": "2026-12-08T08:33:53.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/miller-morbidelli-binder.jpg?itok=zkILjWx9",
-      "sommario": "Primo assaggio della categoria per Jack, Franco e Brad nel test del 9-10 dicembre, tra gomme Michelin, freni carboceramici e benzina unica. Arenas debutta sulla Ducati di Go Eleven, Vierge su quella di Barni"
     }
   ]
 }
