@@ -335,6 +335,62 @@ async function aggiornaTest() {
   await scriviJson(DATI + 'test.json', out);
 }
 
+
+/* ---------- Schieramenti della prossima stagione da Wikipedia ---------- */
+// Prima che la stagione cominci leggo la tabella degli iscritti di «<anno> MotoGP/Formula One/Superbike World Championship»
+// e aggiorno le squadre in docs/data/inverno.json. Tengo le note scritte a mano; non tolgo squadre né piloti senza conferma.
+async function aggiornaSchieramenti() {
+  const inv = await leggiJson(DATI + 'inverno.json', null);
+  if (!inv?.anno) return;
+  if (ADESSO.getUTCFullYear() > inv.anno || (ADESSO.getUTCFullYear() === inv.anno && ADESSO.getUTCMonth() >= 2)) { log('schieramenti: stagione già iniziata, salto'); return; }
+  const piloti = (await leggiJson(DATI + 'piloti.json', { piloti: [] })).piloti;
+  const MIN = { motogp: 18, f1: 18, sbk: 14 };
+  const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)' };
+  const parola = t => L.pulisci(t).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 3 && !/^(team|racing|motogp|worldsbk|formula|official|factory|motorrad)$/.test(w));
+  const cognome = n => compN(String(n).split(' ').slice(-1)[0]);
+  const stesso = (a, b) => compN(a) === compN(b) || (cognome(a) === cognome(b) && compN(a)[0] === compN(b)[0]);
+  let cambiato = false;
+  for (const s of SERIE) {
+    const blocco = inv[s.id];
+    if (!blocco?.squadre) continue;
+    const titolo = `${inv.anno} ${PRINCIPALE[s.id]}`;
+    const r = await fetch(`https://en.wikipedia.org/api/rest_v1/page/html/${encodeURIComponent(titolo.replace(/ /g, '_'))}`, { headers: UA, signal: AbortSignal.timeout(30000) });
+    if (!r.ok) { log(`schieramenti ${s.nome}: pagina ${titolo} non trovata (${r.status})`); continue; }
+    const wiki = L.parseIscrittiWiki(await r.text());
+    const tot = wiki.reduce((n, x) => n + x.piloti.length, 0);
+    if (tot < MIN[s.id]) { log(`schieramenti ${s.nome}: solo ${tot} piloti letti, non tocco niente`); continue; }
+    const note = [];
+    for (const w of wiki) {
+      // i titolari: chi corre tutta la stagione (o «TBA»), al massimo due per squadra
+      const tit = w.piloti.filter(p => !p.round || /all|tba|tbc|^1\s*[–-]/i.test(p.round)).slice(0, 2);
+      if (!tit.length) continue;
+      let sq = blocco.squadre.find(x => x.piloti.some(p => tit.some(t => stesso(p.nome, t.nome))));
+      if (!sq) { const pw = parola(w.team); sq = blocco.squadre.find(x => parola(x.team).some(t => pw.includes(t)) && (!w.costruttore || L.pulisci(x.moto || '').includes(L.pulisci(w.costruttore).split(' ')[0]))); }
+      if (!sq) {
+        blocco.squadre.push({ team: w.team, moto: w.costruttore, piloti: tit.map(t => ({ nome: t.nome })) });
+        note.push(`nuova squadra ${w.team}`); continue;
+      }
+      const vecchi = sq.piloti.filter(p => !/da definire/i.test(p.nome));
+      const uguali = tit.length === vecchi.length && tit.every(t => vecchi.some(p => stesso(p.nome, t.nome)));
+      if (uguali || tit.length < vecchi.length) continue; // niente di nuovo, o la pagina è meno completa di noi
+      sq.piloti = tit.map(t => {
+        const gia = vecchi.find(p => stesso(p.nome, t.nome));
+        if (gia) return gia;
+        const prima = piloti.find(p => p.serie === s.id && stesso(`${p.nome} ${p.cognome}`, t.nome));
+        note.push(`${t.nome} in ${sq.team}`);
+        return prima ? { nome: t.nome, cambio: true } : { nome: t.nome };
+      });
+    }
+    if (note.length) {
+      cambiato = true;
+      blocco.aggiornato = ADESSO.toISOString().slice(0, 10);
+      blocco.auto = { data: blocco.aggiornato, fonte: `Wikipedia, ${titolo}`, cambi: note };
+      log(`schieramenti ${s.nome}: ${note.join(', ')}`);
+    } else log(`schieramenti ${s.nome}: nessun cambio (${tot} piloti letti)`);
+  }
+  if (cambiato) await scriviJson(DATI + 'inverno.json', inv);
+}
+
 /* ---------- Ordine d'arrivo di Sprint e Gara ---------- */
 async function aggiornaArrivi() {
   const vecchi = await leggiJson(DATI + 'arrivi.json', { arrivi: {} });
@@ -666,3 +722,4 @@ await aggiornaMappe();
 if (!FIXTURES) await tenta('dettagli gp', aggiornaDettagliGp);
 await tenta('calendari stagione', aggiornaCalendariIcs);
 if (!FIXTURES) await tenta('foto mezzi', aggiornaFotoMezzi);
+if (!FIXTURES) await tenta('schieramenti', aggiornaSchieramenti);

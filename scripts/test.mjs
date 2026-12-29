@@ -159,3 +159,16 @@ console.log('Notti ok');
   assert.equal(s.gare.piloti[1].gare[2][0], 'Ret');
   console.log('Gara per gara ok');
 }
+
+// iscritti della stagione da Wikipedia (rowspan su squadra e costruttore)
+{
+  const sq = L.parseIscrittiWiki(f('iscritti-wiki.html'));
+  assert.equal(sq.length, 5);
+  assert.equal(sq[0].team, 'Ducati Lenovo Team');
+  assert.deepEqual(sq[0].piloti.map(p => p.nome), ['Raúl Fernández', 'Pedro Acosta']);
+  assert.equal(sq[3].team, 'Trackhouse MotoGP Team');
+  assert.equal(sq[3].costruttore, 'Aprilia');
+  assert.deepEqual(sq[4].piloti.map(p => p.nome), ['Marco Bezzecchi', 'Francesco Bagnaia']);
+  assert.equal(sq[2].costruttore, 'Ducati');
+  console.log('Iscritti Wikipedia ok');
+}

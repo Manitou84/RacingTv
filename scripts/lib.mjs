@@ -754,3 +754,55 @@ export function creaIcsStagione(serie, nomeSerie, cal, nomiCircuiti = {}) {
     'END:VEVENT'].join('\r\n'));
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//RacingTv//IT', 'CALSCALE:GREGORIAN', `X-WR-CALNAME:${nomeSerie} ${cal.anno}`, 'X-WR-TIMEZONE:Europe/Rome', 'REFRESH-INTERVAL;VALUE=DURATION:P1D', ...ev, 'END:VCALENDAR'].join('\r\n') + '\r\n';
 }
+
+/* ---------- Iscritti della stagione da Wikipedia (squadre e piloti) ---------- */
+// Legge la tabella «Teams and riders» / «Entries» con rowspan e colspan espansi.
+// Restituisce [{ team, costruttore, piloti: [{ nome, round }] }] nell'ordine della pagina.
+function grigliaTabella(tab) {
+  tab = tab.replace(/\sdata-mw=(?:'[^']*'|"[^"]*")/g, '').replace(/\sabout="[^"]*"|\stypeof="[^"]*"/g, '');
+  const righe = (tab.match(/<tr[\s\S]*?<\/tr>/gi) || []).map(tr => tr.match(/<t[hd][^>]*>[\s\S]*?<\/t[hd]>/gi) || []);
+  const out = [], aperte = []; // aperte[col] = { cella, resta }
+  for (const celle of righe) {
+    const riga = []; let col = 0, i = 0;
+    while (i < celle.length || aperte.slice(col).some(x => x && x.resta > 0)) {
+      if (aperte[col] && aperte[col].resta > 0) { riga[col] = aperte[col].cella; aperte[col].resta--; col++; continue; }
+      if (i >= celle.length) { col++; if (col > 40) break; continue; }
+      const c = celle[i++];
+      const cs = +((c.match(/colspan="?(\d+)/i) || [])[1] || 1), rs = +((c.match(/rowspan="?(\d+)/i) || [])[1] || 1);
+      for (let k = 0; k < cs; k++) { riga[col] = c; if (rs > 1) aperte[col] = { cella: c, resta: rs - 1 }; col++; }
+    }
+    out.push(riga);
+  }
+  return out;
+}
+const cellaIscr = c => decodifica(htmlInTesto(c || '')).replace(/\[[^\]]*\]/g, '').replace(/\s+/g, ' ').trim();
+const linkIscr = c => {
+  const link = [...(c || '').matchAll(/<a[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)].find(m => !/File:|Image:/i.test(m[1]) && htmlInTesto(m[2]).trim());
+  return link ? decodifica(htmlInTesto(link[2])).replace(/\s+/g, ' ').trim() : cellaIscr(c);
+};
+export function parseIscrittiWiki(html) {
+  const tabelle = html.match(/<table[^>]*wikitable[\s\S]*?<\/table>/gi) || [];
+  for (const tab of tabelle) {
+    const g = grigliaTabella(tab);
+    const ih = g.findIndex(r => r.some(c => /^(rider|riders|driver|drivers|driver name)$/i.test(cellaIscr(c))));
+    if (ih < 0) continue;
+    const testata = g[ih].map(cellaIscr);
+    const cTeam = testata.findIndex(t => /^(team|entrant|team name)$/i.test(t));
+    const cPil = testata.findIndex(t => /^(rider|riders|driver|drivers|driver name)$/i.test(t));
+    const cCos = testata.findIndex(t => /^(constructor|manufacturer)$/i.test(t));
+    const cRound = testata.findIndex(t => /^rounds?$/i.test(t));
+    if (cTeam < 0 || cPil < 0) continue;
+    const squadre = [];
+    for (const r of g.slice(ih + 1)) {
+      if (!r[cTeam] || !r[cPil] || r[cTeam] === g[ih][cTeam]) continue;
+      const team = cellaIscr(r[cTeam]).replace(/^[A-Z]{3}\s+/, ''); // tolgo la sigla della nazione
+      const nome = linkIscr(r[cPil]);
+      if (!team || !nome || /^(tba|tbc|tbd|to be announced)$/i.test(nome)) continue;
+      let s = squadre.find(x => x.team === team);
+      if (!s) squadre.push(s = { team, costruttore: cCos >= 0 ? cellaIscr(r[cCos]) : '', piloti: [] });
+      if (!s.piloti.some(p => p.nome === nome)) s.piloti.push({ nome: nome.slice(0, 50), round: cRound >= 0 ? cellaIscr(r[cRound]) : '' });
+    }
+    if (squadre.reduce((n, s) => n + s.piloti.length, 0) >= 10) return squadre;
+  }
+  return [];
+}
