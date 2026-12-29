@@ -2,8 +2,8 @@
   "_istruzioni": "Schieramenti e novità della prossima stagione. Scritto a mano: aggiorna qui quando arrivano gli annunci. 'provenienza' serve solo per chi arriva da un altro campionato; i cambi di squadra dentro la stessa serie l'app li trova da sola confrontando con piloti.json. 'cambio': true segna chi cambia squadra nella stessa serie (l'app mostra da quale squadra arriva).",
   "anno": 2027,
   "motogp": {
-    "aggiornato": "2026-12-04",
-    "fonte": "motogp.com, griglia 2027 (aggiornata al 20 ottobre 2026) e notizie dopo il ritiro di Marc Márquez",
+    "aggiornato": "2026-12-29",
+    "fonte": "motogp.com e annunci delle squadre: Raúl Fernández in Ducati (17 dicembre), Manuel González in Trackhouse (23 dicembre); griglia 2027 completa",
     "squadre": [
       {
         "team": "Ducati Lenovo Team",
@@ -14,8 +14,8 @@
             "cambio": true
           },
           {
-            "nome": "Da definire",
-            "nota": "Dopo il ritiro di Marc Márquez: in corsa Aldeguer e Bulega"
+            "nome": "Raúl Fernández",
+            "cambio": true
           }
         ]
       },
@@ -108,7 +108,8 @@
         "moto": "Aprilia",
         "piloti": [
           {
-            "nome": "Raúl Fernández"
+            "nome": "Manuel González",
+            "provenienza": "dalla Moto2 (campione 2026)"
           },
           {
             "nome": "Enea Bastianini",
@@ -200,8 +201,8 @@
     ]
   },
   "f1": {
-    "aggiornato": "2026-12-04",
-    "fonte": "formula1.com, schieramenti 2027 completi (26 novembre 2026)",
+    "aggiornato": "2026-12-29",
+    "fonte": "formula1.com, schieramenti 2027 completi (nessun cambio dopo il 26 novembre 2026)",
     "squadre": [
       {
         "team": "Mercedes",
@@ -365,8 +366,8 @@
     ]
   },
   "sbk": {
-    "aggiornato": "2026-12-04",
-    "fonte": "crash.net, schieramento WorldSBK 2027 (9 novembre 2026)",
+    "aggiornato": "2026-12-29",
+    "fonte": "worldsbk.com, entry list ufficiale 2027 (7 dicembre 2026)",
     "squadre": [
       {
         "team": "Aruba.it Ducati",
@@ -395,7 +396,7 @@
         ]
       },
       {
-        "team": "Pata Maxus Yamaha",
+        "team": "Yamaha WorldSBK Official Team",
         "moto": "Yamaha",
         "piloti": [
           {
@@ -421,7 +422,7 @@
         ]
       },
       {
-        "team": "bimota",
+        "team": "bimota by Kawasaki",
         "moto": "bimota",
         "piloti": [
           {
@@ -505,7 +506,7 @@
         ]
       },
       {
-        "team": "Goeleven Ducati",
+        "team": "Team Pata Go Eleven Ducati",
         "moto": "Ducati",
         "piloti": [
           {
