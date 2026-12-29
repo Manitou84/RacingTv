@@ -307,10 +307,10 @@
         "moto": "Williams Mercedes",
         "piloti": [
           {
-            "nome": "Carlos Sainz"
+            "nome": "Alexander Albon"
           },
           {
-            "nome": "Alexander Albon"
+            "nome": "Carlos Sainz Jr."
           }
         ]
       },
@@ -335,6 +335,15 @@
           },
           {
             "nome": "Valtteri Bottas"
+          }
+        ]
+      },
+      {
+        "team": "Source:",
+        "moto": "Source:",
+        "piloti": [
+          {
+            "nome": "[31]"
           }
         ]
       }
@@ -363,7 +372,15 @@
         "titolo": "Regole tecniche",
         "testo": "Secondo anno delle monoposto e dei motori introdotti nel 2026: niente rivoluzioni, si lavora sull'evoluzione."
       }
-    ]
+    ],
+    "auto": {
+      "data": "2026-12-29",
+      "fonte": "Wikipedia, 2027 Formula One World Championship",
+      "cambi": [
+        "Carlos Sainz Jr. in Williams",
+        "nuova squadra Source:"
+      ]
+    }
   },
   "sbk": {
     "aggiornato": "2026-12-29",
