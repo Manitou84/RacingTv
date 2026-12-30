@@ -348,21 +348,22 @@ async function aggiornaFotoPiloti() {
   const leggende = ['motogp', 'f1', 'sbk'].flatMap(s => (hof[s] || []).map(h => ({ id: h.id, nome: String(h.nome).replace(/«.*?»/g, '').trim(), cognome: h.cognome, serie: s })));
   const giorni = d => (ADESSO - new Date(d)) / 864e5;
   const sport = { motogp: 'motorcycle racer', sbk: 'motorcycle racer', f1: 'racing driver' };
-  const cerca = async (lingua, q, cognome) => {
+  const cerca = async (lingua, q, cognome, nome) => {
     await new Promise(r => setTimeout(r, 250));
     const r = await fetch(`https://${lingua}.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrlimit=5&gsrsearch=${encodeURIComponent(q)}&prop=pageimages&piprop=thumbnail&pithumbsize=600`, { headers: UA, signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw new Error(`${lingua} ${r.status}`);
     const pagine = Object.values((await r.json())?.query?.pages || {}).sort((a, b) => a.index - b.index);
-    const c = compN(cognome);
-    return pagine.find(p => compN(p.title).includes(c) && p.thumbnail?.source) || null;
+    // il titolo deve avere cognome e nome (Marc ≠ Álex Márquez)
+    const c = compN(cognome), n = compN(String(nome).split(/\s+/)[0]);
+    return pagine.find(p => { const t = compN(p.title.replace(/\(.*\)/, '')); return t.includes(c) && t.includes(n) && p.thumbnail?.source; }) || null;
   };
   let lette = 0;
   for (const p of [...piloti, ...leggende]) {
     const v = out.foto[p.id];
     if (v && giorni(v.letta) < (v.url ? 60 : 5)) continue;
-    if (lette++ >= 50) break;
+    if (lette++ >= 180) break;
     try {
-      const pg = await cerca('en', `${p.nome} ${p.cognome} ${sport[p.serie]}`, p.cognome) || await cerca('it', `${p.nome} ${p.cognome}`, p.cognome);
+      const pg = await cerca('en', `${p.nome} ${p.cognome} ${sport[p.serie]}`, p.cognome, p.nome) || await cerca('it', `${p.nome} ${p.cognome}`, p.cognome, p.nome);
       out.foto[p.id] = pg ? { url: pg.thumbnail.source, pagina: pg.title, letta: ADESSO.toISOString() } : { letta: ADESSO.toISOString(), nessuna: true };
     } catch (e) { if (!v) out.foto[p.id] = { letta: ADESSO.toISOString(), nessuna: true, errore: String(e.message || e) }; }
   }
