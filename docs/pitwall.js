@@ -738,7 +738,7 @@ document.addEventListener('click', e => {
   if (d.pitwall !== undefined) return apriPitwall();
   if (d.pwChiudi !== undefined) return chiudiPitwall();
   if (d.pwVai) { chiudiPitwall(); return mostra(d.pwVai); }
-  if (d.pwHof !== undefined) { chiudiPitwall(); stato.pilotiVista = 'hof'; return mostra('piloti'); }
+  if (d.pwHof !== undefined) { chiudiPitwall(); stato.aperto = null; return mostra('hof'); }
   if (d.pwImpostazioni !== undefined) { chiudiPitwall(); return $('#apriImpostazioni').click(); }
   if (d.pwRiepilogo !== undefined) { chiudiPitwall(); return apriRiepilogo(); }
   if (d.pwQuiz !== undefined) { chiudiPitwall(); return apriQuiz(); }

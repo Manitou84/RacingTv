@@ -20,12 +20,12 @@ const eGara = nome => /^Gara( [12])?$/.test(nome);
 const eSprint = nome => nome === 'Sprint' || nome === 'Superpole Race';
 const eQualifica = nome => /^Qualifiche/.test(nome) || nome === 'Superpole';
 const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
-const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage'];
+const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 51;
+const VERSIONE_APP = 52;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
-const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall' };
+const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall' };
 
 /* ---------- Memoria locale (può mancare: l'app funziona lo stesso) ---------- */
 const memoria = {
@@ -559,9 +559,17 @@ const titoliRegina = h => h.titoli.filter(t => /^(500cc|MotoGP|Formula 1|Superbi
 const inizioCarriera = h => parseInt(String(h.anni || '').match(/\d{4}/)?.[0]) || 9999;
 function disegnaHof() {
   const serie = stato.serie;
-  const elenco = [...(D.hof?.[serie] || [])].sort((a, b) => inizioCarriera(a) - inizioCarriera(b) || totTitoli(b) - totTitoli(a));
-  if (!elenco.length) return '<div class="vuoto"><strong>Hall of Fame non disponibile</strong>I dati arrivano con il prossimo aggiornamento.</div>';
-  let html = '<ol class="hof-linea">', decennio = null;
+  const tutti = D.hof?.[serie] || [];
+  if (!tutti.length) return '<div class="vuoto"><strong>Hall of Fame non disponibile</strong>I dati arrivano con il prossimo aggiornamento.</div>';
+  // filtro «Solo Legend» dove ci sono le Legend (oggi solo la MotoGP)
+  const conLegend = tutti.some(h => h.legend);
+  if (!conLegend) stato.hofFiltro = 'tutti';
+  const soloLegend = stato.hofFiltro === 'legend';
+  // prima i più recenti
+  const elenco = tutti.filter(h => !soloLegend || h.legend).sort((a, b) => inizioCarriera(b) - inizioCarriera(a) || totTitoli(b) - totTitoli(a));
+  let html = conLegend ? `<div class="commuta" role="group" aria-label="Filtra"><button type="button" data-hof-filtro="tutti" aria-pressed="${!soloLegend}">Tutti</button><button type="button" data-hof-filtro="legend" aria-pressed="${soloLegend}">Solo Legend</button></div>` : '';
+  html += '<ol class="hof-linea">';
+  let decennio = null;
   for (const h of elenco) {
     const d = Math.floor(inizioCarriera(h) / 10) * 10;
     if (d !== decennio) { decennio = d; html += `<li class="hof-decennio"><span>Anni ’${String(d).slice(2)}</span></li>`; }
@@ -1136,10 +1144,7 @@ function disegnaPiloti() {
   const preferiti = tutti.filter(p => stato.preferiti.has(p.id));
   // raggruppo per squadra, nell'ordine della classifica squadre quando c'è
   const squadre = [...new Set(tutti.map(p => p.team))];
-  let html = commutaPaddock() + `<div class="commuta" role="group" aria-label="Quali piloti">
-    <button type="button" data-pvista="attivi" aria-pressed="${stato.pilotiVista === 'attivi'}">In attività</button>
-    <button type="button" data-pvista="hof" aria-pressed="${stato.pilotiVista === 'hof'}">Hall of Fame</button></div>`;
-  if (stato.pilotiVista === 'hof') { el.innerHTML = html + disegnaHof(); return; }
+  let html = commutaPaddock();
   if (preferiti.length) html += `<h2 class="sezione-titolo">I tuoi piloti</h2><ul class="lista-notizie">${preferiti.map(rigaPilota).join('')}</ul>`;
   else html += `<p class="nota">Tocca la stella per seguire un pilota: le sue notizie finiscono nel filtro «I miei piloti».</p>`;
   for (const t of squadre) {
@@ -1379,7 +1384,7 @@ function cambiaSerie(serie) {
 }
 
 /* ---------- Navigazione ed eventi ---------- */
-const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage' };
+const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage', hof: 'Hall of Fame' };
 // Paddock: classifiche e piloti nella stessa scheda, con un selettore in cima
 const commutaPaddock = () => `<div class="commuta paddock-commuta" role="group" aria-label="Paddock">
   <button type="button" data-vai="classifiche" aria-pressed="${stato.vista === 'classifiche'}">Classifiche</button>
@@ -1418,7 +1423,7 @@ function disegna() {
     const w = weekendCorrente();
     $('#dateGp').textContent = stato.tutti && stato.vista === 'notizie' ? LUNGO.tutti : SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
     ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest,
-      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage() })[stato.vista]();
+      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage(), hof: () => { $('#vista-hof').innerHTML = disegnaHof(); } })[stato.vista]();
   }
   aggiornaBadge();
 }
