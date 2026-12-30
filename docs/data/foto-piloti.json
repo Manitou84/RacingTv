@@ -1,0 +1,255 @@
+{
+  "aggiornato": "2026-12-30T08:12:55.972Z",
+  "foto": {
+    "martin": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Jorge_Martin_at_the_2026_Spanish_Grand_Prix.jpg/960px-Jorge_Martin_at_the_2026_Spanish_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Jorge Martín",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "marc-marquez": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Alex_Marquez_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Álex Márquez",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "bezzecchi": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Marco_Bezzecchi_at_the_2025_Malaysian_motorcycle_Grand_Prix.jpg/960px-Marco_Bezzecchi_at_the_2025_Malaysian_motorcycle_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Marco Bezzecchi",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "ogura": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ai_Ogura_at_the_2026_Spanish_Grand_Prix_%28cropped%29.jpg/960px-Ai_Ogura_at_the_2026_Spanish_Grand_Prix_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Ai Ogura",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "acosta": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pedro_Acosta_at_the_2025_Italian_motorcycle_Grand_Prix.jpg/960px-Pedro_Acosta_at_the_2025_Italian_motorcycle_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Pedro Acosta",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "di-giannantonio": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Fabio_Di_Giannantonio_at_the_2025_Malaysian_motorcycle_Grand_Prix.jpg/960px-Fabio_Di_Giannantonio_at_the_2025_Malaysian_motorcycle_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Fabio Di Giannantonio",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "raul-fernandez": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Raul_Fernandez_at_the_2025_Malaysian_motorcycle_Grand_Prix.jpg/960px-Raul_Fernandez_at_the_2025_Malaysian_motorcycle_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Raúl Fernández (motorcyclist)",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "alex-marquez": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Alex_Marquez_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Álex Márquez",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "bagnaia": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pecco_Bagnaia_at_the_2026_Spanish_Grand_Prix.jpg/960px-Pecco_Bagnaia_at_the_2026_Spanish_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Francesco Bagnaia",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "aldeguer": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fermin_Aldeguer_at_the_2026_Spanish_Grand_Prix.jpg/960px-Fermin_Aldeguer_at_the_2026_Spanish_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Fermín Aldeguer",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "bastianini": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Enea_Bastianini_at_the_2026_Spanish_Grand_Prix.jpg/960px-Enea_Bastianini_at_the_2026_Spanish_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Enea Bastianini",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "marini": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Luca_Marini_at_the_2025_Malaysian_Grand_Prix.jpg/960px-Luca_Marini_at_the_2025_Malaysian_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Luca Marini",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "binder": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Brad_Binder_at_the_2023_Japanese_motorcycle_Grand_Prix.jpg/960px-Brad_Binder_at_the_2023_Japanese_motorcycle_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Brad Binder",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "moreira": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Diogo_Moreira_at_the_2025_Italian_motorcycle_Grand_Prix_%28cropped%29.jpg/960px-Diogo_Moreira_at_the_2025_Italian_motorcycle_Grand_Prix_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Diogo Moreira",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "quartararo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fabio_Quartararo_at_the_2026_German_motorcycle_Grand_Prix_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Fabio Quartararo",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "morbidelli": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Franco_Morbidelli_at_the_2025_Malaysian_Grand_Prix.jpg/960px-Franco_Morbidelli_at_the_2025_Malaysian_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Franco Morbidelli",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "zarco": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Johann_Zarco_at_the_2025_Malaysian_Grand_Prix.jpg/960px-Johann_Zarco_at_the_2025_Malaysian_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Johann Zarco",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "mir": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Joan_Mir_at_the_2025_Malaysian_Grand_Prix.jpg/960px-Joan_Mir_at_the_2025_Malaysian_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Joan Mir",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "miller": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Jack_Miller_at_the_2025_Malaysian_Grand_Prix.jpg/960px-Jack_Miller_at_the_2025_Malaysian_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Jack Miller (motorcyclist)",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "rins": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Alex_Rins_at_the_2023_Japanese_motorcycle_Grand_Prix.jpg/960px-Alex_Rins_at_the_2023_Japanese_motorcycle_Grand_Prix.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Álex Rins",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "razgatlioglu": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Toprak_Razgatl%C4%B1o%C4%9Flu_at_the_2026_German_motorcycle_Grand_Prix_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Toprak Razgatlıoğlu",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "vinales": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Maverick_Vi%C3%B1ales_at_the_2025_Italian_motorcycle_Grand_Prix_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Maverick Viñales",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-norris": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg/960px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Lando Norris",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-piastri": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg/960px-2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Oscar Piastri",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-leclerc": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg/960px-Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Charles Leclerc",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-hamilton": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/GP3R_RX_2017-103_%2835809220293%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Nicolas Hamilton",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-russell": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg/960px-KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "George Russell (racing driver)",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-antonelli": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg/960px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Kimi Antonelli",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-verstappen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Jos_Verstappen%2C_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Jos Verstappen",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-hadjar": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg/960px-Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Isack Hadjar",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-lawson": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg/960px-Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Liam Lawson",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-lindblad": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Arvid_Lindblad_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7869%29_%28cropped%29.jpg/960px-Arvid_Lindblad_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7869%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Arvid Lindblad",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-alonso": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Alonso-68_%2824710447098%29.jpg/960px-Alonso-68_%2824710447098%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Fernando Alonso",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-stroll": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_%28cropped%29.jpg/960px-2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Lance Stroll",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-albon": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg/960px-Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Alex Albon",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-sainz": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Carlos_Sainz_2014_Dakar.jpg/960px-Carlos_Sainz_2014_Dakar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Carlos Sainz Sr.",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-hulkenberg": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2019_Formula_One_tests_Barcelona%2C_Hulkenberg_%2840287128313%29.jpg/960px-2019_Formula_One_tests_Barcelona%2C_Hulkenberg_%2840287128313%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Nico Hülkenberg",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-bortoleto": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg/960px-Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Gabriel Bortoleto",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-gasly": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2022_French_Grand_Prix_%2852279065728%29_%28cropped%29.png/960px-2022_French_Grand_Prix_%2852279065728%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Pierre Gasly",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-colapinto": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg/960px-Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Franco Colapinto",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-ocon": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg/960px-Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Esteban Ocon",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-bearman": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg/960px-2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Oliver Bearman",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-perez": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sergio_P%C3%A9rez_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Sergio Pérez",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "f1-bottas": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Valtteri_Bottas_at_the_2026_Adelaide_Motorsport_Festival_%28028A7556%29.jpg/960px-Valtteri_Bottas_at_the_2026_Adelaide_Motorsport_Festival_%28028A7556%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Valtteri Bottas",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "sbk-bulega": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nicolo_Bulega_2024.jpg/960px-Nicolo_Bulega_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Nicolò Bulega",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "sbk-lecuona": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Iker_Lecuona_2023_%28cropped%29.jpg/960px-Iker_Lecuona_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Iker Lecuona",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "sbk-montella": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Speed_Up_foto_di_squadra_Yari_Montella_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "pagina": "Yari Montella",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "sbk-bautista": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Alvaro_Bautista%2C_2022.jpg/960px-Alvaro_Bautista%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Álvaro Bautista",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "sbk-sam-lowes": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sam_Lowes.jpg/960px-Sam_Lowes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Sam Lowes",
+      "letta": "2026-12-30T08:12:55.972Z"
+    },
+    "sbk-alex-lowes": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2024_WSBK_Donington_-_Alex_Lowes.jpg/960px-2024_WSBK_Donington_-_Alex_Lowes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "pagina": "Alex Lowes",
+      "letta": "2026-12-30T08:12:55.972Z"
+    }
+  }
+}

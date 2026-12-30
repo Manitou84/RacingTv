@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2026-12-30T01:07:34.110Z",
+  "aggiornato": "2026-12-30T08:12:55.972Z",
   "articoli": [
+    {
+      "id": "072387d8d5eb",
+      "serie": "motogp",
+      "titolo": "Diogo Moreira come Pecco Bagnaia, ma Honda sarà indulgente come Ducati?",
+      "link": "https://www.gpone.com/it/2026/12/30/motogp/diogo-moreira-come-pecco-bagnaia-ma-honda-sara-indulgente-come-ducati.html",
+      "fonte": "GPOne",
+      "data": "2026-12-30T07:50:48.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/moreira-valencia.jpg?itok=_FQa-b4R",
+      "sommario": "Secondo El País, Honda ed Estrella Galicia valutano provvedimenti disciplinari dopo l’incidente del brasiliano. Nel 2022 Pecco superò di oltre tre volte il limite alcolemico consentito, senza subire conseguenze sportive"
+    },
     {
       "id": "fab9134d635c",
       "serie": "f1",
@@ -3080,16 +3090,6 @@
       "data": "2026-12-09T10:00:00Z",
       "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/09/144457435-8b015387-860d-4106-a0f1-a8987f52b5db.jpg",
       "sommario": "Lo storico ingegnere di pista rivela quel ha detto a Max prima del via e valuta la vittoria di Abu Dhabi come una delle migliori in assoluto "
-    },
-    {
-      "id": "60024b394c74",
-      "serie": "sbk",
-      "titolo": "LIVE Test Superbike Valencia: la diretta minuto per minuto",
-      "link": "https://www.gpone.com/it/2026/12/09/wsbk/live-test-superbike-valencia-la-diretta-minuto-per-minuto.html",
-      "fonte": "GPOne",
-      "data": "2026-12-09T06:49:31.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/live-fp1-sbk-donington-92.jpg?itok=nm-od4w2",
-      "sommario": "È già 2027 a Valencia: Morbidelli debutta sulla Ducati, V4 Miller sulla Yamaha e Binder sulla BMW. Prima volta con la Panigale anche per Vierge e Arenas in una due giorni che ci darà le prime risposte"
     }
   ]
 }
