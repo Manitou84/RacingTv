@@ -791,6 +791,7 @@ export function parseIscrittiWiki(html) {
     const cPil = testata.findIndex(t => /^(rider|riders|driver|drivers|driver name)$/i.test(t));
     const cCos = testata.findIndex(t => /^(constructor|manufacturer)$/i.test(t));
     const cRound = testata.findIndex(t => /^rounds?$/i.test(t));
+    const cNum = testata.findIndex(t => /^(no\.?|number|car no\.?)$/i.test(t));
     if (cTeam < 0 || cPil < 0) continue;
     const squadre = [];
     for (const r of g.slice(ih + 1)) {
@@ -800,13 +801,14 @@ export function parseIscrittiWiki(html) {
       const link = [...r[cPil].matchAll(/<a[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)].filter(m => !/File:|Image:|cite_note|#/i.test(m[1]) && htmlInTesto(m[2]).trim()).map(m => decodifica(htmlInTesto(m[2])).replace(/\s+/g, ' ').trim());
       const nomi = link.length ? link : [linkIscr(r[cPil])];
       const round = cRound >= 0 ? (r[cRound] || '').split(/<br\s*\/?>/i).map(cellaIscr) : [];
+      const numeri = cNum >= 0 ? (r[cNum] || '').split(/<br\s*\/?>/i).map(x => parseInt(cellaIscr(x))) : [];
       if (!team || /^(source|sources|notes?|references?)\b/i.test(team)) continue;
       let s = squadre.find(x => x.team === team);
       nomi.forEach((nome, k) => {
         nome = (nome || '').replace(/,?\s+(jr|sr)\.?$/i, '').trim();
         if (!nome || !/\p{L}{2,}/u.test(nome) || /^\[|^(tba|tbc|tbd|to be announced)$/i.test(nome)) return;
         if (!s) squadre.push(s = { team, costruttore: cCos >= 0 ? cellaIscr(r[cCos]) : '', piloti: [] });
-        if (!s.piloti.some(p => p.nome === nome)) s.piloti.push({ nome: nome.slice(0, 50), round: round[k] ?? round[0] ?? '' });
+        if (!s.piloti.some(p => p.nome === nome)) s.piloti.push({ nome: nome.slice(0, 50), round: round[k] ?? round[0] ?? '', numero: Number.isFinite(numeri[k]) ? numeri[k] : (numeri.length === 1 && Number.isFinite(numeri[0]) ? numeri[0] : null) });
       });
     }
     if (squadre.reduce((n, s) => n + s.piloti.length, 0) >= 10) return squadre;

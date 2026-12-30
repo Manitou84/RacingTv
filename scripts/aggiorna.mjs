@@ -336,6 +336,64 @@ async function aggiornaTest() {
 }
 
 
+
+/* ---------- Foto dei piloti e delle leggende (Wikipedia, solo immagini libere) ---------- */
+// docs/data/foto-piloti.json: id → { url, pagina }. Le mancanti si riprovano dopo 5 giorni, le trovate si rileggono ogni 60.
+async function aggiornaFotoPiloti() {
+  const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)' };
+  const vecchie = await leggiJson(DATI + 'foto-piloti.json', {});
+  const out = { aggiornato: ADESSO.toISOString(), foto: { ...(vecchie.foto || {}) } };
+  const piloti = (await leggiJson(DATI + 'piloti.json', { piloti: [] })).piloti.map(p => ({ id: p.id, nome: p.nome, cognome: p.cognome, serie: p.serie }));
+  const hof = await leggiJson(DATI + 'hall-of-fame.json', {});
+  const leggende = ['motogp', 'f1', 'sbk'].flatMap(s => (hof[s] || []).map(h => ({ id: h.id, nome: String(h.nome).replace(/«.*?»/g, '').trim(), cognome: h.cognome, serie: s })));
+  const giorni = d => (ADESSO - new Date(d)) / 864e5;
+  const sport = { motogp: 'motorcycle racer', sbk: 'motorcycle racer', f1: 'racing driver' };
+  const cerca = async (lingua, q, cognome) => {
+    await new Promise(r => setTimeout(r, 250));
+    const r = await fetch(`https://${lingua}.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrlimit=5&gsrsearch=${encodeURIComponent(q)}&prop=pageimages&piprop=thumbnail&pithumbsize=600`, { headers: UA, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(`${lingua} ${r.status}`);
+    const pagine = Object.values((await r.json())?.query?.pages || {}).sort((a, b) => a.index - b.index);
+    const c = compN(cognome);
+    return pagine.find(p => compN(p.title).includes(c) && p.thumbnail?.source) || null;
+  };
+  let lette = 0;
+  for (const p of [...piloti, ...leggende]) {
+    const v = out.foto[p.id];
+    if (v && giorni(v.letta) < (v.url ? 60 : 5)) continue;
+    if (lette++ >= 50) break;
+    try {
+      const pg = await cerca('en', `${p.nome} ${p.cognome} ${sport[p.serie]}`, p.cognome) || await cerca('it', `${p.nome} ${p.cognome}`, p.cognome);
+      out.foto[p.id] = pg ? { url: pg.thumbnail.source, pagina: pg.title, letta: ADESSO.toISOString() } : { letta: ADESSO.toISOString(), nessuna: true };
+    } catch (e) { if (!v) out.foto[p.id] = { letta: ADESSO.toISOString(), nessuna: true, errore: String(e.message || e) }; }
+  }
+  const n = Object.values(out.foto).filter(x => x.url).length;
+  log(`foto piloti: ${n} trovate su ${piloti.length + leggende.length}, lette ${lette}`);
+  await scriviJson(DATI + 'foto-piloti.json', out);
+}
+
+/* ---------- Numeri di gara che mancano in piloti.json (dalla tabella iscritti della stagione) ---------- */
+async function completaNumeri() {
+  const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)' };
+  const file = await leggiJson(DATI + 'piloti.json', null);
+  if (!file?.piloti) return;
+  const cal = await leggiJson(DATI + 'calendario.json', {});
+  let cambiati = [];
+  for (const s of SERIE) {
+    const senza = file.piloti.filter(p => p.serie === s.id && !p.numero);
+    if (!senza.length) continue;
+    const anno = +(cal[s.id]?.gare?.[0]?.data || '').slice(0, 4) || ADESSO.getUTCFullYear();
+    const titolo = `${anno} ${PRINCIPALE[s.id]}`;
+    const r = await fetch(`https://en.wikipedia.org/api/rest_v1/page/html/${encodeURIComponent(titolo.replace(/ /g, '_'))}`, { headers: UA, signal: AbortSignal.timeout(30000) });
+    if (!r.ok) continue;
+    const wiki = L.parseIscrittiWiki(await r.text()).flatMap(x => x.piloti);
+    for (const p of senza) {
+      const w = wiki.find(x => x.numero && compN(x.nome.split(' ').slice(-1)[0]) === compN(p.cognome.split(' ').slice(-1)[0]) && compN(x.nome)[0] === compN(p.nome)[0]);
+      if (w) { p.numero = w.numero; cambiati.push(`${p.cognome} #${w.numero}`); }
+    }
+  }
+  if (cambiati.length) { log('numeri piloti: ' + cambiati.join(', ')); await scriviJson(DATI + 'piloti.json', file); }
+}
+
 /* ---------- Schieramenti della prossima stagione da Wikipedia ---------- */
 // Prima che la stagione cominci leggo la tabella degli iscritti di «<anno> MotoGP/Formula One/Superbike World Championship»
 // e aggiorno le squadre in docs/data/inverno.json. Tengo le note scritte a mano; non tolgo squadre né piloti senza conferma.
@@ -725,3 +783,5 @@ if (!FIXTURES) await tenta('dettagli gp', aggiornaDettagliGp);
 await tenta('calendari stagione', aggiornaCalendariIcs);
 if (!FIXTURES) await tenta('foto mezzi', aggiornaFotoMezzi);
 if (!FIXTURES) await tenta('schieramenti', aggiornaSchieramenti);
+if (!FIXTURES) await tenta('numeri piloti', completaNumeri);
+if (!FIXTURES) await tenta('foto piloti', aggiornaFotoPiloti);

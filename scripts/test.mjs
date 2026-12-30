@@ -166,6 +166,7 @@ console.log('Notti ok');
   assert.equal(sq.length, 5);
   assert.equal(sq[0].team, 'Ducati Lenovo Team');
   assert.deepEqual(sq[0].piloti.map(p => p.nome), ['Raúl Fernández', 'Pedro Acosta']);
+  assert.deepEqual(sq[0].piloti.map(p => p.numero), [25, 37]);
   assert.equal(sq[3].team, 'Trackhouse MotoGP Team');
   assert.equal(sq[3].costruttore, 'Aprilia');
   assert.deepEqual(sq[4].piloti.map(p => p.nome), ['Marco Bezzecchi', 'Francesco Bagnaia']);
@@ -177,6 +178,7 @@ console.log('Notti ok');
   const html = f('iscritti-wiki.html').split('<h2>Entries</h2>')[1].replace('</tbody>', Array.from({ length: 5 }, (_, i) => `<tr><td>Team ${i}</td><td>X</td><td>Y</td><td>Z</td><td>1<br>2</td><td><a href="./A${i}">Alfa${i} A</a><br><a href="./B${i}">Beta${i} B</a></td><td>TBA<br>TBA</td></tr>`).join('') + '</tbody>');
   const sq = L.parseIscrittiWiki(html);
   assert.deepEqual(sq[0].piloti.map(p => p.nome), ['Charles Leclerc', 'Lewis Hamilton']);
+  assert.deepEqual(sq[0].piloti.map(p => p.numero), [16, 44]);
   assert.equal(sq.length, 6);
   console.log('Iscritti F1 ok');
 }

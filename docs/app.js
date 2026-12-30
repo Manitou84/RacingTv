@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 49;
+const VERSIONE_APP = 50;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall' };
 
@@ -103,12 +103,13 @@ async function carica(nome) {
   return r.json();
 }
 async function caricaTutto() {
-  const [p, n, pi, c, ca, ri, ci, gr, te, ma, hf, ar, st, cia, gpd, sg, inv, gar, fm] = await Promise.allSettled(['palinsesto', 'notizie', 'piloti', 'classifica', 'calendario', 'risultati', 'circuiti', 'griglie', 'test', 'mappe', 'hall-of-fame', 'arrivi', 'storico', 'circuiti-auto', 'gp-dettagli', 'stagione', 'inverno', 'garage', 'foto-mezzi'].map(carica));
+  const [p, n, pi, c, ca, ri, ci, gr, te, ma, hf, ar, st, cia, gpd, sg, inv, gar, fm, fp] = await Promise.allSettled(['palinsesto', 'notizie', 'piloti', 'classifica', 'calendario', 'risultati', 'circuiti', 'griglie', 'test', 'mappe', 'hall-of-fame', 'arrivi', 'storico', 'circuiti-auto', 'gp-dettagli', 'stagione', 'inverno', 'garage', 'foto-mezzi', 'foto-piloti'].map(carica));
   if (gpd.status === 'fulfilled') D.gpDettagli = gpd.value;
   if (sg.status === 'fulfilled') D.stagione = sg.value;
   if (inv.status === 'fulfilled') D.inverno = inv.value;
   if (gar.status === 'fulfilled') D.garage = gar.value;
   if (fm.status === 'fulfilled') D.fotoMezzi = fm.value;
+  if (fp.status === 'fulfilled') D.fotoPiloti = fp.value.foto || {};
 
   if (st.status === 'fulfilled') D.storico = st.value.piloti || {};
   if (hf.status === 'fulfilled') D.hof = hf.value;
@@ -1218,15 +1219,20 @@ function stagioneFinita(serie) {
 }
 const fotoInCorso = {};
 function fotoPilota(p) {
+  // prima la foto preparata dal server (Wikipedia, immagini libere), poi la ricerca dal telefono
+  const pronta = D.fotoPiloti?.[p.id]?.url;
+  if (pronta) return pronta;
   const chiave = 'foto-' + p.id;
   const salvata = memoria.get(chiave, undefined);
-  if (salvata !== undefined) return salvata;
+  // una ricerca andata a vuoto si riprova dopo 3 giorni (prima restava vuota per sempre)
+  if (salvata && typeof salvata === 'object') { if (Date.now() - salvata.t < 3 * 864e5) return null; }
+  else if (salvata) return salvata;
   if (!fotoInCorso[p.id]) {
     const cerca = `${p.nome} ${p.cognome} ${p.serie === 'f1' ? 'pilota Formula 1' : 'pilota motociclistico'}`;
     fotoInCorso[p.id] = fetch(`https://it.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&prop=pageimages&piprop=thumbnail&pithumbsize=900&gsrsearch=${encodeURIComponent(cerca)}`)
       .then(r => r.json()).then(j => {
         const pagina = Object.values(j?.query?.pages || {})[0];
-        memoria.set(chiave, pagina?.thumbnail?.source || null);
+        memoria.set(chiave, pagina?.thumbnail?.source || { vuota: true, t: Date.now() });
         disegna();
       }).catch(() => {});
   }
@@ -1499,7 +1505,19 @@ async function controllaVersione() {
     } else b.hidden = true;
   } catch { /* senza rete riprovo la prossima volta */ }
 }
+// «Forza aggiornamento»: svuoto le copie salvate sul telefono (dati, foto non trovate) e ricarico tutto dalla rete
+async function forzaAggiornamento(b) {
+  b.disabled = true; b.textContent = 'Aggiorno…';
+  try {
+    for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (/^foto-/.test(k)) localStorage.removeItem(k); }
+    if (window.caches) for (const k of await caches.keys()) await caches.delete(k);
+    await navigator.serviceWorker?.getRegistration().then(r => r?.update());
+  } catch { /* vado avanti comunque */ }
+  location.reload();
+}
 document.addEventListener('click', e => {
+  const fa = e.target.closest('[data-forza-aggiornamento]');
+  if (fa) return forzaAggiornamento(fa);
   if (!e.target.closest('[data-aggiorna]')) return;
   const ricarica = () => location.reload();
   navigator.serviceWorker?.getRegistration().then(r => r?.update()).then(ricarica, ricarica) ?? ricarica();
