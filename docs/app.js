@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 50;
+const VERSIONE_APP = 51;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall' };
 
@@ -555,33 +555,30 @@ function bloccoGriglia(w) {
 const numero = v => v == null ? '–' : v.toLocaleString('it-IT');
 const totTitoli = h => h.titoli.reduce((n, t) => n + t.anni.length, 0);
 const titoliRegina = h => h.titoli.filter(t => /^(500cc|MotoGP|Formula 1|Superbike)$/.test(t.classe)).reduce((n, t) => n + t.anni.length, 0);
+// Hall of Fame come linea del tempo: dal primo anno in attività, divisa per decenni
+const inizioCarriera = h => parseInt(String(h.anni || '').match(/\d{4}/)?.[0]) || 9999;
 function disegnaHof() {
   const serie = stato.serie;
-  let elenco = [...(D.hof?.[serie] || [])];
+  const elenco = [...(D.hof?.[serie] || [])].sort((a, b) => inizioCarriera(a) - inizioCarriera(b) || totTitoli(b) - totTitoli(a));
   if (!elenco.length) return '<div class="vuoto"><strong>Hall of Fame non disponibile</strong>I dati arrivano con il prossimo aggiornamento.</div>';
-  const filtri = serie === 'motogp'
-    ? [['tutti', 'Tutti'], ['legend', 'MotoGP Legends'], ['hof', 'Hall of Fame 2025'], ['regina', 'Campioni classe regina']]
-    : [['tutti', 'Tutti'], ['campioni', 'Campioni del mondo']];
-  if (!filtri.some(f => f[0] === stato.hofFiltro)) stato.hofFiltro = 'tutti';
-  const f = stato.hofFiltro;
-  elenco = elenco.filter(h => f === 'tutti' || (f === 'legend' && h.legend) || (f === 'hof' && h.hallOfFame) || (f === 'regina' && titoliRegina(h)) || (f === 'campioni' && h.titoli.length));
-  elenco.sort((a, b) => titoliRegina(b) - titoliRegina(a) || totTitoli(b) - totTitoli(a) || (b.numeri.vittorie || 0) - (a.numeri.vittorie || 0));
-  let html = `<div class="filtri" role="group" aria-label="Filtra">${filtri.map(([k, t]) => `<button type="button" data-hof-filtro="${k}" aria-pressed="${f === k}">${t}</button>`).join('')}</div>`;
-  html += `<p class="nota piccola">${serie === 'motogp' ? 'Le MotoGP Legends scelte dalla FIM e dalla Dorna, la nuova Hall of Fame del 2025 e altri grandi ritirati.' : serie === 'sbk' ? 'I campioni del mondo Superbike ritirati e alcuni grandi che il titolo non lo hanno mai vinto. Per la Superbike ci sono titoli e vittorie.' : 'I campioni del mondo ritirati e alcuni grandi che il titolo non lo hanno mai vinto.'} Tocca un nome per la scheda.</p>`;
-  html += `<ul class="lista-notizie hof">${elenco.map(h => rigaHof(h, serie)).join('')}</ul>`;
-  html += `<p class="nota piccola">Dati da Wikipedia (ottobre 2026). Per la moto i numeri sono di carriera in tutte le classi; dove serve c'è il dettaglio della classe regina. «–» vuol dire dato non registrato.</p>`;
-  return html;
+  let html = '<ol class="hof-linea">', decennio = null;
+  for (const h of elenco) {
+    const d = Math.floor(inizioCarriera(h) / 10) * 10;
+    if (d !== decennio) { decennio = d; html += `<li class="hof-decennio"><span>Anni ’${String(d).slice(2)}</span></li>`; }
+    html += rigaHof(h, serie);
+  }
+  return html + '</ol>';
 }
 function rigaHof(h, serie) {
   const aperto = stato.aperto === h.id;
   const tt = totTitoli(h);
   const foto = fotoPilota({ id: h.id, nome: h.nome.replace(/«.*»/, '').trim(), cognome: h.cognome, serie });
-  const badge = [h.legend ? `<em class="hof-badge">Legend${h.legend >= 2026 ? ' 2026' : ''}</em>` : '', h.hallOfFame ? '<em class="hof-badge oro">Hall of Fame</em>' : ''].join('');
-  const testa = `<li class="pilota hof-pilota"><div class="pilota-riga senza-punti">
+  const badge = h.legend ? '<em class="hof-badge">Legend</em>' : '';
+  const testa = `<li class="pilota hof-pilota"><span class="hof-anni">${esc(h.anni || '')}</span><div class="pilota-riga senza-punti">
       ${foto ? `<img class="hof-foto" src="${esc(urlSicuro(foto))}" alt="" loading="lazy">` : `<span class="piastra vuota hof-iniziali">${esc(h.cognome.slice(0, 2).toUpperCase())}</span>`}
       <button class="chi" data-apri="${esc(h.id)}" aria-expanded="${aperto}">
         <strong><b>${esc(h.cognome)}</b></strong><small>${h.naz} ${esc(h.nome)} · ${tt ? `${tt} ${tt === 1 ? 'titolo' : 'titoli'}` : 'nessun titolo'} · ${numero(h.numeri.vittorie)} vittorie</small>
-        <span class="hof-badges">${badge}</span>
+        ${badge ? `<span class="hof-badges">${badge}</span>` : ''}
       </button><span></span>
     </div>`;
   if (!aperto) return testa + '</li>';
@@ -608,7 +605,6 @@ function rigaHof(h, serie) {
       <h3 class="pal-titolo">Titoli mondiali</h3>${titoli}
       <h3 class="pal-titolo">Biografia</h3><p class="hof-bio">${esc(h.bio)}</p>
       ${h.curiosita.length ? `<h3 class="pal-titolo">Da sapere</h3><ul class="hof-curiosita">${h.curiosita.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
-      ${h.legend ? `<p class="nota piccola">${h.legend >= 2026 ? 'Annunciato tra le MotoGP Legends nel 2025, ingresso nel 2026.' : `MotoGP Legend dal ${h.legend}.`}${h.hallOfFame ? ' Nella Hall of Fame MotoGP dal 2025.' : ''}</p>` : h.hallOfFame ? '<p class="nota piccola">Nella Hall of Fame MotoGP dal 2025.</p>' : ''}
     </div></li>`;
 }
 

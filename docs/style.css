@@ -1106,3 +1106,16 @@ body[data-serie="f1"] .pitwall[data-s="tv"] .pw-testa h2 .a, body[data-serie="sb
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; touch-action: manipulation; }
 body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; }
+
+/* ---------- Hall of Fame: linea del tempo ---------- */
+.hof-linea { list-style: none; margin: 8px 0 0; padding: 0 0 0 22px; position: relative; }
+.hof-linea::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; border-radius: 1px; background: linear-gradient(var(--rosso), var(--giallo)); opacity: .7; }
+.hof-decennio { position: relative; margin: 18px 0 8px; }
+.hof-decennio:first-child { margin-top: 4px; }
+.hof-decennio::before { content: ""; position: absolute; left: -21px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: var(--asfalto); border: 3px solid var(--giallo); box-sizing: border-box; }
+.hof-decennio span { font-family: var(--display); font-weight: 900; font-size: 24px; text-transform: uppercase; color: var(--giallo); }
+.hof-linea .hof-pilota { position: relative; margin-bottom: 8px; }
+.hof-linea .hof-pilota::before { content: ""; position: absolute; left: -18px; top: 22px; width: 8px; height: 8px; border-radius: 50%; background: var(--gesso); }
+.hof-anni { display: block; margin: 0 0 2px 2px; font-size: 11px; font-weight: 700; letter-spacing: .08em; color: var(--grigio); }
+.hof-pilota .pilota-riga > .hof-foto, .hof-pilota .pilota-riga > .hof-iniziali { grid-column: 1; display: block; }
+.hof-pilota .pilota-riga > .chi { grid-column: 2; }
