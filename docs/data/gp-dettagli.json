@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30T08:23:41.931Z",
+  "aggiornato": "2026-12-30T16:21:52.256Z",
   "_fonte": "Wikipedia (inglese), pagine dei singoli GP",
   "motogp": {
     "2025": {
@@ -1509,31 +1509,6 @@
         "futuro": false,
         "letto": "2026-10-31T06:49:31.286Z"
       },
-      "2025_United_States_Grand_Prix": {
-        "data": null,
-        "circuito": "austin",
-        "luogo": "Circuit of the Americas Austin, Texas, United States",
-        "pole": {
-          "chi": "Max Verstappen",
-          "tempo": "1:32.510"
-        },
-        "giroVeloce": {
-          "chi": "Kimi Antonelli",
-          "tempo": "1:37.577"
-        },
-        "podio": [
-          "Max Verstappen",
-          "Lando Norris",
-          "Charles Leclerc"
-        ],
-        "sprint": [
-          "Max Verstappen",
-          "George Russell",
-          "Carlos Sainz Jr."
-        ],
-        "futuro": false,
-        "letto": "2026-10-31T06:49:31.286Z"
-      },
       "2025_São_Paulo_Grand_Prix": {
         "data": "2025-11-09",
         "circuito": "monaco",
@@ -1601,6 +1576,31 @@
           "Oscar Piastri",
           "George Russell",
           "Lando Norris"
+        ],
+        "futuro": false,
+        "letto": "2026-10-31T06:49:31.286Z"
+      },
+      "2025_United_States_Grand_Prix": {
+        "data": null,
+        "circuito": "austin",
+        "luogo": "Circuit of the Americas Austin, Texas, United States",
+        "pole": {
+          "chi": "Max Verstappen",
+          "tempo": "1:32.510"
+        },
+        "giroVeloce": {
+          "chi": "Kimi Antonelli",
+          "tempo": "1:37.577"
+        },
+        "podio": [
+          "Max Verstappen",
+          "Lando Norris",
+          "Charles Leclerc"
+        ],
+        "sprint": [
+          "Max Verstappen",
+          "George Russell",
+          "Carlos Sainz Jr."
         ],
         "futuro": false,
         "letto": "2026-10-31T06:49:31.286Z"
