@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 52;
+const VERSIONE_APP = 53;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall' };
 
@@ -36,7 +36,7 @@ const memoria = {
 const stato = {
   serie: 'motogp', vista: 'tv8', preferiti: new Set(), visti: new Set(), antiSpoiler: tutteLeSerie(true), soloTv8: true,
   griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, paddock: 'classifiche', tutti: false, aspetto: { barra: 1, spoiler: 'riga', pitwall: 'monitor' },
-  tabella: 'piloti', filtro: 'tutte', scoperte: new Set(), aperto: null, pilotiVista: 'attivi', hofFiltro: 'tutti'   // queste valgono solo per la sessione
+  tabella: 'piloti', filtro: 'tutte', scoperte: new Set(), aperto: null, pilotiVista: 'attivi', hofFiltro: 'tutti', socialPilota: null, postAperti: new Set()   // queste valgono solo per la sessione
 };
 let chiavePreferenze = 'pref-locale';
 const preferenzeAttuali = () => ({
@@ -103,13 +103,14 @@ async function carica(nome) {
   return r.json();
 }
 async function caricaTutto() {
-  const [p, n, pi, c, ca, ri, ci, gr, te, ma, hf, ar, st, cia, gpd, sg, inv, gar, fm, fp] = await Promise.allSettled(['palinsesto', 'notizie', 'piloti', 'classifica', 'calendario', 'risultati', 'circuiti', 'griglie', 'test', 'mappe', 'hall-of-fame', 'arrivi', 'storico', 'circuiti-auto', 'gp-dettagli', 'stagione', 'inverno', 'garage', 'foto-mezzi', 'foto-piloti'].map(carica));
+  const [p, n, pi, c, ca, ri, ci, gr, te, ma, hf, ar, st, cia, gpd, sg, inv, gar, fm, fp, ig] = await Promise.allSettled(['palinsesto', 'notizie', 'piloti', 'classifica', 'calendario', 'risultati', 'circuiti', 'griglie', 'test', 'mappe', 'hall-of-fame', 'arrivi', 'storico', 'circuiti-auto', 'gp-dettagli', 'stagione', 'inverno', 'garage', 'foto-mezzi', 'foto-piloti', 'instagram'].map(carica));
   if (gpd.status === 'fulfilled') D.gpDettagli = gpd.value;
   if (sg.status === 'fulfilled') D.stagione = sg.value;
   if (inv.status === 'fulfilled') D.inverno = inv.value;
   if (gar.status === 'fulfilled') D.garage = gar.value;
   if (fm.status === 'fulfilled') D.fotoMezzi = fm.value;
   if (fp.status === 'fulfilled') D.fotoPiloti = fp.value.foto || {};
+  if (ig.status === 'fulfilled') D.instagram = ig.value;
 
   if (st.status === 'fulfilled') D.storico = st.value.piloti || {};
   if (hf.status === 'fulfilled') D.hof = hf.value;
@@ -1029,7 +1030,7 @@ function disegnaNotizie() {
   const el = $('#vista-notizie');
   const tutte = D.notizie.articoli.filter(a => stato.tutti || a.serie === stato.serie);
   const fonti = [...new Set(tutte.map(a => a.fonte))];
-  const filtri = [['tutte', 'Tutte'], ['preferiti', '★ I miei piloti'], ...fonti.map(f => ['fonte:' + f, f])];
+  const filtri = [['tutte', 'Tutte'], ['preferiti', '★ I miei piloti'], ['social', 'Dai piloti'], ...fonti.map(f => ['fonte:' + f, f])];
   if (!filtri.some(([k]) => k === stato.filtro)) stato.filtro = 'tutte';
   let lista = tutte;
   if (stato.filtro === 'preferiti') lista = lista.filter(a => a.piloti.some(id => stato.preferiti.has(id)));
@@ -1037,7 +1038,9 @@ function disegnaNotizie() {
   let html = avvisoSpoiler();
   html += `<div class="filtri" role="group" aria-label="Filtra notizie">${filtri.map(([k, t]) => `<button type="button" data-filtro="${esc(k)}" aria-pressed="${stato.filtro === k}">${esc(t)}</button>`).join('')}</div>`;
   const preferitiQui = (stato.tutti ? D.piloti : pilotiSerie()).some(p => stato.preferiti.has(p.id));
-  if (stato.filtro === 'preferiti' && !preferitiQui) {
+  if (stato.filtro === 'social') {
+    html += disegnaSocial();
+  } else if (stato.filtro === 'preferiti' && !preferitiQui) {
     html += `<div class="vuoto"><strong>Non hai ancora scelto i tuoi piloti di ${esc(SERIE[stato.serie])}</strong>Tocca la stella accanto ai piloti che segui: qui troverai solo le notizie su di loro.<br><br><button class="bottone" data-vai="piloti">Scegli i piloti</button></div>`;
   } else if (!lista.length) {
     html += `<div class="vuoto"><strong>Nessuna notizia</strong>${stato.filtro === 'preferiti' ? 'Per ora non si parla dei tuoi piloti. Ricontrolla più tardi.' : 'Le notizie si aggiornano ogni mezz\'ora.'}</div>`;
@@ -1121,12 +1124,52 @@ function schedaPalmares(p) {
   </div>`;
 }
 
+
+/* ---------- Post dei piloti (Instagram, letti dal server): solo foto, video e testo ---------- */
+const postDi = id => (D.instagram?.piloti?.[id]?.post || []);
+const postCoperto = (p, x) => { const dal = copertoDal(p.serie); return dal && new Date(x.data) >= dal && !stato.scoperte.has('ig:' + x.id); };
+function htmlMedia(m, i) {
+  if (m.tipo === 'video' && m.url) return `<video src="${esc(urlSicuro(m.url))}"${m.anteprima ? ` poster="${esc(urlSicuro(m.anteprima))}"` : ''} controls playsinline preload="none"></video>`;
+  return `<img src="${esc(urlSicuro(m.anteprima || m.url))}" alt="" loading="lazy" referrerpolicy="no-referrer">${m.tipo === 'video' ? '<span class="ig-solo-anteprima">Video non disponibile qui</span>' : ''}`;
+}
+function htmlPost(p, x) {
+  if (postCoperto(p, x)) return `<div class="coperta"><span><strong>Post coperto</strong>${esc(p.nome)} ${esc(p.cognome)}, ${quandoRelativo(x.data)}: potrebbe contenere risultati.</span><button class="bottone secondario piccolo" data-scopri="ig:${esc(x.id)}">Mostra</button></div>`;
+  const aperto = stato.postAperti.has(x.id), lungo = x.testo.length > 140;
+  const testo = aperto || !lungo ? x.testo : x.testo.slice(0, 140).replace(/\s+\S*$/, '');
+  return `<article class="ig-post">
+    <div class="ig-testa">${piastra(p, ' piccola')}<span><b>${esc(p.nome)} ${esc(p.cognome)}</b><small>${quandoRelativo(x.data)}</small></span></div>
+    <div class="ig-media${x.media.length > 1 ? ' piu' : ''}">${x.media.map(htmlMedia).map(h => `<div>${h}</div>`).join('')}</div>
+    ${x.media.length > 1 ? `<p class="ig-conta">${x.media.length} immagini · scorri</p>` : ''}
+    ${x.testo ? `<p class="ig-testo">${esc(testo)}${lungo && !aperto ? `… <button type="button" class="testo-btn" data-post-apri="${esc(x.id)}">altro</button>` : ''}</p>` : ''}
+  </article>`;
+}
+function disegnaSocial() {
+  const tutti = (stato.tutti ? D.piloti : pilotiSerie()).filter(p => stato.preferiti.has(p.id));
+  if (!tutti.length) return `<div class="vuoto"><strong>Scegli i tuoi piloti</strong>Qui arrivano i post Instagram dei piloti che segui con la stella: solo foto, video e testo, senza commenti né suggerimenti.<br><br><button class="bottone" data-vai="piloti">Scegli i piloti</button></div>`;
+  if (!D.instagram?.postLetti) return `<div class="vuoto"><strong>In arrivo</strong>I post dei piloti compaiono appena è pronto l'account di servizio su Meta.</div>`;
+  const conPost = tutti.filter(p => postDi(p.id).length);
+  if (stato.socialPilota && !conPost.some(p => p.id === stato.socialPilota)) stato.socialPilota = null;
+  let html = `<div class="ig-piloti">${[null, ...conPost].map(p => `<button type="button" class="ig-chi${p && stato.socialPilota && stato.socialPilota !== p.id ? ' spento' : ''}" data-social="${p ? esc(p.id) : ''}" aria-pressed="${(p?.id || null) === stato.socialPilota}">
+      <span class="ig-cerchio">${p ? piastra(p) : '<span class="ig-tutti">Tutti</span>'}</span><small>${p ? esc(p.cognome) : 'Tutti'}</small></button>`).join('')}</div>`;
+  const post = conPost.filter(p => !stato.socialPilota || p.id === stato.socialPilota)
+    .flatMap(p => postDi(p.id).map(x => ({ p, x }))).sort((a, b) => b.x.data.localeCompare(a.x.data)).slice(0, 40);
+  html += post.length ? post.map(({ p, x }) => htmlPost(p, x)).join('') : `<div class="vuoto"><strong>Nessun post</strong>${tutti.length > conPost.length ? 'Per alcuni dei tuoi piloti non c\'è un account Instagram professionale leggibile.' : 'Ricontrolla più tardi.'}</div>`;
+  const senza = tutti.filter(p => !postDi(p.id).length);
+  if (senza.length && post.length) html += `<p class="nota piccola">Senza post: ${senza.map(p => esc(p.cognome)).join(', ')}.</p>`;
+  return html;
+}
+function miniPost(p) {
+  const post = postDi(p.id).filter(x => !postCoperto(p, x)).slice(0, 6);
+  if (!post.length) return '';
+  return `<h3 class="pal-titolo rientro">Ultimi post</h3><div class="ig-griglia">${post.map(x => `<button type="button" data-social-vai="${esc(p.id)}"><img src="${esc(urlSicuro(x.media[0].anteprima || x.media[0].url))}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`;
+}
+
 function rigaPilota(p) {
   const aperto = stato.aperto === p.id;
   let notizie = '';
   if (aperto) {
     const sue = D.notizie.articoli.filter(a => a.piloti.includes(p.id)).slice(0, 5);
-    notizie = schedaPalmares(p) + `<h3 class="pal-titolo rientro">Ultime notizie</h3><div class="pilota-notizie">${sue.length ? sue.map(a => copertaNotizia(a)
+    notizie = schedaPalmares(p) + miniPost(p) + `<h3 class="pal-titolo rientro">Ultime notizie</h3><div class="pilota-notizie">${sue.length ? sue.map(a => copertaNotizia(a)
       ? `<a href="#" data-scopri="${esc(a.id)}"><small>Notizia coperta, tocca per mostrarla</small></a>`
       : `<a href="${esc(urlSicuro(a.link))}" target="_blank" rel="noopener noreferrer">${esc(a.titolo)} <small>${esc(a.fonte)}, ${quandoRelativo(a.data)}</small></a>`).join('') : '<small class="nota">Nessuna notizia recente.</small>'}</div>`;
   }
@@ -1462,6 +1505,9 @@ document.addEventListener('click', e => {
   if (d.tabella) { stato.tabella = d.tabella; return disegna(); }
   if (d.filtro) { stato.filtro = d.filtro; return disegna(); }
   if (d.scopri) { e.preventDefault(); stato.scoperte.add(d.scopri); return disegna(); }
+  if (d.social !== undefined) { stato.socialPilota = d.social || null; return disegna(); }
+  if (d.postApri) { stato.postAperti.add(d.postApri); return disegna(); }
+  if (d.socialVai) { stato.socialPilota = d.socialVai; stato.filtro = 'social'; return mostra('notizie'); }
   if (d.visto) { stato.visti.add(d.visto); salva(); return disegna(); }
   if (d.calAnno) { D.calendarioAnno[stato.serie] = +d.calAnno; return disegna(); }
   if (d.circuito) return apriTracciato(d.circuito, d.calGp ? { gp: d.calGp, data: d.calData } : null);
