@@ -1,8 +1,36 @@
 {
-  "aggiornato": "2026-12-31T15:06:57.890Z",
+  "aggiornato": "2026-12-31T15:20:32.405Z",
   "fonte": "Wikipedia",
   "piloti": {
     "martin": [
+      {
+        "anno": 2015,
+        "campionato": "Moto3",
+        "pos": 17,
+        "punti": 45,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 16,
+        "punti": 72,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto3",
+        "pos": 4,
+        "punti": 196,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto3",
+        "pos": 1,
+        "punti": 260,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -62,6 +90,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "MotoGP",
+        "pos": 1,
+        "punti": 334,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "MotoGP",
+        "pos": 1,
+        "punti": 362,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "MotoGP",
+        "pos": 3,
+        "punti": 242,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "MotoGP",
+        "pos": 1,
+        "punti": 298,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 1,
+        "punti": 298,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "MotoGP",
+        "pos": 1,
+        "punti": 321,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 7,
@@ -106,6 +176,27 @@
     ],
     "bezzecchi": [
       {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 47,
+        "punti": 0,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto3",
+        "pos": 23,
+        "punti": 20,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto3",
+        "pos": 3,
+        "punti": 214,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Moto2",
         "pos": 3,
@@ -149,6 +240,13 @@
       }
     ],
     "ogura": [
+      {
+        "anno": 2018,
+        "campionato": "Moto3",
+        "pos": 36,
+        "punti": 1,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Moto2",
@@ -238,6 +336,27 @@
     ],
     "di-giannantonio": [
       {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 6,
+        "punti": 134,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto3",
+        "pos": 5,
+        "punti": 153,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto3",
+        "pos": 2,
+        "punti": 218,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Moto2",
         "pos": 7,
@@ -281,6 +400,27 @@
       }
     ],
     "raul-fernandez": [
+      {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 32,
+        "punti": 5,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto3",
+        "pos": 40,
+        "punti": 0,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto3",
+        "pos": 28,
+        "punti": 16,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Moto2",
@@ -333,6 +473,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Moto3",
+        "pos": 4,
+        "punti": 213,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Moto3",
+        "pos": 1,
+        "punti": 278,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto2",
+        "pos": 14,
+        "punti": 73,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 13,
+        "punti": 69,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 4,
+        "punti": 201,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 4,
+        "punti": 173,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 16,
@@ -376,6 +558,41 @@
       }
     ],
     "bagnaia": [
+      {
+        "anno": 2014,
+        "campionato": "Moto3",
+        "pos": 16,
+        "punti": 50,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto3",
+        "pos": 14,
+        "punti": 76,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 4,
+        "punti": 145,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 5,
+        "punti": 174,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 1,
+        "punti": 306,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -465,6 +682,41 @@
     ],
     "bastianini": [
       {
+        "anno": 2014,
+        "campionato": "Moto3",
+        "pos": 9,
+        "punti": 127,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto3",
+        "pos": 3,
+        "punti": 207,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 2,
+        "punti": 177,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto3",
+        "pos": 6,
+        "punti": 141,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto3",
+        "pos": 4,
+        "punti": 177,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 11,
@@ -508,6 +760,27 @@
       }
     ],
     "marini": [
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 23,
+        "punti": 34,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 15,
+        "punti": 59,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 7,
+        "punti": 147,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -557,6 +830,48 @@
         "campionato": "Moto3",
         "pos": 21,
         "punti": 24,
+        "inCorso": false
+      },
+      {
+        "anno": 2013,
+        "campionato": "Moto3",
+        "pos": 13,
+        "punti": 66,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Moto3",
+        "pos": 11,
+        "punti": 109,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto3",
+        "pos": 6,
+        "punti": 159,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 1,
+        "punti": 319,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 8,
+        "punti": 125,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 3,
+        "punti": 201,
         "inCorso": false
       },
       {
@@ -641,6 +956,34 @@
     ],
     "quartararo": [
       {
+        "anno": 2015,
+        "campionato": "Moto3",
+        "pos": 10,
+        "punti": 92,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 13,
+        "punti": 83,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 13,
+        "punti": 64,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 10,
+        "punti": 138,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 1,
@@ -684,6 +1027,41 @@
       }
     ],
     "morbidelli": [
+      {
+        "anno": 2014,
+        "campionato": "Moto2",
+        "pos": 11,
+        "punti": 75,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto2",
+        "pos": 10,
+        "punti": 90,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 4,
+        "punti": 213,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 1,
+        "punti": 308,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "MotoGP",
+        "pos": 15,
+        "punti": 50,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -743,6 +1121,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Moto2",
+        "pos": 9,
+        "punti": 141,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Moto2",
+        "pos": 6,
+        "punti": 146,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto2",
+        "pos": 1,
+        "punti": 352,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 1,
+        "punti": 276,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 6,
+        "punti": 174,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "MotoGP",
+        "pos": 6,
+        "punti": 158,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 5,
@@ -786,6 +1206,27 @@
       }
     ],
     "mir": [
+      {
+        "anno": 2016,
+        "campionato": "Moto3",
+        "pos": 5,
+        "punti": 144,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto3",
+        "pos": 1,
+        "punti": 341,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 6,
+        "punti": 155,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -835,6 +1276,48 @@
         "campionato": "Moto3",
         "pos": 23,
         "punti": 17,
+        "inCorso": false
+      },
+      {
+        "anno": 2013,
+        "campionato": "Moto3",
+        "pos": 7,
+        "punti": 110,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Moto3",
+        "pos": 2,
+        "punti": 276,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "MotoGP",
+        "pos": 19,
+        "punti": 17,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "MotoGP",
+        "pos": 18,
+        "punti": 57,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 11,
+        "punti": 82,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "MotoGP",
+        "pos": 13,
+        "punti": 91,
         "inCorso": false
       },
       {
@@ -889,6 +1372,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Moto3",
+        "pos": 2,
+        "punti": 311,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Moto3",
+        "pos": 3,
+        "punti": 237,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto2",
+        "pos": 2,
+        "punti": 234,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 3,
+        "punti": 214,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 16,
+        "punti": 59,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "MotoGP",
+        "pos": 5,
+        "punti": 169,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 13,
@@ -932,6 +1457,13 @@
       }
     ],
     "razgatlioglu": [
+      {
+        "anno": 2018,
+        "campionato": "Superbike",
+        "pos": 9,
+        "punti": 151,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Superbike",
@@ -984,6 +1516,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Moto3",
+        "pos": 1,
+        "punti": 323,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Moto2",
+        "pos": 3,
+        "punti": 274,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "MotoGP",
+        "pos": 12,
+        "punti": 97,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "MotoGP",
+        "pos": 4,
+        "punti": 202,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 3,
+        "punti": 230,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "MotoGP",
+        "pos": 4,
+        "punti": 193,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 10,
@@ -1027,6 +1601,20 @@
       }
     ],
     "f1-norris": [
+      {
+        "anno": 2017,
+        "campionato": "Formula 2",
+        "pos": 25,
+        "punti": 0,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 2",
+        "pos": 2,
+        "punti": 219,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1108,6 +1696,20 @@
       }
     ],
     "f1-leclerc": [
+      {
+        "anno": 2017,
+        "campionato": "Formula 2",
+        "pos": 1,
+        "punti": 282,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 13,
+        "punti": 39,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1195,6 +1797,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Formula 1",
+        "pos": 4,
+        "punti": 189,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Formula 1",
+        "pos": 1,
+        "punti": 384,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Formula 1",
+        "pos": 1,
+        "punti": 381,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Formula 1",
+        "pos": 2,
+        "punti": 380,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 1,
+        "punti": 363,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 1,
+        "punti": 408,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Formula 1",
         "pos": 2,
@@ -1238,6 +1882,13 @@
       }
     ],
     "f1-russell": [
+      {
+        "anno": 2018,
+        "campionato": "Formula 2",
+        "pos": 1,
+        "punti": 287,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1305,6 +1956,34 @@
       }
     ],
     "f1-verstappen": [
+      {
+        "anno": 2015,
+        "campionato": "Formula 1",
+        "pos": 12,
+        "punti": 49,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Formula 1",
+        "pos": 5,
+        "punti": 204,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 6,
+        "punti": 168,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 4,
+        "punti": 249,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1503,6 +2182,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Formula 1",
+        "pos": 2,
+        "punti": 242,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Formula 1",
+        "pos": 6,
+        "punti": 161,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Formula 1",
+        "pos": 17,
+        "punti": 11,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Formula 1",
+        "pos": 10,
+        "punti": 54,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 15,
+        "punti": 17,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 11,
+        "punti": 50,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Formula 1",
         "pos": 10,
@@ -1546,6 +2267,20 @@
       }
     ],
     "f1-stroll": [
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 12,
+        "punti": 40,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 18,
+        "punti": 6,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1591,6 +2326,20 @@
     ],
     "f1-albon": [
       {
+        "anno": 2017,
+        "campionato": "Formula 2",
+        "pos": 10,
+        "punti": 86,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 2",
+        "pos": 3,
+        "punti": 212,
+        "inCorso": false
+      },
+      {
         "anno": 2022,
         "campionato": "Formula 1",
         "pos": 19,
@@ -1627,6 +2376,34 @@
       }
     ],
     "f1-sainz": [
+      {
+        "anno": 2015,
+        "campionato": "Formula 1",
+        "pos": 15,
+        "punti": 18,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Formula 1",
+        "pos": 12,
+        "punti": 46,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 9,
+        "punti": 54,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 10,
+        "punti": 53,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1683,6 +2460,48 @@
         "campionato": "Formula 1",
         "pos": 11,
         "punti": 63,
+        "inCorso": false
+      },
+      {
+        "anno": 2013,
+        "campionato": "Formula 1",
+        "pos": 10,
+        "punti": 51,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Formula 1",
+        "pos": 9,
+        "punti": 96,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Formula 1",
+        "pos": 10,
+        "punti": 58,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Formula 1",
+        "pos": 9,
+        "punti": 72,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 10,
+        "punti": 43,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 7,
+        "punti": 69,
         "inCorso": false
       },
       {
@@ -1752,6 +2571,20 @@
       }
     ],
     "f1-gasly": [
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 21,
+        "punti": 0,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 15,
+        "punti": 29,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1833,6 +2666,27 @@
       }
     ],
     "f1-ocon": [
+      {
+        "anno": 2016,
+        "campionato": "Formula 1",
+        "pos": 23,
+        "punti": 0,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 8,
+        "punti": 87,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 12,
+        "punti": 49,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1929,6 +2783,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Formula 1",
+        "pos": 11,
+        "punti": 49,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Formula 1",
+        "pos": 10,
+        "punti": 59,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Formula 1",
+        "pos": 9,
+        "punti": 78,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Formula 1",
+        "pos": 7,
+        "punti": 101,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 7,
+        "punti": 100,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 8,
+        "punti": 62,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Formula 1",
         "pos": 4,
@@ -1965,6 +2861,48 @@
       }
     ],
     "f1-bottas": [
+      {
+        "anno": 2013,
+        "campionato": "Formula 1",
+        "pos": 17,
+        "punti": 4,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Formula 1",
+        "pos": 4,
+        "punti": 186,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Formula 1",
+        "pos": 5,
+        "punti": 136,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Formula 1",
+        "pos": 8,
+        "punti": 85,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Formula 1",
+        "pos": 3,
+        "punti": 305,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Formula 1",
+        "pos": 5,
+        "punti": 247,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -2046,6 +2984,27 @@
       }
     ],
     "sbk-lecuona": [
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 36,
+        "punti": 0,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 35,
+        "punti": 2,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 12,
+        "punti": 80,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -2142,6 +3101,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "MotoGP",
+        "pos": 6,
+        "punti": 171,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "MotoGP",
+        "pos": 11,
+        "punti": 89,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "MotoGP",
+        "pos": 16,
+        "punti": 31,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "MotoGP",
+        "pos": 12,
+        "punti": 82,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 12,
+        "punti": 75,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "MotoGP",
+        "pos": 12,
+        "punti": 105,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 10,
@@ -2197,6 +3198,55 @@
         "campionato": "Supersport",
         "pos": 6,
         "punti": 129,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Supersport",
+        "pos": 3,
+        "punti": 172,
+        "inCorso": false
+      },
+      {
+        "anno": 2013,
+        "campionato": "Supersport",
+        "pos": 1,
+        "punti": 250,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Moto2",
+        "pos": 13,
+        "punti": 69,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto2",
+        "pos": 4,
+        "punti": 186,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 5,
+        "punti": 175,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 25,
+        "punti": 5,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 16,
+        "punti": 49,
         "inCorso": false
       },
       {
@@ -2258,6 +3308,55 @@
         "inCorso": false
       },
       {
+        "anno": 2012,
+        "campionato": "BSB",
+        "pos": 4,
+        "punti": 584,
+        "inCorso": false
+      },
+      {
+        "anno": 2013,
+        "campionato": "BSB",
+        "pos": 1,
+        "punti": 643,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Superbike",
+        "pos": 11,
+        "punti": 139,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Superbike",
+        "pos": 10,
+        "punti": 135,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Superbike",
+        "pos": 12,
+        "punti": 131,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Superbike",
+        "pos": 5,
+        "punti": 242,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Superbike",
+        "pos": 6,
+        "punti": 248,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 8,
@@ -2302,6 +3401,20 @@
     ],
     "sbk-bassani": [
       {
+        "anno": 2016,
+        "campionato": "Supersport",
+        "pos": 12,
+        "punti": 55,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Supersport",
+        "pos": 27,
+        "punti": 11,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 9,
@@ -2345,6 +3458,41 @@
       }
     ],
     "sbk-baldassarri": [
+      {
+        "anno": 2014,
+        "campionato": "Moto2",
+        "pos": 25,
+        "punti": 20,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Moto2",
+        "pos": 9,
+        "punti": 96,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 8,
+        "punti": 127,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 16,
+        "punti": 51,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 5,
+        "punti": 162,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Moto2",
@@ -2485,6 +3633,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Superbike",
+        "pos": 9,
+        "punti": 176,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Superbike",
+        "pos": 3,
+        "punti": 334,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Superbike",
+        "pos": 1,
+        "punti": 548,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Superbike",
+        "pos": 1,
+        "punti": 498,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Superbike",
+        "pos": 1,
+        "punti": 556,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Superbike",
+        "pos": 1,
+        "punti": 545,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 2,
@@ -2528,6 +3718,27 @@
       }
     ],
     "sbk-dixon": [
+      {
+        "anno": 2016,
+        "campionato": "BSB",
+        "pos": 16,
+        "punti": 50,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Superbike",
+        "pos": 30,
+        "punti": 7,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "BSB",
+        "pos": 2,
+        "punti": 629,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -2624,6 +3835,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "MotoGP",
+        "pos": 17,
+        "punti": 26,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "MotoGP",
+        "pos": 20,
+        "punti": 17,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "MotoGP",
+        "pos": 10,
+        "punti": 113,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "MotoGP",
+        "pos": 14,
+        "punti": 75,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 8,
+        "punti": 124,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "MotoGP",
+        "pos": 8,
+        "punti": 144,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 21,
@@ -2667,6 +3920,27 @@
       }
     ],
     "sbk-oliveira": [
+      {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 21,
+        "punti": 36,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 3,
+        "punti": 241,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 2,
+        "punti": 297,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -2712,6 +3986,48 @@
     ],
     "sbk-van-der-mark": [
       {
+        "anno": 2013,
+        "campionato": "Supersport",
+        "pos": 4,
+        "punti": 130,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Supersport",
+        "pos": 1,
+        "punti": 230,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "Superbike",
+        "pos": 7,
+        "punti": 194,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "Superbike",
+        "pos": 4,
+        "punti": 267,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Superbike",
+        "pos": 6,
+        "punti": 223,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Superbike",
+        "pos": 3,
+        "punti": 333,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 6,
@@ -2756,6 +4072,27 @@
     ],
     "sbk-soomer": [
       {
+        "anno": 2016,
+        "campionato": "Supersport",
+        "pos": 33,
+        "punti": 4,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Supersport",
+        "pos": 18,
+        "punti": 28,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Supersport",
+        "pos": 16,
+        "punti": 36,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Supersport",
         "pos": 12,
@@ -2778,6 +4115,20 @@
       }
     ],
     "sbk-locatelli": [
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 28,
+        "punti": 8,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 15,
+        "punti": 52,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Superbike",
@@ -2823,6 +4174,27 @@
     ],
     "sbk-vierge": [
       {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 20,
+        "punti": 37,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 11,
+        "punti": 98,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 11,
+        "punti": 131,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Moto2",
         "pos": 11,
@@ -2867,6 +4239,27 @@
     ],
     "sbk-gardner": [
       {
+        "anno": 2016,
+        "campionato": "Moto2",
+        "pos": 26,
+        "punti": 8,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 21,
+        "punti": 23,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 19,
+        "punti": 40,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Moto2",
         "pos": 1,
@@ -2910,6 +4303,20 @@
       }
     ],
     "sbk-manzi": [
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 25,
+        "punti": 14,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Moto2",
+        "pos": 24,
+        "punti": 8,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Supersport",
@@ -3013,6 +4420,48 @@
         "inCorso": false
       },
       {
+        "anno": 2013,
+        "campionato": "Superbike",
+        "pos": 8,
+        "punti": 180,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "Superbike",
+        "pos": 5,
+        "punti": 311,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "MotoGP",
+        "pos": 17,
+        "punti": 28,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "MotoGP",
+        "pos": 20,
+        "punti": 35,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "MotoGP",
+        "pos": 18,
+        "punti": 45,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "Superbike",
+        "pos": 11,
+        "punti": 137,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 15,
@@ -3042,6 +4491,20 @@
       }
     ],
     "sbk-mackenzie": [
+      {
+        "anno": 2017,
+        "campionato": "Moto2",
+        "pos": 37,
+        "punti": 1,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "BSB",
+        "pos": 10,
+        "punti": 163,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "BSB",
@@ -3105,6 +4568,55 @@
         "campionato": "BSB",
         "pos": 17,
         "punti": 76,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "BSB",
+        "pos": 6,
+        "punti": 577,
+        "inCorso": false
+      },
+      {
+        "anno": 2013,
+        "campionato": "BSB",
+        "pos": 8,
+        "punti": 197,
+        "inCorso": false
+      },
+      {
+        "anno": 2014,
+        "campionato": "BSB",
+        "pos": 3,
+        "punti": 587,
+        "inCorso": false
+      },
+      {
+        "anno": 2015,
+        "campionato": "BSB",
+        "pos": 6,
+        "punti": 545,
+        "inCorso": false
+      },
+      {
+        "anno": 2016,
+        "campionato": "BSB",
+        "pos": 11,
+        "punti": 172,
+        "inCorso": false
+      },
+      {
+        "anno": 2017,
+        "campionato": "BSB",
+        "pos": 17,
+        "punti": 83,
+        "inCorso": false
+      },
+      {
+        "anno": 2018,
+        "campionato": "BSB",
+        "pos": 7,
+        "punti": 178,
         "inCorso": false
       },
       {
