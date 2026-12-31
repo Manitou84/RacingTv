@@ -97,8 +97,9 @@ async function gareMotoGp(anno, fatte, max, log) {
       if (!url) continue;
       const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(30000) });
       if (!r.ok) { log(`giri ${chiave}: lap chart ${r.status}`); continue; }
-      const lc = parseLapChart(await righePdf(Buffer.from(await r.arrayBuffer())));
-      if (!lc) { log(`giri ${chiave}: lap chart non letto`); continue; }
+      const righe = await righePdf(Buffer.from(await r.arrayBuffer()));
+      const lc = parseLapChart(righe);
+      if (!lc) { log(`giri ${chiave}: lap chart non letto | ${righe.filter(x => /^(\w )*(Grid|\d)/.test(x)).slice(0, 6).join(' || ')}`); continue; }
       const piloti = {};
       try {
         const cl = await json(`${MGP}/session/${se.id}/classification?test=false`);
@@ -117,8 +118,12 @@ async function gareMotoGp(anno, fatte, max, log) {
 const dataDaSessione = (se, data, tipo) => String(se?.date || '').slice(0, 10) || (tipo === 'SPR' ? new Date(Date.parse(data + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10) : data);
 
 /* ---------- F1 ---------- */
-async function gareF1(anno, fatte, max) {
+async function gareF1(anno, fatte, max, log) {
   const out = [];
+  try { await gareF1Dentro(anno, fatte, max, out); } catch (e) { log(`giri F1 ${anno}: ${e.message}`); }
+  return out;
+}
+async function gareF1Dentro(anno, fatte, max, out) {
   const cal = (await json(`${JOL}/${anno}.json?limit=100`)).MRData?.RaceTable?.Races || [];
   for (const g of cal) {
     if (out.length >= max) break;
@@ -135,7 +140,7 @@ async function gareF1(anno, fatte, max) {
         if (!giri.has(+l.number)) giri.set(+l.number, []);
         giri.get(+l.number).push([+t.position, t.driverId]);
       }
-      await attendi(300);
+      await attendi(900);
       if (offset + 100 >= +r.MRData.total) break;
     }
     if (!giri.size) continue;
@@ -147,7 +152,6 @@ async function gareF1(anno, fatte, max) {
     const piloti = Object.fromEntries(ris.map(x => [num.get(x.Driver.driverId), { nome: `${x.Driver.givenName} ${x.Driver.familyName}`, team: x.Constructor?.name || '', pos: /^\d+$/.test(x.positionText) ? +x.positionText : null, stato: x.status }]));
     out.push({ chiave, serie: 'f1', anno, data: g.date, gp: g.raceName, circuito: g.Circuit?.circuitName || '', sessione: 'Gara', griglia, posizioni, piloti });
   }
-  return out;
 }
 
 /* ---------- Passo dell'aggiornamento ---------- */
@@ -162,7 +166,7 @@ export async function aggiornaGiri({ RADICE, DATI, ADESSO, log, tenta }) {
   const nuove = [];
   for (const a of [anno - 1, anno]) {
     nuove.push(...await tenta(`giri MotoGP ${a}`, () => gareMotoGp(a, fatte, 10, log), []));
-    nuove.push(...await tenta(`giri F1 ${a}`, () => gareF1(a, fatte, 4), []));
+    nuove.push(...await tenta(`giri F1 ${a}`, () => gareF1(a, fatte, a < anno ? 2 : 3, log), []));
   }
   for (const g of nuove) {
     await writeFile(cartella + g.chiave + '.json', JSON.stringify(await cifra(g, jwk)));
