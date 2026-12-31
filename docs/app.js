@@ -1163,7 +1163,7 @@ function schedaPalmares(p) {
     ${titoli}
     ${typeof graficoStagioni === 'function' ? `<div class="st-box">${graficoStagioni(p)}</div>` : ''}
     ${storicoPilota(p)}
-    ${pm.conAnno ? `<h3 class="pal-titolo">Migliori risultati ${anno}</h3>${elenco}` : ''}
+    ${(typeof lineaRisultati === 'function' && lineaRisultati(p)) || (pm.conAnno ? `<h3 class="pal-titolo">Migliori risultati ${anno}</h3>${elenco}` : '')}
     <p class="nota piccola">${esc(pm.tipo || '')}. ${pm.conAnno ? `I podi sono quelli della gara della domenica${p.serie === 'motogp' ? ', Sprint escluse' : ''}.` : ''}</p>
   </div>`;
 }

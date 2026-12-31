@@ -684,7 +684,7 @@ function disegnaDiario() {
   const media = l => l.length ? (l.reduce((n, v) => n + v.voto, 0) / l.length).toFixed(1).replace('.', ',') : '–';
   let html = bannerDiario();
   if (anni.length > 1) html += `<div class="commuta" role="group" aria-label="Stagione">${anni.map(a => `<button type="button" data-diario-anno="${a}" aria-pressed="${a === diarioAnno}">${a}</button>`).join('')}</div>`;
-  html += `<div class="commuta" role="group" aria-label="Vista del diario"><button type="button" data-diario-vista="gare" aria-pressed="${diarioVista !== 'circuiti'}">Gare</button><button type="button" data-diario-vista="circuiti" aria-pressed="${diarioVista === 'circuiti'}">I miei circuiti</button></div>`;
+  html += `<div class="commuta" role="group" aria-label="Vista del diario"><button type="button" data-diario-vista="gare" aria-pressed="${diarioVista !== 'circuiti'}">Gare</button><button type="button" data-diario-vista="circuiti" aria-pressed="${diarioVista === 'circuiti'}">I miei voti</button></div>`;
   if (diarioVista === 'circuiti' && typeof htmlCircuiti === 'function') { el.innerHTML = html + htmlCircuiti(); return; }
   html += `<div class="diario-numeri"><div><b>${viste.length}</b><small>GP visti</small></div><div><b>${media(viste)}</b><small>voto medio</small></div><div><b>${saltate.length}</b><small>saltati</small></div></div>`;
   const ordinate = [...viste].sort((a, b) => b.voto - a.voto || b.data.localeCompare(a.data));

@@ -529,3 +529,34 @@ document.addEventListener('click', e => {
   if (!b) return;
   const n = b.dataset.andSq; nascostiSquadre.has(n) ? nascostiSquadre.delete(n) : nascostiSquadre.add(n); disegna();
 });
+
+/* ======================================================================
+   Scheda pilota: la stagione sulla linea del tempo (podi in evidenza, il resto in piccolo)
+   ====================================================================== */
+function lineaRisultati(p) {
+  const dati = typeof datiStagione === 'function' ? datiStagione(p.serie) : null;
+  const r = dati?.piloti.find(x => x.id === p.id);
+  if (!r || !dati.corse) return '';
+  const cal = (D.calendario?.[p.serie]?.gare || []).filter(g => +g.data.slice(0, 4) === dati.anno);
+  const dal = copertoDal(p.serie);
+  const sbk = p.serie === 'sbk';
+  const voce = (pos, testo) => pos && pos <= 3 ? `<span class="lr-med m${pos}">${pos}</span>` : `<span class="lr-pic">${pos ? pos + '°' : testo}</span>`;
+  let podi = 0, vittorie = 0;
+  const righe = [];
+  for (let i = 0; i < dati.corse; i++) {
+    const g = cal[i], ro = r.round[i];
+    if (g && dal && new Date(g.data + 'T23:59:00Z') >= dal) break; // anti-spoiler
+    const gare = ro.gare, sprint = ro.sprint;
+    gare.forEach(x => { if (x && x <= 3) podi++; if (x === 1) vittorie++; });
+    const migliore = Math.min(...gare.filter(Boolean), 99);
+    const podio = migliore <= 3;
+    const nome = g ? g.gp.replace(/^gran premio (d'|dell'|del |della |di |dei |delle )?/i, 'GP ') : dati.round[i];
+    const testoGare = gare.length ? gare.map(x => voce(x, 'rit.')).join('') : '<span class="lr-pic">non corso</span>';
+    const testoSprint = sprint.length ? `<small class="lr-sp">${sbk ? 'SR' : 'Sprint'} ${sprint.map(x => x <= 3 ? `<b>${x}°</b>` : x + '°').join(' ')}</small>` : '';
+    righe.push(`<li class="${podio ? 'podio' : ''}${migliore === 1 ? ' vinta' : ''}"><span class="lr-punto"></span><span class="lr-gp"><b>${esc(nome)}</b>${g ? `<small>${esc(fGiornoMeseBreve(g.data))}</small>` : ''}</span><span class="lr-ris">${testoGare}${testoSprint}</span></li>`);
+  }
+  if (!righe.length) return '';
+  return `<h3 class="pal-titolo">La stagione ${dati.anno} gara per gara</h3>
+    <p class="nota piccola">${vittorie} ${vittorie === 1 ? 'vittoria' : 'vittorie'} e ${podi} podi nelle gare${p.serie === 'motogp' ? ' della domenica' : ''}. I podi sono in evidenza.</p>
+    <ol class="linea-ris">${righe.reverse().join('')}</ol>`;
+}

@@ -1368,3 +1368,24 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
   opacity: 0; transform: translateY(10px) scale(.9); pointer-events: none; transition: opacity .2s, transform .2s; }
 .su-feed.su { opacity: 1; transform: none; pointer-events: auto; }
 .su-feed svg { width: 22px; height: 22px; stroke-width: 2.4; }
+
+/* ===================== Scheda pilota: stagione sulla linea del tempo ===================== */
+.linea-ris { list-style: none; margin: 6px 0 12px; padding: 0 0 0 14px; position: relative; }
+.linea-ris::before { content: ""; position: absolute; left: 5px; top: 6px; bottom: 6px; width: 2px; background: var(--riga); }
+.linea-ris li { position: relative; display: flex; align-items: center; gap: 10px; padding: 3px 0 3px 10px; min-height: 26px; }
+.lr-punto { position: absolute; left: -13px; width: 8px; height: 8px; border-radius: 50%; background: var(--riga); }
+.linea-ris li.podio .lr-punto { width: 12px; height: 12px; left: -15px; background: var(--giallo); box-shadow: 0 0 0 3px rgba(255,210,63,.2); }
+.lr-gp { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 6px; }
+.lr-gp b { font-weight: 500; font-size: 12.5px; color: var(--grigio); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lr-gp small { font-size: 11px; color: #6b717a; white-space: nowrap; }
+.linea-ris li.podio { padding: 8px 10px; margin: 4px 0; background: var(--pista-2); border-radius: 10px; }
+.linea-ris li.podio .lr-gp b { font-family: var(--display); font-weight: 800; font-size: 17px; text-transform: uppercase; color: var(--gesso); }
+.linea-ris li.vinta { background: linear-gradient(90deg, rgba(255,210,63,.18), var(--pista-2)); }
+.lr-ris { display: flex; align-items: center; gap: 6px; flex: none; }
+.lr-pic { font-size: 12px; color: var(--grigio); }
+.lr-med { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font-family: var(--display); font-weight: 900; font-size: 18px; color: var(--lavagna); }
+.lr-med.m1 { background: var(--giallo); } .lr-med.m2 { background: #d4d7dc; } .lr-med.m3 { background: #d08a4e; }
+.lr-sp { font-size: 11px; color: #7d838c; }
+.lr-sp b { color: var(--giallo); }
+.linea-ris li.podio .lr-gp { flex-direction: column; align-items: flex-start; gap: 0; }
+.linea-ris li.podio .lr-gp b { white-space: normal; line-height: 1.05; }
