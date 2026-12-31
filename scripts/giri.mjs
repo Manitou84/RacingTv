@@ -209,8 +209,8 @@ export async function aggiornaGiri({ RADICE, DATI, ADESSO, log, tenta }) {
   const anno = ADESSO.getUTCFullYear();
   const nuove = [];
   for (const a of [anno - 1, anno]) {
-    nuove.push(...await tenta(`giri MotoGP ${a}`, () => gareMotoGp(a, fatte, 14, log), []));
-    nuove.push(...await tenta(`giri F1 ${a}`, () => gareF1(a, fatte, a < anno ? 2 : 3, log), []));
+    nuove.push(...await tenta(`giri MotoGP ${a}`, () => gareMotoGp(a, fatte, 50, log), []));
+    nuove.push(...await tenta(`giri F1 ${a}`, () => gareF1(a, fatte, a < anno ? 4 : 10, log), []));
   }
   for (const g of nuove) {
     await writeFile(cartella + g.chiave + '.json', JSON.stringify(await cifra(g, jwk)));
