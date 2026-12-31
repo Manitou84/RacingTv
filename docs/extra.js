@@ -217,7 +217,10 @@ function vistaInDiretta(f) {
   const [wid, classe, sessione] = f.id.split('|');
   const w = D.palinsesto.weekend.find(x => x.id === wid);
   const s = w?.sessioni.find(x => x.classe === classe && x.sessione === sessione);
-  if (!w || !s || sceltaSess(w, s) !== 'd' || !s.inizio) return false;
+  if (!w || !s || !s.inizio) return false;
+  // solo se l'hai scelto tu (per la sessione o come scelta di partenza): la scelta automatica non scopre niente
+  const scelta = stato.programma?.[f.id] || stato.programmaDef?.[`${w.serie}|${catSessione(s)}`];
+  if (scelta !== 'd') return false;
   return adesso().getTime() > new Date(s.inizio).getTime() + durataMs(s);
 }
 // i weekend da mettere in programma: quelli in corso o in arrivo, tutti e tre i campionati, raggruppati per settimana
@@ -247,7 +250,7 @@ function disegnaProgramma() {
   }
   const t = adesso();
   const attive = new Set(finestreAttive().map(f => f.id));
-  let html = `<p class="nota">Per ogni sessione scegli <b>Diretta</b>, <b>Differita</b> o <b>No</b>. L’orario segue la tua scelta e l’anti-spoiler si regola da solo: quello che guardi in diretta si scopre appena finisce.</p>
+  let html = `<p class="nota">Per ogni sessione scegli <b>Diretta</b>, <b>Differita</b> o <b>No</b>. L’orario segue la tua scelta e l’anti-spoiler si regola da solo: quello che scegli di guardare in diretta si scopre appena finisce, il resto resta coperto finché non lo segni come visto.</p>
     <div class="pg-legenda">${[...new Set(voci.map(v => v.w.serie))].map(s => `<span><i style="background:${COLORE[s]}"></i>${SIGLA[s]} · ${esc(voci.find(v => v.w.serie === s).w.gp)}</span>`).join('')}</div>`;
   let giorno = '';
   const scelte = voci.filter(v => v.c !== 'n' && v.q?.da);
