@@ -361,6 +361,26 @@
    "ver": 2
   },
   {
+   "chiave": "f1-2025-13-RAC",
+   "serie": "f1",
+   "anno": 2025,
+   "data": "2025-07-27",
+   "gp": "Belgian Grand Prix",
+   "sessione": "Gara",
+   "giri": 44,
+   "ver": 2
+  },
+  {
+   "chiave": "f1-2025-14-RAC",
+   "serie": "f1",
+   "anno": 2025,
+   "data": "2025-08-03",
+   "gp": "Hungarian Grand Prix",
+   "sessione": "Gara",
+   "giri": 70,
+   "ver": 2
+  },
+  {
    "chiave": "motogp-2025-AUT-SPR",
    "serie": "motogp",
    "anno": 2025,
@@ -401,6 +421,16 @@
    "ver": 2
   },
   {
+   "chiave": "f1-2025-15-RAC",
+   "serie": "f1",
+   "anno": 2025,
+   "data": "2025-08-31",
+   "gp": "Dutch Grand Prix",
+   "sessione": "Gara",
+   "giri": 72,
+   "ver": 2
+  },
+  {
    "chiave": "motogp-2025-CAT-SPR",
    "serie": "motogp",
    "anno": 2025,
@@ -418,6 +448,16 @@
    "gp": "GRAND PRIX OF CATALONIA",
    "sessione": "Gara",
    "giri": 24,
+   "ver": 2
+  },
+  {
+   "chiave": "f1-2025-16-RAC",
+   "serie": "f1",
+   "anno": 2025,
+   "data": "2025-09-07",
+   "gp": "Italian Grand Prix",
+   "sessione": "Gara",
+   "giri": 53,
    "ver": 2
   },
   {
@@ -1221,6 +1261,6 @@
    "ver": 2
   }
  ],
- "aggiornato": "2026-12-31T16:44:16.978Z",
+ "aggiornato": "2026-12-31T17:59:43.116Z",
  "_nota": "Elenco delle gare con il giro per giro. I dati di ogni gara sono in giri/<chiave>.json, cifrati: si leggono solo dall'app dopo l'accesso."
 }
