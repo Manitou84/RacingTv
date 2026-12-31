@@ -1,0 +1,16 @@
+name: Prova lap chart (a mano)
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/prove/esplora-lapchart.mjs
+      - run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          for f in out/*.pdf; do pdftotext -layout "$f" "${f%.pdf}.txt"; done; ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: lapchart, path: out }
