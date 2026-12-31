@@ -500,7 +500,8 @@
   ],
   [
    "Box",
-   "Il garage di ogni squadra lungo la corsia dei box."
+   "Il garage di ogni squadra lungo la corsia dei box.",
+   "regole"
   ],
   [
    "Carico aerodinamico",
@@ -516,7 +517,8 @@
   ],
   [
    "Concessioni",
-   "In MotoGP i costruttori in difficoltà hanno più test e più libertà di sviluppo per recuperare."
+   "In MotoGP i costruttori in difficoltà hanno più test e più libertà di sviluppo per recuperare.",
+   "regole"
   ],
   [
    "Corda",
@@ -540,11 +542,13 @@
   ],
   [
    "Giro di formazione",
-   "Il giro prima della partenza per scaldare gomme e freni."
+   "Il giro prima della partenza per scaldare gomme e freni.",
+   "regole"
   ],
   [
    "Giro lungo",
-   "In moto, penalità che obbliga a passare in un tratto più lungo fuori dalla traiettoria."
+   "In moto, penalità che obbliga a passare in un tratto più lungo fuori dalla traiettoria.",
+   "penalita"
   ],
   [
    "Graining",
@@ -556,11 +560,14 @@
   ],
   [
    "Holeshot",
-   "Il dispositivo che abbassa la moto solo per la partenza. Anche questo vietato in MotoGP dal 2027."
+   "Il dispositivo che abbassa la moto solo per la partenza. Anche questo vietato in MotoGP dal 2027.",
+   "tecnica"
   ],
   [
    "Long lap",
-   "Vedi Giro lungo."
+   "Vedi Giro lungo.",
+   "penalita",
+   "MotoGP e SBK"
   ],
   [
    "MGU-H",
@@ -572,15 +579,18 @@
   ],
   [
    "Parco chiuso",
-   "Dopo le qualifiche, o a fine gara, le macchine non si possono più modificare."
+   "Dopo le qualifiche, o a fine gara, le macchine non si possono più modificare.",
+   "regole"
   ],
   [
    "Pit lane",
-   "La corsia dei box, con limite di velocità."
+   "La corsia dei box, con limite di velocità.",
+   "regole"
   ],
   [
    "Pole position",
-   "Il primo posto sulla griglia di partenza, per il più veloce in qualifica."
+   "Il primo posto sulla griglia di partenza, per il più veloce in qualifica.",
+   "regole"
   ],
   [
    "Porpoising",
@@ -588,15 +598,18 @@
   ],
   [
    "Q1 e Q2",
-   "Le due manche delle qualifiche MotoGP: i migliori passano direttamente in Q2, gli altri si giocano due posti in Q1."
+   "Le due manche delle qualifiche MotoGP: i migliori passano direttamente in Q2, gli altri si giocano due posti in Q1.",
+   "regole"
   ],
   [
    "Safety car",
-   "L'auto che entra in pista dopo un incidente: i piloti la seguono in fila senza sorpassare."
+   "L'auto che entra in pista dopo un incidente: i piloti la seguono in fila senza sorpassare.",
+   "regole"
   ],
   [
    "Scia",
-   "Stare dietro a un avversario in rettilineo per sfruttare la minore resistenza dell'aria."
+   "Stare dietro a un avversario in rettilineo per sfruttare la minore resistenza dell'aria.",
+   "tecnica"
   ],
   [
    "Slick",
@@ -604,15 +617,18 @@
   ],
   [
    "Sprint",
-   "Gara corta del sabato, con metà distanza e metà punti circa."
+   "Gara corta del sabato, con metà distanza e metà punti circa.",
+   "regole"
   ],
   [
    "Superpole",
-   "Le qualifiche della Superbike."
+   "Le qualifiche della Superbike.",
+   "regole"
   ],
   [
    "Superpole Race",
-   "In Superbike, gara corta di 10 giri la domenica mattina."
+   "In Superbike, gara corta di 10 giri la domenica mattina.",
+   "regole"
   ],
   [
    "Telemetria",
@@ -620,19 +636,157 @@
   ],
   [
    "Track limits",
-   "I limiti della pista: chi li supera più volte viene penalizzato."
+   "I limiti della pista: chi li supera più volte viene penalizzato.",
+   "penalita"
   ],
   [
    "Undercut",
-   "In F1, fermarsi ai box prima dell'avversario per guadagnare tempo con gomme nuove."
+   "In F1, fermarsi ai box prima dell'avversario per guadagnare tempo con gomme nuove.",
+   "tecnica"
   ],
   [
    "Virtual safety car",
-   "Come la safety car ma senza l'auto: tutti devono rallentare a un tempo stabilito."
+   "Come la safety car ma senza l'auto: tutti devono rallentare a un tempo stabilito.",
+   "regole"
   ],
   [
    "Wildcard",
-   "Pilota che corre una sola gara fuori dalla griglia fissa, di solito un collaudatore."
+   "Pilota che corre una sola gara fuori dalla griglia fissa, di solito un collaudatore.",
+   "regole"
+  ],
+  [
+   "Bandiera verde",
+   "Pista libera: fine del pericolo segnalato. Al via del giro di formazione indica che si può partire.",
+   "bandiere"
+  ],
+  [
+   "Bandiera bianca",
+   "MotoGP e SBK: inizia a piovere, si può rientrare a cambiare moto (flag-to-flag). In F1 segnala un mezzo lento in pista.",
+   "bandiere"
+  ],
+  [
+   "Bandiera a scacchi",
+   "Fine della gara o della sessione.",
+   "bandiere"
+  ],
+  [
+   "Bandiera gialla e rossa a strisce",
+   "Pista scivolosa nel tratto segnalato: olio, acqua o detriti.",
+   "bandiere"
+  ],
+  [
+   "Bandiera nera",
+   "Il pilota indicato con il numero è squalificato: deve rientrare ai box.",
+   "bandiere"
+  ],
+  [
+   "Bandiera nera con disco arancione",
+   "Il pilota ha un problema tecnico pericoloso: deve fermarsi ai box.",
+   "bandiere"
+  ],
+  [
+   "Bandiera bianca e nera divisa in diagonale",
+   "Avvertimento per comportamento antisportivo o track limits ripetuti: la prossima volta arriva la penalità.",
+   "bandiere"
+  ],
+  [
+   "Bandiera bianca con croce rossa",
+   "MotoGP e SBK: pioggia leggera, la direzione gara avvisa che la pista sta cambiando.",
+   "bandiere"
+  ],
+  [
+   "Ride through",
+   "Penalità: passare dalla pit lane senza fermarsi, rispettando il limite di velocità.",
+   "penalita"
+  ],
+  [
+   "Drive through",
+   "F1: come il ride through, attraversare la corsia box senza fermarsi.",
+   "penalita"
+  ],
+  [
+   "Stop and go",
+   "F1: fermarsi al box per 10 secondi senza che i meccanici tocchino la macchina.",
+   "penalita"
+  ],
+  [
+   "Penalità di 5 o 10 secondi",
+   "F1: secondi aggiunti al tempo finale o scontati alla sosta ai box prima che la squadra lavori sulla macchina.",
+   "penalita",
+   "F1"
+  ],
+  [
+   "Posizioni in griglia",
+   "Penalità di arretramento in griglia: per un incidente, per motori o componenti oltre il numero consentito.",
+   "penalita"
+  ],
+  [
+   "Perdere una posizione",
+   "MotoGP e SBK: il pilota deve lasciarsi passare da chi lo segue, di solito dopo un contatto o un taglio di pista.",
+   "penalita"
+  ],
+  [
+   "Pressione delle gomme",
+   "MotoGP: la gomma anteriore deve restare sopra una pressione minima per buona parte della gara; chi non la rispetta prende secondi di penalità.",
+   "penalita",
+   "MotoGP"
+  ],
+  [
+   "Super licenza",
+   "F1: i punti di penalità sulla patente del pilota. Con 12 punti in 12 mesi si salta una gara.",
+   "penalita",
+   "F1"
+  ],
+  [
+   "Flag-to-flag",
+   "MotoGP e SBK: se piove durante la gara si rientra a cambiare moto, con gomme da bagnato, senza fermare la corsa.",
+   "regole"
+  ],
+  [
+   "Bandiera rossa e ripartenza",
+   "La gara si ferma; se si è fatto meno di metà gara di solito si riparte, con un numero di giri ridotto.",
+   "regole"
+  ],
+  [
+   "Punti dimezzati",
+   "Se una gara finisce prima dei due terzi (MotoGP) o con pochi giri (F1), si assegna metà dei punti.",
+   "regole"
+  ],
+  [
+   "Doppia gomma obbligatoria",
+   "F1 sull’asciutto: in gara bisogna usare almeno due mescole diverse, quindi almeno una sosta.",
+   "regole",
+   "F1"
+  ],
+  [
+   "Limite di motori",
+   "Ogni pilota ha un numero massimo di motori a stagione; oltre, partenza dal fondo o dalla pit lane.",
+   "regole"
+  ],
+  [
+   "Limite di velocità in pit lane",
+   "In corsia box si va al massimo a 60 km/h in moto e 80 km/h in F1 (60 su alcune piste).",
+   "regole"
+  ],
+  [
+   "Giro veloce",
+   "In F1 non dà più punti dal 2025. In MotoGP non dà punti ma entra nei record.",
+   "regole"
+  ],
+  [
+   "Ordine di arrivo provvisorio",
+   "La classifica diventa ufficiale dopo le verifiche tecniche e i reclami: a volte cambia ore dopo la gara.",
+   "regole"
+  ],
+  [
+   "Pit stop",
+   "F1: sosta ai box per cambiare le gomme, in 2-3 secondi. In MotoGP il cambio è della moto, solo nel flag-to-flag.",
+   "regole"
+  ],
+  [
+   "Partenza dalla pit lane",
+   "Chi parte dalla corsia box esce dopo che sono passati tutti: succede dopo modifiche in parco chiuso o penalità.",
+   "regole"
   ]
  ],
  "freni": {

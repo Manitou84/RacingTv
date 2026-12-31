@@ -1230,3 +1230,141 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
 .bp-icona.post { background: linear-gradient(135deg, #b28dff, #e4002b); color: #fff; }
 .banner-post .bp-testo small { color: #c9b4ff; }
 .bpo-tasti { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+
+/* ===================== Giro per giro ===================== */
+.giri-foglio { max-height: 92dvh; overflow-y: auto; }
+.giri-foglio .kick, .kick { display: block; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--giallo); margin-top: 8px; }
+.giri-foglio h2 { margin: 2px 0 6px; line-height: 1; }
+.giri-foglio .chiudi { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--pista-2); font-size: 22px; line-height: 1; }
+.commuta.piccolo { margin: 8px 0; }
+.commuta.piccolo button { padding: 6px 10px; font-size: 13px; }
+.lc-carta { background: var(--lavagna); border: 2px solid #33373e; border-radius: 12px; padding: 8px 2px 4px; }
+.lc-svg { display: block; width: 100%; height: auto; }
+.lc-col { stroke: #25282d; }
+.lc-ax { font-size: 9px; fill: #6b717a; }
+.lc-lin { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; transition: opacity .2s; }
+.lc-svg.sbiadito .lc-lin { opacity: .12; }
+.lc-svg.sbiadito .lc-lin.on { opacity: 1; stroke-width: 3.4; }
+.lc-lab { font-size: 10px; fill: var(--gesso); cursor: pointer; }
+.lc-svg.sbiadito .lc-lab { opacity: .3; }
+.lc-svg.sbiadito .lc-lab.on { opacity: 1; font-weight: 800; }
+.lc-x { fill: #ff6b6b; font-size: 12px; font-weight: 800; }
+.lc-tocco { fill: none; stroke: transparent; stroke-width: 9; cursor: pointer; }
+.lc-chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 10px 0; }
+.lc-chips button { display: inline-flex; align-items: center; gap: 5px; height: 28px; padding: 0 9px 0 7px; border: 0; border-radius: 999px; background: var(--pista-2); font-size: 12px; font-weight: 700; color: var(--grigio); }
+.lc-chips button i { width: 12px; height: 4px; border-radius: 2px; background: var(--c); }
+.lc-chips button.tr i { background: repeating-linear-gradient(90deg, var(--c) 0 3px, transparent 3px 5px); }
+.lc-chips button[aria-pressed="true"] { background: var(--gesso); color: var(--lavagna); }
+.lc-chips button[aria-pressed="true"] i { height: 6px; background: var(--c); box-shadow: 0 0 0 1px rgba(0,0,0,.4); }
+.lc-chips b { color: var(--giallo); }
+.pan { background: var(--pista-2); border-radius: 14px; padding: 12px 14px; margin: 0 0 10px; }
+.pan h3 { margin: 0 0 8px; font-family: var(--display); font-size: 19px; text-transform: uppercase; }
+.pan h3 small { font-family: var(--testo); font-size: 12px; color: var(--grigio); text-transform: none; font-weight: 500; }
+.lc-num { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.lc-num div { background: var(--lavagna); border: 2px solid #3b3f46; border-radius: 6px; padding: 9px; min-width: 0; }
+.lc-num b { display: block; font-family: var(--display); font-weight: 900; font-size: 26px; color: var(--giallo); line-height: 1; }
+.lc-num small { font-size: 10.5px; color: var(--grigio); text-transform: uppercase; }
+.lc-due { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.lc-due > div > small { color: var(--grigio); font-size: 12px; }
+.lc-riga { display: flex; justify-content: space-between; gap: 6px; padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,.06); font-size: 13.5px; }
+.lc-riga .su { color: #2fbf71; } .lc-riga .giu { color: #ff6b6b; }
+.lc-ev { margin: 0; padding-left: 18px; color: var(--grigio); font-size: 13px; line-height: 1.55; }
+.lc-tab { overflow-x: auto; }
+.lc-tab table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.lc-tab th, .lc-tab td { padding: 6px 4px; text-align: center; border-bottom: 1px solid rgba(255,255,255,.06); white-space: nowrap; }
+.lc-tab tbody th { text-align: left; color: var(--grigio); font-weight: 500; }
+.lc-tab td { font-family: var(--display); font-weight: 800; font-size: 17px; }
+.lc-duello { margin-top: 10px; }
+.lc-duello > small { color: var(--grigio); font-size: 12px; }
+.lc-barra { display: flex; height: 10px; border-radius: 5px; overflow: hidden; margin: 5px 0 2px; background: var(--lavagna); }
+.giri-velo { display: grid; justify-items: center; gap: 6px; text-align: center; padding: 30px 16px; background: var(--lavagna); border-radius: 14px; margin: 10px 0; }
+.giri-velo svg { width: 34px; height: 34px; color: var(--giallo); }
+.giri-velo span { color: var(--grigio); font-size: 14px; }
+.giri-bottoni { display: flex; align-items: center; gap: 6px; margin: 8px 0 4px; font-size: 13px; font-weight: 700; color: var(--grigio); }
+.cal-gp .giri-bottoni { margin: -4px 12px 10px 52px; }
+.giri-bottoni svg { width: 18px; height: 18px; color: var(--giallo); }
+.chip-btn { height: 28px; padding: 0 12px; border: 1px solid var(--riga); border-radius: 999px; background: var(--pista-2); font-size: 12.5px; font-weight: 700; color: var(--gesso); }
+
+/* ===================== Il mio programma ===================== */
+.pg-legenda { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 12.5px; color: var(--grigio); margin: 6px 0; }
+.pg-legenda i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.pg-sess { display: grid; grid-template-columns: 58px 1fr auto; gap: 10px; align-items: center; padding: 10px 12px; background: var(--pista); border-radius: 12px; margin-bottom: 6px; border-left: 4px solid var(--c); }
+.pg-sess.no { opacity: .6; }
+.pg-sess.finita { opacity: .45; }
+.pg-ora { font-family: var(--display); font-weight: 900; font-size: 23px; line-height: 1; }
+.pg-ora small { display: block; font-family: var(--testo); font-size: 10px; font-weight: 700; letter-spacing: .04em; color: var(--grigio); text-transform: uppercase; margin-top: 3px; }
+.pg-cosa b { display: block; font-size: 14.5px; }
+.pg-cosa small { display: block; color: var(--grigio); font-size: 12px; margin: 1px 0 6px; }
+.pg-scelta { display: inline-flex; gap: 3px; padding: 3px; border-radius: 999px; background: var(--lavagna); }
+.pg-scelta button { height: 28px; padding: 0 10px; border: 0; border-radius: 999px; background: none; font-size: 12.5px; font-weight: 700; color: var(--grigio); }
+.pg-scelta button:disabled { opacity: .35; }
+.pg-scelta button[aria-pressed="true"].d { background: var(--rosso); color: #fff; }
+.pg-scelta button[aria-pressed="true"].r { background: #4cc9f0; color: var(--lavagna); }
+.pg-scelta button[aria-pressed="true"].n { background: var(--riga); color: var(--gesso); }
+.pg-sov { margin: 2px 0 6px 6px; font-size: 12.5px; font-weight: 700; color: #ffb020; }
+.pg-azioni { margin: 16px 0 6px; }
+.pg-azioni .bottone { width: 100%; }
+.pg-def { list-style: none; margin: 0; padding: 0; }
+.pg-def li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--riga); font-size: 14px; }
+.giallo { color: var(--giallo); }
+.banner-prog { display: flex; align-items: center; gap: 12px; width: 100%; margin: 4px 0 12px; padding: 11px 14px; border: 1px solid rgba(255,255,255,.08); border-left: 4px solid var(--c); border-radius: 14px; background: var(--pista); text-align: left; }
+.banner-prog .bp-ic { flex: none; width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: var(--pista-2); color: var(--c); }
+.banner-prog .bp-ic svg { width: 22px; height: 22px; }
+.banner-prog > span:nth-child(2) { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.banner-prog small { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--grigio); }
+.banner-prog b { font-family: var(--display); font-weight: 800; font-size: 19px; text-transform: uppercase; line-height: 1.05; }
+.banner-prog em { font-style: normal; font-size: 13px; color: var(--grigio); }
+
+/* ===================== Guida al weekend ===================== */
+.guida { margin: 4px 0 12px; border-radius: 14px; background: var(--pista); border: 1px solid rgba(255,255,255,.08); overflow: hidden; }
+.guida summary { list-style: none; display: flex; align-items: center; gap: 12px; padding: 11px 14px; cursor: pointer; }
+.guida summary::-webkit-details-marker { display: none; }
+.guida summary > span:nth-child(2) { flex: 1; display: flex; flex-direction: column; }
+.guida summary small { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c); }
+.guida summary b { font-family: var(--display); font-weight: 800; font-size: 19px; text-transform: uppercase; line-height: 1.05; }
+.guida .gd-ic { flex: none; width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: var(--pista-2); font-size: 19px; }
+.guida .freccia { transition: transform .2s; }
+.guida[open] .freccia { transform: rotate(90deg); }
+.gd-punti { list-style: none; margin: 0; padding: 0 14px; }
+.gd-punti li { display: flex; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(255,255,255,.06); }
+.gd-i { flex: none; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; background: var(--pista-2); font-size: 16px; }
+.gd-punti b { display: block; font-size: 14px; }
+.gd-punti small { display: block; color: var(--grigio); font-size: 13px; line-height: 1.4; }
+.gd-punti a { color: var(--gesso); text-decoration: underline; text-decoration-color: rgba(255,255,255,.25); }
+.guida > .testo-btn { margin: 4px 14px 12px; }
+
+/* ===================== Stagioni pilota ===================== */
+.st-carta { background: var(--lavagna); border: 2px solid #33373e; border-radius: 12px; padding: 8px 4px 2px; }
+.st-svg { display: block; width: 100%; height: auto; }
+.st-g { stroke: #2a2d33; }
+.st-ax { font-size: 9.5px; fill: #6b717a; }
+.st-leg { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; margin: 6px 0 10px; color: var(--grigio); }
+.st-leg i { display: inline-block; width: 12px; height: 4px; border-radius: 2px; margin-right: 5px; vertical-align: 2px; }
+.st-leg .st-nota { flex-basis: 100%; font-size: 11px; }
+.lc-num.tre div small { text-transform: none; }
+.st-confronta { margin: 10px 0 4px; }
+.st-confronta summary { cursor: pointer; font-weight: 700; font-size: 14px; color: var(--giallo); }
+
+/* ===================== I miei circuiti ===================== */
+.mc-lista { list-style: none; margin: 8px 0; padding: 0; }
+.mc-voce { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 12px; margin-bottom: 6px; border: 0; border-radius: 12px; background: var(--pista); text-align: left; }
+.mc-mappa { flex: none; width: 52px; height: 40px; object-fit: contain; border-radius: 6px; background: var(--lavagna); }
+.mc-testo { flex: 1; min-width: 0; }
+.mc-testo b { display: block; font-size: 14.5px; }
+.mc-testo small { display: block; color: var(--grigio); font-size: 12px; }
+.mc-voto { text-align: right; color: var(--giallo); font-size: 13px; white-space: nowrap; }
+.mc-voto small { display: block; font-family: var(--display); font-weight: 900; font-size: 20px; }
+
+/* ===================== Glossario ===================== */
+.gl-filtri { overflow-x: auto; scrollbar-width: none; }
+.gl-filtri button { flex: none; }
+.gl-band { display: inline-block; width: 26px; height: 18px; border-radius: 3px; margin-right: 8px; vertical-align: -4px; border: 1px solid rgba(255,255,255,.25); }
+.gl-serie { font-size: 11px; color: var(--grigio); font-weight: 600; }
+
+/* ===================== Torna su nei feed ===================== */
+.su-feed { position: fixed; z-index: 30; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,.18);
+  background: rgba(37,40,45,.72); -webkit-backdrop-filter: blur(16px) saturate(160%); backdrop-filter: blur(16px) saturate(160%);
+  display: grid; place-items: center; color: var(--gesso); box-shadow: 0 8px 22px rgba(0,0,0,.4);
+  opacity: 0; transform: translateY(10px) scale(.9); pointer-events: none; transition: opacity .2s, transform .2s; }
+.su-feed.su { opacity: 1; transform: none; pointer-events: auto; }
+.su-feed svg { width: 22px; height: 22px; stroke-width: 2.4; }

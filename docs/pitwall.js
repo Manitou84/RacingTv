@@ -23,6 +23,8 @@ const ICONA = {
   bandiera: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
   chiudi: '<path d="M6 6l12 12M18 6L6 18"/>',
   diario: '<path d="M5 3h12a2 2 0 0 1 2 2v16l-4-2-4 2-4-2-2 1V5a2 2 0 0 1 2-2zM9 8h6M9 12h6"/>',
+  programma: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3M8 17h6"/>',
+  glossario: '<path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 0 2 2h13M9 8h6M9 11h4"/>',
   atleti: '<circle cx="14" cy="4.5" r="2"/><path d="M8 21l3-6 3 2v4M6 12l3-4h5l3 4M11 15l1-7"/>'
 };
 const icona = k => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONA[k]}</svg>`;
@@ -670,6 +672,7 @@ function classificaDopo(serie, data) {
   return dati.piloti.map(p => ({ p, tot: p.round[idx]?.tot ?? 0 })).sort((a, b) => b.tot - a.tot).slice(0, 3);
 }
 let diarioAperto = null, diarioAnno = null;
+let diarioVista = 'gare';
 function disegnaDiario() {
   const el = $('#vista-diario');
   const voci = Object.entries(stato.diario).map(([k, v]) => ({ k, ...v }));
@@ -681,6 +684,8 @@ function disegnaDiario() {
   const media = l => l.length ? (l.reduce((n, v) => n + v.voto, 0) / l.length).toFixed(1).replace('.', ',') : '–';
   let html = bannerDiario();
   if (anni.length > 1) html += `<div class="commuta" role="group" aria-label="Stagione">${anni.map(a => `<button type="button" data-diario-anno="${a}" aria-pressed="${a === diarioAnno}">${a}</button>`).join('')}</div>`;
+  html += `<div class="commuta" role="group" aria-label="Vista del diario"><button type="button" data-diario-vista="gare" aria-pressed="${diarioVista !== 'circuiti'}">Gare</button><button type="button" data-diario-vista="circuiti" aria-pressed="${diarioVista === 'circuiti'}">I miei circuiti</button></div>`;
+  if (diarioVista === 'circuiti' && typeof htmlCircuiti === 'function') { el.innerHTML = html + htmlCircuiti(); return; }
   html += `<div class="diario-numeri"><div><b>${viste.length}</b><small>GP visti</small></div><div><b>${media(viste)}</b><small>voto medio</small></div><div><b>${saltate.length}</b><small>saltati</small></div></div>`;
   const ordinate = [...viste].sort((a, b) => b.voto - a.voto || b.data.localeCompare(a.data));
   html += `<h2 class="sezione-titolo">Le gare più belle</h2><ol class="diario-lista">${[...ordinate, ...saltate.sort((a, b) => b.data.localeCompare(a.data))].map((v, i) => rigaDiario(v, v.saltato ? null : i + 1)).join('')}</ol>`;
@@ -707,7 +712,8 @@ function rigaDiario(v, pos) {
   }
   if (!coperto) {
     const ris = risultatoGp(v.serie, g);
-    if (ris) corpo += `<h3 class="pal-titolo">Risultato</h3><ol class="dl-podio">${ris.podio.slice(0, 3).map((x, i) => `<li><span class="pos-p p${i + 1}">${i + 1}</span>${esc(x)}</li>`).join('')}</ol>${ris.pole ? `<p class="dl-riga">Pole: ${esc(ris.pole)}</p>` : ''}`;
+    if (typeof bottoniGiri === 'function') corpo += bottoniGiri(v.serie, v.data);
+    if (ris) corpo += `<h3 class="pal-titolo">Risultato</h3><ol class="dl-podio">${ris.podio.slice(0, 3).map((x, i) => `<li><span class="pos-p p${i + 1}">${i + 1}</span>${esc((p => p ? `${p.nome} ${p.cognome}` : /^[a-z]+(-[a-z]+)+$/.test(x) ? x.split('-').map(capital).join(' ') : x)(D.piloti.find(q => q.slugClassifica === x || q.id === x)))}</li>`).join('')}</ol>${ris.pole ? `<p class="dl-riga">Pole: ${esc(ris.pole)}</p>` : ''}`;
     const cl = classificaDopo(v.serie, v.data);
     if (cl) corpo += `<h3 class="pal-titolo">Classifica dopo il GP</h3><ol class="dl-podio">${cl.map((x, i) => `<li><span class="pos-p p${i + 1}">${i + 1}</span>${esc(x.p.nome)} <small>${x.tot} pt</small></li>`).join('')}</ol>`;
     const pr = stato.pronostici[chiavePron(v.serie, g)];
@@ -776,12 +782,14 @@ function disegnaPitwall() {
   const tess = [
     ['garage', 'Garage', 'Mezzi in 3D e tecnica', 'data-pw-vai="garage"'],
     ['gioco', 'Pronostici e quiz', q.oggi ? `Quiz di oggi: ${q.oggi.punti} su 5` : 'Il tuo gioco e il quiz del giorno', 'data-pw-vai="gioco"'],
-    ['diario', 'Il mio diario', 'Voti, risultati e notizie dei GP visti', 'data-pw-vai="diario"'],
+    ['programma', 'Il mio programma', 'Diretta, differita o no: sessione per sessione', 'data-pw-vai="programma"'],
+    ['diario', 'Il mio diario', 'Voti, circuiti, giro per giro dei GP visti', 'data-pw-vai="diario"'],
     ['riepilogo', `Riepilogo ${anno}`, 'Numeri e record della stagione', 'data-pw-riepilogo'],
     ['mercato', `Schieramenti ${prossimo}`, 'Chi va dove', 'data-pw-vai="mercato"'],
     ['novita', `Cosa cambia nel ${prossimo}`, 'Regole e calendario', 'data-pw-vai="novita"'],
     ['test', 'Test e presentazioni', 'Il precampionato', 'data-pw-vai="test"'],
     ['atleti', 'Altri atleti', 'I post degli sportivi che scegli tu', 'data-pw-vai="atleti"'],
+    ['glossario', 'Glossario e regole', 'Bandiere, penalità e parole della gara', 'data-glossario-apri'],
     ['hof', 'Hall of Fame', 'Le leggende di MotoGP, F1 e Superbike', 'data-pw-hof']
   ];
   const extra = [
@@ -867,6 +875,7 @@ document.addEventListener('click', e => {
   if (d.diarioSalva) return salvaDiario(d.diarioSalva, false);
   if (d.diarioSalta) return salvaDiario(d.diarioSalta, true);
   if (d.diarioApri) { diarioAperto = diarioAperto === d.diarioApri ? null : d.diarioApri; return disegna(); }
+  if (d.diarioVista) { diarioVista = d.diarioVista; return disegna(); }
   if (d.diarioAnno) { diarioAnno = +d.diarioAnno; diarioAperto = null; return disegna(); }
   if (d.diarioCambia) { const [se, dt, n] = d.diarioCambia.split('|'); const v = stato.diario[`${se}|${dt}`]; if (v) { v.voto = +n; salva(); } return disegna(); }
   if (d.diarioRiapri) { delete stato.diario[d.diarioRiapri]; salva(); return mostra('tv8'); }
@@ -979,9 +988,7 @@ function disegnaGarage() {
     }
   }
   if (garage.scheda === 'glossario') {
-    const lista = G.glossario || [];
-    html += `<label class="g-cerca"><span class="nascosto">Cerca nel glossario</span><input type="search" placeholder="Cerca una parola" data-pw-glossario autocomplete="off"></label>
-      <dl class="glossario">${lista.map(([k, v]) => `<div data-voce="${esc(compatto(k + ' ' + v))}"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
+    html += htmlGlossario(G.glossario || []);
   }
   el.innerHTML = html;
 }

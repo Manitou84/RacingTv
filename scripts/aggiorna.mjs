@@ -596,7 +596,8 @@ const compN = t => L.pulisci(String(t).replace(/ı/g, 'i').replace(/İ/g, 'I')).
 async function aggiornaStorico() {
   const vecchio = await leggiJson(RADICE + 'config/cache-stagioni.json', { stagioni: {} });
   STAGIONI = vecchio.stagioni || {};
-  const anno = ADESSO.getFullYear(), anni = [anno - 5, anno - 4, anno - 3, anno - 2, anno - 1, anno];
+  // 20 stagioni per il grafico «stagione per stagione» dei piloti (le passate si leggono una volta sola)
+  const anno = ADESSO.getFullYear(), anni = Array.from({ length: 21 }, (_, i) => anno - 20 + i);
   const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)' };
   const pagine = [...new Set(Object.values(CAMPIONATI).flat())];
   let letture = 0;

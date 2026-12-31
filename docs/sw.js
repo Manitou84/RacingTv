@@ -1,6 +1,6 @@
 // Cache dell'app: guscio sempre disponibile, dati presi prima dalla rete.
-const VERSIONE = 'racingtv-v58';
-const GUSCIO = ['./', 'index.html', 'style.css', 'app.js', 'pitwall.js', 'account.js', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/casco.svg'];
+const VERSIONE = 'racingtv-v59';
+const GUSCIO = ['./', 'index.html', 'style.css', 'app.js', 'pitwall.js', 'extra.js', 'account.js', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/casco.svg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(GUSCIO)).then(() => self.skipWaiting()));

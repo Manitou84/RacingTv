@@ -6,6 +6,7 @@
 import { webcrypto as crypto } from 'node:crypto';
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
 
+const VERSIONE_LETTORE = 2; // da cambiare quando cambia il modo di leggere i lap chart: le gare si rileggono
 const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)' };
 const MGP = 'https://api.motogp.pulselive.com/motogp/v1/results';
 const JOL = 'https://api.jolpi.ca/ergast/f1';
@@ -29,30 +30,50 @@ export async function righePdf(buffer) {
       const y = Math.round(it.transform[5]);
       const k = [...perY.keys()].find(v => Math.abs(v - y) <= 2) ?? y;
       if (!perY.has(k)) perY.set(k, []);
-      perY.get(k).push({ x: it.transform[4], t: it.str });
+      // una voce può contenere più numeri: li separo stimando la x di ciascuno
+      const parti = it.str.trim().split(/\s+/), passo = (it.width || 0) / Math.max(1, it.str.length);
+      let x = it.transform[4];
+      for (const p of parti) { const i = it.str.indexOf(p); perY.get(k).push({ x: it.transform[4] + i * passo, t: p }); x += p.length * passo; }
     }
-    [...perY.entries()].sort((a, b) => b[0] - a[0]).forEach(([, it]) => righe.push(it.sort((a, b) => a.x - b.x).map(x => x.t).join(' ').replace(/\s+/g, ' ').trim()));
+    [...perY.entries()].sort((a, b) => b[0] - a[0]).forEach(([, it]) => { const voci = it.sort((a, b) => a.x - b.x); righe.push({ testo: voci.map(v => v.t).join(' '), voci }); });
   }
   return righe;
 }
+// Le righe possono essere stringhe (test) o { testo, voci:[{x,t}] } dal PDF.
+// I piloti doppiati o rientrati ai box a volte sono stampati un po' più in basso: finiscono in una riga a parte
+// senza numero di giro, che rimetto nel giro sopra nella posizione giusta (in base alla x).
 export function parseLapChart(righe) {
-  let griglia = null;
+  let griglia = null, prec = null;
   const giri = new Map();
-  for (const r0 of righe) {
-    const r = r0.replace(/^([A-Za-z] )+/, ''); // le lettere verticali «L a p s» sul bordo
-    const g = r.match(/^Grid ((?:\d+ ?)+)$/);
-    if (g) { if (!griglia) griglia = g[1].trim().split(' ').map(Number); continue; }
-    const m = r.match(/^(\d{1,3}) ((?:\d{1,3} ?){2,})$/);
-    if (!m || /^Pos/.test(r)) continue;
-    const giro = +m[1], ordine = m[2].trim().split(' ').map(Number);
-    if (giro >= 1 && giro <= 120 && !giri.has(giro)) giri.set(giro, ordine);
+  for (const riga of righe) {
+    const voci0 = typeof riga === 'string' ? riga.trim().split(/\s+/).map((t, i) => ({ x: i, t })) : riga.voci;
+    const voci = [...voci0];
+    while (voci.length && /^[A-Za-z]$/.test(voci[0].t)) voci.shift(); // le lettere verticali «L a p s» sul bordo
+    if (!voci.length) continue;
+    if (voci[0].t === 'Pos') { prec = null; continue; }
+    if (voci[0].t === 'Grid') { if (!griglia && voci.length > 3 && voci.slice(1).every(v => /^\d+$/.test(v.t))) griglia = voci.slice(1).map(v => +v.t); prec = null; continue; }
+    if (!voci.every(v => /^\d{1,3}$/.test(v.t))) { prec = null; continue; }
+    const nums = voci.map(v => +v.t);
+    const continua = prec && (nums[0] !== prec.giro + 1 || nums.length - 1 < prec.voci.length / 2) && typeof riga !== 'string';
+    if (continua) {
+      const presenti = new Set(prec.voci.map(v => +v.t));
+      for (const v of voci) if (!presenti.has(+v.t)) prec.voci.push(v);
+      prec.voci.sort((a, b) => a.x - b.x);
+      giri.set(prec.giro, prec.voci.map(v => +v.t));
+      continue;
+    }
+    if (nums.length < 3) { prec = null; continue; }
+    const giro = nums[0];
+    if (giro < 1 || giro > 120 || giri.has(giro)) { prec = null; continue; }
+    prec = { giro, voci: voci.slice(1) };
+    giri.set(giro, nums.slice(1));
   }
-  if (!griglia || !giri.size) return null;
+  if (!giri.size) return null;
   const n = Math.max(...giri.keys());
   const posizioni = [];
   for (let i = 1; i <= n; i++) { if (!giri.has(i)) return null; posizioni.push(giri.get(i)); }
-  // controllo: ogni giro ha solo piloti della griglia, senza doppioni
-  const ok = posizioni.every(o => new Set(o).size === o.length && o.every(x => griglia.includes(x)));
+  const tutti = new Set(posizioni.flat());
+  const ok = posizioni.every(o => new Set(o).size === o.length) && (!griglia || [...tutti].every(x => griglia.includes(x)));
   return ok ? { griglia, posizioni } : null;
 }
 
@@ -98,8 +119,9 @@ async function gareMotoGp(anno, fatte, max, log) {
       const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(30000) });
       if (!r.ok) { log(`giri ${chiave}: lap chart ${r.status}`); continue; }
       const righe = await righePdf(Buffer.from(await r.arrayBuffer()));
-      const lc = parseLapChart(righe);
-      if (!lc) { log(`giri ${chiave}: lap chart non letto | ${righe.filter(x => /^(\w )*(Grid|\d)/.test(x)).slice(0, 6).join(' || ')}`); continue; }
+      const lc = parseLapChart(righe.map(r => r));
+      if (lc && !lc.griglia) lc.griglia = await grigliaDaQualifiche(sessioni, lc.posizioni, log);
+      if (!lc?.griglia) { log(`giri ${chiave}: lap chart non letto | ${righe.map(r => r.testo).filter(x => /^(\w )*(Grid|\d)/.test(x)).slice(0, 6).join(' || ')}`); continue; }
       const piloti = {};
       try {
         const cl = await json(`${MGP}/session/${se.id}/classification?test=false`);
@@ -114,6 +136,21 @@ async function gareMotoGp(anno, fatte, max, log) {
     }
   }
   return out;
+}
+// la griglia quando il PDF non la riporta (Sprint): ordine di Q2 e poi Q1 (senza i due promossi), poi chi manca
+async function grigliaDaQualifiche(sessioni, posizioni, log) {
+  try {
+    const qs = sessioni.filter(x => x.type === 'Q').sort((a, b) => (b.number || 0) - (a.number || 0));
+    const ordine = [];
+    for (const q of qs) {
+      const cl = await json(`${MGP}/session/${q.id}/classification?test=false`);
+      for (const x of (cl.classification || []).sort((a, b) => (a.position || 99) - (b.position || 99))) { const n = Number(x.rider?.number); if (n && !ordine.includes(n)) ordine.push(n); }
+    }
+    const tutti = [...new Set(posizioni.flat())];
+    const g = ordine.filter(n => tutti.includes(n));
+    tutti.filter(n => !g.includes(n)).forEach(n => g.push(n));
+    return g.length ? g : null;
+  } catch (e) { log(`griglia da qualifiche: ${e.message}`); return null; }
 }
 const dataDaSessione = (se, data, tipo) => String(se?.date || '').slice(0, 10) || (tipo === 'SPR' ? new Date(Date.parse(data + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10) : data);
 
@@ -161,17 +198,17 @@ export async function aggiornaGiri({ RADICE, DATI, ADESSO, log, tenta }) {
   const cartella = DATI + 'giri/';
   await mkdir(cartella, { recursive: true });
   const fatte = new Set();
-  for (const g of indice.gare) if (await esiste(cartella + g.chiave + '.json')) fatte.add(g.chiave);
+  for (const g of indice.gare) if (g.ver === VERSIONE_LETTORE && await esiste(cartella + g.chiave + '.json')) fatte.add(g.chiave);
   const anno = ADESSO.getUTCFullYear();
   const nuove = [];
   for (const a of [anno - 1, anno]) {
-    nuove.push(...await tenta(`giri MotoGP ${a}`, () => gareMotoGp(a, fatte, 10, log), []));
+    nuove.push(...await tenta(`giri MotoGP ${a}`, () => gareMotoGp(a, fatte, 14, log), []));
     nuove.push(...await tenta(`giri F1 ${a}`, () => gareF1(a, fatte, a < anno ? 2 : 3, log), []));
   }
   for (const g of nuove) {
     await writeFile(cartella + g.chiave + '.json', JSON.stringify(await cifra(g, jwk)));
     indice.gare = indice.gare.filter(x => x.chiave !== g.chiave);
-    indice.gare.push({ chiave: g.chiave, serie: g.serie, anno: g.anno, data: g.data, gp: g.gp, sessione: g.sessione, giri: g.posizioni.length });
+    indice.gare.push({ chiave: g.chiave, serie: g.serie, anno: g.anno, data: g.data, gp: g.gp, sessione: g.sessione, giri: g.posizioni.length, ver: VERSIONE_LETTORE });
   }
   indice.gare = indice.gare.filter(g => g.anno >= anno - 1).sort((a, b) => a.data.localeCompare(b.data) || a.sessione.localeCompare(b.sessione));
   if (nuove.length || !indice.aggiornato) {

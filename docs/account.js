@@ -213,5 +213,5 @@
     };
   }
 
-  window.Account = { configurato, avvia, salvaPreferenze, esci, apriAdmin, profilo: () => leggi(K_PROFILO) };
+  window.Account = { configurato, avvia, salvaPreferenze, esci, apriAdmin, rpc: async (nome, corpo = {}) => { if (!(await token())) throw new Error('Accedi per vedere questi dati.'); return rpc(nome, corpo); }, profilo: () => leggi(K_PROFILO) };
 })();
