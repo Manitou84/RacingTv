@@ -17,5 +17,5 @@ console.log('gara', gara?.id, Object.keys(gara?.session_files || {}));
 for (const [k, v] of Object.entries(gara?.session_files || {})) {
   if (!v?.url) continue;
   console.log('file', k, v.url);
-  if (/lap|chart|analysis/i.test(k)) { const r = await fetch(v.url); await writeFile(`out/${k}.pdf`, Buffer.from(await r.arrayBuffer())); }
+  if (/lap_chart|grid|classification/i.test(k)) { const r = await fetch(v.url); await writeFile(`out/${k}.pdf`, Buffer.from(await r.arrayBuffer())); }
 }
