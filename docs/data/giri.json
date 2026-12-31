@@ -1,0 +1,186 @@
+{
+ "gare": [
+  {
+   "chiave": "motogp-2025-THA-SPR",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-03-01",
+   "gp": "GRAND PRIX OF THAILAND",
+   "sessione": "Sprint",
+   "giri": 13
+  },
+  {
+   "chiave": "motogp-2025-THA-RAC",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-03-02",
+   "gp": "GRAND PRIX OF THAILAND",
+   "sessione": "Gara",
+   "giri": 26
+  },
+  {
+   "chiave": "motogp-2025-ARG-SPR",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-03-15",
+   "gp": "GRAN PREMIO DE LA REPÚBLICA ARGENTINA",
+   "sessione": "Sprint",
+   "giri": 12
+  },
+  {
+   "chiave": "motogp-2025-ARG-RAC",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-03-16",
+   "gp": "GRAN PREMIO DE LA REPÚBLICA ARGENTINA",
+   "sessione": "Gara",
+   "giri": 25
+  },
+  {
+   "chiave": "motogp-2025-AME-RAC",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-03-30",
+   "gp": "GRAND PRIX OF THE AMERICAS",
+   "sessione": "Gara",
+   "giri": 19
+  },
+  {
+   "chiave": "motogp-2025-QAT-SPR",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-04-12",
+   "gp": "GRAND PRIX OF QATAR",
+   "sessione": "Sprint",
+   "giri": 11
+  },
+  {
+   "chiave": "motogp-2025-QAT-RAC",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-04-13",
+   "gp": "GRAND PRIX OF QATAR",
+   "sessione": "Gara",
+   "giri": 22
+  },
+  {
+   "chiave": "motogp-2025-SPA-SPR",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-04-26",
+   "gp": "GRAND PRIX OF SPAIN",
+   "sessione": "Sprint",
+   "giri": 12
+  },
+  {
+   "chiave": "motogp-2025-SPA-RAC",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-04-27",
+   "gp": "GRAND PRIX OF SPAIN",
+   "sessione": "Gara",
+   "giri": 25
+  },
+  {
+   "chiave": "motogp-2025-FRA-SPR",
+   "serie": "motogp",
+   "anno": 2025,
+   "data": "2025-05-10",
+   "gp": "GRAND PRIX DE FRANCE",
+   "sessione": "Sprint",
+   "giri": 13
+  },
+  {
+   "chiave": "motogp-2026-THA-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-03-01",
+   "gp": "GRAND PRIX OF THAILAND",
+   "sessione": "Gara",
+   "giri": 26
+  },
+  {
+   "chiave": "motogp-2026-BRA-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-03-22",
+   "gp": "GRAND PRIX OF BRAZIL",
+   "sessione": "Gara",
+   "giri": 23
+  },
+  {
+   "chiave": "motogp-2026-USA-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-03-29",
+   "gp": "GRAND PRIX OF THE UNITED STATES",
+   "sessione": "Gara",
+   "giri": 20
+  },
+  {
+   "chiave": "motogp-2026-SPA-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-04-26",
+   "gp": "GRAND PRIX OF SPAIN",
+   "sessione": "Gara",
+   "giri": 25
+  },
+  {
+   "chiave": "motogp-2026-FRA-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-05-10",
+   "gp": "GRAND PRIX DE FRANCE",
+   "sessione": "Gara",
+   "giri": 27
+  },
+  {
+   "chiave": "motogp-2026-CAT-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-05-17",
+   "gp": "GRAND PRIX OF CATALONIA",
+   "sessione": "Gara",
+   "giri": 11
+  },
+  {
+   "chiave": "motogp-2026-ITA-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-05-31",
+   "gp": "GRAND PRIX OF ITALY",
+   "sessione": "Gara",
+   "giri": 23
+  },
+  {
+   "chiave": "motogp-2026-HUN-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-06-07",
+   "gp": "GRAND PRIX OF HUNGARY",
+   "sessione": "Gara",
+   "giri": 26
+  },
+  {
+   "chiave": "motogp-2026-CZE-SPR",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-06-20",
+   "gp": "GRAND PRIX OF CZECHIA",
+   "sessione": "Sprint",
+   "giri": 10
+  },
+  {
+   "chiave": "motogp-2026-CZE-RAC",
+   "serie": "motogp",
+   "anno": 2026,
+   "data": "2026-06-21",
+   "gp": "GRAND PRIX OF CZECHIA",
+   "sessione": "Gara",
+   "giri": 21
+  }
+ ],
+ "aggiornato": "2026-12-31T14:43:53.011Z",
+ "_nota": "Elenco delle gare con il giro per giro. I dati di ogni gara sono in giri/<chiave>.json, cifrati: si leggono solo dall'app dopo l'accesso."
+}
