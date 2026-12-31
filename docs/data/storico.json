@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T14:46:23.399Z",
+  "aggiornato": "2026-12-31T15:03:14.607Z",
   "fonte": "Wikipedia",
   "piloti": {
     "martin": [
@@ -47,6 +47,20 @@
       }
     ],
     "marc-marquez": [
+      {
+        "anno": 2009,
+        "campionato": "MotoGP",
+        "pos": 8,
+        "punti": 94,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Moto2",
+        "pos": 1,
+        "punti": 328,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -312,6 +326,13 @@
     ],
     "alex-marquez": [
       {
+        "anno": 2012,
+        "campionato": "Moto3",
+        "pos": 20,
+        "punti": 27,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 16,
@@ -532,6 +553,13 @@
     ],
     "binder": [
       {
+        "anno": 2012,
+        "campionato": "Moto3",
+        "pos": 21,
+        "punti": 24,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 6,
@@ -701,6 +729,20 @@
     ],
     "zarco": [
       {
+        "anno": 2009,
+        "campionato": "MotoGP",
+        "pos": 20,
+        "punti": 32.5,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Moto2",
+        "pos": 10,
+        "punti": 95,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 5,
@@ -789,6 +831,13 @@
     ],
     "miller": [
       {
+        "anno": 2012,
+        "campionato": "Moto3",
+        "pos": 23,
+        "punti": 17,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "MotoGP",
         "pos": 4,
@@ -832,6 +881,13 @@
       }
     ],
     "rins": [
+      {
+        "anno": 2012,
+        "campionato": "Moto3",
+        "pos": 5,
+        "punti": 141,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -920,6 +976,13 @@
       }
     ],
     "vinales": [
+      {
+        "anno": 2012,
+        "campionato": "Moto3",
+        "pos": 3,
+        "punti": 207,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -1089,6 +1152,48 @@
       }
     ],
     "f1-hamilton": [
+      {
+        "anno": 2007,
+        "campionato": "Formula 1",
+        "pos": 2,
+        "punti": 109,
+        "inCorso": false
+      },
+      {
+        "anno": 2008,
+        "campionato": "Formula 1",
+        "pos": 1,
+        "punti": 98,
+        "inCorso": false
+      },
+      {
+        "anno": 2009,
+        "campionato": "Formula 1",
+        "pos": 5,
+        "punti": 49,
+        "inCorso": false
+      },
+      {
+        "anno": 2010,
+        "campionato": "Formula 1",
+        "pos": 4,
+        "punti": 240,
+        "inCorso": false
+      },
+      {
+        "anno": 2011,
+        "campionato": "Formula 1",
+        "pos": 5,
+        "punti": 227,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Formula 1",
+        "pos": 4,
+        "punti": 190,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Formula 1",
@@ -1349,6 +1454,55 @@
     ],
     "f1-alonso": [
       {
+        "anno": 2006,
+        "campionato": "Formula 1",
+        "pos": 1,
+        "punti": 134,
+        "inCorso": false
+      },
+      {
+        "anno": 2007,
+        "campionato": "Formula 1",
+        "pos": 3,
+        "punti": 109,
+        "inCorso": false
+      },
+      {
+        "anno": 2008,
+        "campionato": "Formula 1",
+        "pos": 5,
+        "punti": 61,
+        "inCorso": false
+      },
+      {
+        "anno": 2009,
+        "campionato": "Formula 1",
+        "pos": 9,
+        "punti": 26,
+        "inCorso": false
+      },
+      {
+        "anno": 2010,
+        "campionato": "Formula 1",
+        "pos": 2,
+        "punti": 252,
+        "inCorso": false
+      },
+      {
+        "anno": 2011,
+        "campionato": "Formula 1",
+        "pos": 4,
+        "punti": 257,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Formula 1",
+        "pos": 2,
+        "punti": 278,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Formula 1",
         "pos": 10,
@@ -1517,6 +1671,20 @@
       }
     ],
     "f1-hulkenberg": [
+      {
+        "anno": 2010,
+        "campionato": "Formula 1",
+        "pos": 14,
+        "punti": 22,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Formula 1",
+        "pos": 11,
+        "punti": 63,
+        "inCorso": false
+      },
       {
         "anno": 2022,
         "campionato": "Formula 1",
@@ -1747,6 +1915,20 @@
     ],
     "f1-perez": [
       {
+        "anno": 2011,
+        "campionato": "Formula 1",
+        "pos": 16,
+        "punti": 14,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Formula 1",
+        "pos": 10,
+        "punti": 66,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Formula 1",
         "pos": 4,
@@ -1953,6 +2135,13 @@
     ],
     "sbk-bautista": [
       {
+        "anno": 2012,
+        "campionato": "MotoGP",
+        "pos": 5,
+        "punti": 178,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 10,
@@ -1997,6 +2186,20 @@
     ],
     "sbk-sam-lowes": [
       {
+        "anno": 2010,
+        "campionato": "Supersport",
+        "pos": 25,
+        "punti": 6,
+        "inCorso": false
+      },
+      {
+        "anno": 2011,
+        "campionato": "Supersport",
+        "pos": 6,
+        "punti": 129,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Moto2",
         "pos": 4,
@@ -2040,6 +2243,20 @@
       }
     ],
     "sbk-alex-lowes": [
+      {
+        "anno": 2010,
+        "campionato": "BSB",
+        "pos": 35,
+        "punti": 1,
+        "inCorso": false
+      },
+      {
+        "anno": 2011,
+        "campionato": "Superbike",
+        "pos": 33,
+        "punti": 1,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "Superbike",
@@ -2233,6 +2450,41 @@
     ],
     "sbk-rea": [
       {
+        "anno": 2008,
+        "campionato": "Superbike",
+        "pos": 26,
+        "punti": 14,
+        "inCorso": false
+      },
+      {
+        "anno": 2009,
+        "campionato": "Superbike",
+        "pos": 5,
+        "punti": 315,
+        "inCorso": false
+      },
+      {
+        "anno": 2010,
+        "campionato": "Superbike",
+        "pos": 4,
+        "punti": 292,
+        "inCorso": false
+      },
+      {
+        "anno": 2011,
+        "campionato": "Superbike",
+        "pos": 9,
+        "punti": 170,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Superbike",
+        "pos": 5,
+        "punti": 278.5,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 2,
@@ -2364,6 +2616,13 @@
       }
     ],
     "sbk-petrucci": [
+      {
+        "anno": 2012,
+        "campionato": "MotoGP",
+        "pos": 19,
+        "punti": 27,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "MotoGP",
@@ -2733,6 +2992,27 @@
     ],
     "sbk-baz": [
       {
+        "anno": 2010,
+        "campionato": "BSB",
+        "pos": 20,
+        "punti": 37,
+        "inCorso": false
+      },
+      {
+        "anno": 2011,
+        "campionato": "BSB",
+        "pos": 14,
+        "punti": 88,
+        "inCorso": false
+      },
+      {
+        "anno": 2012,
+        "campionato": "Superbike",
+        "pos": 13,
+        "punti": 122,
+        "inCorso": false
+      },
+      {
         "anno": 2021,
         "campionato": "Superbike",
         "pos": 15,
@@ -2806,6 +3086,27 @@
       }
     ],
     "sbk-bridewell": [
+      {
+        "anno": 2009,
+        "campionato": "BSB",
+        "pos": 18,
+        "punti": 56,
+        "inCorso": false
+      },
+      {
+        "anno": 2010,
+        "campionato": "BSB",
+        "pos": 11,
+        "punti": 105,
+        "inCorso": false
+      },
+      {
+        "anno": 2011,
+        "campionato": "BSB",
+        "pos": 17,
+        "punti": 76,
+        "inCorso": false
+      },
       {
         "anno": 2021,
         "campionato": "BSB",
