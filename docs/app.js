@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 54;
+const VERSIONE_APP = 55;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall' };
 
@@ -1031,7 +1031,7 @@ function disegnaNotizie() {
   const el = $('#vista-notizie');
   const tutte = D.notizie.articoli.filter(a => stato.tutti || a.serie === stato.serie);
   const fonti = [...new Set(tutte.map(a => a.fonte))];
-  const filtri = [['tutte', 'Tutte'], ['preferiti', '★ I miei piloti'], ['social', 'Dai piloti'], ...fonti.map(f => ['fonte:' + f, f])];
+  const filtri = [['tutte', 'Tutte'], ['preferiti', '★ I miei piloti'], ['social', 'Dai piloti'], ['atleti', 'Altri atleti'], ...fonti.map(f => ['fonte:' + f, f])];
   if (!filtri.some(([k]) => k === stato.filtro)) stato.filtro = 'tutte';
   let lista = tutte;
   if (stato.filtro === 'preferiti') lista = lista.filter(a => a.piloti.some(id => stato.preferiti.has(id)));
@@ -1041,6 +1041,8 @@ function disegnaNotizie() {
   const preferitiQui = (stato.tutti ? D.piloti : pilotiSerie()).some(p => stato.preferiti.has(p.id));
   if (stato.filtro === 'social') {
     html += disegnaSocial();
+  } else if (stato.filtro === 'atleti') {
+    html += feedAtleti();
   } else if (stato.filtro === 'preferiti' && !preferitiQui) {
     html += `<div class="vuoto"><strong>Non hai ancora scelto i tuoi piloti di ${esc(SERIE[stato.serie])}</strong>Tocca la stella accanto ai piloti che segui: qui troverai solo le notizie su di loro.<br><br><button class="bottone" data-vai="piloti">Scegli i piloti</button></div>`;
   } else if (!lista.length) {
@@ -1134,10 +1136,22 @@ function atletaDa(a) {
   return { id: 'ig:' + a.utente, utente: a.utente, nome: a.nome || v.nome || '@' + a.utente, cognome: '', serie: null, avatar: v.avatar || null, post: v.post || [], errore: v.errore, letto: !!(v.post || v.errore) };
 }
 let atletaScelto = null;
+// i post degli altri atleti: in Notizie, filtro «Altri atleti»
+function feedAtleti() {
+  const atleti = stato.atleti.map(atletaDa);
+  if (!atleti.length) return `<div class="vuoto"><strong>Nessun atleta</strong>Aggiungi gli sportivi che vuoi seguire dal Pit wall: servono i loro nomi account Instagram.<br><br><button class="bottone" data-vai="atleti">Aggiungi atleti</button></div>`;
+  if (atletaScelto && !atleti.some(a => a.utente === atletaScelto)) atletaScelto = null;
+  let html = `<div class="ig-piloti">${[null, ...atleti].map(a => `<button type="button" class="ig-chi${a && atletaScelto && atletaScelto !== a.utente ? ' spento' : ''}" data-atleta="${a ? esc(a.utente) : ''}" aria-pressed="${(a?.utente || null) === atletaScelto}">
+      <span class="ig-cerchio">${a ? avatarAtleta(a) : '<span class="ig-tutti">Tutti</span>'}</span><small>${a ? esc(a.nome) : 'Tutti'}</small></button>`).join('')}
+      <button type="button" class="ig-chi" data-vai="atleti"><span class="ig-cerchio piu"><span class="ig-tutti">+</span></span><small>Gestisci</small></button></div>`;
+  const post = atleti.filter(a => !atletaScelto || a.utente === atletaScelto).flatMap(a => a.post.map(x => ({ a, x }))).sort((p, q) => q.x.data.localeCompare(p.x.data)).slice(0, 40);
+  html += post.length ? post.map(({ a, x }) => htmlPost(a, x)).join('') : '<div class="vuoto"><strong>Nessun post per ora</strong>Gli atleti appena aggiunti compaiono entro mezz\'ora circa.</div>';
+  return html;
+}
+// Pit wall → Altri atleti: qui si aggiungono e si tolgono
 function disegnaAtleti() {
   const el = $('#vista-atleti');
   const atleti = stato.atleti.map(atletaDa);
-  if (atletaScelto && !atleti.some(a => a.utente === atletaScelto)) atletaScelto = null;
   let html = `<form class="atleti-form" id="formAtleta" autocomplete="off">
       <p class="nota">Aggiungi altri sportivi, anche fuori dai motori. Serve il <strong>nome account Instagram esatto</strong>, quello che compare dopo «instagram.com/»: per trovarlo cerca su Google «nome cognome instagram». Funziona con i profili pubblici professionali, cioè quasi tutti gli sportivi.</p>
       <label><span>Nome account</span><span class="atleti-chiocciola"><b>@</b><input name="utente" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="es. jannik.sinner" maxlength="40" required></span></label>
@@ -1145,13 +1159,9 @@ function disegnaAtleti() {
       <button class="bottone" type="submit">Aggiungi</button>
       <p class="nota piccola" id="esitoAtleta" role="status"></p>
     </form>`;
-  if (!atleti.length) { el.innerHTML = html + '<div class="vuoto"><strong>Nessun atleta</strong>Quelli che aggiungi compaiono qui, con i loro post: solo foto, video e testo.</div>'; return; }
-  html += `<div class="ig-piloti">${[null, ...atleti].map(a => `<button type="button" class="ig-chi${a && atletaScelto && atletaScelto !== a.utente ? ' spento' : ''}" data-atleta="${a ? esc(a.utente) : ''}" aria-pressed="${(a?.utente || null) === atletaScelto}">
-      <span class="ig-cerchio">${a ? avatarAtleta(a) : '<span class="ig-tutti">Tutti</span>'}</span><small>${a ? esc(a.nome) : 'Tutti'}</small></button>`).join('')}</div>`;
-  const post = atleti.filter(a => !atletaScelto || a.utente === atletaScelto).flatMap(a => a.post.map(x => ({ a, x }))).sort((p, q) => q.x.data.localeCompare(p.x.data)).slice(0, 40);
-  html += post.length ? post.map(({ a, x }) => htmlPost(a, x)).join('') : '<div class="vuoto"><strong>Nessun post per ora</strong>Gli atleti appena aggiunti compaiono entro mezz\'ora circa.</div>';
-  html += `<h2 class="sezione-titolo">I tuoi atleti</h2><ul class="atleti-lista">${atleti.map(a => `<li>${avatarAtleta(a, ' piccolo')}<span><b>${esc(a.nome)}</b><small>@${esc(a.utente)} · ${a.errore ? '<em class="rosso">account non leggibile</em>' : a.letto ? `${a.post.length} post` : 'in arrivo, entro mezz\'ora'}</small></span><button type="button" class="bottone secondario piccolo" data-atleta-togli="${esc(a.utente)}">Togli</button></li>`).join('')}</ul>
-    <p class="nota piccola">«Non leggibile» vuol dire che il nome account è sbagliato o che il profilo è privato o personale.</p>`;
+  if (atleti.length) html += `<h2 class="sezione-titolo">I tuoi atleti</h2><ul class="atleti-lista">${atleti.map(a => `<li>${avatarAtleta(a, ' piccolo')}<span><b>${esc(a.nome)}</b><small>@${esc(a.utente)} · ${a.errore ? '<em class="rosso">account non leggibile</em>' : a.letto ? `${a.post.length} post` : 'in arrivo, entro mezz\'ora'}</small></span><button type="button" class="bottone secondario piccolo" data-atleta-togli="${esc(a.utente)}">Togli</button></li>`).join('')}</ul>
+    <p class="nota piccola">«Non leggibile» vuol dire che il nome account è sbagliato o che il profilo è privato o personale.</p>
+    <button type="button" class="bottone" data-vai-atleti-notizie>Vedi i post in Notizie ›</button>`;
   el.innerHTML = html;
 }
 document.addEventListener('submit', e => {
@@ -1164,7 +1174,7 @@ document.addEventListener('submit', e => {
   if (stato.atleti.length >= 30) { esito.textContent = 'Massimo 30 atleti.'; return; }
   stato.atleti.push({ utente: u, nome: String(f.get('nome') || '').trim().slice(0, 40) });
   salva(); disegna();
-  $('#esitoAtleta').textContent = 'Aggiunto: i suoi post arrivano entro mezz\'ora circa.';
+  $('#esitoAtleta').textContent = 'Aggiunto: i suoi post arrivano in Notizie → Altri atleti entro mezz\'ora circa.';
 });
 
 /* ---------- Post dei piloti (Instagram, letti dal server): solo foto, video e testo ---------- */
@@ -1549,6 +1559,7 @@ document.addEventListener('click', e => {
   if (d.scopri) { e.preventDefault(); stato.scoperte.add(d.scopri); return disegna(); }
   if (d.social !== undefined) { stato.socialPilota = d.social || null; return disegna(); }
   if (d.atleta !== undefined) { atletaScelto = d.atleta || null; return disegna(); }
+  if (d.vaiAtletiNotizie !== undefined) { stato.filtro = 'atleti'; return mostra('notizie'); }
   if (d.atletaTogli) { stato.atleti = stato.atleti.filter(a => a.utente !== d.atletaTogli); salva(); return disegna(); }
   if (d.postApri) { stato.postAperti.add(d.postApri); return disegna(); }
   if (d.socialVai) { stato.socialPilota = d.socialVai; stato.filtro = 'social'; return mostra('notizie'); }

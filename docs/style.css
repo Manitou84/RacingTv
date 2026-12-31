@@ -1169,3 +1169,4 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
 .atleti-lista b { display: block; font-size: 14.5px; }
 .atleti-lista small { color: var(--grigio); font-size: 12px; }
 .atleti-lista em.rosso { font-style: normal; color: #ff6b6b; }
+.ig-cerchio.piu { background: var(--riga); } .ig-cerchio.piu .ig-tutti { font-size: 26px; font-weight: 400; }
