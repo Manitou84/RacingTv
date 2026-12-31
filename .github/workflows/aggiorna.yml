@@ -23,6 +23,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
+      - name: Installa il lettore di PDF
+        run: npm ci --no-audit --no-fund
       - name: Prova dei lettori
         run: node scripts/test.mjs
       - name: Scarica notizie, orari TV8 e classifiche (MotoGP, F1 e Superbike)
@@ -39,5 +42,5 @@ jobs:
         run: |
           git config user.name "aggiornamento-automatico"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/data docs/tv8.ics docs/calendari docs/garage/foto docs/mappe config/cache-stagioni.json
+          git add docs/data docs/data/giri docs/tv8.ics docs/calendari docs/garage/foto docs/mappe config/cache-stagioni.json
           git diff --cached --quiet || (git commit -m "Aggiorna dati $(date -u +%Y-%m-%dT%H:%MZ)" && git push)

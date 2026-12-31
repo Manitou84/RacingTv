@@ -130,3 +130,16 @@ language sql stable security definer set search_path = public as $$
 $$;
 revoke all on function public.racingtv_atleti_elenco() from public;
 grant execute on function public.racingtv_atleti_elenco() to anon, authenticated;
+
+-- Chiave per leggere i dati riservati (giro per giro delle gare): solo gli utenti abilitati la ricevono.
+-- La chiave privata si inserisce a parte (non sta nel repository); la pubblica è in config/chiave-dati-pubblica.json.
+create table if not exists public.racingtv_segreti (nome text primary key, valore jsonb not null, creato timestamptz not null default now());
+alter table public.racingtv_segreti enable row level security;
+revoke all on public.racingtv_segreti from anon, authenticated;
+create or replace function public.racingtv_chiave_dati()
+returns jsonb language sql stable security definer set search_path = public as $$
+  select valore from public.racingtv_segreti where nome = 'chiave-dati'
+    and exists (select 1 from public.racingtv_utenti u where u.user_id = auth.uid());
+$$;
+revoke all on function public.racingtv_chiave_dati() from public, anon;
+grant execute on function public.racingtv_chiave_dati() to authenticated;

@@ -2,6 +2,7 @@
 // Uso: node scripts/aggiorna.mjs            (scarica dai siti)
 //      node scripts/aggiorna.mjs --fixtures (usa i file di prova in fixtures/)
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { aggiornaGiri } from './giri.mjs';
 import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import * as L from './lib.mjs';
@@ -875,3 +876,4 @@ if (!FIXTURES) await tenta('schieramenti', aggiornaSchieramenti);
 if (!FIXTURES) await tenta('numeri piloti', completaNumeri);
 if (!FIXTURES) await tenta('foto piloti', aggiornaFotoPiloti);
 if (!FIXTURES) await tenta('instagram', aggiornaInstagram);
+if (!FIXTURES) await tenta('giri', () => aggiornaGiri({ RADICE, DATI, ADESSO, log, tenta }));
