@@ -1,6 +1,26 @@
 {
-  "aggiornato": "2026-12-31T02:53:04.473Z",
+  "aggiornato": "2026-12-31T10:04:49.203Z",
   "articoli": [
+    {
+      "id": "b3ce56137a7b",
+      "serie": "sbk",
+      "titolo": "Gobbi: “Rossi ha dato più di tutti a PATA, ero a un passo da Marquez: Go Eleven il futuro”",
+      "link": "https://www.gpone.com/it/2026/12/31/wsbk/gobbi-rossi-ha-dato-piu-di-tutti-a-pata-ero-a-un-passo-da-marquez-go-eleven-il-futuro.html",
+      "fonte": "GPOne",
+      "data": "2026-12-31T09:04:04.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-31-at-09-48-45-1_0.jpeg?itok=M532wTrl",
+      "sommario": "L’INTERVISTA – “Lascio Yamaha, ma non il Motorsport. Valentino l’abbiamo portato nei bar, gli consigliai di chiudere in Superbike. Toprak è quello che mi ha fatto godere più di tutti proprio come le mie patatine”"
+    },
+    {
+      "id": "c529e5553b3b",
+      "serie": "motogp",
+      "titolo": "Guidotti e il mercato piloti: \"Il pesce grande non deve mangiare il piccolo\"",
+      "link": "https://www.gpone.com/it/2026/12/31/motogp/guidotti-e-il-mercato-piloti-il-pesce-grande-non-deve-mangiare-il-piccolo.html",
+      "fonte": "GPOne",
+      "data": "2026-12-31T07:55:00.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/francesco-guidotti-1.jpg?itok=eIyQGAV0",
+      "sommario": "\"Servirebbe una regolamentazione più stringente, ma copiare sistemi da altri sport potrebbe non funzionare. Finestre di mercato? Complicate da realizzare\""
+    },
     {
       "id": "550f37ef8a76",
       "serie": "motogp",
@@ -2930,36 +2950,6 @@
       "data": "2026-12-10T10:09:02.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/02/MotoGP/generic/puig-1770283288.jpg?itok=8gHcSk1e",
       "sommario": "Il bilancio del team manager HRC: \"non è stato un anno perfetto e ci siamo concentrati molto sulla 850. Moreira si troverà meglio con la nuova moto e le nuove gomme\""
-    },
-    {
-      "id": "5db889977b5a",
-      "serie": "motogp",
-      "titolo": "Lucchinelli: \"Fate nascere un altro Marquez, almeno per farmi morire bene\"",
-      "link": "https://www.gpone.com/it/2026/12/10/motogp/lucchinelli-fate-nascere-un-altro-marquez-almeno-per-farmi-morire-bene.html",
-      "fonte": "GPOne",
-      "data": "2026-12-10T09:18:12.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2017/article/foto/11/MotoGP/11-novembre/suzuki-lucchinelli-001-002.jpg?itok=ZF2Vumx1",
-      "sommario": "Lucky non fa sconti ai piloti della MotoGP: \"Marquez è un uomo, gli altri sono degli ometti. Vincerà Bagnaia o Di Giannantonio, ma perché non c'è Marc. L'unico con le palle è stato Lorenzo\""
-    },
-    {
-      "id": "cddbbcfbd92d",
-      "serie": "motogp",
-      "titolo": "Marc Márquez, festa d’addio rinviata al GP di Barcellona a giugno: oltre 50.000 in coda per un biglietto",
-      "link": "https://www.gpone.com/it/2026/12/10/motogp/marc-marquez-50-000-tifosi-per-la-festa-daddio-tutto-rinviato-a-giugno-nel-gp-di-barcellona.html",
-      "fonte": "GPOne",
-      "data": "2026-12-10T08:00:31.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/marquez-team-valencia26.jpg?itok=a1ZjPcub",
-      "sommario": "C'erano solo 10.000 posti disponibili a Montmeló. La celebrazione del decimo titolo e dell'addio alla MotoGP si terrà in occasione del GP di Catalunya 2027"
-    },
-    {
-      "id": "44ba14371a9f",
-      "serie": "motogp",
-      "titolo": "Pirro: “Acosta? Ha parlato il suo volto sulla Ducati 850, Marquez non tornerà”",
-      "link": "https://www.gpone.com/it/2026/12/10/motogp/pirro-acosta-ha-parlato-il-suo-volto-sulla-ducati-850-marquez-non-tornera.html",
-      "fonte": "GPOne",
-      "data": "2026-12-10T06:55:26.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/whatsapp-image-2026-12-10-at-07-53-44.jpeg?itok=qh6Rqond",
-      "sommario": "“Pedro vuole i fatti. La Ducati 850 è equilibrata, non eccederemo in nulla, a Sepang novità importanti. Marquez non torna, ma lo coinvolgeremo nella V2 Future Champ. Quartararo sarà un osso duro”"
     }
   ]
 }
