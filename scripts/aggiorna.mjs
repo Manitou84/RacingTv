@@ -447,7 +447,7 @@ async function aggiornaInstagram() {
     if (!v.utente) { delete v.post; continue; }
     try {
       await new Promise(r => setTimeout(r, 300));
-      const r = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(io)}?fields=${encodeURIComponent(`business_discovery.username(${v.utente}){${campi}}`)}&access_token=${encodeURIComponent(token)}`, { signal: AbortSignal.timeout(25000) });
+      const r = await fetch(`https://graph.facebook.com/v27.0/${encodeURIComponent(io)}?fields=${encodeURIComponent(`business_discovery.username(${v.utente}){${campi}}`)}&access_token=${encodeURIComponent(token)}`, { signal: AbortSignal.timeout(25000) });
       const j = await r.json();
       if (j.error) throw new Error(j.error.message?.slice(0, 120) || 'errore');
       const b = j.business_discovery || {};
