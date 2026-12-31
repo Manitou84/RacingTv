@@ -1,0 +1,347 @@
+{
+  "aggiornato": null,
+  "postLetti": null,
+  "piloti": {
+    "martin": {
+      "utente": "89jorgemartin",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "marc-marquez": {
+      "utente": "marcmarquez93",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "bezzecchi": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "ogura": {
+      "utente": "aiogura79",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "acosta": {
+      "utente": "37pedroacosta",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "di-giannantonio": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "raul-fernandez": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "alex-marquez": {
+      "utente": "alexmarquez73",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "bagnaia": {
+      "utente": "pecco21",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "aldeguer": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "bastianini": {
+      "utente": "bestia23",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "marini": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "binder": {
+      "utente": "bradbinder",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "moreira": {
+      "utente": "diogomoreira_11",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "quartararo": {
+      "utente": "fabioquartararo20",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "morbidelli": {
+      "utente": "frankymorbido",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "zarco": {
+      "utente": "johannzarco",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "mir": {
+      "utente": "joanmir36official",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "miller": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "rins": {
+      "utente": "alexrins",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "razgatlioglu": {
+      "utente": "toprak_tr54",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "vinales": {
+      "utente": "maverick12official",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-norris": {
+      "utente": "landonorris",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-piastri": {
+      "utente": "oscarpiastri",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-leclerc": {
+      "utente": "charles_leclerc",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-hamilton": {
+      "utente": "lewishamilton",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-russell": {
+      "utente": "georgerussell63",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-antonelli": {
+      "utente": "kimi.antonelli",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-verstappen": {
+      "utente": "maxverstappen1",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-hadjar": {
+      "utente": "isackhadjar",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-lawson": {
+      "utente": "liamlawson30",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-lindblad": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-alonso": {
+      "utente": "fernandoalo_oficial",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-stroll": {
+      "utente": "lance_stroll",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-albon": {
+      "utente": "alex_albon",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-sainz": {
+      "utente": "carlossainz55",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-hulkenberg": {
+      "utente": "hulkhulkenberg",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-bortoleto": {
+      "utente": "gabrielbortoleto_",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-gasly": {
+      "utente": "pierregasly",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-colapinto": {
+      "utente": "francolapinto",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-ocon": {
+      "utente": "estebanocon",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-bearman": {
+      "utente": "olliebearman",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-perez": {
+      "utente": "schecoperez",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "f1-bottas": {
+      "utente": "valtteribottas",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-bulega": {
+      "utente": "nicolo_bulega11",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-lecuona": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-montella": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-bautista": {
+      "utente": "abautista19",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-sam-lowes": {
+      "utente": "sam.lowes22",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-alex-lowes": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-bassani": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-baldassarri": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-surra": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-gerloff": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-rea": {
+      "utente": "jonathan_rea",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-dixon": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-chantra": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-petrucci": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-oliveira": {
+      "utente": "88migueloliveira",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-van-der-mark": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-soomer": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-locatelli": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-vierge": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-gardner": {
+      "utente": "remygardner",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-manzi": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-sofuoglu": {},
+    "sbk-baz": {
+      "utente": "lorisbaz",
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-mackenzie": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    },
+    "sbk-bridewell": {
+      "utente": null,
+      "fonte": "wikidata",
+      "letto": "2026-12-31T10:10:16.778Z"
+    }
+  }
+}
