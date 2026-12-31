@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2026-12-31T13:49:14.903Z",
+  "aggiornato": "2026-12-31T14:31:01.130Z",
   "articoli": [
+    {
+      "id": "7055abf85794",
+      "serie": "motogp",
+      "titolo": "Stefan Bradl: “Ero ostinatamente invidioso di Marc Marquez, era sempre tutto pronto per lui”",
+      "link": "https://www.gpone.com/it/2026/12/31/motogp/stefan-bradl-ero-ostinatamente-invidioso-di-marc-marquez-era-sempre-tutto-pronto-per-lui.html",
+      "fonte": "GPOne",
+      "data": "2026-12-31T14:18:09.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/bradl-honda-26.jpg?itok=4IUMGp4q",
+      "sommario": "“Da avversari non avevamo alcun rapporto. Ero invidioso e geloso di lui, perché era entrato in MotoGP nel team ufficiale Honda. Oggi posso dire che tutto ciò che hanno fatto per lui era giustificato”"
+    },
     {
       "id": "3074d831ac9c",
       "serie": "f1",
@@ -2910,16 +2920,6 @@
       "data": "2026-12-10T16:05:58.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/baldassarri-valencia.jpg?itok=4gXDul-X",
       "sommario": "L’alfiere Go Eleven si prende l’ultima giornata di test al Ricardo Tormo scendendo sotto all’1’32”. Montella chiude la Top 5 dietro a Morbidelli, 6° Locatelli, poi Vierge, Miller e Binder, 11° Arenas con caduta"
-    },
-    {
-      "id": "275fd702faf0",
-      "serie": "sbk",
-      "titolo": "Jack Miller: \"la Yamaha è come un puzzle: entro gennaio dovremo prendere decisioni delicate\"",
-      "link": "https://www.gpone.com/it/2026/12/10/wsbk/miller-la-yamaha-e-come-un-puzzle-presto-dovremo-prendere-decisioni-delicate.html",
-      "fonte": "GPOne",
-      "data": "2026-12-10T13:52:43.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/10863-dcp-test-valencia-2026-ambience.jpg?itok=RkS_bubW",
-      "sommario": "“Al momento non ho ancora le idee chiare, ma stiamo seguendo la giusta direzione. Sto valutando i pro e i contro di ogni singola componente ed è presto per dire quanto ho la moto in mano\""
     }
   ]
 }
