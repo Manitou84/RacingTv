@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T15:26:29.774Z",
+  "aggiornato": "2026-12-31T16:31:57.820Z",
   "_fonte": "Wikipedia (inglese)",
   "stagioni": {
     "2021|MotoGP World Championship": {
@@ -42599,8 +42599,8 @@
     "2006|British Superbike Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2026-12-31T15:26:29.774Z",
-      "tentativi": 2
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 3
     },
     "2007|MotoGP World Championship": {
       "piloti": [],
@@ -43281,8 +43281,8 @@
     "2007|British Superbike Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2026-12-31T15:26:29.774Z",
-      "tentativi": 2
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 3
     },
     "2008|MotoGP World Championship": {
       "piloti": [],
@@ -58450,6 +58450,3719 @@
       "costruttori": [],
       "letta": "2026-12-31T15:26:29.774Z",
       "tentativi": 0
+    },
+    "2019|MotoGP World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Marc Márquez",
+          "punti": 420
+        },
+        {
+          "pos": 2,
+          "nome": "Andrea Dovizioso",
+          "punti": 269
+        },
+        {
+          "pos": 3,
+          "nome": "Maverick Viñales",
+          "punti": 211
+        },
+        {
+          "pos": 4,
+          "nome": "Álex Rins",
+          "punti": 205
+        },
+        {
+          "pos": 5,
+          "nome": "Fabio Quartararo",
+          "punti": 192
+        },
+        {
+          "pos": 6,
+          "nome": "Danilo Petrucci",
+          "punti": 176
+        },
+        {
+          "pos": 7,
+          "nome": "Valentino Rossi",
+          "punti": 174
+        },
+        {
+          "pos": 8,
+          "nome": "Jack Miller",
+          "punti": 165
+        },
+        {
+          "pos": 9,
+          "nome": "Cal Crutchlow",
+          "punti": 133
+        },
+        {
+          "pos": 10,
+          "nome": "Franco Morbidelli",
+          "punti": 115
+        },
+        {
+          "pos": 11,
+          "nome": "Pol Espargaró",
+          "punti": 100
+        },
+        {
+          "pos": 12,
+          "nome": "Joan Mir",
+          "punti": 92
+        },
+        {
+          "pos": 13,
+          "nome": "Takaaki Nakagami",
+          "punti": 74
+        },
+        {
+          "pos": 14,
+          "nome": "Aleix Espargaró",
+          "punti": 63
+        },
+        {
+          "pos": 15,
+          "nome": "Francesco Bagnaia",
+          "punti": 54
+        },
+        {
+          "pos": 16,
+          "nome": "Andrea Iannone",
+          "punti": 43
+        },
+        {
+          "pos": 17,
+          "nome": "Miguel Oliveira",
+          "punti": 33
+        },
+        {
+          "pos": 18,
+          "nome": "Johann Zarco",
+          "punti": 30
+        },
+        {
+          "pos": 19,
+          "nome": "Jorge Lorenzo",
+          "punti": 28
+        },
+        {
+          "pos": 20,
+          "nome": "Tito Rabat",
+          "punti": 23
+        },
+        {
+          "pos": 21,
+          "nome": "Stefan Bradl",
+          "punti": 16
+        },
+        {
+          "pos": 22,
+          "nome": "Michele Pirro",
+          "punti": 9
+        },
+        {
+          "pos": 23,
+          "nome": "Hafizh Syahrin",
+          "punti": 9
+        },
+        {
+          "pos": 24,
+          "nome": "Karel Abraham",
+          "punti": 9
+        },
+        {
+          "pos": 25,
+          "nome": "Sylvain Guintoli",
+          "punti": 7
+        },
+        {
+          "pos": 26,
+          "nome": "Mika Kallio",
+          "punti": 7
+        },
+        {
+          "pos": 27,
+          "nome": "Bradley Smith",
+          "punti": 0
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Repsol Honda Team",
+          "punti": 458
+        },
+        {
+          "pos": 2,
+          "nome": "Ducati Team",
+          "punti": 445
+        },
+        {
+          "pos": 3,
+          "nome": "Monster Energy Yamaha MotoGP",
+          "punti": 385
+        },
+        {
+          "pos": 4,
+          "nome": "Petronas Yamaha SRT",
+          "punti": 307
+        },
+        {
+          "pos": 5,
+          "nome": "Team Suzuki Ecstar",
+          "punti": 301
+        },
+        {
+          "pos": 6,
+          "nome": "Pramac Racing",
+          "punti": 219
+        },
+        {
+          "pos": 7,
+          "nome": "LCR Honda",
+          "punti": 210
+        },
+        {
+          "pos": 8,
+          "nome": "Red Bull KTM Factory Racing",
+          "punti": 134
+        },
+        {
+          "pos": 9,
+          "nome": "Aprilia Racing Team Gresini",
+          "punti": 106
+        },
+        {
+          "pos": 10,
+          "nome": "Red Bull KTM Tech3",
+          "punti": 42
+        },
+        {
+          "pos": 11,
+          "nome": "Reale Avintia Racing",
+          "punti": 32
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|Moto2 World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Álex Márquez",
+          "punti": 262
+        },
+        {
+          "pos": 2,
+          "nome": "Brad Binder",
+          "punti": 259
+        },
+        {
+          "pos": 3,
+          "nome": "Thomas Lüthi",
+          "punti": 250
+        },
+        {
+          "pos": 4,
+          "nome": "Jorge Navarro",
+          "punti": 226
+        },
+        {
+          "pos": 5,
+          "nome": "Augusto Fernández",
+          "punti": 207
+        },
+        {
+          "pos": 6,
+          "nome": "Luca Marini",
+          "punti": 190
+        },
+        {
+          "pos": 7,
+          "nome": "Lorenzo Baldassarri",
+          "punti": 171
+        },
+        {
+          "pos": 8,
+          "nome": "Marcel Schrötter",
+          "punti": 137
+        },
+        {
+          "pos": 9,
+          "nome": "Fabio Di Giannantonio",
+          "punti": 108
+        },
+        {
+          "pos": 10,
+          "nome": "Enea Bastianini",
+          "punti": 97
+        },
+        {
+          "pos": 11,
+          "nome": "Jorge Martín",
+          "punti": 94
+        },
+        {
+          "pos": 12,
+          "nome": "Iker Lecuona",
+          "punti": 90
+        },
+        {
+          "pos": 13,
+          "nome": "Xavi Vierge",
+          "punti": 81
+        },
+        {
+          "pos": 14,
+          "nome": "Tetsuta Nagashima",
+          "punti": 78
+        },
+        {
+          "pos": 15,
+          "nome": "Remy Gardner",
+          "punti": 77
+        },
+        {
+          "pos": 16,
+          "nome": "Sam Lowes",
+          "punti": 66
+        },
+        {
+          "pos": 17,
+          "nome": "Nicolò Bulega",
+          "punti": 48
+        },
+        {
+          "pos": 18,
+          "nome": "Andrea Locatelli",
+          "punti": 46
+        },
+        {
+          "pos": 19,
+          "nome": "Stefano Manzi",
+          "punti": 39
+        },
+        {
+          "pos": 20,
+          "nome": "Mattia Pasini",
+          "punti": 35
+        },
+        {
+          "pos": 21,
+          "nome": "Somkiat Chantra",
+          "punti": 23
+        },
+        {
+          "pos": 22,
+          "nome": "Dominique Aegerter",
+          "punti": 19
+        },
+        {
+          "pos": 23,
+          "nome": "Marco Bezzecchi",
+          "punti": 17
+        },
+        {
+          "pos": 24,
+          "nome": "Simone Corsi",
+          "punti": 10
+        },
+        {
+          "pos": 25,
+          "nome": "Jake Dixon",
+          "punti": 7
+        },
+        {
+          "pos": 26,
+          "nome": "Bo Bendsneyder",
+          "punti": 7
+        },
+        {
+          "pos": 27,
+          "nome": "Jesko Raffin",
+          "punti": 6
+        },
+        {
+          "pos": 28,
+          "nome": "Joe Roberts",
+          "punti": 4
+        },
+        {
+          "pos": 29,
+          "nome": "Lukas Tulovic",
+          "punti": 3
+        },
+        {
+          "pos": 30,
+          "nome": "Khairul Idham Pawi",
+          "punti": 3
+        },
+        {
+          "pos": 31,
+          "nome": "Steven Odendaal",
+          "punti": 0
+        },
+        {
+          "pos": 32,
+          "nome": "Jonas Folger",
+          "punti": 0
+        },
+        {
+          "pos": 33,
+          "nome": "Philipp Öttl",
+          "punti": 0
+        },
+        {
+          "pos": 34,
+          "nome": "Dimas Ekky Pratama",
+          "punti": 0
+        },
+        {
+          "pos": 35,
+          "nome": "Xavier Cardelús",
+          "punti": 0
+        },
+        {
+          "pos": 36,
+          "nome": "Gabriele Ruiu",
+          "punti": 0
+        },
+        {
+          "pos": 37,
+          "nome": "Adam Norrodin",
+          "punti": 0
+        },
+        {
+          "pos": 38,
+          "nome": "Andi Farid Izdihar",
+          "punti": 0
+        },
+        {
+          "pos": 39,
+          "nome": "Teppei Nagoe",
+          "punti": 0
+        },
+        {
+          "pos": 40,
+          "nome": "Tommaso Marcon",
+          "punti": 0
+        },
+        {
+          "pos": 41,
+          "nome": "Gerry Salim",
+          "punti": 0
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Flexbox HP40",
+          "punti": 391
+        },
+        {
+          "pos": 3,
+          "nome": "Red Bull KTM Ajo",
+          "punti": 353
+        },
+        {
+          "pos": 4,
+          "nome": "EG 0,0 Marc VDS",
+          "punti": 343
+        },
+        {
+          "pos": 5,
+          "nome": "MB Conveyors Speed Up",
+          "punti": 334
+        },
+        {
+          "pos": 6,
+          "nome": "Sky Racing Team VR46",
+          "punti": 238
+        },
+        {
+          "pos": 7,
+          "nome": "Onexox TKKR SAG Team",
+          "punti": 155
+        },
+        {
+          "pos": 10,
+          "nome": "Federal Oil Gresini Moto2",
+          "punti": 66
+        },
+        {
+          "pos": 11,
+          "nome": "MV Agusta Temporary Forward",
+          "punti": 58
+        },
+        {
+          "pos": 14,
+          "nome": "Red Bull KTM Tech3",
+          "punti": 17
+        },
+        {
+          "pos": 15,
+          "nome": "NTS RW Racing GP",
+          "punti": 13
+        },
+        {
+          "pos": 16,
+          "nome": "Petronas Sprinta Racing",
+          "punti": 8
+        },
+        {
+          "pos": 17,
+          "nome": "Inde Ángel Nieto Team",
+          "punti": 7
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|Moto3 World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Lorenzo Dalla Porta",
+          "punti": 279
+        },
+        {
+          "pos": 2,
+          "nome": "Arón Canet",
+          "punti": 200
+        },
+        {
+          "pos": 3,
+          "nome": "Marcos Ramírez",
+          "punti": 183
+        },
+        {
+          "pos": 4,
+          "nome": "Tony Arbolino",
+          "punti": 175
+        },
+        {
+          "pos": 5,
+          "nome": "John McPhee",
+          "punti": 156
+        },
+        {
+          "pos": 6,
+          "nome": "Celestino Vietti",
+          "punti": 135
+        },
+        {
+          "pos": 7,
+          "nome": "Niccolò Antonelli",
+          "punti": 128
+        },
+        {
+          "pos": 8,
+          "nome": "Tatsuki Suzuki",
+          "punti": 124
+        },
+        {
+          "pos": 9,
+          "nome": "Jaume Masiá",
+          "punti": 121
+        },
+        {
+          "pos": 10,
+          "nome": "Ai Ogura",
+          "punti": 109
+        },
+        {
+          "pos": 11,
+          "nome": "Albert Arenas",
+          "punti": 108
+        },
+        {
+          "pos": 12,
+          "nome": "Dennis Foggia",
+          "punti": 97
+        },
+        {
+          "pos": 13,
+          "nome": "Andrea Migno",
+          "punti": 78
+        },
+        {
+          "pos": 14,
+          "nome": "Jakub Kornfeil",
+          "punti": 78
+        },
+        {
+          "pos": 15,
+          "nome": "Sergio García",
+          "punti": 76
+        },
+        {
+          "pos": 16,
+          "nome": "Romano Fenati",
+          "punti": 76
+        },
+        {
+          "pos": 17,
+          "nome": "Alonso López",
+          "punti": 71
+        },
+        {
+          "pos": 18,
+          "nome": "Gabriel Rodrigo",
+          "punti": 67
+        },
+        {
+          "pos": 19,
+          "nome": "Kaito Toba",
+          "punti": 63
+        },
+        {
+          "pos": 20,
+          "nome": "Ayumu Sasaki",
+          "punti": 62
+        },
+        {
+          "pos": 21,
+          "nome": "Raúl Fernández",
+          "punti": 60
+        },
+        {
+          "pos": 22,
+          "nome": "Darryn Binder",
+          "punti": 54
+        },
+        {
+          "pos": 23,
+          "nome": "Filip Salač",
+          "punti": 32
+        },
+        {
+          "pos": 24,
+          "nome": "Makar Yurchenko",
+          "punti": 29
+        },
+        {
+          "pos": 25,
+          "nome": "Stefano Nepa",
+          "punti": 24
+        },
+        {
+          "pos": 26,
+          "nome": "Xavier Artigas",
+          "punti": 16
+        },
+        {
+          "pos": 27,
+          "nome": "Kazuki Masaki",
+          "punti": 14
+        },
+        {
+          "pos": 28,
+          "nome": "Tom Booth-Amos",
+          "punti": 10
+        },
+        {
+          "pos": 29,
+          "nome": "Ryusei Yamanaka",
+          "punti": 8
+        },
+        {
+          "pos": 30,
+          "nome": "Carlos Tatay",
+          "punti": 8
+        },
+        {
+          "pos": 31,
+          "nome": "Can Öncü",
+          "punti": 8
+        },
+        {
+          "pos": 32,
+          "nome": "Riccardo Rossi",
+          "punti": 8
+        },
+        {
+          "pos": 33,
+          "nome": "Jeremy Alcoba",
+          "punti": 2
+        },
+        {
+          "pos": 34,
+          "nome": "Elia Bartolini",
+          "punti": 1
+        },
+        {
+          "pos": 35,
+          "nome": "Deniz Öncü",
+          "punti": 0
+        },
+        {
+          "pos": 36,
+          "nome": "Davide Pizzoli",
+          "punti": 0
+        },
+        {
+          "pos": 37,
+          "nome": "Gerry Salim",
+          "punti": 0
+        },
+        {
+          "pos": 38,
+          "nome": "Vicente Pérez",
+          "punti": 0
+        },
+        {
+          "pos": 39,
+          "nome": "Kevin Zannoni",
+          "punti": 0
+        },
+        {
+          "pos": 40,
+          "nome": "Rogan Chandler",
+          "punti": 0
+        },
+        {
+          "pos": 41,
+          "nome": "Gerard Riu",
+          "punti": 0
+        },
+        {
+          "pos": 42,
+          "nome": "Aleix Viu",
+          "punti": 0
+        },
+        {
+          "pos": 43,
+          "nome": "Maximilian Kofler",
+          "punti": 0
+        },
+        {
+          "pos": 44,
+          "nome": "José Julián García",
+          "punti": 0
+        },
+        {
+          "pos": 45,
+          "nome": "Ryan van de Lagemaat",
+          "punti": 0
+        },
+        {
+          "pos": 46,
+          "nome": "Meikon Kawakami",
+          "punti": 0
+        },
+        {
+          "pos": 47,
+          "nome": "Dirk Geiger",
+          "punti": 0
+        },
+        {
+          "pos": 48,
+          "nome": "Brandon Paasch",
+          "punti": 0
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Leopard Racing",
+          "punti": 462
+        },
+        {
+          "pos": 2,
+          "nome": "Sic58 Squadra Corse",
+          "punti": 252
+        },
+        {
+          "pos": 4,
+          "nome": "Sky Racing Team VR46",
+          "punti": 232
+        },
+        {
+          "pos": 5,
+          "nome": "Petronas Sprinta Racing",
+          "punti": 218
+        },
+        {
+          "pos": 9,
+          "nome": "Ángel Nieto Team",
+          "punti": 168
+        },
+        {
+          "pos": 10,
+          "nome": "Estrella Galicia 0,0",
+          "punti": 147
+        },
+        {
+          "pos": 11,
+          "nome": "Redox PrüstelGP",
+          "punti": 110
+        },
+        {
+          "pos": 12,
+          "nome": "Kömmerling Gresini Moto3",
+          "punti": 77
+        },
+        {
+          "pos": 15,
+          "nome": "Reale Avintia Arizona 77",
+          "punti": 24
+        },
+        {
+          "pos": 16,
+          "nome": "Red Bull KTM Ajo",
+          "punti": 8
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|Superbike World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Jonathan Rea",
+          "punti": 663
+        },
+        {
+          "pos": 2,
+          "nome": "Álvaro Bautista",
+          "punti": 498
+        },
+        {
+          "pos": 3,
+          "nome": "Alex Lowes",
+          "punti": 341
+        },
+        {
+          "pos": 4,
+          "nome": "Michael van der Mark",
+          "punti": 327
+        },
+        {
+          "pos": 5,
+          "nome": "Toprak Razgatlıoğlu",
+          "punti": 315
+        },
+        {
+          "pos": 6,
+          "nome": "Chaz Davies",
+          "punti": 294
+        },
+        {
+          "pos": 7,
+          "nome": "Leon Haslam",
+          "punti": 281
+        },
+        {
+          "pos": 8,
+          "nome": "Tom Sykes",
+          "punti": 223
+        },
+        {
+          "pos": 9,
+          "nome": "Marco Melandri",
+          "punti": 177
+        },
+        {
+          "pos": 10,
+          "nome": "Loris Baz",
+          "punti": 138
+        },
+        {
+          "pos": 11,
+          "nome": "Jordi Torres",
+          "punti": 135
+        },
+        {
+          "pos": 12,
+          "nome": "Sandro Cortese",
+          "punti": 134
+        },
+        {
+          "pos": 13,
+          "nome": "Michael Ruben Rinaldi",
+          "punti": 122
+        },
+        {
+          "pos": 14,
+          "nome": "Markus Reiterberger",
+          "punti": 83
+        },
+        {
+          "pos": 15,
+          "nome": "Eugene Laverty",
+          "punti": 81
+        },
+        {
+          "pos": 16,
+          "nome": "Leandro Mercado",
+          "punti": 80
+        },
+        {
+          "pos": 17,
+          "nome": "Leon Camier",
+          "punti": 51
+        },
+        {
+          "pos": 18,
+          "nome": "Alessandro Delbianco",
+          "punti": 29
+        },
+        {
+          "pos": 19,
+          "nome": "Ryuichi Kiyonari",
+          "punti": 24
+        },
+        {
+          "pos": 20,
+          "nome": "Lorenzo Zanetti",
+          "punti": 21
+        },
+        {
+          "pos": 21,
+          "nome": "Peter Hickman",
+          "punti": 14
+        },
+        {
+          "pos": 22,
+          "nome": "Tommy Bridewell",
+          "punti": 12
+        },
+        {
+          "pos": 23,
+          "nome": "Yuki Takahashi",
+          "punti": 11
+        },
+        {
+          "pos": 24,
+          "nome": "Michele Pirro",
+          "punti": 10
+        },
+        {
+          "pos": 25,
+          "nome": "Samuele Cavalieri",
+          "punti": 6
+        },
+        {
+          "pos": 26,
+          "nome": "Sylvain Barrier",
+          "punti": 3
+        },
+        {
+          "pos": 27,
+          "nome": "Héctor Barberá",
+          "punti": 3
+        },
+        {
+          "pos": 28,
+          "nome": "Takumi Takahashi",
+          "punti": 1
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Kawasaki",
+          "punti": 673
+        },
+        {
+          "pos": 2,
+          "nome": "Ducati",
+          "punti": 623
+        },
+        {
+          "pos": 3,
+          "nome": "Yamaha",
+          "punti": 451
+        },
+        {
+          "pos": 4,
+          "nome": "BMW",
+          "punti": 249
+        },
+        {
+          "pos": 5,
+          "nome": "Honda",
+          "punti": 88
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|Formula One World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Lewis Hamilton",
+          "punti": 413
+        },
+        {
+          "pos": 2,
+          "nome": "Valtteri Bottas",
+          "punti": 326
+        },
+        {
+          "pos": 3,
+          "nome": "Max Verstappen",
+          "punti": 278
+        },
+        {
+          "pos": 4,
+          "nome": "Charles Leclerc",
+          "punti": 264
+        },
+        {
+          "pos": 5,
+          "nome": "Sebastian Vettel",
+          "punti": 240
+        },
+        {
+          "pos": 6,
+          "nome": "Carlos Sainz Jr.",
+          "punti": 96
+        },
+        {
+          "pos": 7,
+          "nome": "Pierre Gasly",
+          "punti": 95
+        },
+        {
+          "pos": 8,
+          "nome": "Alexander Albon",
+          "punti": 92
+        },
+        {
+          "pos": 9,
+          "nome": "Daniel Ricciardo",
+          "punti": 54
+        },
+        {
+          "pos": 10,
+          "nome": "Sergio Pérez",
+          "punti": 52
+        },
+        {
+          "pos": 11,
+          "nome": "Lando Norris",
+          "punti": 49
+        },
+        {
+          "pos": 12,
+          "nome": "Kimi Räikkönen",
+          "punti": 43
+        },
+        {
+          "pos": 13,
+          "nome": "Daniil Kvyat",
+          "punti": 37
+        },
+        {
+          "pos": 14,
+          "nome": "Nico Hülkenberg",
+          "punti": 37
+        },
+        {
+          "pos": 15,
+          "nome": "Lance Stroll",
+          "punti": 21
+        },
+        {
+          "pos": 16,
+          "nome": "Kevin Magnussen",
+          "punti": 20
+        },
+        {
+          "pos": 17,
+          "nome": "Antonio Giovinazzi",
+          "punti": 14
+        },
+        {
+          "pos": 18,
+          "nome": "Romain Grosjean",
+          "punti": 8
+        },
+        {
+          "pos": 19,
+          "nome": "Robert Kubica",
+          "punti": 1
+        },
+        {
+          "pos": 20,
+          "nome": "George Russell",
+          "punti": 0
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Mercedes",
+          "punti": 739
+        },
+        {
+          "pos": 2,
+          "nome": "Ferrari",
+          "punti": 504
+        },
+        {
+          "pos": 3,
+          "nome": "Red Bull Racing",
+          "punti": 417
+        },
+        {
+          "pos": 4,
+          "nome": "McLaren",
+          "punti": 145
+        },
+        {
+          "pos": 5,
+          "nome": "Renault",
+          "punti": 91
+        },
+        {
+          "pos": 6,
+          "nome": "Scuderia Toro Rosso",
+          "punti": 85
+        },
+        {
+          "pos": 7,
+          "nome": "Racing Point",
+          "punti": 73
+        },
+        {
+          "pos": 8,
+          "nome": "Alfa Romeo Racing",
+          "punti": 57
+        },
+        {
+          "pos": 9,
+          "nome": "Haas",
+          "punti": 28
+        },
+        {
+          "pos": 10,
+          "nome": "Williams",
+          "punti": 1
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|FIA Formula 2 Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Nyck de Vries",
+          "punti": 266
+        },
+        {
+          "pos": 2,
+          "nome": "Nicholas Latifi",
+          "punti": 214
+        },
+        {
+          "pos": 3,
+          "nome": "Luca Ghiotto",
+          "punti": 207
+        },
+        {
+          "pos": 4,
+          "nome": "Sérgio Sette Câmara",
+          "punti": 204
+        },
+        {
+          "pos": 5,
+          "nome": "Jack Aitken",
+          "punti": 159
+        },
+        {
+          "pos": 6,
+          "nome": "Nobuharu Matsushita",
+          "punti": 144
+        },
+        {
+          "pos": 7,
+          "nome": "Guanyu Zhou",
+          "punti": 140
+        },
+        {
+          "pos": 8,
+          "nome": "Louis Delétraz",
+          "punti": 92
+        },
+        {
+          "pos": 9,
+          "nome": "Jordan King",
+          "punti": 79
+        },
+        {
+          "pos": 10,
+          "nome": "Anthoine Hubert",
+          "punti": 77
+        },
+        {
+          "pos": 11,
+          "nome": "Callum Ilott",
+          "punti": 74
+        },
+        {
+          "pos": 12,
+          "nome": "Mick Schumacher",
+          "punti": 53
+        },
+        {
+          "pos": 13,
+          "nome": "Juan Manuel Correa",
+          "punti": 36
+        },
+        {
+          "pos": 14,
+          "nome": "Dorian Boccolacci",
+          "punti": 30
+        },
+        {
+          "pos": 15,
+          "nome": "Giuliano Alesi",
+          "punti": 20
+        },
+        {
+          "pos": 16,
+          "nome": "Artem Markelov",
+          "punti": 16
+        },
+        {
+          "pos": 17,
+          "nome": "Sean Gelael",
+          "punti": 15
+        },
+        {
+          "pos": 18,
+          "nome": "Nikita Mazepin",
+          "punti": 11
+        },
+        {
+          "pos": 19,
+          "nome": "Ralph Boschung",
+          "punti": 3
+        },
+        {
+          "pos": 20,
+          "nome": "Mahaveer Raghunathan",
+          "punti": 1
+        },
+        {
+          "pos": 21,
+          "nome": "Marino Sato",
+          "punti": 0
+        },
+        {
+          "pos": 22,
+          "nome": "Tatiana Calderón",
+          "punti": 0
+        },
+        {
+          "pos": 23,
+          "nome": "Christian Lundgaard",
+          "punti": 0
+        },
+        {
+          "pos": 24,
+          "nome": "Arjun Maini",
+          "punti": 0
+        },
+        {
+          "pos": 25,
+          "nome": "Matevos Isaakyan",
+          "punti": 0
+        },
+        {
+          "pos": 26,
+          "nome": "Pato O'Ward",
+          "punti": 0
+        },
+        {
+          "pos": 27,
+          "nome": "Ryan Tveter",
+          "punti": 0
+        }
+      ],
+      "costruttori": [],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|FIA Formula 3 Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Robert Shwartzman",
+          "punti": 212
+        },
+        {
+          "pos": 2,
+          "nome": "Marcus Armstrong",
+          "punti": 158
+        },
+        {
+          "pos": 3,
+          "nome": "Jehan Daruvala",
+          "punti": 157
+        },
+        {
+          "pos": 4,
+          "nome": "Jüri Vips",
+          "punti": 141
+        },
+        {
+          "pos": 5,
+          "nome": "Pedro Piquet",
+          "punti": 98
+        },
+        {
+          "pos": 6,
+          "nome": "Christian Lundgaard",
+          "punti": 97
+        },
+        {
+          "pos": 7,
+          "nome": "Jake Hughes",
+          "punti": 90
+        },
+        {
+          "pos": 8,
+          "nome": "Leonardo Pulcini",
+          "punti": 78
+        },
+        {
+          "pos": 9,
+          "nome": "Yuki Tsunoda",
+          "punti": 67
+        },
+        {
+          "pos": 10,
+          "nome": "Max Fewtrell",
+          "punti": 57
+        },
+        {
+          "pos": 11,
+          "nome": "Liam Lawson",
+          "punti": 41
+        },
+        {
+          "pos": 12,
+          "nome": "Niko Kari",
+          "punti": 36
+        },
+        {
+          "pos": 13,
+          "nome": "Richard Verschoor",
+          "punti": 34
+        },
+        {
+          "pos": 14,
+          "nome": "David Beckmann",
+          "punti": 20
+        },
+        {
+          "pos": 15,
+          "nome": "Bent Viscaal",
+          "punti": 10
+        },
+        {
+          "pos": 16,
+          "nome": "Felipe Drugovich",
+          "punti": 8
+        },
+        {
+          "pos": 17,
+          "nome": "Fabio Scherer",
+          "punti": 7
+        },
+        {
+          "pos": 18,
+          "nome": "Lirim Zendeli",
+          "punti": 6
+        },
+        {
+          "pos": 19,
+          "nome": "Logan Sargeant",
+          "punti": 5
+        },
+        {
+          "pos": 20,
+          "nome": "Alex Peroni",
+          "punti": 5
+        },
+        {
+          "pos": 21,
+          "nome": "Yifei Ye",
+          "punti": 4
+        },
+        {
+          "pos": 22,
+          "nome": "Raoul Hyman",
+          "punti": 2
+        },
+        {
+          "pos": 23,
+          "nome": "Simo Laaksonen",
+          "punti": 2
+        },
+        {
+          "pos": 24,
+          "nome": "Teppei Natori",
+          "punti": 1
+        },
+        {
+          "pos": 25,
+          "nome": "Devlin DeFrancesco",
+          "punti": 0
+        },
+        {
+          "pos": 26,
+          "nome": "Andreas Estner",
+          "punti": 0
+        },
+        {
+          "pos": 27,
+          "nome": "Sebastián Fernández",
+          "punti": 0
+        },
+        {
+          "pos": 28,
+          "nome": "Keyvan Andres",
+          "punti": 0
+        },
+        {
+          "pos": 29,
+          "nome": "Alessio Deledda",
+          "punti": 0
+        },
+        {
+          "pos": 30,
+          "nome": "Giorgio Carrara",
+          "punti": 0
+        },
+        {
+          "pos": 31,
+          "nome": "Artem Petrov",
+          "punti": 0
+        },
+        {
+          "pos": 32,
+          "nome": "David Schumacher",
+          "punti": 0
+        },
+        {
+          "pos": 33,
+          "nome": "Charles Leong",
+          "punti": 0
+        },
+        {
+          "pos": 34,
+          "nome": "Federico Malvestiti",
+          "punti": 0
+        }
+      ],
+      "costruttori": [],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|Super Formula Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Nick Cassidy",
+          "punti": 36
+        },
+        {
+          "pos": 2,
+          "nome": "Naoki Yamamoto",
+          "punti": 33
+        },
+        {
+          "pos": 3,
+          "nome": "Álex Palou",
+          "punti": 26
+        },
+        {
+          "pos": 4,
+          "nome": "Tomoki Nojiri",
+          "punti": 24
+        },
+        {
+          "pos": 5,
+          "nome": "Kenta Yamashita",
+          "punti": 21
+        },
+        {
+          "pos": 6,
+          "nome": "Kamui Kobayashi",
+          "punti": 19
+        },
+        {
+          "pos": 7,
+          "nome": "Nirei Fukuzumi",
+          "punti": 18
+        },
+        {
+          "pos": 8,
+          "nome": "Yuhi Sekiguchi",
+          "punti": 16
+        },
+        {
+          "pos": 9,
+          "nome": "Lucas Auer",
+          "punti": 14
+        },
+        {
+          "pos": 10,
+          "nome": "Ryo Hirakawa",
+          "punti": 12
+        },
+        {
+          "pos": 11,
+          "nome": "Sho Tsuboi",
+          "punti": 12
+        },
+        {
+          "pos": 12,
+          "nome": "Kazuki Nakajima",
+          "punti": 12
+        },
+        {
+          "pos": 13,
+          "nome": "Hiroaki Ishiura",
+          "punti": 10
+        },
+        {
+          "pos": 14,
+          "nome": "Kazuya Oshima",
+          "punti": 7
+        },
+        {
+          "pos": 15,
+          "nome": "Harrison Newey",
+          "punti": 6
+        },
+        {
+          "pos": 16,
+          "nome": "Tadasuke Makino",
+          "punti": 6
+        },
+        {
+          "pos": 17,
+          "nome": "Yuji Kunimoto",
+          "punti": 5
+        },
+        {
+          "pos": 18,
+          "nome": "Patricio O'Ward",
+          "punti": 3
+        },
+        {
+          "pos": 19,
+          "nome": "Koudai Tsukakoshi",
+          "punti": 2
+        },
+        {
+          "pos": 20,
+          "nome": "Dan Ticktum",
+          "punti": 1
+        },
+        {
+          "pos": 21,
+          "nome": "Artem Markelov",
+          "punti": 0
+        },
+        {
+          "pos": 22,
+          "nome": "Yuichi Nakayama",
+          "punti": 0
+        },
+        {
+          "pos": 23,
+          "nome": "Jüri Vips",
+          "punti": 0
+        },
+        {
+          "pos": 24,
+          "nome": "Tristan Charpentier",
+          "punti": 0
+        }
+      ],
+      "costruttori": [],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|Supersport World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Randy Krummenacher",
+          "punti": 213
+        },
+        {
+          "pos": 2,
+          "nome": "Federico Caricasulo",
+          "punti": 207
+        },
+        {
+          "pos": 3,
+          "nome": "Jules Cluzel",
+          "punti": 200
+        },
+        {
+          "pos": 4,
+          "nome": "Lucas Mahias",
+          "punti": 168
+        },
+        {
+          "pos": 5,
+          "nome": "Hikari Okubo",
+          "punti": 105
+        },
+        {
+          "pos": 6,
+          "nome": "Raffaele De Rosa",
+          "punti": 101
+        },
+        {
+          "pos": 7,
+          "nome": "Isaac Viñales",
+          "punti": 97
+        },
+        {
+          "pos": 8,
+          "nome": "Corentin Perolari",
+          "punti": 91
+        },
+        {
+          "pos": 9,
+          "nome": "Thomas Gradinger",
+          "punti": 90
+        },
+        {
+          "pos": 10,
+          "nome": "Ayrton Badovini",
+          "punti": 65
+        },
+        {
+          "pos": 11,
+          "nome": "Péter Sebestyén",
+          "punti": 59
+        },
+        {
+          "pos": 12,
+          "nome": "Loris Cresson",
+          "punti": 41
+        },
+        {
+          "pos": 13,
+          "nome": "Jules Danilo",
+          "punti": 39
+        },
+        {
+          "pos": 14,
+          "nome": "Hannes Soomer",
+          "punti": 36
+        },
+        {
+          "pos": 15,
+          "nome": "Kyle Smith",
+          "punti": 31
+        },
+        {
+          "pos": 16,
+          "nome": "Héctor Barberá",
+          "punti": 22
+        },
+        {
+          "pos": 17,
+          "nome": "Federico Fuligni",
+          "punti": 13
+        },
+        {
+          "pos": 18,
+          "nome": "Lorenzo Gabellini",
+          "punti": 10
+        },
+        {
+          "pos": 19,
+          "nome": "Glenn van Straalen",
+          "punti": 10
+        },
+        {
+          "pos": 20,
+          "nome": "Jack Kennedy",
+          "punti": 9
+        },
+        {
+          "pos": 21,
+          "nome": "Rob Hartog",
+          "punti": 9
+        },
+        {
+          "pos": 22,
+          "nome": "Jaimie van Sikkelerus",
+          "punti": 9
+        },
+        {
+          "pos": 23,
+          "nome": "Kevin Manfredi",
+          "punti": 8
+        },
+        {
+          "pos": 24,
+          "nome": "Brad Jones",
+          "punti": 7
+        },
+        {
+          "pos": 25,
+          "nome": "Miquel Pons",
+          "punti": 6
+        },
+        {
+          "pos": 26,
+          "nome": "Massimo Roccoli",
+          "punti": 6
+        },
+        {
+          "pos": 27,
+          "nome": "Tom Toparis",
+          "punti": 5
+        },
+        {
+          "pos": 28,
+          "nome": "Christian Stange",
+          "punti": 5
+        },
+        {
+          "pos": 29,
+          "nome": "María Herrera",
+          "punti": 5
+        },
+        {
+          "pos": 30,
+          "nome": "Gabriele Ruiu",
+          "punti": 4
+        },
+        {
+          "pos": 31,
+          "nome": "Luca Ottaviani",
+          "punti": 4
+        },
+        {
+          "pos": 32,
+          "nome": "Daniel Valle",
+          "punti": 3
+        },
+        {
+          "pos": 33,
+          "nome": "Xavier Navand",
+          "punti": 1
+        },
+        {
+          "pos": 34,
+          "nome": "Mattia Casadei",
+          "punti": 1
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Yamaha",
+          "punti": 290
+        },
+        {
+          "pos": 2,
+          "nome": "Kawasaki",
+          "punti": 181
+        },
+        {
+          "pos": 3,
+          "nome": "MV Agusta",
+          "punti": 109
+        },
+        {
+          "pos": 4,
+          "nome": "Honda",
+          "punti": 76
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2019|British Superbike Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Scott Redding",
+          "punti": 697
+        },
+        {
+          "pos": 2,
+          "nome": "Josh Brookes",
+          "punti": 692
+        },
+        {
+          "pos": 3,
+          "nome": "Tommy Bridewell",
+          "punti": 636
+        },
+        {
+          "pos": 4,
+          "nome": "Danny Buchan",
+          "punti": 588
+        },
+        {
+          "pos": 5,
+          "nome": "Tarran Mackenzie",
+          "punti": 566
+        },
+        {
+          "pos": 6,
+          "nome": "Peter Hickman",
+          "punti": 558
+        },
+        {
+          "pos": 7,
+          "nome": "Christian Iddon",
+          "punti": 203
+        },
+        {
+          "pos": 8,
+          "nome": "Andrew Irwin",
+          "punti": 202
+        },
+        {
+          "pos": 9,
+          "nome": "Xavi Forés",
+          "punti": 199
+        },
+        {
+          "pos": 10,
+          "nome": "Jason O'Halloran",
+          "punti": 195
+        },
+        {
+          "pos": 11,
+          "nome": "Bradley Ray",
+          "punti": 126
+        },
+        {
+          "pos": 12,
+          "nome": "Luke Mossey",
+          "punti": 122
+        },
+        {
+          "pos": 13,
+          "nome": "Luke Stapleford",
+          "punti": 102
+        },
+        {
+          "pos": 14,
+          "nome": "Dan Linfoot",
+          "punti": 95
+        },
+        {
+          "pos": 15,
+          "nome": "Glenn Irwin",
+          "punti": 84
+        },
+        {
+          "pos": 16,
+          "nome": "Ryan Vickers",
+          "punti": 68
+        },
+        {
+          "pos": 17,
+          "nome": "Josh Elliott",
+          "punti": 58
+        },
+        {
+          "pos": 18,
+          "nome": "Keith Farmer",
+          "punti": 54
+        },
+        {
+          "pos": 19,
+          "nome": "Héctor Barberá",
+          "punti": 47
+        },
+        {
+          "pos": 20,
+          "nome": "Claudio Corti",
+          "punti": 35
+        },
+        {
+          "pos": 21,
+          "nome": "James Ellison",
+          "punti": 28
+        },
+        {
+          "pos": 22,
+          "nome": "Alex Olsen",
+          "punti": 19
+        },
+        {
+          "pos": 23,
+          "nome": "Taylor Mackenzie",
+          "punti": 17
+        },
+        {
+          "pos": 24,
+          "nome": "Michael Laverty",
+          "punti": 12
+        },
+        {
+          "pos": 25,
+          "nome": "Ben Currie",
+          "punti": 9
+        },
+        {
+          "pos": 26,
+          "nome": "Dean Harrison",
+          "punti": 8
+        },
+        {
+          "pos": 27,
+          "nome": "Joe Francis",
+          "punti": 7
+        },
+        {
+          "pos": 28,
+          "nome": "Billy McConnell",
+          "punti": 6
+        },
+        {
+          "pos": 29,
+          "nome": "David Allingham",
+          "punti": 6
+        },
+        {
+          "pos": 30,
+          "nome": "Gino Rea",
+          "punti": 4
+        },
+        {
+          "pos": 31,
+          "nome": "Richard Cooper",
+          "punti": 3
+        },
+        {
+          "pos": 32,
+          "nome": "Sam Coventry",
+          "punti": 1
+        }
+      ],
+      "costruttori": [],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|MotoGP World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Joan Mir",
+          "punti": 171
+        },
+        {
+          "pos": 2,
+          "nome": "Franco Morbidelli",
+          "punti": 158
+        },
+        {
+          "pos": 3,
+          "nome": "Álex Rins",
+          "punti": 139
+        },
+        {
+          "pos": 4,
+          "nome": "Andrea Dovizioso",
+          "punti": 135
+        },
+        {
+          "pos": 5,
+          "nome": "Pol Espargaró",
+          "punti": 135
+        },
+        {
+          "pos": 6,
+          "nome": "Maverick Viñales",
+          "punti": 132
+        },
+        {
+          "pos": 7,
+          "nome": "Jack Miller",
+          "punti": 132
+        },
+        {
+          "pos": 8,
+          "nome": "Fabio Quartararo",
+          "punti": 127
+        },
+        {
+          "pos": 9,
+          "nome": "Miguel Oliveira",
+          "punti": 125
+        },
+        {
+          "pos": 10,
+          "nome": "Takaaki Nakagami",
+          "punti": 116
+        },
+        {
+          "pos": 11,
+          "nome": "Brad Binder",
+          "punti": 87
+        },
+        {
+          "pos": 12,
+          "nome": "Danilo Petrucci",
+          "punti": 78
+        },
+        {
+          "pos": 13,
+          "nome": "Johann Zarco",
+          "punti": 77
+        },
+        {
+          "pos": 14,
+          "nome": "Álex Márquez",
+          "punti": 74
+        },
+        {
+          "pos": 15,
+          "nome": "Valentino Rossi",
+          "punti": 66
+        },
+        {
+          "pos": 16,
+          "nome": "Francesco Bagnaia",
+          "punti": 47
+        },
+        {
+          "pos": 17,
+          "nome": "Aleix Espargaró",
+          "punti": 42
+        },
+        {
+          "pos": 18,
+          "nome": "Cal Crutchlow",
+          "punti": 32
+        },
+        {
+          "pos": 19,
+          "nome": "Stefan Bradl",
+          "punti": 27
+        },
+        {
+          "pos": 20,
+          "nome": "Iker Lecuona",
+          "punti": 27
+        },
+        {
+          "pos": 21,
+          "nome": "Bradley Smith",
+          "punti": 12
+        },
+        {
+          "pos": 22,
+          "nome": "Tito Rabat",
+          "punti": 10
+        },
+        {
+          "pos": 23,
+          "nome": "Michele Pirro",
+          "punti": 4
+        },
+        {
+          "pos": 24,
+          "nome": "Mika Kallio",
+          "punti": 0
+        },
+        {
+          "pos": 25,
+          "nome": "Lorenzo Savadori",
+          "punti": 0
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Team Suzuki Ecstar",
+          "punti": 310
+        },
+        {
+          "pos": 2,
+          "nome": "Petronas Yamaha SRT",
+          "punti": 248
+        },
+        {
+          "pos": 3,
+          "nome": "Red Bull KTM Factory Racing",
+          "punti": 222
+        },
+        {
+          "pos": 4,
+          "nome": "Ducati Team",
+          "punti": 213
+        },
+        {
+          "pos": 5,
+          "nome": "Pramac Racing",
+          "punti": 183
+        },
+        {
+          "pos": 6,
+          "nome": "Monster Energy Yamaha MotoGP",
+          "punti": 178
+        },
+        {
+          "pos": 7,
+          "nome": "Red Bull KTM Tech3",
+          "punti": 152
+        },
+        {
+          "pos": 8,
+          "nome": "LCR Honda",
+          "punti": 148
+        },
+        {
+          "pos": 9,
+          "nome": "Repsol Honda Team",
+          "punti": 101
+        },
+        {
+          "pos": 10,
+          "nome": "Esponsorama Racing",
+          "punti": 87
+        },
+        {
+          "pos": 11,
+          "nome": "Aprilia Racing Team Gresini",
+          "punti": 54
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|Moto2 World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Enea Bastianini",
+          "punti": 205
+        },
+        {
+          "pos": 2,
+          "nome": "Luca Marini",
+          "punti": 196
+        },
+        {
+          "pos": 3,
+          "nome": "Sam Lowes",
+          "punti": 196
+        },
+        {
+          "pos": 4,
+          "nome": "Marco Bezzecchi",
+          "punti": 184
+        },
+        {
+          "pos": 5,
+          "nome": "Jorge Martín",
+          "punti": 160
+        },
+        {
+          "pos": 6,
+          "nome": "Remy Gardner",
+          "punti": 135
+        },
+        {
+          "pos": 7,
+          "nome": "Joe Roberts",
+          "punti": 94
+        },
+        {
+          "pos": 8,
+          "nome": "Tetsuta Nagashima",
+          "punti": 91
+        },
+        {
+          "pos": 9,
+          "nome": "Marcel Schrötter",
+          "punti": 81
+        },
+        {
+          "pos": 10,
+          "nome": "Xavi Vierge",
+          "punti": 79
+        },
+        {
+          "pos": 11,
+          "nome": "Thomas Lüthi",
+          "punti": 72
+        },
+        {
+          "pos": 12,
+          "nome": "Lorenzo Baldassarri",
+          "punti": 71
+        },
+        {
+          "pos": 13,
+          "nome": "Augusto Fernández",
+          "punti": 71
+        },
+        {
+          "pos": 14,
+          "nome": "Arón Canet",
+          "punti": 67
+        },
+        {
+          "pos": 15,
+          "nome": "Fabio Di Giannantonio",
+          "punti": 65
+        },
+        {
+          "pos": 16,
+          "nome": "Héctor Garzó",
+          "punti": 63
+        },
+        {
+          "pos": 17,
+          "nome": "Jorge Navarro",
+          "punti": 58
+        },
+        {
+          "pos": 18,
+          "nome": "Jake Dixon",
+          "punti": 44
+        },
+        {
+          "pos": 19,
+          "nome": "Marcos Ramírez",
+          "punti": 37
+        },
+        {
+          "pos": 20,
+          "nome": "Nicolò Bulega",
+          "punti": 32
+        },
+        {
+          "pos": 21,
+          "nome": "Hafizh Syahrin",
+          "punti": 21
+        },
+        {
+          "pos": 22,
+          "nome": "Stefano Manzi",
+          "punti": 21
+        },
+        {
+          "pos": 23,
+          "nome": "Bo Bendsneyder",
+          "punti": 18
+        },
+        {
+          "pos": 24,
+          "nome": "Simone Corsi",
+          "punti": 15
+        },
+        {
+          "pos": 25,
+          "nome": "Somkiat Chantra",
+          "punti": 10
+        },
+        {
+          "pos": 26,
+          "nome": "Edgar Pons",
+          "punti": 5
+        },
+        {
+          "pos": 27,
+          "nome": "Lorenzo Dalla Porta",
+          "punti": 5
+        },
+        {
+          "pos": 28,
+          "nome": "Dominique Aegerter",
+          "punti": 4
+        },
+        {
+          "pos": 29,
+          "nome": "Mattia Pasini",
+          "punti": 0
+        },
+        {
+          "pos": 30,
+          "nome": "Andi Farid Izdihar",
+          "punti": 0
+        },
+        {
+          "pos": 31,
+          "nome": "Kasma Daniel",
+          "punti": 0
+        },
+        {
+          "pos": 32,
+          "nome": "Piotr Biesiekirski",
+          "punti": 0
+        },
+        {
+          "pos": 33,
+          "nome": "Jesko Raffin",
+          "punti": 0
+        },
+        {
+          "pos": 34,
+          "nome": "Xavier Cardelús",
+          "punti": 0
+        },
+        {
+          "pos": 35,
+          "nome": "Alejandro Medina",
+          "punti": 0
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Sky Racing Team VR46",
+          "punti": 380
+        },
+        {
+          "pos": 2,
+          "nome": "EG 0,0 Marc VDS",
+          "punti": 267
+        },
+        {
+          "pos": 3,
+          "nome": "Red Bull KTM Ajo",
+          "punti": 251
+        },
+        {
+          "pos": 6,
+          "nome": "Onexox TKKR SAG Team",
+          "punti": 135
+        },
+        {
+          "pos": 7,
+          "nome": "Flexbox HP 40",
+          "punti": 134
+        },
+        {
+          "pos": 9,
+          "nome": "Beta Tools Speed Up",
+          "punti": 123
+        },
+        {
+          "pos": 10,
+          "nome": "Petronas Sprinta Racing",
+          "punti": 123
+        },
+        {
+          "pos": 11,
+          "nome": "Pull&Bear Aspar Team Moto2",
+          "punti": 88
+        },
+        {
+          "pos": 12,
+          "nome": "Federal Oil Gresini Moto2",
+          "punti": 37
+        },
+        {
+          "pos": 13,
+          "nome": "MV Agusta Forward Racing",
+          "punti": 36
+        },
+        {
+          "pos": 14,
+          "nome": "NTS RW Racing GP",
+          "punti": 22
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|Moto3 World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Albert Arenas",
+          "punti": 174
+        },
+        {
+          "pos": 2,
+          "nome": "Tony Arbolino",
+          "punti": 170
+        },
+        {
+          "pos": 3,
+          "nome": "Ai Ogura",
+          "punti": 170
+        },
+        {
+          "pos": 4,
+          "nome": "Raúl Fernández",
+          "punti": 159
+        },
+        {
+          "pos": 5,
+          "nome": "Celestino Vietti",
+          "punti": 146
+        },
+        {
+          "pos": 6,
+          "nome": "Jaume Masiá",
+          "punti": 140
+        },
+        {
+          "pos": 7,
+          "nome": "John McPhee",
+          "punti": 131
+        },
+        {
+          "pos": 8,
+          "nome": "Darryn Binder",
+          "punti": 122
+        },
+        {
+          "pos": 9,
+          "nome": "Sergio García",
+          "punti": 90
+        },
+        {
+          "pos": 10,
+          "nome": "Dennis Foggia",
+          "punti": 89
+        },
+        {
+          "pos": 11,
+          "nome": "Jeremy Alcoba",
+          "punti": 87
+        },
+        {
+          "pos": 12,
+          "nome": "Tatsuki Suzuki",
+          "punti": 83
+        },
+        {
+          "pos": 13,
+          "nome": "Gabriel Rodrigo",
+          "punti": 80
+        },
+        {
+          "pos": 14,
+          "nome": "Romano Fenati",
+          "punti": 77
+        },
+        {
+          "pos": 15,
+          "nome": "Andrea Migno",
+          "punti": 60
+        },
+        {
+          "pos": 16,
+          "nome": "Ayumu Sasaki",
+          "punti": 52
+        },
+        {
+          "pos": 17,
+          "nome": "Deniz Öncü",
+          "punti": 50
+        },
+        {
+          "pos": 18,
+          "nome": "Kaito Toba",
+          "punti": 41
+        },
+        {
+          "pos": 19,
+          "nome": "Niccolò Antonelli",
+          "punti": 40
+        },
+        {
+          "pos": 20,
+          "nome": "Stefano Nepa",
+          "punti": 38
+        },
+        {
+          "pos": 21,
+          "nome": "Filip Salač",
+          "punti": 30
+        },
+        {
+          "pos": 22,
+          "nome": "Carlos Tatay",
+          "punti": 26
+        },
+        {
+          "pos": 23,
+          "nome": "Alonso López",
+          "punti": 21
+        },
+        {
+          "pos": 24,
+          "nome": "Ryusei Yamanaka",
+          "punti": 14
+        },
+        {
+          "pos": 25,
+          "nome": "Riccardo Rossi",
+          "punti": 10
+        },
+        {
+          "pos": 26,
+          "nome": "Barry Baltus",
+          "punti": 0
+        },
+        {
+          "pos": 27,
+          "nome": "Yuki Kunii",
+          "punti": 0
+        },
+        {
+          "pos": 28,
+          "nome": "Jason Dupasquier",
+          "punti": 0
+        },
+        {
+          "pos": 29,
+          "nome": "Davide Pizzoli",
+          "punti": 0
+        },
+        {
+          "pos": 30,
+          "nome": "Maximilian Kofler",
+          "punti": 0
+        },
+        {
+          "pos": 31,
+          "nome": "Adrián Fernández",
+          "punti": 0
+        },
+        {
+          "pos": 32,
+          "nome": "Khairul Idham Pawi",
+          "punti": 0
+        },
+        {
+          "pos": 33,
+          "nome": "Dirk Geiger",
+          "punti": 0
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Leopard Racing",
+          "punti": 229
+        },
+        {
+          "pos": 2,
+          "nome": "Gaviota Aspar Team Moto3",
+          "punti": 212
+        },
+        {
+          "pos": 3,
+          "nome": "Sky Racing Team VR46",
+          "punti": 206
+        },
+        {
+          "pos": 4,
+          "nome": "Red Bull KTM Ajo",
+          "punti": 200
+        },
+        {
+          "pos": 7,
+          "nome": "Kömmerling Gresini Moto3",
+          "punti": 167
+        },
+        {
+          "pos": 8,
+          "nome": "Petronas Sprinta Racing",
+          "punti": 131
+        },
+        {
+          "pos": 9,
+          "nome": "Sic58 Squadra Corse",
+          "punti": 123
+        },
+        {
+          "pos": 11,
+          "nome": "Estrella Galicia 0,0",
+          "punti": 104
+        },
+        {
+          "pos": 12,
+          "nome": "Red Bull KTM Tech3",
+          "punti": 102
+        },
+        {
+          "pos": 14,
+          "nome": "Reale Avintia Moto3",
+          "punti": 26
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|Superbike World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Jonathan Rea",
+          "punti": 360
+        },
+        {
+          "pos": 2,
+          "nome": "Scott Redding",
+          "punti": 305
+        },
+        {
+          "pos": 3,
+          "nome": "Chaz Davies",
+          "punti": 273
+        },
+        {
+          "pos": 4,
+          "nome": "Toprak Razgatlıoğlu",
+          "punti": 228
+        },
+        {
+          "pos": 5,
+          "nome": "Michael van der Mark",
+          "punti": 223
+        },
+        {
+          "pos": 6,
+          "nome": "Alex Lowes",
+          "punti": 189
+        },
+        {
+          "pos": 7,
+          "nome": "Michael Ruben Rinaldi",
+          "punti": 186
+        },
+        {
+          "pos": 8,
+          "nome": "Loris Baz",
+          "punti": 142
+        },
+        {
+          "pos": 9,
+          "nome": "Álvaro Bautista",
+          "punti": 113
+        },
+        {
+          "pos": 10,
+          "nome": "Leon Haslam",
+          "punti": 113
+        },
+        {
+          "pos": 11,
+          "nome": "Garrett Gerloff",
+          "punti": 103
+        },
+        {
+          "pos": 12,
+          "nome": "Tom Sykes",
+          "punti": 88
+        },
+        {
+          "pos": 13,
+          "nome": "Javier Forés",
+          "punti": 61
+        },
+        {
+          "pos": 14,
+          "nome": "Federico Caricasulo",
+          "punti": 58
+        },
+        {
+          "pos": 15,
+          "nome": "Eugene Laverty",
+          "punti": 55
+        },
+        {
+          "pos": 16,
+          "nome": "Leandro Mercado",
+          "punti": 24
+        },
+        {
+          "pos": 17,
+          "nome": "Marco Melandri",
+          "punti": 23
+        },
+        {
+          "pos": 18,
+          "nome": "Jonas Folger",
+          "punti": 19
+        },
+        {
+          "pos": 19,
+          "nome": "Sandro Cortese",
+          "punti": 14
+        },
+        {
+          "pos": 20,
+          "nome": "Sylvain Barrier",
+          "punti": 12
+        },
+        {
+          "pos": 21,
+          "nome": "Maximilian Scheib",
+          "punti": 11
+        },
+        {
+          "pos": 22,
+          "nome": "Takumi Takahashi",
+          "punti": 6
+        },
+        {
+          "pos": 23,
+          "nome": "Matteo Ferrari",
+          "punti": 5
+        },
+        {
+          "pos": 24,
+          "nome": "Christophe Ponsson",
+          "punti": 4
+        },
+        {
+          "pos": 25,
+          "nome": "Román Ramos",
+          "punti": 4
+        },
+        {
+          "pos": 26,
+          "nome": "Lorenzo Zanetti",
+          "punti": 3
+        },
+        {
+          "pos": 27,
+          "nome": "Valentin Debise",
+          "punti": 2
+        },
+        {
+          "pos": 28,
+          "nome": "Eric Granado",
+          "punti": 1
+        },
+        {
+          "pos": 29,
+          "nome": "Xavier Pinsach",
+          "punti": 1
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Kawasaki",
+          "punti": 392
+        },
+        {
+          "pos": 2,
+          "nome": "Ducati",
+          "punti": 391
+        },
+        {
+          "pos": 3,
+          "nome": "Yamaha",
+          "punti": 330
+        },
+        {
+          "pos": 4,
+          "nome": "Honda",
+          "punti": 166
+        },
+        {
+          "pos": 5,
+          "nome": "BMW",
+          "punti": 101
+        },
+        {
+          "pos": 6,
+          "nome": "Aprilia",
+          "punti": 4
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|Formula One World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Lewis Hamilton",
+          "punti": 347
+        },
+        {
+          "pos": 2,
+          "nome": "Valtteri Bottas",
+          "punti": 223
+        },
+        {
+          "pos": 3,
+          "nome": "Max Verstappen",
+          "punti": 214
+        },
+        {
+          "pos": 4,
+          "nome": "Sergio Pérez",
+          "punti": 125
+        },
+        {
+          "pos": 5,
+          "nome": "Daniel Ricciardo",
+          "punti": 119
+        },
+        {
+          "pos": 6,
+          "nome": "Carlos Sainz Jr.",
+          "punti": 105
+        },
+        {
+          "pos": 7,
+          "nome": "Alexander Albon",
+          "punti": 105
+        },
+        {
+          "pos": 8,
+          "nome": "Charles Leclerc",
+          "punti": 98
+        },
+        {
+          "pos": 9,
+          "nome": "Lando Norris",
+          "punti": 97
+        },
+        {
+          "pos": 10,
+          "nome": "Pierre Gasly",
+          "punti": 75
+        },
+        {
+          "pos": 11,
+          "nome": "Lance Stroll",
+          "punti": 75
+        },
+        {
+          "pos": 12,
+          "nome": "Esteban Ocon",
+          "punti": 62
+        },
+        {
+          "pos": 13,
+          "nome": "Sebastian Vettel",
+          "punti": 33
+        },
+        {
+          "pos": 14,
+          "nome": "Daniil Kvyat",
+          "punti": 32
+        },
+        {
+          "pos": 15,
+          "nome": "Nico Hülkenberg",
+          "punti": 10
+        },
+        {
+          "pos": 16,
+          "nome": "Kimi Räikkönen",
+          "punti": 4
+        },
+        {
+          "pos": 17,
+          "nome": "Antonio Giovinazzi",
+          "punti": 4
+        },
+        {
+          "pos": 18,
+          "nome": "George Russell",
+          "punti": 3
+        },
+        {
+          "pos": 19,
+          "nome": "Romain Grosjean",
+          "punti": 2
+        },
+        {
+          "pos": 20,
+          "nome": "Kevin Magnussen",
+          "punti": 1
+        },
+        {
+          "pos": 21,
+          "nome": "Nicholas Latifi",
+          "punti": 0
+        },
+        {
+          "pos": 22,
+          "nome": "Jack Aitken",
+          "punti": 0
+        },
+        {
+          "pos": 23,
+          "nome": "Pietro Fittipaldi",
+          "punti": 0
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Mercedes",
+          "punti": 573
+        },
+        {
+          "pos": 2,
+          "nome": "Red Bull Racing",
+          "punti": 319
+        },
+        {
+          "pos": 3,
+          "nome": "McLaren",
+          "punti": 202
+        },
+        {
+          "pos": 4,
+          "nome": "Racing Point",
+          "punti": 195
+        },
+        {
+          "pos": 5,
+          "nome": "Renault",
+          "punti": 181
+        },
+        {
+          "pos": 6,
+          "nome": "Ferrari",
+          "punti": 131
+        },
+        {
+          "pos": 7,
+          "nome": "AlphaTauri",
+          "punti": 107
+        },
+        {
+          "pos": 8,
+          "nome": "Alfa Romeo Racing",
+          "punti": 8
+        },
+        {
+          "pos": 9,
+          "nome": "Haas",
+          "punti": 3
+        },
+        {
+          "pos": 10,
+          "nome": "Williams",
+          "punti": 0
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|FIA Formula 2 Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Mick Schumacher",
+          "punti": 215
+        },
+        {
+          "pos": 2,
+          "nome": "Callum Ilott",
+          "punti": 201
+        },
+        {
+          "pos": 3,
+          "nome": "Yuki Tsunoda",
+          "punti": 200
+        },
+        {
+          "pos": 4,
+          "nome": "Robert Shwartzman",
+          "punti": 177
+        },
+        {
+          "pos": 5,
+          "nome": "Nikita Mazepin",
+          "punti": 164
+        },
+        {
+          "pos": 6,
+          "nome": "Guanyu Zhou",
+          "punti": 151.5
+        },
+        {
+          "pos": 7,
+          "nome": "Christian Lundgaard",
+          "punti": 149
+        },
+        {
+          "pos": 8,
+          "nome": "Louis Delétraz",
+          "punti": 134
+        },
+        {
+          "pos": 9,
+          "nome": "Felipe Drugovich",
+          "punti": 121
+        },
+        {
+          "pos": 10,
+          "nome": "Luca Ghiotto",
+          "punti": 106
+        },
+        {
+          "pos": 11,
+          "nome": "Dan Ticktum",
+          "punti": 96.5
+        },
+        {
+          "pos": 12,
+          "nome": "Jehan Daruvala",
+          "punti": 72
+        },
+        {
+          "pos": 13,
+          "nome": "Marcus Armstrong",
+          "punti": 52
+        },
+        {
+          "pos": 14,
+          "nome": "Jack Aitken",
+          "punti": 48
+        },
+        {
+          "pos": 15,
+          "nome": "Nobuharu Matsushita",
+          "punti": 42
+        },
+        {
+          "pos": 16,
+          "nome": "Jüri Vips",
+          "punti": 16
+        },
+        {
+          "pos": 17,
+          "nome": "Giuliano Alesi",
+          "punti": 12
+        },
+        {
+          "pos": 18,
+          "nome": "Artem Markelov",
+          "punti": 5
+        },
+        {
+          "pos": 19,
+          "nome": "Roy Nissany",
+          "punti": 5
+        },
+        {
+          "pos": 20,
+          "nome": "Pedro Piquet",
+          "punti": 3
+        },
+        {
+          "pos": 21,
+          "nome": "Sean Gelael",
+          "punti": 3
+        },
+        {
+          "pos": 22,
+          "nome": "Marino Sato",
+          "punti": 1
+        },
+        {
+          "pos": 23,
+          "nome": "Jake Hughes",
+          "punti": 0
+        },
+        {
+          "pos": 24,
+          "nome": "Guilherme Samaia",
+          "punti": 0
+        },
+        {
+          "pos": 25,
+          "nome": "Ralph Boschung",
+          "punti": 0
+        },
+        {
+          "pos": 26,
+          "nome": "Théo Pourchaire",
+          "punti": 0
+        }
+      ],
+      "costruttori": [],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|FIA Formula 3 Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Oscar Piastri",
+          "punti": 164
+        },
+        {
+          "pos": 2,
+          "nome": "Théo Pourchaire",
+          "punti": 161
+        },
+        {
+          "pos": 3,
+          "nome": "Logan Sargeant",
+          "punti": 160
+        },
+        {
+          "pos": 4,
+          "nome": "Frederik Vesti",
+          "punti": 146.5
+        },
+        {
+          "pos": 5,
+          "nome": "Liam Lawson",
+          "punti": 143
+        },
+        {
+          "pos": 6,
+          "nome": "David Beckmann",
+          "punti": 139.5
+        },
+        {
+          "pos": 7,
+          "nome": "Jake Hughes",
+          "punti": 111.5
+        },
+        {
+          "pos": 8,
+          "nome": "Lirim Zendeli",
+          "punti": 104
+        },
+        {
+          "pos": 9,
+          "nome": "Richard Verschoor",
+          "punti": 69
+        },
+        {
+          "pos": 10,
+          "nome": "Alex Peroni",
+          "punti": 64
+        },
+        {
+          "pos": 11,
+          "nome": "Alexander Smolyar",
+          "punti": 59
+        },
+        {
+          "pos": 12,
+          "nome": "Clément Novalak",
+          "punti": 45
+        },
+        {
+          "pos": 13,
+          "nome": "Bent Viscaal",
+          "punti": 40
+        },
+        {
+          "pos": 14,
+          "nome": "Sebastián Fernández",
+          "punti": 31
+        },
+        {
+          "pos": 15,
+          "nome": "Enzo Fittipaldi",
+          "punti": 27
+        },
+        {
+          "pos": 16,
+          "nome": "Olli Caldwell",
+          "punti": 18
+        },
+        {
+          "pos": 17,
+          "nome": "Dennis Hauger",
+          "punti": 14
+        },
+        {
+          "pos": 18,
+          "nome": "Matteo Nannini",
+          "punti": 11
+        },
+        {
+          "pos": 19,
+          "nome": "Pierre-Louis Chovet",
+          "punti": 5
+        },
+        {
+          "pos": 20,
+          "nome": "Max Fewtrell",
+          "punti": 5
+        },
+        {
+          "pos": 21,
+          "nome": "Roman Staněk",
+          "punti": 3
+        },
+        {
+          "pos": 22,
+          "nome": "Ben Barnicoat",
+          "punti": 1
+        },
+        {
+          "pos": 23,
+          "nome": "Michael Belov",
+          "punti": 1
+        },
+        {
+          "pos": 24,
+          "nome": "Igor Fraga",
+          "punti": 1
+        },
+        {
+          "pos": 25,
+          "nome": "Cameron Das",
+          "punti": 0
+        },
+        {
+          "pos": 26,
+          "nome": "Jack Doohan",
+          "punti": 0
+        },
+        {
+          "pos": 27,
+          "nome": "Lukas Dunner",
+          "punti": 0
+        },
+        {
+          "pos": 28,
+          "nome": "David Schumacher",
+          "punti": 0
+        },
+        {
+          "pos": 29,
+          "nome": "Sophia Flörsch",
+          "punti": 0
+        },
+        {
+          "pos": 30,
+          "nome": "Federico Malvestiti",
+          "punti": 0
+        },
+        {
+          "pos": 31,
+          "nome": "Calan Williams",
+          "punti": 0
+        },
+        {
+          "pos": 32,
+          "nome": "Enaam Ahmed",
+          "punti": 0
+        },
+        {
+          "pos": 33,
+          "nome": "Leonardo Pulcini",
+          "punti": 0
+        },
+        {
+          "pos": 34,
+          "nome": "Alessio Deledda",
+          "punti": 0
+        },
+        {
+          "pos": 35,
+          "nome": "Andreas Estner",
+          "punti": 0
+        }
+      ],
+      "costruttori": [],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|Super Formula Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Naoki Yamamoto",
+          "punti": 62
+        },
+        {
+          "pos": 2,
+          "nome": "Ryō Hirakawa",
+          "punti": 60
+        },
+        {
+          "pos": 3,
+          "nome": "Sho Tsuboi",
+          "punti": 50
+        },
+        {
+          "pos": 4,
+          "nome": "Nick Cassidy",
+          "punti": 57
+        },
+        {
+          "pos": 5,
+          "nome": "Tomoki Nojiri",
+          "punti": 51
+        },
+        {
+          "pos": 6,
+          "nome": "Toshiki Oyu",
+          "punti": 41
+        },
+        {
+          "pos": 7,
+          "nome": "Kenta Yamashita",
+          "punti": 35
+        },
+        {
+          "pos": 8,
+          "nome": "Nirei Fukuzumi",
+          "punti": 30
+        },
+        {
+          "pos": 9,
+          "nome": "Yuji Kunimoto",
+          "punti": 29
+        },
+        {
+          "pos": 10,
+          "nome": "Hiroaki Ishiura",
+          "punti": 27
+        },
+        {
+          "pos": 11,
+          "nome": "Kazuki Nakajima",
+          "punti": 25
+        },
+        {
+          "pos": 12,
+          "nome": "Tadasuke Makino",
+          "punti": 20
+        },
+        {
+          "pos": 13,
+          "nome": "Sacha Fenestraz",
+          "punti": 19
+        },
+        {
+          "pos": 14,
+          "nome": "Yuhi Sekiguchi",
+          "punti": 17
+        },
+        {
+          "pos": 15,
+          "nome": "Nobuharu Matsushita",
+          "punti": 16
+        },
+        {
+          "pos": 16,
+          "nome": "Kamui Kobayashi",
+          "punti": 8
+        },
+        {
+          "pos": 17,
+          "nome": "Ritomo Miyata",
+          "punti": 7
+        },
+        {
+          "pos": 18,
+          "nome": "Ukyo Sasahara",
+          "punti": 5
+        },
+        {
+          "pos": 19,
+          "nome": "Kazuya Oshima",
+          "punti": 5
+        },
+        {
+          "pos": 20,
+          "nome": "Sérgio Sette Câmara",
+          "punti": 3
+        },
+        {
+          "pos": 21,
+          "nome": "Charles Milesi",
+          "punti": 0
+        },
+        {
+          "pos": 22,
+          "nome": "Yuichi Nakayama",
+          "punti": 0
+        },
+        {
+          "pos": 23,
+          "nome": "Tatiana Calderón",
+          "punti": 0
+        },
+        {
+          "pos": 24,
+          "nome": "Koudai Tsukakoshi",
+          "punti": 0
+        },
+        {
+          "pos": 25,
+          "nome": "Hiroki Otsu",
+          "punti": 0
+        },
+        {
+          "pos": 26,
+          "nome": "Mitsunori Takaboshi",
+          "punti": 0
+        }
+      ],
+      "costruttori": [],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|Supersport World Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Andrea Locatelli",
+          "punti": 333
+        },
+        {
+          "pos": 2,
+          "nome": "Lucas Mahias",
+          "punti": 229
+        },
+        {
+          "pos": 3,
+          "nome": "Philipp Öttl",
+          "punti": 162
+        },
+        {
+          "pos": 4,
+          "nome": "Jules Cluzel",
+          "punti": 160
+        },
+        {
+          "pos": 5,
+          "nome": "Steven Odendaal",
+          "punti": 136
+        },
+        {
+          "pos": 6,
+          "nome": "Raffaele De Rosa",
+          "punti": 135
+        },
+        {
+          "pos": 7,
+          "nome": "Manuel González",
+          "punti": 126
+        },
+        {
+          "pos": 8,
+          "nome": "Isaac Viñales",
+          "punti": 116
+        },
+        {
+          "pos": 9,
+          "nome": "Hannes Soomer",
+          "punti": 115
+        },
+        {
+          "pos": 10,
+          "nome": "Corentin Perolari",
+          "punti": 110
+        },
+        {
+          "pos": 11,
+          "nome": "Danny Webb",
+          "punti": 80
+        },
+        {
+          "pos": 12,
+          "nome": "Can Öncü",
+          "punti": 65
+        },
+        {
+          "pos": 13,
+          "nome": "Péter Sebestyén",
+          "punti": 49
+        },
+        {
+          "pos": 14,
+          "nome": "Kevin Manfredi",
+          "punti": 39
+        },
+        {
+          "pos": 15,
+          "nome": "Kyle Smith",
+          "punti": 36
+        },
+        {
+          "pos": 16,
+          "nome": "Andy Verdoïa",
+          "punti": 35
+        },
+        {
+          "pos": 17,
+          "nome": "Axel Bassani",
+          "punti": 33
+        },
+        {
+          "pos": 18,
+          "nome": "Federico Fuligni",
+          "punti": 32
+        },
+        {
+          "pos": 19,
+          "nome": "Alejandro Ruiz Carranza",
+          "punti": 25
+        },
+        {
+          "pos": 20,
+          "nome": "Karel Hanika",
+          "punti": 16
+        },
+        {
+          "pos": 21,
+          "nome": "Miquel Pons",
+          "punti": 16
+        },
+        {
+          "pos": 22,
+          "nome": "Hikari Okubo",
+          "punti": 12
+        },
+        {
+          "pos": 23,
+          "nome": "Loris Cresson",
+          "punti": 12
+        },
+        {
+          "pos": 24,
+          "nome": "Galang Hendra Pratama",
+          "punti": 12
+        },
+        {
+          "pos": 25,
+          "nome": "Patrick Hobelsberger",
+          "punti": 6
+        },
+        {
+          "pos": 26,
+          "nome": "Glenn van Straalen",
+          "punti": 4
+        },
+        {
+          "pos": 27,
+          "nome": "María Herrera",
+          "punti": 2
+        },
+        {
+          "pos": 28,
+          "nome": "Jaimie van Sikkelerus",
+          "punti": 2
+        },
+        {
+          "pos": 29,
+          "nome": "Luigi Montella",
+          "punti": 1
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Yamaha",
+          "punti": 365
+        },
+        {
+          "pos": 2,
+          "nome": "Kawasaki",
+          "punti": 268
+        },
+        {
+          "pos": 3,
+          "nome": "MV Agusta",
+          "punti": 140
+        },
+        {
+          "pos": 4,
+          "nome": "Honda",
+          "punti": 25
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
+    },
+    "2020|British Superbike Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Josh Brookes",
+          "punti": 288
+        },
+        {
+          "pos": 2,
+          "nome": "Jason O'Halloran",
+          "punti": 267
+        },
+        {
+          "pos": 3,
+          "nome": "Christian Iddon",
+          "punti": 258
+        },
+        {
+          "pos": 4,
+          "nome": "Glenn Irwin",
+          "punti": 226
+        },
+        {
+          "pos": 5,
+          "nome": "Tarran Mackenzie",
+          "punti": 215
+        },
+        {
+          "pos": 6,
+          "nome": "Andrew Irwin",
+          "punti": 172
+        },
+        {
+          "pos": 7,
+          "nome": "Tommy Bridewell",
+          "punti": 168
+        },
+        {
+          "pos": 8,
+          "nome": "Lee Jackson",
+          "punti": 157
+        },
+        {
+          "pos": 9,
+          "nome": "Kyle Ryde",
+          "punti": 137
+        },
+        {
+          "pos": 10,
+          "nome": "Danny Buchan",
+          "punti": 131
+        },
+        {
+          "pos": 11,
+          "nome": "Luke Mossey",
+          "punti": 95
+        },
+        {
+          "pos": 12,
+          "nome": "Gino Rea",
+          "punti": 89
+        },
+        {
+          "pos": 13,
+          "nome": "Bradley Ray",
+          "punti": 76
+        },
+        {
+          "pos": 14,
+          "nome": "Peter Hickman",
+          "punti": 71
+        },
+        {
+          "pos": 15,
+          "nome": "Ryan Vickers",
+          "punti": 45
+        },
+        {
+          "pos": 16,
+          "nome": "Jack Kennedy",
+          "punti": 34
+        },
+        {
+          "pos": 17,
+          "nome": "Héctor Barberá",
+          "punti": 32
+        },
+        {
+          "pos": 18,
+          "nome": "Joe Francis",
+          "punti": 24
+        },
+        {
+          "pos": 19,
+          "nome": "Keith Farmer",
+          "punti": 10
+        },
+        {
+          "pos": 20,
+          "nome": "Alex Olsen",
+          "punti": 8
+        },
+        {
+          "pos": 21,
+          "nome": "Taylor Mackenzie",
+          "punti": 7
+        },
+        {
+          "pos": 22,
+          "nome": "Storm Stacey",
+          "punti": 4
+        },
+        {
+          "pos": 23,
+          "nome": "Markus Reiterberger",
+          "punti": 2
+        },
+        {
+          "pos": 24,
+          "nome": "Dan Linfoot",
+          "punti": 2
+        },
+        {
+          "pos": 25,
+          "nome": "Josh Owens",
+          "punti": 1
+        },
+        {
+          "pos": 26,
+          "nome": "Graeme Irwin",
+          "punti": 1
+        }
+      ],
+      "costruttori": [
+        {
+          "pos": 1,
+          "nome": "Ducati",
+          "punti": 358
+        },
+        {
+          "pos": 2,
+          "nome": "Yamaha",
+          "punti": 316
+        },
+        {
+          "pos": 3,
+          "nome": "Honda",
+          "punti": 287
+        },
+        {
+          "pos": 4,
+          "nome": "Kawasaki",
+          "punti": 200
+        },
+        {
+          "pos": 5,
+          "nome": "Suzuki",
+          "punti": 181
+        },
+        {
+          "pos": 6,
+          "nome": "BMW",
+          "punti": 137
+        }
+      ],
+      "letta": "2026-12-31T16:31:57.820Z",
+      "tentativi": 0
     }
   },
   "diagnostica": {
@@ -58642,6 +62355,26 @@
     "2018|FIA Formula 3 Championship": "pagina assente",
     "2018|Super Formula Championship": "23 piloti, 0 costruttori",
     "2018|Supersport World Championship": "40 piloti, 6 costruttori",
-    "2018|British Superbike Championship": "34 piloti, 0 costruttori"
+    "2018|British Superbike Championship": "34 piloti, 0 costruttori",
+    "2019|MotoGP World Championship": "27 piloti, 11 costruttori",
+    "2019|Moto2 World Championship": "41 piloti, 12 costruttori",
+    "2019|Moto3 World Championship": "48 piloti, 10 costruttori",
+    "2019|Superbike World Championship": "28 piloti, 5 costruttori",
+    "2019|Formula One World Championship": "20 piloti, 10 costruttori",
+    "2019|FIA Formula 2 Championship": "27 piloti, 0 costruttori",
+    "2019|FIA Formula 3 Championship": "34 piloti, 0 costruttori",
+    "2019|Super Formula Championship": "24 piloti, 0 costruttori",
+    "2019|Supersport World Championship": "34 piloti, 4 costruttori",
+    "2019|British Superbike Championship": "32 piloti, 0 costruttori",
+    "2020|MotoGP World Championship": "25 piloti, 11 costruttori",
+    "2020|Moto2 World Championship": "35 piloti, 11 costruttori",
+    "2020|Moto3 World Championship": "33 piloti, 10 costruttori",
+    "2020|Superbike World Championship": "29 piloti, 6 costruttori",
+    "2020|Formula One World Championship": "23 piloti, 10 costruttori",
+    "2020|FIA Formula 2 Championship": "26 piloti, 0 costruttori",
+    "2020|FIA Formula 3 Championship": "35 piloti, 0 costruttori",
+    "2020|Super Formula Championship": "26 piloti, 0 costruttori",
+    "2020|Supersport World Championship": "29 piloti, 4 costruttori",
+    "2020|British Superbike Championship": "26 piloti, 6 costruttori"
   }
 }
