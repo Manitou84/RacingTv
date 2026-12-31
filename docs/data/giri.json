@@ -481,6 +481,16 @@
    "ver": 2
   },
   {
+   "chiave": "f1-2025-17-RAC",
+   "serie": "f1",
+   "anno": 2025,
+   "data": "2025-09-21",
+   "gp": "Azerbaijan Grand Prix",
+   "sessione": "Gara",
+   "giri": 51,
+   "ver": 2
+  },
+  {
    "chiave": "motogp-2025-JPN-SPR",
    "serie": "motogp",
    "anno": 2025,
@@ -521,6 +531,16 @@
    "ver": 2
   },
   {
+   "chiave": "f1-2025-18-RAC",
+   "serie": "f1",
+   "anno": 2025,
+   "data": "2025-10-05",
+   "gp": "Singapore Grand Prix",
+   "sessione": "Gara",
+   "giri": 62,
+   "ver": 2
+  },
+  {
    "chiave": "motogp-2025-AUS-SPR",
    "serie": "motogp",
    "anno": 2025,
@@ -541,6 +561,16 @@
    "ver": 2
   },
   {
+   "chiave": "f1-2025-19-RAC",
+   "serie": "f1",
+   "anno": 2025,
+   "data": "2025-10-19",
+   "gp": "United States Grand Prix",
+   "sessione": "Gara",
+   "giri": 56,
+   "ver": 2
+  },
+  {
    "chiave": "motogp-2025-MAL-SPR",
    "serie": "motogp",
    "anno": 2025,
@@ -558,6 +588,16 @@
    "gp": "GRAND PRIX OF MALAYSIA",
    "sessione": "Gara",
    "giri": 20,
+   "ver": 2
+  },
+  {
+   "chiave": "f1-2025-20-RAC",
+   "serie": "f1",
+   "anno": 2025,
+   "data": "2025-10-26",
+   "gp": "Mexico City Grand Prix",
+   "sessione": "Gara",
+   "giri": 71,
    "ver": 2
   },
   {
@@ -1261,6 +1301,6 @@
    "ver": 2
   }
  ],
- "aggiornato": "2026-12-31T17:59:43.116Z",
+ "aggiornato": "2026-12-31T23:21:54.854Z",
  "_nota": "Elenco delle gare con il giro per giro. I dati di ogni gara sono in giri/<chiave>.json, cifrati: si leggono solo dall'app dopo l'accesso."
 }
