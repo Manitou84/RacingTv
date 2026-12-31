@@ -167,8 +167,8 @@
         <div class="collega-qr-box">${await svgQr(link)}</div>
         <div class="collega-codice" aria-label="Codice">${esc(c.codice.slice(0, 3))} ${esc(c.codice.slice(3))}</div>
         <ol class="collega-passi">
-          <li>Sull'iPhone apri <b>RacingTv</b> → <b>Impostazioni</b> → <b>Collega un altro dispositivo</b> e scrivi il codice.</li>
-          <li>Oppure inquadra il QR con la fotocamera, se in Safari sei già entrato in RacingTv.</li>
+          <li>Sull'iPhone apri <b>RacingTv</b> → <b>Impostazioni</b> → <b>Collega un altro dispositivo</b> → <b>Inquadra il QR</b>.</li>
+          <li>Oppure, nello stesso punto, scrivi il codice qui sotto il QR.</li>
         </ol>
         <p class="nota piccola" id="collegaTempo"></p>
         <button class="bottone secondario" type="button" data-collega-indietro>Entra con nome utente e password</button>`;
@@ -199,10 +199,65 @@
     if (!t) throw new Error('Prima entra su questo dispositivo.');
     await funzione({ azione: 'approva', codice }, t);
   }
+  /* ---------- Inquadra il QR con la fotocamera (il permesso si chiede solo qui, al tocco) ---------- */
+  let caricaJsQr = null;
+  const libJsQr = () => caricaJsQr || (caricaJsQr = new Promise((ok, ko) => { const s = document.createElement('script'); s.src = 'lib/jsqr.js'; s.onload = () => ok(window.jsQR); s.onerror = ko; document.head.append(s); }));
+  const codiceDa = testo => { const m = /#collega=([A-Z0-9]{6})\b/i.exec(testo || '') || /^\s*([A-Z0-9]{6})\s*$/i.exec(testo || ''); return m ? m[1].toUpperCase() : null; };
+  async function inquadraQr() {
+    const d = document.createElement('dialog');
+    d.className = 'foglio scan-foglio';
+    d.innerHTML = `<div class="foglio-testa"><h2>Inquadra il QR</h2><button type="button" class="testo-btn" data-chiudi>Chiudi</button></div>
+      <div class="scan-video"><video playsinline muted autoplay></video><span class="scan-mirino"></span></div>
+      <p class="nota" data-esito>Punta la fotocamera sul QR che vedi sul Mac.</p>`;
+    document.body.append(d); d.showModal();
+    const video = d.querySelector('video'), esito = d.querySelector('[data-esito]');
+    let flusso = null, fermo = false;
+    const chiudi = () => { fermo = true; flusso?.getTracks().forEach(t => t.stop()); d.close(); d.remove(); };
+    d.addEventListener('close', () => { fermo = true; flusso?.getTracks().forEach(t => t.stop()); });
+    d.querySelector('[data-chiudi]').onclick = chiudi;
+    try {
+      flusso = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' } }, audio: false });
+    } catch (e) {
+      esito.textContent = e.name === 'NotAllowedError' ? 'Permesso della fotocamera negato: puoi scrivere il codice a mano. Per riattivarlo: Impostazioni dell’iPhone → Safari → Fotocamera.' : 'Fotocamera non disponibile: scrivi il codice a mano.';
+      return;
+    }
+    video.srcObject = flusso;
+    await video.play().catch(() => {});
+    const rilevatore = 'BarcodeDetector' in window ? await (async () => { try { const f = await BarcodeDetector.getSupportedFormats(); return f.includes('qr_code') ? new BarcodeDetector({ formats: ['qr_code'] }) : null; } catch { return null; } })() : null;
+    const jsQR = rilevatore ? null : await libJsQr().catch(() => null);
+    const tela = document.createElement('canvas'), ctx = tela.getContext('2d', { willReadFrequently: true });
+    const giro = async () => {
+      if (fermo) return;
+      let testo = null;
+      if (video.readyState >= 2) {
+        try {
+          if (rilevatore) { const r = await rilevatore.detect(video); testo = r[0]?.rawValue || null; }
+          else if (jsQR) {
+            const w = Math.min(640, video.videoWidth), h = Math.round(w * video.videoHeight / video.videoWidth);
+            tela.width = w; tela.height = h; ctx.drawImage(video, 0, 0, w, h);
+            testo = jsQR(ctx.getImageData(0, 0, w, h).data, w, h, { inversionAttempts: 'dontInvert' })?.data || null;
+          }
+        } catch { /* fotogramma non leggibile */ }
+      }
+      const codice = codiceDa(testo);
+      if (testo && !codice) esito.textContent = 'Questo QR non è di RacingTv.';
+      if (codice) {
+        fermo = true; flusso.getTracks().forEach(t => t.stop());
+        esito.textContent = `Collego il codice ${codice}…`;
+        try { await approvaCodice(codice); esito.textContent = 'Fatto: sul Mac entri tra un attimo.'; d.classList.add('ok'); setTimeout(chiudi, 1600); }
+        catch (err) { esito.textContent = err.message; }
+        return;
+      }
+      setTimeout(giro, 180);
+    };
+    giro();
+  }
   function preparaCollega() {
     const riga = $('#rigaCollega'), form = $('#collegaForm');
     if (!riga || !form) return;
     riga.hidden = false;
+    const bInq = $('#collegaInquadra');
+    if (bInq) { bInq.hidden = !navigator.mediaDevices?.getUserMedia; bInq.onclick = () => inquadraQr(); }
     form.onsubmit = async e => {
       e.preventDefault();
       const codice = form.codice.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
