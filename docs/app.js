@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti', 'diario'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 57;
+const VERSIONE_APP = 58;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall', diario: 'pitwall' };
 
@@ -1256,7 +1256,8 @@ function htmlPost(p, x) {
   </article>`;
 }
 function disegnaSocial() {
-  const tutti = (stato.tutti ? D.piloti : pilotiSerie()).filter(p => stato.preferiti.has(p.id));
+  // tutti i piloti preferiti insieme, senza dividerli per campionato
+  const tutti = D.piloti.filter(p => stato.preferiti.has(p.id));
   if (!tutti.length) return `<div class="vuoto"><strong>Scegli i tuoi piloti</strong>Qui arrivano i post Instagram dei piloti che segui con la stella: solo foto, video e testo, senza commenti né suggerimenti.<br><br><button class="bottone" data-vai="piloti">Scegli i piloti</button></div>`;
   if (!D.instagram?.postLetti) return `<div class="vuoto"><strong>In arrivo</strong>I post dei piloti compaiono appena è pronto l'account di servizio su Meta.</div>`;
   const conPost = tutti.filter(p => postDi(p.id).length);
