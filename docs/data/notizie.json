@@ -1,6 +1,26 @@
 {
-  "aggiornato": "2026-12-31T10:12:01.172Z",
+  "aggiornato": "2026-12-31T13:32:43.624Z",
   "articoli": [
+    {
+      "id": "3074d831ac9c",
+      "serie": "f1",
+      "titolo": "Ben Sulayem autore di un ricatto, così avrebbe spinto i piloti a correre ad Abu Dhabi",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/31-9416500/ben_sulayem_autore_di_un_ricatto_cos_avrebbe_spinto_i_piloti_a_correre_ad_abu_dhabi",
+      "fonte": "Autosprint",
+      "data": "2026-12-31T13:32:43.624Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/31/113405626-5f2f7ff6-ed60-4cf1-a160-2ebbd40fdcac.jpg",
+      "sommario": "Mentre sorgono dubbi sulla fattiblità dei test invernali in Bahrain, emergono dettagli sull'opera di convincimento della FIA relativa agli ultimi due GP del 2026"
+    },
+    {
+      "id": "59ceb86a00c5",
+      "serie": "f1",
+      "titolo": "Non solo Ayrton. Un altro Senna avrebbe potuto vincere il Mondiale di F1, ecco quando",
+      "link": "https://www.autosprint.it/news/formula1/2026/12/31-9417382/non_solo_ayrton_un_altro_senna_avrebbe_potuto_vincere_il_mondiale_di_f1_ecco_quando",
+      "fonte": "Autosprint",
+      "data": "2026-12-31T13:32:43.624Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/31/113157343-f8371518-3adb-4b14-afdf-0c12cd7bd1ea.jpg",
+      "sommario": "Il nipote dell'indimenticato tre volte iridato ha rivelato i dettagli di una trattativa che non si concretizzò mai, negandogli l'opportunità della vita"
+    },
     {
       "id": "b3ce56137a7b",
       "serie": "sbk",
@@ -2900,46 +2920,6 @@
       "data": "2026-12-10T13:52:43.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/10863-dcp-test-valencia-2026-ambience.jpg?itok=RkS_bubW",
       "sommario": "“Al momento non ho ancora le idee chiare, ma stiamo seguendo la giusta direzione. Sto valutando i pro e i contro di ogni singola componente ed è presto per dire quanto ho la moto in mano\""
-    },
-    {
-      "id": "f3c74d225b36",
-      "serie": "motogp",
-      "titolo": "Silverstone 2027: tribune e curve per la MotoGP 850 cc",
-      "link": "https://www.gpone.com/it/2026/12/10/motogp/silverstone-2027-tribune-e-curve-per-la-motogp-850-cc.html",
-      "fonte": "GPOne",
-      "data": "2026-12-10T11:21:59.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/08/MotoGP/generic/podio-aprilia-silverstone001.jpg?itok=S380htJw",
-      "sommario": "Guida al GP di Gran Bretagna 2027 a Silverstone: scopri cosa osservare da Stowe, Becketts, Luffield e Club e come funzionano i posti in tribuna"
-    },
-    {
-      "id": "e264159e0cdd",
-      "serie": "sbk",
-      "titolo": "Clamoroso colpo di scena in BMW: Gonschor lascia e va in MotoGP con KTM!",
-      "link": "https://www.gpone.com/it/2026/12/10/wsbk/clamoroso-colpo-di-scena-in-bmw-gonschor-lascia-e-va-in-motogp-con-ktm.html",
-      "fonte": "GPOne",
-      "data": "2026-12-10T11:02:41.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/gonschor.jpeg?itok=8HAVAJ7m",
-      "sommario": "Dopo 23 anni con la Casa di Monaco, Chris saluta BMW da responsabile del progetto Superbike e riparte dalla MotoGP con i colori del brand austriaco"
-    },
-    {
-      "id": "90288fb97ae5",
-      "serie": "sbk",
-      "titolo": "Non solo Petrucci: il MotoAmerica pronto ad accogliere Alvaro Bautista!",
-      "link": "https://www.gpone.com/it/2026/12/10/wsbk/non-solo-petrucci-il-motoamerica-pronto-ad-accogliere-alvaaro-bautista.html",
-      "fonte": "GPOne",
-      "data": "2026-12-10T10:49:25.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/bautista.jpg?itok=syIUM1JA",
-      "sommario": "Secondo quanto appreso nel paddock di Valencia, lo spagnolo raggiungerà a breve Petrux negli States, inaugurando questa nuova sfida con la Ducati V4"
-    },
-    {
-      "id": "545c7b0b9dcc",
-      "serie": "motogp",
-      "titolo": "La MotoGP firma un accordo con IE Business School per formare i futuri manager dello sport",
-      "link": "https://www.gpone.com/it/2026/12/10/motogp/la-motogp-va-a-scuola-firmato-un-accordo-con-ie-business-school.html",
-      "fonte": "GPOne",
-      "data": "2026-12-10T10:25:02.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/carlos-ezpeleta-ieschool.jpeg?itok=pmjV_8SP",
-      "sommario": "Nasce un nuovo Master in Sports Management and Innovation e verranno organizzati congiuntamente workshp e conferenze"
     }
   ]
 }
