@@ -1170,3 +1170,63 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
 .atleti-lista small { color: var(--grigio); font-size: 12px; }
 .atleti-lista em.rosso { font-style: normal; color: #ff6b6b; }
 .ig-cerchio.piu { background: var(--riga); } .ig-cerchio.piu .ig-tutti { font-size: 26px; font-weight: 400; }
+
+/* ---------- Diario dei GP ---------- */
+.diario-voto { margin: 4px 0 14px; padding: 16px; border-radius: 16px; background: linear-gradient(135deg, rgba(255,210,63,.14), rgba(228,0,43,.12)); border: 1px solid rgba(255,210,63,.35); }
+.dv-testa { display: flex; align-items: center; gap: 10px; }
+.dv-icona { flex: none; width: 42px; height: 42px; border-radius: 12px; background: var(--giallo); display: grid; place-items: center; font-size: 22px; }
+.dv-testa small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--giallo); }
+.dv-testa strong { display: block; font-family: var(--display); font-weight: 800; font-size: 22px; text-transform: uppercase; line-height: 1.05; }
+.dv-stelle { display: flex; align-items: center; gap: 6px; margin: 14px 0 2px; }
+.dv-stelle button { padding: 0; border: 0; background: none; font-size: 34px; line-height: 1; color: var(--riga); }
+.dv-stelle button.on { color: var(--giallo); }
+.dv-stelle.piccole { margin: 4px 0 8px; }
+.dv-stelle.piccole button { font-size: 24px; }
+.dv-stelle.piccole span { margin-left: 6px; font-size: 13px; color: var(--grigio); }
+.dv-etichetta { margin: 0; min-height: 18px; font-size: 13px; color: var(--grigio); }
+.dv-campo { display: flex; flex-direction: column; gap: 5px; margin-top: 12px; font-size: 12px; font-weight: 700; color: var(--grigio); }
+.dv-campo input, .dv-campo select { width: 100%; height: 42px; padding: 0 12px; border: 1px solid var(--riga); border-radius: 10px; background: var(--lavagna); color: var(--gesso); font: inherit; font-size: 16px; box-sizing: border-box; }
+.dv-azioni { display: flex; gap: 8px; margin-top: 16px; }
+.dv-azioni .bottone:last-child { flex: 1; }
+.diario-numeri { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 6px 0; }
+.diario-numeri div { padding: 10px; border: 2px solid #3b3f46; border-radius: 6px; background: var(--lavagna); }
+.diario-numeri b { display: block; font-family: var(--display); font-weight: 900; font-size: 32px; line-height: 1; color: var(--giallo); }
+.diario-numeri small { font-size: 11px; color: var(--grigio); text-transform: uppercase; letter-spacing: .05em; }
+.diario-lista { list-style: none; margin: 0; padding: 0; border-radius: 14px; background: var(--pista); overflow: hidden; }
+.diario-lista li + li { border-top: 1px solid rgba(255,255,255,.05); }
+.diario-lista li.saltata .dl-testa { opacity: .55; }
+.dl-testa { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 10px; align-items: center; width: 100%; padding: 11px 14px; border: 0; background: none; color: var(--gesso); text-align: left; }
+.dl-pos { font-family: var(--display); font-weight: 900; font-size: 22px; color: var(--grigio); text-align: center; }
+.diario-lista li:nth-child(1) .dl-pos { color: var(--giallo); } .diario-lista li:nth-child(2) .dl-pos { color: #c9ced5; } .diario-lista li:nth-child(3) .dl-pos { color: #c98a4b; }
+.dl-gp b { display: block; font-size: 15px; } .dl-gp small { color: var(--grigio); font-size: 12px; }
+.dl-gp .tag-serie { margin-right: 6px; vertical-align: 1px; }
+.dl-stelle { color: var(--giallo); font-size: 14px; letter-spacing: 1px; white-space: nowrap; }
+.dl-corpo { padding: 0 14px 14px 54px; }
+.dl-riga { margin: 4px 0; font-size: 14px; }
+.dl-podio { list-style: none; margin: 4px 0 8px; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.dl-podio li { display: flex; align-items: center; gap: 8px; }
+.dl-podio small { color: var(--grigio); }
+.pos-p { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; font-family: var(--display); font-weight: 900; font-size: 14px; background: var(--lavagna); }
+.pos-p.p1 { background: var(--giallo); color: var(--lavagna); } .pos-p.p2 { background: #c9ced5; color: var(--lavagna); } .pos-p.p3 { background: #c98a4b; color: var(--lavagna); }
+.testo-btn.pericolo { color: #ff6b6b; margin-top: 8px; }
+
+/* ---------- Meteo turno per turno ---------- */
+.meteo-turni { border-radius: 12px; background: var(--pista); overflow: hidden; margin-bottom: 10px; }
+.mt-riga { display: grid; grid-template-columns: 96px 30px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,.05); }
+.mt-riga:last-child { border-bottom: 0; }
+.mt-riga.gara { background: linear-gradient(90deg, rgba(228,0,43,.14), transparent); }
+.mt-nome b { display: block; font-size: 13.5px; } .mt-nome small { color: var(--grigio); font-size: 12px; }
+.mt-nome em { display: block; font-style: normal; font-size: 10px; font-weight: 800; letter-spacing: .08em; color: var(--rosso); text-transform: uppercase; }
+.mt-icona { font-size: 22px; text-align: center; }
+.mt-testo { font-size: 13px; }
+.mt-pioggia { text-align: right; font-size: 13px; font-weight: 700; }
+.mt-pioggia i { display: block; width: 50px; height: 5px; margin-top: 4px; border-radius: 3px; background: var(--riga); overflow: hidden; }
+.mt-pioggia i b { display: block; height: 100%; background: #4cc9f0; }
+.meteo-avviso { margin: 0 0 10px; padding: 10px 12px; border-radius: 10px; background: rgba(76,201,240,.12); border: 1px solid rgba(76,201,240,.35); font-size: 13.5px; }
+.meteo-breve { display: inline-block; margin-left: 4px; font-size: 12px; font-weight: 700; color: var(--gesso); white-space: nowrap; }
+
+/* ---------- Avviso nuovi post ---------- */
+.banner-post { display: flex; align-items: center; gap: 12px; margin: 4px 0 14px; padding: 12px 14px; border-radius: 14px; background: linear-gradient(120deg, rgba(178,141,255,.16), rgba(228,0,43,.12)); border: 1px solid rgba(178,141,255,.35); }
+.bp-icona.post { background: linear-gradient(135deg, #b28dff, #e4002b); color: #fff; }
+.banner-post .bp-testo small { color: #c9b4ff; }
+.bpo-tasti { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }

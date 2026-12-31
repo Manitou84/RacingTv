@@ -22,6 +22,7 @@ const ICONA = {
   impostazioni: '<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',
   bandiera: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
   chiudi: '<path d="M6 6l12 12M18 6L6 18"/>',
+  diario: '<path d="M5 3h12a2 2 0 0 1 2 2v16l-4-2-4 2-4-2-2 1V5a2 2 0 0 1 2-2zM9 8h6M9 12h6"/>',
   atleti: '<circle cx="14" cy="4.5" r="2"/><path d="M8 21l3-6 3 2v4M6 12l3-4h5l3 4M11 15l1-7"/>'
 };
 const icona = k => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONA[k]}</svg>`;
@@ -394,7 +395,7 @@ function disegnaGioco() {
         return `<button type="button" class="pr-riga${x ? ' pieno' : ''}" data-pw-scegli="${s}|${i}"><span class="pr-pos ${cl}">${etichetta}</span><span class="pr-nome">${x ? esc(x.nome || x.cog) : `${i === 'pole' ? 'Pole position' : ['Vincitore', 'Secondo', 'Terzo'][i]}: scegli`}</span><span class="freccia" aria-hidden="true">›</span></button>`; };
       html += `<section class="pr-serie" style="--c:${COLORE[s]}">
         <div class="pr-serie-testa">${pallinoSerie(s)}<strong>${esc(SERIE[s])}</strong><span>${esc(g.gp)}</span>
-          <small>${esc(capital(fGiorno.format(new Date(g.data + 'T12:00:00Z'))))} · si chiude ${esc(fGiornoBreve.format(chiude))} alle ${ora(chiude.toISOString())}</small></div>
+          <small>${esc(capital(fGiorno.format(new Date(g.data + 'T12:00:00Z'))))} · si chiude ${esc(fGiornoBreve.format(chiude))} alle ${ora(chiude.toISOString())} ${meteoGaraBreve(s, g)}</small></div>
         ${slot('pole', 'P', '')}${slot(0, '1', 'oro')}${slot(1, '2', 'argento')}${slot(2, '3', 'bronzo')}</section>`;
     }
     html += `<p class="nota piccola">Vincitore esatto 10 punti, 2° o 3° esatto 5, pilota sul podio ma in un'altra posizione 2, pole 5, podio perfetto +5. Puoi cambiare fino alla chiusura.</p>`;
@@ -609,6 +610,114 @@ function homeInverno(serie) {
 }
 
 
+
+/* ---------- Diario dei GP: voto, nota e migliore in pista, con risultati, pronostico e notizie del weekend ---------- */
+const chiaveDiario = (serie, g) => `${serie}|${g.data}`;
+const ET_VOTO = ['', 'Noiosa', 'Così così', 'Bella', 'Molto bella', 'Indimenticabile'];
+const stelleTesto = v => '★'.repeat(v) + '☆'.repeat(5 - v);
+// le gare finite da poco (ultimi 10 giorni), già «viste» per l'anti-spoiler e non ancora nel diario
+function gareDaVotare() {
+  const oggi = oggiIso(), ora = adesso();
+  return ELENCO_SERIE.flatMap(serie => {
+    if (finestreAttive(serie).length) return [];
+    const g = calendarioGioco(serie).filter(x => x.data <= oggi && giorniTra(x.data, oggi) <= 10).at(-1);
+    if (!g || stato.diario[chiaveDiario(serie, g)]) return [];
+    if (g.data === oggi && ora.getHours() < 18) return [];
+    return [{ serie, g }];
+  });
+}
+let votoInCorso = {};
+function schedaVoto({ serie, g }) {
+  const k = chiaveDiario(serie, g), v = votoInCorso[k] || 0;
+  const piloti = pilotiSerie(serie).slice().sort((a, b) => a.cognome.localeCompare(b.cognome));
+  return `<section class="diario-voto" data-diario-scheda="${esc(k)}">
+    <div class="dv-testa"><span class="dv-icona" aria-hidden="true">✍️</span><span><small>Diario · ${esc(SIGLA[serie])}</small><strong>Com'è stato il ${esc(g.gp)}?</strong></span></div>
+    <div class="dv-stelle" role="group" aria-label="Voto">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-diario-stella="${esc(k)}|${i}" class="${i <= v ? 'on' : ''}" aria-label="${i} stelle">★</button>`).join('')}</div>
+    <p class="dv-etichetta">${v ? ET_VOTO[v] : 'Tocca le stelle per dare un voto'}</p>
+    <label class="dv-campo"><span>Una nota (facoltativa)</span><input id="dvNota-${esc(k)}" maxlength="120" placeholder="es. vista in differita la sera"></label>
+    <label class="dv-campo"><span>Il migliore in pista (facoltativo)</span><select id="dvMigliore-${esc(k)}"><option value="">—</option>${piloti.map(p => `<option value="${esc(p.id)}">${esc(p.cognome)} ${esc(p.nome)}</option>`).join('')}</select></label>
+    <div class="dv-azioni"><button type="button" class="bottone secondario" data-diario-salta="${esc(k)}">Non l'ho vista</button><button type="button" class="bottone" data-diario-salva="${esc(k)}">Salva nel diario</button></div>
+  </section>`;
+}
+function bannerDiario() { return gareDaVotare().slice(0, 3).map(schedaVoto).join(''); }
+// le notizie del weekend di quel GP, salvate nel diario (le notizie normali dopo qualche giorno spariscono)
+function notizieDelGp(serie, g) {
+  const t0 = Date.parse(g.data + 'T00:00:00Z') - 3 * 864e5, t1 = Date.parse(g.data + 'T00:00:00Z') + 2 * 864e5;
+  const parole = compatto(g.gp.replace(/^gp\s+|gran premio\s+/i, '')).slice(0, 6);
+  return D.notizie.articoli.filter(a => a.serie === serie && Date.parse(a.data) >= t0 && Date.parse(a.data) <= t1)
+    .sort((a, b) => (compatto(b.titolo).includes(parole) - compatto(a.titolo).includes(parole)) || b.data.localeCompare(a.data))
+    .slice(0, 3).map(a => ({ t: a.titolo.slice(0, 140), l: a.link, f: a.fonte }));
+}
+function salvaDiario(k, saltato) {
+  const [serie, data] = k.split('|');
+  const g = calendarioGioco(serie).find(x => x.data === data);
+  if (!g) return;
+  const voto = votoInCorso[k] || 0;
+  if (!saltato && !voto) { const e = document.querySelector(`[data-diario-scheda="${CSS.escape(k)}"] .dv-etichetta`); if (e) e.textContent = 'Scegli almeno le stelle'; return; }
+  const voce = { serie, data, gp: g.gp, circuito: g.circuito || null, salvato: adesso().toISOString() };
+  if (saltato) voce.saltato = true;
+  else Object.assign(voce, { voto, nota: ($(`#dvNota-${CSS.escape(k)}`)?.value || '').trim().slice(0, 120), migliore: $(`#dvMigliore-${CSS.escape(k)}`)?.value || null, notizie: notizieDelGp(serie, g) });
+  stato.diario[k] = voce;
+  delete votoInCorso[k];
+  salva(); disegna();
+}
+// classifica dopo quel GP (dai risultati gara per gara)
+function classificaDopo(serie, data) {
+  const anno = +data.slice(0, 4), dati = datiStagione(serie, anno);
+  if (!dati) return null;
+  const idx = calendarioGioco(serie).filter(x => +x.data.slice(0, 4) === anno && x.data <= data).length - 1;
+  if (idx < 0 || idx >= dati.corse) return null;
+  return dati.piloti.map(p => ({ p, tot: p.round[idx]?.tot ?? 0 })).sort((a, b) => b.tot - a.tot).slice(0, 3);
+}
+let diarioAperto = null, diarioAnno = null;
+function disegnaDiario() {
+  const el = $('#vista-diario');
+  const voci = Object.entries(stato.diario).map(([k, v]) => ({ k, ...v }));
+  const anni = [...new Set(voci.map(v => +v.data.slice(0, 4)))].sort((a, b) => b - a);
+  if (!anni.length) { el.innerHTML = `${bannerDiario()}<div class="vuoto"><strong>Il diario è vuoto</strong>Dopo ogni GP in Home compare la scheda per dare un voto alla gara. Le gare votate finiscono qui, con risultati, il tuo pronostico e le notizie del weekend.</div>`; return; }
+  if (!anni.includes(diarioAnno)) diarioAnno = anni[0];
+  const qui = voci.filter(v => +v.data.slice(0, 4) === diarioAnno);
+  const viste = qui.filter(v => !v.saltato), saltate = qui.filter(v => v.saltato);
+  const media = l => l.length ? (l.reduce((n, v) => n + v.voto, 0) / l.length).toFixed(1).replace('.', ',') : '–';
+  let html = bannerDiario();
+  if (anni.length > 1) html += `<div class="commuta" role="group" aria-label="Stagione">${anni.map(a => `<button type="button" data-diario-anno="${a}" aria-pressed="${a === diarioAnno}">${a}</button>`).join('')}</div>`;
+  html += `<div class="diario-numeri"><div><b>${viste.length}</b><small>GP visti</small></div><div><b>${media(viste)}</b><small>voto medio</small></div><div><b>${saltate.length}</b><small>saltati</small></div></div>`;
+  const ordinate = [...viste].sort((a, b) => b.voto - a.voto || b.data.localeCompare(a.data));
+  html += `<h2 class="sezione-titolo">Le gare più belle</h2><ol class="diario-lista">${[...ordinate, ...saltate.sort((a, b) => b.data.localeCompare(a.data))].map((v, i) => rigaDiario(v, v.saltato ? null : i + 1)).join('')}</ol>`;
+  const perSerie = ELENCO_SERIE.map(sr => [sr, viste.filter(v => v.serie === sr)]).filter(([, l]) => l.length);
+  if (perSerie.length > 1) html += `<h2 class="sezione-titolo">Per campionato</h2><div class="diario-numeri">${perSerie.map(([sr, l]) => `<div><b>${media(l)}</b><small>${SIGLA[sr]} · ${l.length} GP</small></div>`).join('')}</div>`;
+  html += '<p class="nota">Tocca una gara per rivedere voto, nota, risultati, il tuo pronostico e le notizie di quel weekend.</p>';
+  el.innerHTML = html;
+}
+function rigaDiario(v, pos) {
+  const aperto = diarioAperto === v.k;
+  const testa = `<button type="button" class="dl-testa" data-diario-apri="${esc(v.k)}" aria-expanded="${aperto}">
+      <span class="dl-pos">${pos ?? '–'}</span>
+      <span class="dl-gp"><b><span class="tag-serie ts-${esc(v.serie)}">${CORTO[v.serie]}</span>${esc(v.gp)}</b><small>${v.saltato ? 'Non vista' : v.nota ? `«${esc(v.nota)}»` : esc(fGiornoMeseBreve(v.data))}</small></span>
+      <span class="dl-stelle">${v.saltato ? '' : stelleTesto(v.voto)}</span></button>`;
+  if (!aperto) return `<li class="${v.saltato ? 'saltata' : ''}">${testa}</li>`;
+  const g = calendarioGioco(v.serie).find(x => x.data === v.data) || { gp: v.gp, data: v.data };
+  const coperto = finestreAttive(v.serie).length > 0;
+  let corpo = '';
+  if (v.saltato) corpo += `<p class="nota">L'hai segnata come non vista. <button type="button" class="testo-btn" data-diario-riapri="${esc(v.k)}">Dai un voto</button></p>`;
+  else {
+    corpo += `<div class="dv-stelle piccole" role="group" aria-label="Cambia voto">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-diario-cambia="${esc(v.k)}|${i}" class="${i <= v.voto ? 'on' : ''}" aria-label="${i} stelle">★</button>`).join('')}<span>${ET_VOTO[v.voto]}</span></div>`;
+    const m = v.migliore && pilota(v.migliore);
+    if (m) corpo += `<p class="dl-riga">Migliore in pista: <strong>${esc(m.nome)} ${esc(m.cognome)}</strong></p>`;
+  }
+  if (!coperto) {
+    const ris = risultatoGp(v.serie, g);
+    if (ris) corpo += `<h3 class="pal-titolo">Risultato</h3><ol class="dl-podio">${ris.podio.slice(0, 3).map((x, i) => `<li><span class="pos-p p${i + 1}">${i + 1}</span>${esc(x)}</li>`).join('')}</ol>${ris.pole ? `<p class="dl-riga">Pole: ${esc(ris.pole)}</p>` : ''}`;
+    const cl = classificaDopo(v.serie, v.data);
+    if (cl) corpo += `<h3 class="pal-titolo">Classifica dopo il GP</h3><ol class="dl-podio">${cl.map((x, i) => `<li><span class="pos-p p${i + 1}">${i + 1}</span>${esc(x.p.nome)} <small>${x.tot} pt</small></li>`).join('')}</ol>`;
+    const pr = stato.pronostici[chiavePron(v.serie, g)];
+    if (pr) { const es = puntiPronostico(pr, ris); corpo += `<h3 class="pal-titolo">Il tuo pronostico</h3><p class="dl-riga">${pr.podio.map(x => x ? esc(x.cog) : '–').join(' · ')}${pr.pole ? ` · pole ${esc(pr.pole.cog)}` : ''}${es ? ` <strong class="giallo">+${es.punti} punti</strong>` : ''}</p>`; }
+  } else corpo += '<p class="nota">Risultati e classifica coperti dall\'anti-spoiler in questo momento.</p>';
+  if (v.notizie?.length) corpo += `<h3 class="pal-titolo">Notizie di quel weekend</h3><div class="pilota-notizie">${v.notizie.map(n => `<a href="${esc(urlSicuro(n.l))}" target="_blank" rel="noopener noreferrer">${esc(n.t)} <small>${esc(n.f)}</small></a>`).join('')}</div>`;
+  corpo += `<button type="button" class="testo-btn pericolo" data-diario-togli="${esc(v.k)}">Togli dal diario</button>`;
+  return `<li class="aperta${v.saltato ? ' saltata' : ''}">${testa}<div class="dl-corpo">${corpo}</div></li>`;
+}
+
 /* ---------- Dashboard condivisa: tutti e tre i campionati ---------- */
 const domenicaDi = d => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + (7 - x.getUTCDay()) % 7); return x.toISOString().slice(0, 10); };
 // le prossime gare di tutti i campionati, raggruppate per weekend
@@ -632,7 +741,7 @@ function disegnaDashboard() {
   let html = `<div class="sez-titolo"><h2>Al via</h2><small>il prossimo appuntamento di ogni campionato</small></div><div class="dash-via">${ELENCO_SERIE.map(serie => {
     const w = weekendCorrente(serie), e = prossimoAppuntamento(serie)[0];
     const gg = e ? giorniTra(oggi, e.data) : null;
-    return `<button type="button" class="dash-lav" data-serie-scelta="${serie}" style="--c:${COLORE[serie]}"><small>${SIGLA[serie]}</small>${w ? `<b class="ora">Ora</b><span>${esc(w.gp)}</span>` : e ? `<b>${gg <= 0 ? 'Oggi' : gg}</b><span>${esc(e.nome)}</span><em>${gg > 0 ? (gg === 1 ? 'giorno' : 'giorni') + ' · ' : ''}${esc(fGiornoMeseBreve(e.data))}</em>` : '<b>–</b><span>Date in arrivo</span>'}</button>`; }).join('')}</div>`;
+    return `<button type="button" class="dash-lav" data-serie-scelta="${serie}" style="--c:${COLORE[serie]}"><small>${SIGLA[serie]}</small>${w ? `<b class="ora">Ora</b><span>${esc(w.gp)}</span>` : e ? `<b>${gg <= 0 ? 'Oggi' : gg}</b><span>${esc(e.nome)}</span><em>${gg > 0 ? (gg === 1 ? 'giorno' : 'giorni') + ' · ' : ''}${esc(fGiornoMeseBreve(e.data))}</em>${(() => { const g = calendarioGioco(serie).find(x => x.data === e.data); return g ? meteoGaraBreve(serie, g) : ''; })()}` : '<b>–</b><span>Date in arrivo</span>'}</button>`; }).join('')}</div>`;
   const ag = agendaTutti(6);
   if (ag.length) html += `<div class="sez-titolo"><h2>Prossimi weekend</h2><button type="button" class="testo-btn" data-vista="calendario">Tutti ›</button></div>${htmlAgenda(ag)}`;
   html += `<div class="sez-titolo"><h2>Classifiche</h2><small>rispettano l’anti-spoiler</small></div><div class="dash-camp">${ELENCO_SERIE.map(serie => {
@@ -667,6 +776,7 @@ function disegnaPitwall() {
   const tess = [
     ['garage', 'Garage', 'Mezzi in 3D e tecnica', 'data-pw-vai="garage"'],
     ['gioco', 'Pronostici e quiz', q.oggi ? `Quiz di oggi: ${q.oggi.punti} su 5` : 'Il tuo gioco e il quiz del giorno', 'data-pw-vai="gioco"'],
+    ['diario', 'Il mio diario', 'Voti, risultati e notizie dei GP visti', 'data-pw-vai="diario"'],
     ['riepilogo', `Riepilogo ${anno}`, 'Numeri e record della stagione', 'data-pw-riepilogo'],
     ['mercato', `Schieramenti ${prossimo}`, 'Chi va dove', 'data-pw-vai="mercato"'],
     ['novita', `Cosa cambia nel ${prossimo}`, 'Regole e calendario', 'data-pw-vai="novita"'],
@@ -688,7 +798,7 @@ function disegnaPitwall() {
     pitlane: `<div class="pw-testa"><span class="pw-limite">60</span><h2>Pit wall</h2>${chiudi}</div>`
   }[stile];
   const tassello = ([ic, t, sub, attr, tag = 'button'], i, largo) => {
-    const hof = ic === 'hof', cl = `pw-t${largo ? ' largo' : ''}${hof ? ' hof' : ''}${ic === 'atleti' ? ' esteso' : ''}${i === 0 && !largo ? ' p1' : ''}`;
+    const hof = ic === 'hof', cl = `pw-t${largo ? ' largo' : ''}${hof ? ' hof' : ''}${i === 0 && !largo ? ' p1' : ''}`;
     const apri = tag === 'a' ? `<a class="${cl}" ${attr}>` : `<button type="button" class="${cl}" ${attr}>`, fine = tag === 'a' ? '</a>' : '</button>';
     const testo = `<span class="tt"><b>${esc(t)}</b><small>${esc(sub)}</small></span>`;
     let n = '', dopo = '';
@@ -753,6 +863,14 @@ document.addEventListener('click', e => {
   if (d.pwLinea) { nascosti.has(d.pwLinea) ? nascosti.delete(d.pwLinea) : nascosti.add(d.pwLinea); return disegna(); }
   if (d.pwDuelloAnno) { duello.anno = +d.pwDuelloAnno; return disegna(); }
   if (d.pwScegli) { const [se, c] = d.pwScegli.split('|'); return apriScelta(se, c === 'pole' ? 'pole' : +c); }
+  if (d.diarioStella) { const [se, dt, n] = d.diarioStella.split('|'); votoInCorso[`${se}|${dt}`] = +n; const box = t.closest('[data-diario-scheda]'); box.querySelectorAll('.dv-stelle button').forEach((b, i) => b.classList.toggle('on', i < +n)); box.querySelector('.dv-etichetta').textContent = ET_VOTO[+n]; return; }
+  if (d.diarioSalva) return salvaDiario(d.diarioSalva, false);
+  if (d.diarioSalta) return salvaDiario(d.diarioSalta, true);
+  if (d.diarioApri) { diarioAperto = diarioAperto === d.diarioApri ? null : d.diarioApri; return disegna(); }
+  if (d.diarioAnno) { diarioAnno = +d.diarioAnno; diarioAperto = null; return disegna(); }
+  if (d.diarioCambia) { const [se, dt, n] = d.diarioCambia.split('|'); const v = stato.diario[`${se}|${dt}`]; if (v) { v.voto = +n; salva(); } return disegna(); }
+  if (d.diarioRiapri) { delete stato.diario[d.diarioRiapri]; salva(); return mostra('tv8'); }
+  if (d.diarioTogli) { delete stato.diario[d.diarioTogli]; diarioAperto = null; salva(); return disegna(); }
   if (d.pwStatSerie) { stato.serie = d.pwStatSerie; salva(); return disegna(); }
   if (d.pwGrafico) { duello.grafico = d.pwGrafico; return disegna(); }
   if (d.pwPilota) return scegliPilota(d.pwPilota);

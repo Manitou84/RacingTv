@@ -20,12 +20,12 @@ const eGara = nome => /^Gara( [12])?$/.test(nome);
 const eSprint = nome => nome === 'Sprint' || nome === 'Superpole Race';
 const eQualifica = nome => /^Qualifiche/.test(nome) || nome === 'Superpole';
 const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
-const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti'];
+const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti', 'diario'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 55;
+const VERSIONE_APP = 57;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
-const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall' };
+const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall', diario: 'pitwall' };
 
 /* ---------- Memoria locale (può mancare: l'app funziona lo stesso) ---------- */
 const memoria = {
@@ -35,14 +35,14 @@ const memoria = {
 // Preferenze personali: salvate sul telefono e, con la multi utenza attiva, anche nel profilo dell'utente.
 const stato = {
   serie: 'motogp', vista: 'tv8', preferiti: new Set(), visti: new Set(), antiSpoiler: tutteLeSerie(true), soloTv8: true,
-  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, paddock: 'classifiche', tutti: false, atleti: [], aspetto: { barra: 1, spoiler: 'riga', pitwall: 'monitor' },
+  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, paddock: 'classifiche', tutti: false, atleti: [], diario: {}, postVisti: { piloti: 0, atleti: 0 }, aspetto: { barra: 1, spoiler: 'riga', pitwall: 'monitor' },
   tabella: 'piloti', filtro: 'tutte', scoperte: new Set(), aperto: null, pilotiVista: 'attivi', hofFiltro: 'tutti', socialPilota: null, postAperti: new Set()   // queste valgono solo per la sessione
 };
 let chiavePreferenze = 'pref-locale';
 const preferenzeAttuali = () => ({
   serie: stato.serie, vista: stato.vista, preferiti: [...stato.preferiti], visti: [...stato.visti].slice(-300),
   antiSpoiler: { ...stato.antiSpoiler }, soloTv8: stato.soloTv8, griglieViste: [...stato.griglieViste].slice(-50), ultimaVisitaNotizie: stato.ultimaVisitaNotizie,
-  pronostici: stato.pronostici, quiz: stato.quiz, paddock: stato.paddock, tutti: stato.tutti, atleti: stato.atleti, aspetto: { ...stato.aspetto }
+  pronostici: stato.pronostici, quiz: stato.quiz, paddock: stato.paddock, tutti: stato.tutti, atleti: stato.atleti, diario: stato.diario, postVisti: stato.postVisti, aspetto: { ...stato.aspetto }
 });
 function applicaPreferenze(p) {
   if (!p) return;
@@ -60,6 +60,8 @@ function applicaPreferenze(p) {
   if (p.quiz && typeof p.quiz === 'object') stato.quiz = p.quiz;
   if (['piloti', 'classifiche', 'duello'].includes(p.paddock)) stato.paddock = p.paddock;
   if (typeof p.tutti === 'boolean') stato.tutti = p.tutti;
+  if (p.postVisti && typeof p.postVisti === 'object') stato.postVisti = { piloti: +p.postVisti.piloti || 0, atleti: +p.postVisti.atleti || 0 };
+  if (p.diario && typeof p.diario === 'object' && !Array.isArray(p.diario)) stato.diario = p.diario;
   if (Array.isArray(p.atleti)) stato.atleti = p.atleti.filter(a => a && /^[a-z0-9._]{1,30}$/.test(a.utente)).slice(0, 30).map(a => ({ utente: a.utente, nome: String(a.nome || '').slice(0, 40) }));
   if (p.aspetto && typeof p.aspetto === 'object') {
     const a = p.aspetto;
@@ -366,6 +368,34 @@ async function caricaMeteo(circ, primo, ultimo) {
   memoria.set(chiave, { quando: Date.now(), dati });
   return dati;
 }
+
+const nomeSessione = x => String(x.sessione || '');
+// il meteo all'ora di una sessione (dati orari di Open-Meteo, in ora locale del circuito)
+function oraMeteo(dati, inizio) {
+  const locale = new Date(new Date(inizio).getTime() + (dati.utc_offset_seconds || 0) * 1000).toISOString().slice(0, 13) + ':00';
+  const k = dati.hourly?.time.indexOf(locale);
+  if (k == null || k < 0) return null;
+  return { codice: dati.hourly.weather_code[k], temp: Math.round(dati.hourly.temperature_2m[k]), pioggia: dati.hourly.precipitation_probability[k] };
+}
+// una riga corta col meteo della gara (pronostici e Dashboard); carica le previsioni se servono
+function meteoGaraBreve(serie, g) {
+  const circ = g && D.circuiti[g.circuito];
+  if (!circ || circ.lat == null) return '';
+  const giorni = Math.round((new Date(g.data + 'T12:00:00Z') - adesso()) / 864e5);
+  if (giorni > 14 || giorni < 0) return '';
+  const chiave = `${g.circuito}-${g.data}`;
+  if (!meteoCache[chiave]) meteoCache[chiave] = caricaMeteo(circ, new Date(Date.parse(g.data + 'T12:00:00Z') - 2 * 864e5).toISOString().slice(0, 10), g.data).then(d => (meteoCache[chiave] = d)).catch(() => (meteoCache[chiave] = 'errore'));
+  const dati = meteoCache[chiave];
+  if (dati instanceof Promise) { dati.then(() => disegna()); return ''; }
+  if (!dati || dati === 'errore') return '';
+  const w = D.palinsesto.weekend.find(x => x.serie === serie && garaCalendario(x, serie)?.data === g.data);
+  const gara = w?.sessioni.find(x => eGara(x.sessione) && eRegina(x) && x.inizio);
+  const h = gara ? oraMeteo(dati, gara.inizio) : null;
+  const i = dati.daily.time.indexOf(g.data);
+  const codice = h ? h.codice : dati.daily.weather_code[i], pioggia = h ? h.pioggia : dati.daily.precipitation_probability_max[i];
+  const m = meteoDa(codice);
+  return `<span class="meteo-breve" title="${esc(m.testo)}">${m.icona} ${pioggia ?? '–'}%</span>`;
+}
 function bloccoMeteo(w, gc) {
   const circ = gc && D.circuiti[gc.circuito];
   if (!circ) return '';
@@ -389,13 +419,21 @@ function bloccoMeteo(w, gc) {
         <span class="mg-icona" aria-hidden="true">${m.icona}</span><span class="mg-testo">${esc(m.testo)}</span>
         <span class="mg-temp">${Math.round(d.temperature_2m_max[i])}° <small>${Math.round(d.temperature_2m_min[i])}°</small></span>
         <span class="mg-pioggia">${d.precipitation_probability_max[i] ?? '–'}% pioggia</span></div>`; }).join('');
-    let alVia = '';
-    if (gara && dati.hourly) {
-      const locale = new Date(new Date(gara.inizio).getTime() + (dati.utc_offset_seconds || 0) * 1000).toISOString().slice(0, 13) + ':00';
-      const k = dati.hourly.time.indexOf(locale);
-      if (k >= 0) { const m = meteoDa(dati.hourly.weather_code[k]); alVia = `<p class="meteo-via">Al via della gara (${ora(gara.inizio)} da noi): ${m.icona} ${esc(m.testo.toLowerCase())}, ${Math.round(dati.hourly.temperature_2m[k])}°, pioggia ${dati.hourly.precipitation_probability[k] ?? '–'}%</p>`; }
+    // turno per turno: il meteo all'orario di ogni sessione della classe regina
+    let turni = '', avviso = '';
+    const sess = (w?.sessioni || []).filter(x => eRegina(x) && x.inizio);
+    if (sess.length && dati.hourly) {
+      const righe = sess.map(x => ({ x, h: oraMeteo(dati, x.inizio) })).filter(r => r.h);
+      if (righe.length) {
+        turni = `<div class="meteo-turni">${righe.map(({ x, h }) => { const m = meteoDa(h.codice), g = eGara(x.sessione);
+          return `<div class="mt-riga${g ? ' gara' : ''}"><span class="mt-nome">${g ? '<em>Gara</em>' : ''}<b>${esc(g ? capital(fGiornoBreve.format(new Date(x.inizio))) : nomeSessione(x))}</b><small>${esc(g ? '' : capital(fGiornoBreve.format(new Date(x.inizio))) + ' ')}${ora(x.inizio)}</small></span>
+            <span class="mt-icona" aria-hidden="true">${m.icona}</span><span class="mt-testo">${esc(m.testo)}, ${h.temp}°</span>
+            <span class="mt-pioggia">${h.pioggia ?? '–'}%<i><b style="width:${h.pioggia || 0}%"></b></i></span></div>`; }).join('')}</div>`;
+        const bagnate = righe.filter(({ x, h }) => (h.pioggia || 0) >= 50 && (eGara(x.sessione) || eQualifica(x.sessione) || eSprint(x.sessione))).map(({ x }) => eGara(x.sessione) ? 'gara' : nomeSessione(x).toLowerCase());
+        if (bagnate.length) avviso = `<p class="meteo-avviso">🌧️ <b>Possibile pioggia</b> per ${esc([...new Set(bagnate)].join(', '))}: tienilo presente nei pronostici.</p>`;
+      }
     }
-    corpo = `<div class="meteo-giorni">${giorniHtml}</div>${alVia}`;
+    corpo = `${turni}${avviso}<div class="meteo-giorni">${giorniHtml}</div>`;
   }
   return `<section class="meteo" id="${id}"><h2 class="sezione-titolo">Meteo a ${esc(circ.luogo.split(',')[0])}</h2>${corpo}<p class="nota piccola">Previsioni Open-Meteo, ora locale del circuito.</p></section>`;
 }
@@ -1040,9 +1078,9 @@ function disegnaNotizie() {
   html += `<div class="filtri" role="group" aria-label="Filtra notizie">${filtri.map(([k, t]) => `<button type="button" data-filtro="${esc(k)}" aria-pressed="${stato.filtro === k}">${esc(t)}</button>`).join('')}</div>`;
   const preferitiQui = (stato.tutti ? D.piloti : pilotiSerie()).some(p => stato.preferiti.has(p.id));
   if (stato.filtro === 'social') {
-    html += disegnaSocial();
+    html += disegnaSocial(); segnaPostVisti('piloti');
   } else if (stato.filtro === 'atleti') {
-    html += feedAtleti();
+    html += feedAtleti(); segnaPostVisti('atleti');
   } else if (stato.filtro === 'preferiti' && !preferitiQui) {
     html += `<div class="vuoto"><strong>Non hai ancora scelto i tuoi piloti di ${esc(SERIE[stato.serie])}</strong>Tocca la stella accanto ai piloti che segui: qui troverai solo le notizie su di loro.<br><br><button class="bottone" data-vai="piloti">Scegli i piloti</button></div>`;
   } else if (!lista.length) {
@@ -1128,6 +1166,28 @@ function schedaPalmares(p) {
 }
 
 
+
+
+/* ---------- Avviso in Home: nuovi post di piloti e atleti ---------- */
+function postNuovi() {
+  const dopo = (l, da) => l.filter(x => Date.parse(x.x.data) > (da || Date.now() - 864e5));
+  const piloti = D.piloti.filter(p => stato.preferiti.has(p.id)).flatMap(p => postDi(p.id).filter(x => !postCoperto(p, x)).map(x => ({ chi: p.cognome, x })));
+  const atleti = stato.atleti.map(atletaDa).flatMap(a => a.post.map(x => ({ chi: a.nome, x })));
+  return { piloti: dopo(piloti, stato.postVisti.piloti), atleti: dopo(atleti, stato.postVisti.atleti) };
+}
+function segnaPostVisti(tipo) { if (Date.now() - (stato.postVisti[tipo] || 0) > 60e3) { stato.postVisti[tipo] = Date.now(); salva(); } }
+function bannerPost() {
+  const n = postNuovi();
+  const parti = [['piloti', 'social', 'Dai piloti'], ['atleti', 'atleti', 'Altri atleti']].filter(([k]) => n[k].length);
+  if (!parti.length) return '';
+  const nomi = [...new Set([...n.piloti, ...n.atleti].sort((a, b) => b.x.data.localeCompare(a.x.data)).map(x => x.chi))];
+  const tot = n.piloti.length + n.atleti.length;
+  return `<section class="banner-post">
+    <span class="bp-icona post" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+    <span class="bp-testo"><small>${tot} ${tot === 1 ? 'post nuovo' : 'post nuovi'}</small><strong>${esc(nomi.slice(0, 3).join(', '))}${nomi.length > 3 ? ` e altri ${nomi.length - 3}` : ''}</strong>
+      <span class="bpo-tasti">${parti.map(([k, f, t]) => `<button type="button" class="bottone piccolo" data-apri-feed="${f}">${t} · ${n[k].length} ›</button>`).join('')}</span></span>
+  </section>`;
+}
 
 /* ---------- Altri atleti (Pit wall): account Instagram aggiunti a mano, in una lista separata ---------- */
 const avatarAtleta = (a, extra = '') => a.avatar ? `<img class="avatar-atleta${extra}" src="${esc(urlSicuro(a.avatar))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="avatar-atleta vuoto${extra}">${esc((a.nome || '?').slice(0, 1).toUpperCase())}</span>`;
@@ -1479,7 +1539,7 @@ function cambiaSerie(serie) {
 }
 
 /* ---------- Navigazione ed eventi ---------- */
-const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage', hof: 'Hall of Fame', atleti: 'Altri atleti' };
+const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage', hof: 'Hall of Fame', atleti: 'Altri atleti', diario: 'Il mio diario' };
 // Paddock: classifiche e piloti nella stessa scheda, con un selettore in cima
 const commutaPaddock = () => `<div class="commuta paddock-commuta" role="group" aria-label="Paddock">
   <button type="button" data-vai="classifiche" aria-pressed="${stato.vista === 'classifiche'}">Classifiche</button>
@@ -1507,7 +1567,7 @@ function disegna() {
   if (stato.vista === 'tv8') {
     if (stato.tutti && typeof disegnaDashboard === 'function') disegnaDashboard();
     else disegnaTv8();
-    if (typeof bannerPronostici === 'function') $('#vista-tv8').insertAdjacentHTML('afterbegin', bannerPronostici());
+    if (typeof bannerPronostici === 'function') $('#vista-tv8').insertAdjacentHTML('afterbegin', bannerDiario() + bannerPost() + bannerPronostici());
   } else if (stato.tutti && ['piloti', 'classifiche', 'duello', 'calendario'].includes(stato.vista) && typeof disegnaTuttiVista === 'function') {
     $('#etichettaGp').hidden = true; document.querySelector('.testata').classList.remove('annullato');
     $('#titoloGp').textContent = TITOLI[stato.vista]; $('#dateGp').textContent = LUNGO.tutti;
@@ -1516,9 +1576,9 @@ function disegna() {
     $('#etichettaGp').hidden = true; document.querySelector('.testata').classList.remove('annullato');
     $('#titoloGp').textContent = TITOLI[stato.vista];
     const w = weekendCorrente();
-    $('#dateGp').textContent = stato.vista === 'atleti' ? 'I post degli sportivi che segui' : stato.tutti && stato.vista === 'notizie' ? LUNGO.tutti : SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
+    $('#dateGp').textContent = stato.vista === 'atleti' ? 'I post degli sportivi che segui' : stato.vista === 'diario' ? 'I GP che hai visto, con il tuo voto' : stato.tutti && stato.vista === 'notizie' ? LUNGO.tutti : SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
     ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest,
-      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage(), hof: () => { $('#vista-hof').innerHTML = disegnaHof(); }, atleti: () => disegnaAtleti() })[stato.vista]();
+      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage(), hof: () => { $('#vista-hof').innerHTML = disegnaHof(); }, atleti: () => disegnaAtleti(), diario: () => disegnaDiario() })[stato.vista]();
   }
   aggiornaBadge();
 }
@@ -1559,6 +1619,7 @@ document.addEventListener('click', e => {
   if (d.scopri) { e.preventDefault(); stato.scoperte.add(d.scopri); return disegna(); }
   if (d.social !== undefined) { stato.socialPilota = d.social || null; return disegna(); }
   if (d.atleta !== undefined) { atletaScelto = d.atleta || null; return disegna(); }
+  if (d.apriFeed) { stato.filtro = d.apriFeed; return mostra('notizie'); }
   if (d.vaiAtletiNotizie !== undefined) { stato.filtro = 'atleti'; return mostra('notizie'); }
   if (d.atletaTogli) { stato.atleti = stato.atleti.filter(a => a.utente !== d.atletaTogli); salva(); return disegna(); }
   if (d.postApri) { stato.postAperti.add(d.postApri); return disegna(); }
