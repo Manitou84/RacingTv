@@ -11,7 +11,14 @@ const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)
 const MGP = 'https://api.motogp.pulselive.com/motogp/v1/results';
 const JOL = 'https://api.jolpi.ca/ergast/f1';
 const attendi = ms => new Promise(r => setTimeout(r, ms));
-const json = async u => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(30000) }); if (!r.ok) throw new Error(`${r.status} ${u}`); return r.json(); };
+const json = async (u, tentativi = 3) => {
+  for (let i = 0; ; i++) {
+    const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(30000) });
+    if (r.status === 429 && i < tentativi - 1) { await attendi(15000 * (i + 1)); continue; } // troppe richieste: aspetto e riprovo
+    if (!r.ok) throw new Error(`${r.status} ${u}`);
+    return r.json();
+  }
+};
 const esiste = p => access(p).then(() => true, () => false);
 
 /* ---------- Lettura del PDF «Lap Chart» ---------- */
