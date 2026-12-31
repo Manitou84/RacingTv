@@ -438,12 +438,29 @@ async function aggiornaInstagram() {
   }
   const conUtente = Object.values(out.piloti).filter(v => v.utente).length;
   log(`instagram: nomi utente per ${conUtente} piloti su ${piloti.length}`);
+  // gli «altri atleti» aggiunti dagli utenti nell'app (Pit wall → Altri atleti): li leggo da Supabase con la chiave pubblica
+  out.atleti = { ...(vecchio.atleti || {}) };
+  try {
+    const cfg = await readFile('docs/config.js', 'utf8');
+    const url = cfg.match(/supabaseUrl:\s*'([^']+)'/)?.[1], chiave = cfg.match(/supabaseAnonKey:\s*'([^']+)'/)?.[1];
+    if (url && chiave) {
+      const r = await fetch(`${url}/rest/v1/rpc/racingtv_atleti_elenco`, { method: 'POST', headers: { apikey: chiave, 'Content-Type': 'application/json' }, body: '{}', signal: AbortSignal.timeout(20000) });
+      if (r.ok) {
+        const elenco = new Set((await r.json()).map(x => x.utente).filter(u => /^[a-z0-9._]{1,30}$/.test(u)));
+        for (const u of Object.keys(out.atleti)) if (!elenco.has(u)) delete out.atleti[u];
+        for (const u of elenco) out.atleti[u] ||= { utente: u };
+        log(`instagram: ${elenco.size} altri atleti richiesti`);
+      } else log(`instagram: elenco altri atleti non letto (${r.status})`);
+    }
+  } catch (e) { log('instagram: elenco altri atleti non letto: ' + (e.message || e)); }
   const token = process.env.IG_TOKEN, io = process.env.IG_USER_ID;
   if (!token || !io) { log('instagram: segreti IG_TOKEN e IG_USER_ID non impostati, salto i post'); await scriviJson(DATI + 'instagram.json', out); return; }
-  if (out.postLetti && (ADESSO - new Date(out.postLetti)) < 110 * 6e4) { await scriviJson(DATI + 'instagram.json', out); return; }
+  // ogni 2 ore rileggo tutti; nel frattempo leggo solo gli atleti appena aggiunti
+  const tutti = !out.postLetti || (ADESSO - new Date(out.postLetti)) >= 110 * 6e4;
   const campi = 'username,name,profile_picture_url,media.limit(9){id,caption,media_type,media_product_type,media_url,thumbnail_url,timestamp,children{media_type,media_url,thumbnail_url}}';
   let ok = 0, ko = [];
-  for (const [id, v] of Object.entries(out.piloti)) {
+  const daLeggere = [...(tutti ? Object.entries(out.piloti) : []), ...Object.entries(out.atleti).filter(([, v]) => tutti || (!v.post && !v.errore))];
+  for (const [id, v] of daLeggere) {
     if (!v.utente) { delete v.post; continue; }
     try {
       await new Promise(r => setTimeout(r, 300));
@@ -460,7 +477,8 @@ async function aggiornaInstagram() {
       delete v.errore; ok++;
     } catch (e) { v.errore = String(e.message || e); ko.push(v.utente); }
   }
-  out.postLetti = ADESSO.toISOString(); out.aggiornato = out.postLetti;
+  if (tutti) out.postLetti = ADESSO.toISOString();
+  if (daLeggere.length) out.aggiornato = ADESSO.toISOString();
   log(`instagram: post letti per ${ok} piloti${ko.length ? `, errori per ${ko.join(', ')}` : ''}`);
   await scriviJson(DATI + 'instagram.json', out);
 }

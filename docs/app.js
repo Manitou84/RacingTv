@@ -20,12 +20,12 @@ const eGara = nome => /^Gara( [12])?$/.test(nome);
 const eSprint = nome => nome === 'Sprint' || nome === 'Superpole Race';
 const eQualifica = nome => /^Qualifiche/.test(nome) || nome === 'Superpole';
 const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
-const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof'];
+const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 53;
+const VERSIONE_APP = 54;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
-const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall' };
+const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall' };
 
 /* ---------- Memoria locale (può mancare: l'app funziona lo stesso) ---------- */
 const memoria = {
@@ -35,14 +35,14 @@ const memoria = {
 // Preferenze personali: salvate sul telefono e, con la multi utenza attiva, anche nel profilo dell'utente.
 const stato = {
   serie: 'motogp', vista: 'tv8', preferiti: new Set(), visti: new Set(), antiSpoiler: tutteLeSerie(true), soloTv8: true,
-  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, paddock: 'classifiche', tutti: false, aspetto: { barra: 1, spoiler: 'riga', pitwall: 'monitor' },
+  griglieViste: new Set(), ultimaVisitaNotizie: 0, pronostici: {}, quiz: {}, paddock: 'classifiche', tutti: false, atleti: [], aspetto: { barra: 1, spoiler: 'riga', pitwall: 'monitor' },
   tabella: 'piloti', filtro: 'tutte', scoperte: new Set(), aperto: null, pilotiVista: 'attivi', hofFiltro: 'tutti', socialPilota: null, postAperti: new Set()   // queste valgono solo per la sessione
 };
 let chiavePreferenze = 'pref-locale';
 const preferenzeAttuali = () => ({
   serie: stato.serie, vista: stato.vista, preferiti: [...stato.preferiti], visti: [...stato.visti].slice(-300),
   antiSpoiler: { ...stato.antiSpoiler }, soloTv8: stato.soloTv8, griglieViste: [...stato.griglieViste].slice(-50), ultimaVisitaNotizie: stato.ultimaVisitaNotizie,
-  pronostici: stato.pronostici, quiz: stato.quiz, paddock: stato.paddock, tutti: stato.tutti, aspetto: { ...stato.aspetto }
+  pronostici: stato.pronostici, quiz: stato.quiz, paddock: stato.paddock, tutti: stato.tutti, atleti: stato.atleti, aspetto: { ...stato.aspetto }
 });
 function applicaPreferenze(p) {
   if (!p) return;
@@ -60,6 +60,7 @@ function applicaPreferenze(p) {
   if (p.quiz && typeof p.quiz === 'object') stato.quiz = p.quiz;
   if (['piloti', 'classifiche', 'duello'].includes(p.paddock)) stato.paddock = p.paddock;
   if (typeof p.tutti === 'boolean') stato.tutti = p.tutti;
+  if (Array.isArray(p.atleti)) stato.atleti = p.atleti.filter(a => a && /^[a-z0-9._]{1,30}$/.test(a.utente)).slice(0, 30).map(a => ({ utente: a.utente, nome: String(a.nome || '').slice(0, 40) }));
   if (p.aspetto && typeof p.aspetto === 'object') {
     const a = p.aspetto;
     if ([1, 2, 3, 4].includes(+a.barra)) stato.aspetto.barra = +a.barra;
@@ -1125,9 +1126,50 @@ function schedaPalmares(p) {
 }
 
 
+
+/* ---------- Altri atleti (Pit wall): account Instagram aggiunti a mano, in una lista separata ---------- */
+const avatarAtleta = (a, extra = '') => a.avatar ? `<img class="avatar-atleta${extra}" src="${esc(urlSicuro(a.avatar))}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="avatar-atleta vuoto${extra}">${esc((a.nome || '?').slice(0, 1).toUpperCase())}</span>`;
+function atletaDa(a) {
+  const v = D.instagram?.atleti?.[a.utente] || {};
+  return { id: 'ig:' + a.utente, utente: a.utente, nome: a.nome || v.nome || '@' + a.utente, cognome: '', serie: null, avatar: v.avatar || null, post: v.post || [], errore: v.errore, letto: !!(v.post || v.errore) };
+}
+let atletaScelto = null;
+function disegnaAtleti() {
+  const el = $('#vista-atleti');
+  const atleti = stato.atleti.map(atletaDa);
+  if (atletaScelto && !atleti.some(a => a.utente === atletaScelto)) atletaScelto = null;
+  let html = `<form class="atleti-form" id="formAtleta" autocomplete="off">
+      <p class="nota">Aggiungi altri sportivi, anche fuori dai motori. Serve il <strong>nome account Instagram esatto</strong>, quello che compare dopo «instagram.com/»: per trovarlo cerca su Google «nome cognome instagram». Funziona con i profili pubblici professionali, cioè quasi tutti gli sportivi.</p>
+      <label><span>Nome account</span><span class="atleti-chiocciola"><b>@</b><input name="utente" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="es. jannik.sinner" maxlength="40" required></span></label>
+      <label><span>Nome da mostrare <small>(facoltativo)</small></span><input name="nome" placeholder="es. Sinner" maxlength="40"></label>
+      <button class="bottone" type="submit">Aggiungi</button>
+      <p class="nota piccola" id="esitoAtleta" role="status"></p>
+    </form>`;
+  if (!atleti.length) { el.innerHTML = html + '<div class="vuoto"><strong>Nessun atleta</strong>Quelli che aggiungi compaiono qui, con i loro post: solo foto, video e testo.</div>'; return; }
+  html += `<div class="ig-piloti">${[null, ...atleti].map(a => `<button type="button" class="ig-chi${a && atletaScelto && atletaScelto !== a.utente ? ' spento' : ''}" data-atleta="${a ? esc(a.utente) : ''}" aria-pressed="${(a?.utente || null) === atletaScelto}">
+      <span class="ig-cerchio">${a ? avatarAtleta(a) : '<span class="ig-tutti">Tutti</span>'}</span><small>${a ? esc(a.nome) : 'Tutti'}</small></button>`).join('')}</div>`;
+  const post = atleti.filter(a => !atletaScelto || a.utente === atletaScelto).flatMap(a => a.post.map(x => ({ a, x }))).sort((p, q) => q.x.data.localeCompare(p.x.data)).slice(0, 40);
+  html += post.length ? post.map(({ a, x }) => htmlPost(a, x)).join('') : '<div class="vuoto"><strong>Nessun post per ora</strong>Gli atleti appena aggiunti compaiono entro mezz\'ora circa.</div>';
+  html += `<h2 class="sezione-titolo">I tuoi atleti</h2><ul class="atleti-lista">${atleti.map(a => `<li>${avatarAtleta(a, ' piccolo')}<span><b>${esc(a.nome)}</b><small>@${esc(a.utente)} · ${a.errore ? '<em class="rosso">account non leggibile</em>' : a.letto ? `${a.post.length} post` : 'in arrivo, entro mezz\'ora'}</small></span><button type="button" class="bottone secondario piccolo" data-atleta-togli="${esc(a.utente)}">Togli</button></li>`).join('')}</ul>
+    <p class="nota piccola">«Non leggibile» vuol dire che il nome account è sbagliato o che il profilo è privato o personale.</p>`;
+  el.innerHTML = html;
+}
+document.addEventListener('submit', e => {
+  if (e.target.id !== 'formAtleta') return;
+  e.preventDefault();
+  const f = new FormData(e.target), esito = $('#esitoAtleta');
+  let u = String(f.get('utente') || '').trim().toLowerCase().replace(/^@/, '').replace(/^https?:\/\/(www\.)?instagram\.com\//, '').replace(/[/?].*$/, '');
+  if (!/^[a-z0-9._]{1,30}$/.test(u)) { esito.textContent = 'Nome account non valido: solo lettere, numeri, punto e trattino basso, senza spazi.'; return; }
+  if (stato.atleti.some(a => a.utente === u)) { esito.textContent = 'C\'è già.'; return; }
+  if (stato.atleti.length >= 30) { esito.textContent = 'Massimo 30 atleti.'; return; }
+  stato.atleti.push({ utente: u, nome: String(f.get('nome') || '').trim().slice(0, 40) });
+  salva(); disegna();
+  $('#esitoAtleta').textContent = 'Aggiunto: i suoi post arrivano entro mezz\'ora circa.';
+});
+
 /* ---------- Post dei piloti (Instagram, letti dal server): solo foto, video e testo ---------- */
 const postDi = id => (D.instagram?.piloti?.[id]?.post || []);
-const postCoperto = (p, x) => { const dal = copertoDal(p.serie); return dal && new Date(x.data) >= dal && !stato.scoperte.has('ig:' + x.id); };
+const postCoperto = (p, x) => { if (!p.serie) return false; const dal = copertoDal(p.serie); return dal && new Date(x.data) >= dal && !stato.scoperte.has('ig:' + x.id); };
 function htmlMedia(m, i) {
   if (m.tipo === 'video' && m.url) return `<video src="${esc(urlSicuro(m.url))}"${m.anteprima ? ` poster="${esc(urlSicuro(m.anteprima))}"` : ''} controls playsinline preload="none"></video>`;
   return `<img src="${esc(urlSicuro(m.anteprima || m.url))}" alt="" loading="lazy" referrerpolicy="no-referrer">${m.tipo === 'video' ? '<span class="ig-solo-anteprima">Video non disponibile qui</span>' : ''}`;
@@ -1137,7 +1179,7 @@ function htmlPost(p, x) {
   const aperto = stato.postAperti.has(x.id), lungo = x.testo.length > 140;
   const testo = aperto || !lungo ? x.testo : x.testo.slice(0, 140).replace(/\s+\S*$/, '');
   return `<article class="ig-post">
-    <div class="ig-testa">${piastra(p, ' piccola')}<span><b>${esc(p.nome)} ${esc(p.cognome)}</b><small>${quandoRelativo(x.data)}</small></span></div>
+    <div class="ig-testa">${p.avatar !== undefined ? avatarAtleta(p, ' piccolo') : piastra(p, ' piccola')}<span><b>${esc(p.nome)} ${esc(p.cognome || '')}</b><small>${quandoRelativo(x.data)}</small></span></div>
     <div class="ig-media${x.media.length > 1 ? ' piu' : ''}">${x.media.map(htmlMedia).map(h => `<div>${h}</div>`).join('')}</div>
     ${x.media.length > 1 ? `<p class="ig-conta">${x.media.length} immagini · scorri</p>` : ''}
     ${x.testo ? `<p class="ig-testo">${esc(testo)}${lungo && !aperto ? `… <button type="button" class="testo-btn" data-post-apri="${esc(x.id)}">altro</button>` : ''}</p>` : ''}
@@ -1427,7 +1469,7 @@ function cambiaSerie(serie) {
 }
 
 /* ---------- Navigazione ed eventi ---------- */
-const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage', hof: 'Hall of Fame' };
+const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage', hof: 'Hall of Fame', atleti: 'Altri atleti' };
 // Paddock: classifiche e piloti nella stessa scheda, con un selettore in cima
 const commutaPaddock = () => `<div class="commuta paddock-commuta" role="group" aria-label="Paddock">
   <button type="button" data-vai="classifiche" aria-pressed="${stato.vista === 'classifiche'}">Classifiche</button>
@@ -1464,9 +1506,9 @@ function disegna() {
     $('#etichettaGp').hidden = true; document.querySelector('.testata').classList.remove('annullato');
     $('#titoloGp').textContent = TITOLI[stato.vista];
     const w = weekendCorrente();
-    $('#dateGp').textContent = stato.tutti && stato.vista === 'notizie' ? LUNGO.tutti : SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
+    $('#dateGp').textContent = stato.vista === 'atleti' ? 'I post degli sportivi che segui' : stato.tutti && stato.vista === 'notizie' ? LUNGO.tutti : SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
     ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest,
-      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage(), hof: () => { $('#vista-hof').innerHTML = disegnaHof(); } })[stato.vista]();
+      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage(), hof: () => { $('#vista-hof').innerHTML = disegnaHof(); }, atleti: () => disegnaAtleti() })[stato.vista]();
   }
   aggiornaBadge();
 }
@@ -1506,6 +1548,8 @@ document.addEventListener('click', e => {
   if (d.filtro) { stato.filtro = d.filtro; return disegna(); }
   if (d.scopri) { e.preventDefault(); stato.scoperte.add(d.scopri); return disegna(); }
   if (d.social !== undefined) { stato.socialPilota = d.social || null; return disegna(); }
+  if (d.atleta !== undefined) { atletaScelto = d.atleta || null; return disegna(); }
+  if (d.atletaTogli) { stato.atleti = stato.atleti.filter(a => a.utente !== d.atletaTogli); salva(); return disegna(); }
   if (d.postApri) { stato.postAperti.add(d.postApri); return disegna(); }
   if (d.socialVai) { stato.socialPilota = d.socialVai; stato.filtro = 'social'; return mostra('notizie'); }
   if (d.visto) { stato.visti.add(d.visto); salva(); return disegna(); }

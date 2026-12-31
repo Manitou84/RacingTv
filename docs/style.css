@@ -1145,3 +1145,27 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
 .ig-griglia { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; margin: 0 14px 10px; border-radius: 10px; overflow: hidden; }
 .ig-griglia button { aspect-ratio: 1; padding: 0; border: 0; background: var(--pista-2); }
 .ig-griglia img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ---------- Altri atleti ---------- */
+.pw-t.esteso { grid-column: 1 / -1; }
+.pitwall[data-s="griglia"] .pw-t.esteso { transform: none; margin-top: 26px; }
+.pitwall[data-s="volante"] .pw-t.esteso { flex-direction: row; justify-content: center; gap: 14px; padding: 8px; border-radius: 999px; background: rgba(255,255,255,.05); }
+.pitwall[data-s="volante"] .pw-t.esteso .bt { width: 48px; height: 48px; }
+.pitwall[data-s="lavagna"] .pw-t.esteso { min-height: 84px; }
+.atleti-form { display: flex; flex-direction: column; gap: 10px; margin: 6px 0 18px; padding: 14px; border-radius: 14px; background: var(--pista); }
+.atleti-form .nota { margin: 0; }
+.atleti-form label { display: flex; flex-direction: column; gap: 5px; font-size: 13px; font-weight: 700; color: var(--grigio); }
+.atleti-form label small { font-weight: 400; }
+.atleti-form input { width: 100%; height: 44px; padding: 0 12px; border: 1px solid var(--riga); border-radius: 10px; background: var(--lavagna); color: var(--gesso); font: inherit; font-size: 16px; box-sizing: border-box; }
+.atleti-chiocciola { display: flex; align-items: center; gap: 6px; }
+.atleti-chiocciola b { color: var(--grigio); font-size: 18px; }
+.atleti-form .bottone { align-self: flex-start; }
+.avatar-atleta { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: grid; place-items: center; border: 2px solid var(--asfalto); box-sizing: border-box; background: var(--pista-2); font-weight: 800; font-size: 20px; color: var(--gesso); }
+.avatar-atleta.piccolo { width: 36px; height: 36px; flex: none; border: 0; font-size: 15px; }
+.atleti-lista { list-style: none; margin: 0; padding: 0; border-radius: 12px; background: var(--pista); overflow: hidden; }
+.atleti-lista li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; }
+.atleti-lista li + li { border-top: 1px solid rgba(255,255,255,.05); }
+.atleti-lista span { flex: 1; min-width: 0; }
+.atleti-lista b { display: block; font-size: 14.5px; }
+.atleti-lista small { color: var(--grigio); font-size: 12px; }
+.atleti-lista em.rosso { font-style: normal; color: #ff6b6b; }

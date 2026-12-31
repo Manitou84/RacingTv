@@ -21,7 +21,8 @@ const ICONA = {
   calendario: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M12 13v5M9.5 15.5h5"/>',
   impostazioni: '<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',
   bandiera: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
-  chiudi: '<path d="M6 6l12 12M18 6L6 18"/>'
+  chiudi: '<path d="M6 6l12 12M18 6L6 18"/>',
+  atleti: '<circle cx="14" cy="4.5" r="2"/><path d="M8 21l3-6 3 2v4M6 12l3-4h5l3 4M11 15l1-7"/>'
 };
 const icona = k => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONA[k]}</svg>`;
 
@@ -670,6 +671,7 @@ function disegnaPitwall() {
     ['mercato', `Schieramenti ${prossimo}`, 'Chi va dove', 'data-pw-vai="mercato"'],
     ['novita', `Cosa cambia nel ${prossimo}`, 'Regole e calendario', 'data-pw-vai="novita"'],
     ['test', 'Test e presentazioni', 'Il precampionato', 'data-pw-vai="test"'],
+    ['atleti', 'Altri atleti', 'I post degli sportivi che scegli tu', 'data-pw-vai="atleti"'],
     ['hof', 'Hall of Fame', 'Le leggende di MotoGP, F1 e Superbike', 'data-pw-hof']
   ];
   const extra = [
@@ -686,7 +688,7 @@ function disegnaPitwall() {
     pitlane: `<div class="pw-testa"><span class="pw-limite">60</span><h2>Pit wall</h2>${chiudi}</div>`
   }[stile];
   const tassello = ([ic, t, sub, attr, tag = 'button'], i, largo) => {
-    const hof = ic === 'hof', cl = `pw-t${largo ? ' largo' : ''}${hof ? ' hof' : ''}${i === 0 && !largo ? ' p1' : ''}`;
+    const hof = ic === 'hof', cl = `pw-t${largo ? ' largo' : ''}${hof ? ' hof' : ''}${ic === 'atleti' ? ' esteso' : ''}${i === 0 && !largo ? ' p1' : ''}`;
     const apri = tag === 'a' ? `<a class="${cl}" ${attr}>` : `<button type="button" class="${cl}" ${attr}>`, fine = tag === 'a' ? '</a>' : '</button>';
     const testo = `<span class="tt"><b>${esc(t)}</b><small>${esc(sub)}</small></span>`;
     let n = '', dopo = '';

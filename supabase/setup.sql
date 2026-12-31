@@ -114,3 +114,19 @@ revoke all on public.racingtv_utenti, public.racingtv_preferenze from anon;
 -- 2) Poi esegui questa riga cambiando il nome:
 -- insert into public.racingtv_utenti (user_id, nome, admin)
 --   select id, 'alberto', true from auth.users where email = 'alberto@racingtv.app';
+
+-- ---------- Altri atleti (post Instagram) ----------
+-- Elenco degli account Instagram «altri atleti» aggiunti dagli utenti abilitati (solo i nomi utente, niente altro).
+-- Lo legge il server di aggiornamento con la chiave pubblica.
+create or replace function public.racingtv_atleti_elenco()
+returns table (utente text)
+language sql stable security definer set search_path = public as $$
+  select distinct lower(a->>'utente')
+  from public.racingtv_preferenze p
+  join public.racingtv_utenti u on u.user_id = p.user_id
+  cross join lateral jsonb_array_elements(case when jsonb_typeof(p.dati->'atleti') = 'array' then p.dati->'atleti' else '[]'::jsonb end) a
+  where coalesce(a->>'utente', '') ~ '^[a-z0-9._]{1,30}$'
+  limit 60;
+$$;
+revoke all on function public.racingtv_atleti_elenco() from public;
+grant execute on function public.racingtv_atleti_elenco() to anon, authenticated;
