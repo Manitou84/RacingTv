@@ -408,6 +408,63 @@ async function completaNumeri() {
   if (cambiati.length) { log('numeri piloti: ' + cambiati.join(', ')); await scriviJson(DATI + 'piloti.json', file); }
 }
 
+
+/* ---------- Post Instagram dei piloti (API ufficiale di Meta, «Business Discovery») ---------- */
+// 1) i nomi utente: da config/instagram.json (correzioni a mano) o da Wikidata (proprietà P2003), partendo dalla pagina Wikipedia del pilota
+// 2) i post: solo se ci sono i segreti IG_TOKEN e IG_USER_ID, al più ogni 2 ore. Niente commenti, like o link a Instagram.
+async function aggiornaInstagram() {
+  const UA = { 'User-Agent': 'RacingTv/1.0 (https://github.com/Manitou84/RacingTv)' };
+  const vecchio = await leggiJson(DATI + 'instagram.json', {});
+  const out = { aggiornato: vecchio.aggiornato || null, postLetti: vecchio.postLetti || null, piloti: { ...(vecchio.piloti || {}) } };
+  const correzioni = (await leggiJson('config/instagram.json', {})).piloti || {};
+  const piloti = (await leggiJson(DATI + 'piloti.json', { piloti: [] })).piloti;
+  const foto = (await leggiJson(DATI + 'foto-piloti.json', {})).foto || {};
+  const giorni = d => d ? (ADESSO - new Date(d)) / 864e5 : Infinity;
+  let cercati = 0;
+  for (const p of piloti) {
+    const v = out.piloti[p.id] || (out.piloti[p.id] = {});
+    if (correzioni[p.id] !== undefined) { v.utente = correzioni[p.id] || null; v.fonte = 'manuale'; continue; }
+    if (v.utente !== undefined && giorni(v.letto) < (v.utente ? 30 : 7)) continue;
+    const pagina = foto[p.id]?.pagina;
+    if (!pagina || cercati++ > 80) continue;
+    try {
+      await new Promise(r => setTimeout(r, 150));
+      const r = await fetch(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&sites=enwiki&props=claims&titles=${encodeURIComponent(pagina)}`, { headers: UA, signal: AbortSignal.timeout(20000) });
+      const ent = Object.values((await r.json())?.entities || {})[0];
+      const claim = (ent?.claims?.P2003 || []).find(c => c.rank !== 'deprecated' && c.mainsnak?.datavalue?.value);
+      v.utente = claim ? String(claim.mainsnak.datavalue.value).replace(/^@/, '').toLowerCase() : null;
+      v.fonte = 'wikidata'; v.letto = ADESSO.toISOString();
+    } catch { /* riprovo al prossimo giro */ }
+  }
+  const conUtente = Object.values(out.piloti).filter(v => v.utente).length;
+  log(`instagram: nomi utente per ${conUtente} piloti su ${piloti.length}`);
+  const token = process.env.IG_TOKEN, io = process.env.IG_USER_ID;
+  if (!token || !io) { log('instagram: segreti IG_TOKEN e IG_USER_ID non impostati, salto i post'); await scriviJson(DATI + 'instagram.json', out); return; }
+  if (out.postLetti && (ADESSO - new Date(out.postLetti)) < 110 * 6e4) { await scriviJson(DATI + 'instagram.json', out); return; }
+  const campi = 'username,name,profile_picture_url,media.limit(9){id,caption,media_type,media_product_type,media_url,thumbnail_url,timestamp,children{media_type,media_url,thumbnail_url}}';
+  let ok = 0, ko = [];
+  for (const [id, v] of Object.entries(out.piloti)) {
+    if (!v.utente) { delete v.post; continue; }
+    try {
+      await new Promise(r => setTimeout(r, 300));
+      const r = await fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(io)}?fields=${encodeURIComponent(`business_discovery.username(${v.utente}){${campi}}`)}&access_token=${encodeURIComponent(token)}`, { signal: AbortSignal.timeout(25000) });
+      const j = await r.json();
+      if (j.error) throw new Error(j.error.message?.slice(0, 120) || 'errore');
+      const b = j.business_discovery || {};
+      const media = m => ({ tipo: m.media_type === 'VIDEO' ? 'video' : 'foto', url: m.media_url || null, anteprima: m.thumbnail_url || m.media_url || null });
+      v.nome = b.name || null; v.avatar = b.profile_picture_url || null;
+      v.post = (b.media?.data || []).map(m => ({
+        id: m.id, data: m.timestamp, testo: (m.caption || '').slice(0, 2200),
+        media: m.media_type === 'CAROUSEL_ALBUM' ? (m.children?.data || []).map(media) : [media(m)]
+      })).filter(x => x.media.some(y => y.url || y.anteprima));
+      delete v.errore; ok++;
+    } catch (e) { v.errore = String(e.message || e); ko.push(v.utente); }
+  }
+  out.postLetti = ADESSO.toISOString(); out.aggiornato = out.postLetti;
+  log(`instagram: post letti per ${ok} piloti${ko.length ? `, errori per ${ko.join(', ')}` : ''}`);
+  await scriviJson(DATI + 'instagram.json', out);
+}
+
 /* ---------- Schieramenti della prossima stagione da Wikipedia ---------- */
 // Prima che la stagione cominci leggo la tabella degli iscritti di «<anno> MotoGP/Formula One/Superbike World Championship»
 // e aggiorno le squadre in docs/data/inverno.json. Tengo le note scritte a mano; non tolgo squadre né piloti senza conferma.
@@ -799,3 +856,4 @@ if (!FIXTURES) await tenta('foto mezzi', aggiornaFotoMezzi);
 if (!FIXTURES) await tenta('schieramenti', aggiornaSchieramenti);
 if (!FIXTURES) await tenta('numeri piloti', completaNumeri);
 if (!FIXTURES) await tenta('foto piloti', aggiornaFotoPiloti);
+if (!FIXTURES) await tenta('instagram', aggiornaInstagram);
