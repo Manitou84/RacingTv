@@ -92,6 +92,11 @@
     <span><strong>Account</strong><small>Sei entrato come <b id="nomeAccount"></b>. Preferiti e impostazioni sono salvati nel tuo profilo.</small></span>
     <button class="bottone secondario piccolo" id="esci" type="button">Esci</button>
   </div>
+  <div class="riga-opzione colonna" id="rigaCollega" hidden>
+    <span><strong>Collega un altro dispositivo</strong><small>Sul Mac (o su un altro telefono) tocca «Entra con l'iPhone»: scrivi qui il codice che vedi sullo schermo, oppure inquadra il QR con la fotocamera.</small></span>
+    <form class="collega-form" id="collegaForm"><input name="codice" maxlength="7" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="Codice, es. 7WDTJG" aria-label="Codice del dispositivo da collegare"><button class="bottone" type="submit">Collega</button></form>
+    <p class="nota" id="collegaEsito" role="status"></p>
+  </div>
   <div class="riga-opzione colonna" id="rigaAdmin" hidden>
     <span><strong>Amministratore</strong><small>Crea gli utenti, cambia le password, elimina gli account.</small></span>
     <button class="bottone" id="apriAdmin" type="button">Gestione utenti</button>
@@ -134,8 +139,10 @@
     <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
     <p class="accesso-errore" id="accessoErrore" role="alert"></p>
     <button class="bottone" type="submit">Entra</button>
+    <button class="bottone secondario" type="button" id="accessoCollega">Entra con l'iPhone (senza password)</button>
     <p class="nota piccola">Non hai un account? Chiedilo all'amministratore.</p>
   </form>
+  <div id="collegaBox" class="accesso-box collega-box" hidden></div>
 </div>
 
 <div class="solo-verticale" aria-hidden="true">

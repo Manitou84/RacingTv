@@ -143,3 +143,11 @@ returns jsonb language sql stable security definer set search_path = public as $
 $$;
 revoke all on function public.racingtv_chiave_dati() from public, anon;
 grant execute on function public.racingtv_chiave_dati() to authenticated;
+
+-- Entra con l'iPhone: codici di abbinamento (li usa solo la funzione «racingtv-collega», con la chiave di servizio).
+create table if not exists public.racingtv_abbinamenti (
+  codice text primary key, segreto_hash text not null, user_id uuid references auth.users(id) on delete cascade,
+  scade timestamptz not null, usato boolean not null default false, creato timestamptz not null default now()
+);
+alter table public.racingtv_abbinamenti enable row level security;
+revoke all on public.racingtv_abbinamenti from anon, authenticated;

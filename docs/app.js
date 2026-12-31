@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti', 'diario', 'programma'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 59;
+const VERSIONE_APP = 60;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall', diario: 'pitwall', programma: 'pitwall' };
 
@@ -1289,7 +1289,7 @@ function rigaPilota(p) {
       ? `<a href="#" data-scopri="${esc(a.id)}"><small>Notizia coperta, tocca per mostrarla</small></a>`
       : `<a href="${esc(urlSicuro(a.link))}" target="_blank" rel="noopener noreferrer">${esc(a.titolo)} <small>${esc(a.fonte)}, ${quandoRelativo(a.data)}</small></a>`).join('') : '<small class="nota">Nessuna notizia recente.</small>'}</div>`;
   }
-  return `<li class="pilota"><div class="pilota-riga senza-punti">
+  return `<li class="pilota${aperto ? ' aperta' : ''}" style="--tc:${p.colore}"><div class="pilota-riga senza-punti">
       ${piastra(p)}
       <button class="chi" data-apri="${esc(p.id)}" aria-expanded="${aperto}">
         <strong><b>${esc(p.cognome)}</b></strong><small>${p.bandiera} ${esc(p.nome)}, ${esc(p.team)}</small>

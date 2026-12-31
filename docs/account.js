@@ -124,15 +124,118 @@
             : /invalid/i.test(err.message) ? 'Nome utente o password non corretti.' : err.message;
         } finally { bottone.disabled = false; }
       };
+      $('#accessoCollega').onclick = () => entraConIphone(risolvi);
       setTimeout(() => form.nome.focus(), 50);
     });
+  }
+
+  /* ---------- Entra con l'iPhone: codice + QR, approvato da un dispositivo già collegato ---------- */
+  const FUNZ = () => CFG.supabaseUrl.replace(/\/$/, '') + '/functions/v1/racingtv-collega';
+  async function funzione(corpo, t) {
+    let r;
+    try {
+      r = await fetch(FUNZ(), { method: 'POST', headers: { apikey: CFG.supabaseAnonKey, 'Content-Type': 'application/json', ...(t ? { Authorization: `Bearer ${t}` } : {}) }, body: JSON.stringify(corpo) });
+    } catch { throw new ErroreRete('Nessuna connessione'); }
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok && !j.attesa) { const e = new Error(j.errore || `Errore ${r.status}`); e.stato = r.status; e.scaduto = j.scaduto; throw e; }
+    return j;
+  }
+  let caricaQr = null;
+  const libQr = () => caricaQr || (caricaQr = new Promise((ok, ko) => { const s = document.createElement('script'); s.src = 'lib/qrcode.js'; s.onload = () => ok(window.qrcode); s.onerror = ko; document.head.append(s); }));
+  async function svgQr(testo) {
+    const qrcode = await libQr();
+    const q = qrcode(0, 'M'); q.addData(testo); q.make();
+    const n = q.getModuleCount(), m = 2;
+    let d = '';
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) d += `M${x + m} ${y + m}h1v1h-1z`;
+    return `<svg viewBox="0 0 ${n + 2 * m} ${n + 2 * m}" class="collega-qr" role="img" aria-label="QR per entrare"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#0e0f11"/></svg>`;
+  }
+  function entraConIphone(risolvi) {
+    const box = $('#collegaBox'), form = $('#accessoForm');
+    form.hidden = true; box.hidden = false;
+    let fermo = false, timer = null;
+    const chiudi = () => { fermo = true; clearTimeout(timer); box.hidden = true; form.hidden = false; };
+    async function giro() {
+      if (fermo) return;
+      box.innerHTML = '<p class="sotto">Preparo il codice…</p>';
+      let c;
+      try { c = await funzione({ azione: 'nuovo' }); }
+      catch (e) { box.innerHTML = `<p class="accesso-errore">${esc(e.message)}</p><button class="bottone secondario" type="button" data-collega-indietro>Torna al login</button>`; return; }
+      const link = `${location.origin}${location.pathname}#collega=${c.codice}`;
+      const fine = Date.now() + (c.scade || 180) * 1000;
+      box.innerHTML = `<h1>Entra con l'iPhone</h1>
+        <div class="collega-qr-box">${await svgQr(link)}</div>
+        <div class="collega-codice" aria-label="Codice">${esc(c.codice.slice(0, 3))} ${esc(c.codice.slice(3))}</div>
+        <ol class="collega-passi">
+          <li>Sull'iPhone apri <b>RacingTv</b> → <b>Impostazioni</b> → <b>Collega un altro dispositivo</b> e scrivi il codice.</li>
+          <li>Oppure inquadra il QR con la fotocamera, se in Safari sei già entrato in RacingTv.</li>
+        </ol>
+        <p class="nota piccola" id="collegaTempo"></p>
+        <button class="bottone secondario" type="button" data-collega-indietro>Entra con nome utente e password</button>`;
+      const attesa = async () => {
+        if (fermo) return;
+        const resto = Math.max(0, Math.round((fine - Date.now()) / 1000));
+        const el = $('#collegaTempo'); if (el) el.textContent = `Il codice vale ancora ${Math.floor(resto / 60)}:${String(resto % 60).padStart(2, '0')}. Poi ne compare uno nuovo.`;
+        if (resto <= 0) return giro();
+        try {
+          const r = await funzione({ azione: 'ritira', codice: c.codice, segreto: c.segreto });
+          if (r.access_token) {
+            salvaSessione(r);
+            const profilo = await caricaProfilo();
+            fermo = true; box.hidden = true; form.hidden = false; $('#accesso').hidden = true;
+            return risolvi(profilo);
+          }
+        } catch (e) { if (e.scaduto) return giro(); if (!(e instanceof ErroreRete)) { box.insertAdjacentHTML('afterbegin', `<p class="accesso-errore">${esc(e.message)}</p>`); return; } }
+        timer = setTimeout(attesa, 2500);
+      };
+      timer = setTimeout(attesa, 2500);
+    }
+    box.onclick = e => { if (e.target.closest('[data-collega-indietro]')) chiudi(); };
+    giro();
+  }
+  // su un dispositivo già collegato: approvo il codice (scritto a mano o arrivato dal QR)
+  async function approvaCodice(codice) {
+    const t = await token();
+    if (!t) throw new Error('Prima entra su questo dispositivo.');
+    await funzione({ azione: 'approva', codice }, t);
+  }
+  function preparaCollega() {
+    const riga = $('#rigaCollega'), form = $('#collegaForm');
+    if (!riga || !form) return;
+    riga.hidden = false;
+    form.onsubmit = async e => {
+      e.preventDefault();
+      const codice = form.codice.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+      const esito = $('#collegaEsito');
+      if (codice.length !== 6) { esito.textContent = 'Il codice ha 6 caratteri.'; return; }
+      esito.textContent = 'Collego…';
+      try { await approvaCodice(codice); esito.textContent = 'Fatto: sull\'altro dispositivo entri tra un attimo.'; form.codice.value = ''; }
+      catch (err) { esito.textContent = err.message; }
+    };
+    // arrivo dal QR: chiedo conferma
+    const m = /#collega=([A-Z0-9]{6})/i.exec(location.hash);
+    if (m) {
+      history.replaceState(null, '', location.pathname + location.search);
+      const d = document.createElement('dialog');
+      d.className = 'foglio';
+      d.innerHTML = `<h2>Collegare un dispositivo?</h2><p>Un altro dispositivo chiede di entrare in RacingTv con il tuo account (codice <b>${esc(m[1].toUpperCase())}</b>). Conferma solo se è il tuo.</p><p class="nota" data-esito></p><div class="collega-azioni"><button class="bottone secondario" type="button" data-no>Annulla</button><button class="bottone" type="button" data-si>Sì, collega</button></div>`;
+      document.body.append(d); d.showModal();
+      d.onclick = async e => {
+        if (e.target.closest('[data-no]')) { d.close(); d.remove(); }
+        if (e.target.closest('[data-si]')) {
+          try { await approvaCodice(m[1].toUpperCase()); d.querySelector('[data-esito]').textContent = 'Fatto: sull\'altro dispositivo entri tra un attimo.'; setTimeout(() => { d.close(); d.remove(); }, 1800); }
+          catch (err) { d.querySelector('[data-esito]').textContent = err.message; }
+        }
+      };
+    }
   }
 
   async function avvia() {
     if (!configurato) return null;
     let profilo = null;
-    try { profilo = await caricaProfilo(); } catch (e) { return { profilo: await chiediAccesso(e.message), preferenze: await leggiPreferenze() }; }
+    try { profilo = await caricaProfilo(); } catch (e) { const pr = await chiediAccesso(e.message); if (pr) preparaCollega(); return { profilo: pr, preferenze: await leggiPreferenze() }; }
     if (!profilo) profilo = await chiediAccesso();
+    if (profilo) preparaCollega();
     return { profilo, preferenze: await leggiPreferenze() };
   }
 

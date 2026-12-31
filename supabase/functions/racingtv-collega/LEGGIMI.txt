@@ -1,0 +1,1 @@
+La funzione è pubblicata su Supabase (racingtv-collega, verify_jwt off: controlla da sé il token per «approva»).

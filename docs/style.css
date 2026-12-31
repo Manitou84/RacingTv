@@ -1389,3 +1389,87 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
 .lr-sp b { color: var(--giallo); }
 .linea-ris li.podio .lr-gp { flex-direction: column; align-items: flex-start; gap: 0; }
 .linea-ris li.podio .lr-gp b { white-space: normal; line-height: 1.05; }
+/* risultati allineati in colonna: Sprint a sinistra, gara (medaglie) sempre nella stessa colonna a destra */
+.lr-ris { display: grid; grid-template-columns: 72px 66px; align-items: center; column-gap: 6px; flex: none; }
+.lr-spc { text-align: right; }
+.lr-gara { display: flex; justify-content: center; align-items: center; gap: 4px; min-height: 30px; }
+.lr-gara .lr-pic { display: inline-block; min-width: 30px; text-align: center; }
+.linea-ris li { gap: 8px; }
+
+/* Scheda pilota aperta: a tutta larghezza, con uno sfondo diverso */
+.pilota.aperta { margin: 6px calc(-1 * var(--gutter)) 10px; padding: 0 var(--gutter) 14px; border: 0; border-radius: 0;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tc, #555) 45%, #30343b) 0, #2a2e34 120px, #262a30 100%);
+  border-top: 3px solid var(--tc, var(--giallo)); box-shadow: 0 -1px 0 rgba(255,255,255,.04), 0 10px 30px rgba(0,0,0,.35); }
+.pilota.aperta .pilota-riga { padding: 14px 0 12px; }
+.pilota.aperta .palmares { margin: 0 0 8px; background: rgba(0,0,0,.22); border: 1px solid rgba(255,255,255,.07); }
+.pilota.aperta .pilota-notizie, .pilota.aperta .pal-titolo.rientro { padding-left: 0; margin-left: 0; }
+.pilota.aperta .ig-griglia { margin-left: 0; }
+
+/* ===================== Schermo grande (Mac 13" e simili) ===================== */
+@media (min-width: 1024px) and (min-height: 600px) {
+  :root { --gutter: 28px; }
+  .testata, main { max-width: 1180px; }
+  .banner-aggiorna { max-width: 1124px; margin-left: auto; margin-right: auto; }
+  .testata h1 { font-size: 56px; }
+  /* Home: le schede su due colonne */
+  #vista-tv8 { columns: 2; column-gap: 28px; }
+  #vista-tv8 > * { break-inside: avoid; }
+  #vista-tv8 > h2.giorno, #vista-tv8 > .intestazione, #vista-tv8 > .sez-titolo { break-after: avoid; }
+  #vista-tv8 > .dash-via, #vista-tv8 > .dash-camp { column-span: all; }
+  /* Notizie su due colonne, i post su tre */
+  #vista-notizie .lista-notizie { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+  #vista-notizie .notizia.apertura { grid-column: 1 / -1; }
+  #vista-notizie .notizia.apertura a { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: center; }
+  #vista-notizie .notizia.apertura img { order: 0; }
+  #vista-notizie:has(.ig-post) { columns: 3; column-gap: 16px; }
+  #vista-notizie:has(.ig-post) > * { column-span: all; }
+  #vista-notizie:has(.ig-post) > .ig-post { column-span: none; break-inside: avoid; display: block; }
+  /* Paddock e classifiche */
+  #vista-piloti .lista-notizie { columns: 2; column-gap: 32px; }
+  #vista-piloti .pilota { break-inside: avoid; }
+  #vista-piloti .pilota.aperta { column-span: all; margin-left: 0; margin-right: 0; border-radius: 14px; padding: 0 22px 18px; }
+  #vista-piloti .pilota.aperta .palmares { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+  #vista-piloti .pilota.aperta .palmares > * { grid-column: 1; }
+  #vista-piloti .pilota.aperta .palmares > .pal-numeri, #vista-piloti .pilota.aperta .palmares > .titoli { grid-column: 1 / -1; }
+  #vista-piloti .pilota.aperta .palmares > .lr-box { grid-column: 2; grid-row: 3 / span 40; align-self: start; }
+  .classifica { columns: 2; column-gap: 32px; }
+  .classifica > li { break-inside: avoid; }
+  .andamento .grafico, .st-svg { max-height: 420px; }
+  .calendario { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 14px; }
+  .calendario > li { border-radius: 12px; }
+  .dash-notizie { columns: 2; column-gap: 28px; }
+  .dash-notizie li { break-inside: avoid; }
+  .agenda { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 20px; }
+  .mc-lista, .diario-lista { columns: 2; column-gap: 20px; }
+  .mc-lista li, .diario-lista li { break-inside: avoid; }
+  .glossario { columns: 2; column-gap: 32px; }
+  .glossario > div { break-inside: avoid; }
+  /* fogli e Pit wall: finestre al centro invece che dal basso */
+  .foglio, .pitwall { margin: auto; border-radius: 18px; max-width: 720px; max-height: 88dvh; overflow-y: auto; }
+  .pitwall { max-width: 820px; }
+  .pitwall .pw-g { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .pitwall .pw-t.largo, .pitwall .pw-t.hof { grid-column: 1 / -1; }
+  .pitwall[data-s="griglia"] .pw-t:nth-child(even) { transform: none; }
+  .pitwall .pw-maniglia { display: none; }
+  /* giro per giro: grafico a sinistra, numeri a destra */
+  .giri-foglio { max-width: 1160px; width: calc(100% - 64px); }
+  .lc-corpo { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+  .lc-dx { position: sticky; top: 0; }
+  /* programma su due colonne di giorni */
+  #vista-programma { columns: 2; column-gap: 28px; }
+  #vista-programma > .nota:first-child, #vista-programma > .pg-legenda, #vista-programma > .pg-azioni { column-span: all; }
+  #vista-programma > * { break-inside: avoid; }
+  #vista-programma > h2.giorno { break-after: avoid; }
+}
+
+/* ===================== Entra con l'iPhone ===================== */
+.collega-box { text-align: center; justify-items: center; }
+.collega-box h1 { margin: 0; }
+.collega-qr-box { width: 220px; padding: 10px; border-radius: 16px; background: #fff; }
+.collega-qr { display: block; width: 100%; height: auto; shape-rendering: crispEdges; }
+.collega-codice { font-family: var(--display); font-weight: 900; font-size: 44px; letter-spacing: .12em; color: var(--giallo); line-height: 1; }
+.collega-passi { text-align: left; margin: 0; padding-left: 20px; color: var(--grigio); font-size: 14px; line-height: 1.45; }
+.collega-passi b { color: var(--gesso); }
+.collega-form { display: flex; gap: 8px; margin-top: 8px; }
+.collega-form input { flex: 1; min-width: 0; height: 44px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--riga); background: var(--lavagna); color: var(--gesso); font-size: 20px; font-family: var(--display); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.collega-azioni { display: flex; gap: 8px; justify-content: flex-end; }

@@ -142,10 +142,10 @@ function disegnaGiri() {
     const elenco = [...X.nums].sort((a, b) => (P[a].f || 99) - (P[b].f || 99) || P[b].ultimo - P[a].ultimo);
     html += `<p class="nota">Dalla griglia all’arrivo: ogni incrocio è un sorpasso. Tocca uno o più piloti per confrontarli.</p>
       <div class="commuta piccolo" role="group" aria-label="Piloti nel grafico">${[['tutti', 'Tutti'], ['pref', 'Preferiti'], ['top', 'Primi 6']].map(([k, t]) => `<button type="button" data-giri-modo="${k}" aria-pressed="${giri.modo === k}">${t}</button>`).join('')}${giri.sel.size ? '<button type="button" data-giri-azzera>Azzera</button>' : ''}</div>
-      <div class="lc-carta">${svgGiri(d, X)}</div>
+      <div class="lc-corpo"><div class="lc-sx"><div class="lc-carta">${svgGiri(d, X)}</div>
       <div class="lc-chips">${elenco.map(n => { const p = P[n], on = giri.sel.has(n), i = [...giri.sel].indexOf(n);
         return `<button type="button" data-giri-p="${n}" aria-pressed="${on}" class="${p.tr ? 'tr' : ''}" style="--c:${on ? COLORI_CONFRONTO[i % COLORI_CONFRONTO.length] : p.colore}"><i></i>${n} ${esc(p.cognome)}${p.pref ? ' <b>★</b>' : ''}</button>`; }).join('')}</div>`;
-    html += schedaGiri(X);
+    html += `</div><div class="lc-dx">` + schedaGiri(X);
     // numeri della gara
     const fin = elenco.filter(n => !P[n].ritiro && P[n].g);
     const diff = n => P[n].g - P[n].f;
@@ -157,7 +157,7 @@ function disegnaGiri() {
     for (let c = 1; c <= X.NG; c++) { const l = X.colonne[c][0]; if (l !== lead) { ev.push(`Giro ${c}: ${P[l].cognome} passa in testa${c === 1 ? ' al via' : ''}`); lead = l; } }
     elenco.filter(n => P[n].ritiro).sort((a, b) => P[a].ultimo - P[b].ultimo).forEach(n => ev.push(`Giro ${P[n].ultimo + 1}: ritiro di ${P[n].cognome}`));
     html += `<div class="pan"><h3>Momenti chiave</h3><ol class="lc-ev">${ev.slice(0, 12).map(e => `<li>${esc(e)}</li>`).join('')}</ol></div>
-      <p class="nota piccola">${serie === 'f1' ? 'Dati: Jolpica (ex Ergast).' : 'Dati: Lap Chart ufficiale MotoGP.'} Linea tratteggiata = secondo pilota della squadra · × = ritiro. Solo per uso personale.</p>`;
+      </div></div><p class="nota piccola">${serie === 'f1' ? 'Dati: Jolpica (ex Ergast).' : 'Dati: Lap Chart ufficiale MotoGP.'} Linea tratteggiata = secondo pilota della squadra · × = ritiro. Solo per uso personale.</p>`;
   }
   box.innerHTML = html;
 }
@@ -553,10 +553,11 @@ function lineaRisultati(p) {
     const nome = g ? g.gp.replace(/^gran premio (d'|dell'|del |della |di |dei |delle )?/i, 'GP ') : dati.round[i];
     const testoGare = gare.length ? gare.map(x => voce(x, 'rit.')).join('') : '<span class="lr-pic">non corso</span>';
     const testoSprint = sprint.length ? `<small class="lr-sp">${sbk ? 'SR' : 'Sprint'} ${sprint.map(x => x <= 3 ? `<b>${x}°</b>` : x + '°').join(' ')}</small>` : '';
-    righe.push(`<li class="${podio ? 'podio' : ''}${migliore === 1 ? ' vinta' : ''}"><span class="lr-punto"></span><span class="lr-gp"><b>${esc(nome)}</b>${g ? `<small>${esc(fGiornoMeseBreve(g.data))}</small>` : ''}</span><span class="lr-ris">${testoGare}${testoSprint}</span></li>`);
+    const nGare = sbk ? 2 : 1;
+    righe.push(`<li class="${podio ? 'podio' : ''}${migliore === 1 ? ' vinta' : ''}"><span class="lr-punto"></span><span class="lr-gp"><b>${esc(nome)}</b>${g ? `<small>${esc(fGiornoMeseBreve(g.data))}</small>` : ''}</span><span class="lr-ris"><span class="lr-spc">${testoSprint}</span><span class="lr-gara">${testoGare}</span></span></li>`);
   }
   if (!righe.length) return '';
-  return `<h3 class="pal-titolo">La stagione ${dati.anno} gara per gara</h3>
+  return `<div class="lr-box"><h3 class="pal-titolo">La stagione ${dati.anno} gara per gara</h3>
     <p class="nota piccola">${vittorie} ${vittorie === 1 ? 'vittoria' : 'vittorie'} e ${podi} podi nelle gare${p.serie === 'motogp' ? ' della domenica' : ''}. I podi sono in evidenza.</p>
-    <ol class="linea-ris">${righe.reverse().join('')}</ol>`;
+    <ol class="linea-ris">${righe.reverse().join('')}</ol></div>`;
 }
