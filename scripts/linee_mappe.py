@@ -58,3 +58,30 @@ if __name__ == '__main__':
     json.dump(mappe, open(mj, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     open(mj, 'a').write('\n')
     print(fatte, 'sagome')
+
+def trasparente(src, dst, lato=900):
+    """Per le mappe senza sagoma: la mappa disegnata con il fondo scuro reso trasparente (niente riquadro)."""
+    a = np.asarray(Image.open(src).convert('RGB')).astype(float)
+    fondo = np.array([18, 20, 24], float)
+    d = np.clip(a - fondo, 0, None)
+    alfa = np.clip(d.max(axis=2) / 210.0, 0, 1)
+    col = np.where(alfa[..., None] > 0.01, fondo + d / np.maximum(alfa[..., None], 0.01), 0)
+    out = np.dstack([np.clip(col, 0, 255), alfa * 255]).astype(np.uint8)
+    im = Image.fromarray(out, 'RGBA')
+    # ritaglio stretto sul disegno
+    bb = im.getchannel('A').point(lambda v: 255 if v > 40 else 0).getbbox()
+    if bb: im = im.crop((max(0, bb[0] - 8), max(0, bb[1] - 8), min(im.width, bb[2] + 8), min(im.height, bb[3] + 8)))
+    im.thumbnail((lato, lato), Image.LANCZOS)
+    im.save(dst, optimize=True)
+
+if __name__ == '__main__':
+    mj = os.path.join(RADICE, 'docs', 'data', 'mappe.json')
+    mappe = json.load(open(mj, encoding='utf-8'))
+    for k, v in mappe.items():
+        if not isinstance(v, dict) or v.get('linea') or not v.get('stile'): continue
+        dst = os.path.join(CARTELLA, f'{k}-trasp.png')
+        if not os.path.exists(dst) or '--tutte' in sys.argv:
+            trasparente(os.path.join(RADICE, 'docs', v['stile']), dst)
+        v['trasp'] = f'mappe/{k}-trasp.png'
+    json.dump(mappe, open(mj, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+    open(mj, 'a').write('\n')

@@ -4,7 +4,8 @@
     "via": "pageimage",
     "immagine": "mappe/adelaide.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Adelaide_(short_route).svg",
-    "stile": "mappe/adelaide-stile.png"
+    "stile": "mappe/adelaide-stile.png",
+    "trasp": "mappe/adelaide-trasp.png"
   },
   "aragon": {
     "file": "Motorland_Aragón_FIA.svg",
@@ -42,7 +43,8 @@
     "via": "pageimage",
     "immagine": "mappe/balaton.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Balaton_Park_Circuit_layout_(automobile_racing).svg",
-    "stile": "mappe/balaton-stile.png"
+    "stile": "mappe/balaton-stile.png",
+    "trasp": "mappe/balaton-trasp.png"
   },
   "barcellona": {
     "file": "Circuit_de_Catalunya_moto_2021.svg",
@@ -145,7 +147,8 @@
     "via": "pageimage",
     "immagine": "mappe/jeddah.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Jeddah_Corniche_Circuit_Logo.svg",
-    "stile": "mappe/jeddah-stile.png"
+    "stile": "mappe/jeddah-stile.png",
+    "trasp": "mappe/jeddah-trasp.png"
   },
   "jerez": {
     "file": "Circuito_de_Jerez_v2.svg",
@@ -184,7 +187,8 @@
     "via": "pageimage",
     "immagine": "mappe/madrid.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Madring_(2026).svg",
-    "stile": "mappe/madrid-stile.png"
+    "stile": "mappe/madrid-stile.png",
+    "trasp": "mappe/madrid-trasp.png"
   },
   "magny-cours": {
     "file": "Circuit_de_Nevers_Magny-Cours.svg",
@@ -239,7 +243,8 @@
     "via": "pageimage",
     "immagine": "mappe/montreal.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_Notre-Dame_(Circuit_Gilles_Villeneuve).svg",
-    "stile": "mappe/montreal-stile.png"
+    "stile": "mappe/montreal-stile.png",
+    "trasp": "mappe/montreal-trasp.png"
   },
   "monza": {
     "file": "Monza_track_map.svg",
@@ -254,7 +259,8 @@
     "via": "pageimage",
     "immagine": "mappe/most.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Autodrom_Most_layout.svg",
-    "stile": "mappe/most-stile.png"
+    "stile": "mappe/most-stile.png",
+    "trasp": "mappe/most-trasp.png"
   },
   "motegi": {
     "file": "Twin_Ring_Motegi_map-2.svg",

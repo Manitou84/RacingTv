@@ -1529,3 +1529,22 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
 .lc-cal-seg button + button { box-shadow: inset 1px 0 0 rgba(255,255,255,.1); }
 .lc-cal-seg button:active { background: var(--gesso); color: var(--lavagna); }
 @media (min-width: 1024px) and (min-height: 600px) { .cal-gp .lc-cal { margin-left: 12px; margin-right: 12px; } }
+/* mappe senza sagoma: fuse con lo sfondo (il nero sparisce) e sfumate ai bordi */
+.sagoma-img { display: block; flex: none; overflow: hidden; }
+.sagoma-img img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: screen; display: block;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 60%, transparent 98%); mask-image: radial-gradient(ellipse at center, #000 60%, transparent 98%); }
+.sagoma-img.cal-mappa { width: 64px; height: 46px; background: none; padding: 0; }
+.sagoma-img.circ-mini { width: 72px; height: 52px; background: none; padding: 0; }
+.sagoma-img.mc-mappa { width: 52px; height: 40px; background: none; }
+.trac-mappa.sfumata img { background: none !important; padding: 0 !important; mix-blend-mode: screen;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 62%, transparent 100%); }
+/* «Mostra i numeri delle curve»: un tasto ben visibile */
+.trac-curve summary { list-style: none; display: flex; justify-content: center; }
+.trac-curve summary::-webkit-details-marker { display: none; }
+.trac-curve summary span { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 16px; border-radius: 999px; background: var(--pista-2); border: 1px solid var(--riga); color: var(--gesso); font-size: 13.5px; font-weight: 700; }
+.trac-curve summary span::before { content: "#"; color: var(--giallo); font-weight: 900; }
+.trac-curve .tc-chiudi, .trac-curve[open] .tc-apri { display: none; }
+.trac-curve[open] .tc-chiudi { display: inline-flex; }
+.trac-curve[open] summary { margin-bottom: 10px; }
+.sagoma-img.trasp img, .trac-mappa.trasp img { mix-blend-mode: normal; -webkit-mask-image: none; mask-image: none; }
+.trac-mappa.trasp { background: radial-gradient(ellipse at 50% 45%, rgba(228,0,43,.14) 0%, rgba(29,31,35,0) 68%); }
