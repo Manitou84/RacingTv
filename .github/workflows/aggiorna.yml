@@ -38,6 +38,11 @@ jobs:
           if ls docs/mappe/*.png >/dev/null 2>&1 && python3 -c "import json,os,sys; m=json.load(open('docs/data/mappe.json')); sys.exit(0 if any('stile' not in v for v in m.values()) else 1)"; then
             pip install --quiet --disable-pip-version-check pillow numpy scipy && python3 scripts/stilizza_mappe.py
           fi
+      - name: Sagome pulite dei circuiti nuovi
+        run: |
+          if python3 -c "import json,sys; m=json.load(open('docs/data/mappe.json')); sc={'adelaide','balaton','madrid','most','montreal'}; sys.exit(0 if any(isinstance(v,dict) and v.get('stile') and not v.get('linea') and k not in sc for k,v in m.items()) else 1)"; then
+            pip install --quiet --disable-pip-version-check pillow numpy scipy scikit-image && python3 scripts/linee_mappe.py
+          fi
       - name: Salva i dati se sono cambiati
         run: |
           git config user.name "aggiornamento-automatico"

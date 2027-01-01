@@ -25,9 +25,10 @@ function garaGiri(serie, data, sessione = 'Gara') {
   return GIRI.indice.find(g => g.serie === serie && g.sessione === sessione && Math.abs(Date.parse(g.data + 'T12:00:00Z') - t) <= (sessione === 'Sprint' ? 2.1 : 1.1) * 864e5) || null;
 }
 const garaCoperta = (serie, data) => { const dal = copertoDal(serie); return !!(dal && new Date(data + 'T23:59:00Z') >= dal); };
-function bottoniGiri(serie, data) {
+function bottoniGiri(serie, data, stile = '') {
   const gara = garaGiri(serie, data), sprint = garaGiri(serie, data, 'Sprint');
   if (!gara && !sprint) return '';
+  if (stile === 'cal') return `<div class="lc-cal"><span class="lc-cal-et">${ico('<path d="M3 17l5-5 4 3 8-9"/><path d="M3 21h18"/>')}Lap chart</span><span class="lc-cal-seg">${sprint ? `<button type="button" data-giri="${esc(sprint.chiave)}">Sprint</button>` : ''}${gara ? `<button type="button" data-giri="${esc(gara.chiave)}">Gara</button>` : ''}</span></div>`;
   return `<div class="giri-bottoni">${ico('<path d="M3 17l5-5 4 3 8-9"/><path d="M3 21h18"/>')}<span>Lap chart</span>${sprint ? `<button type="button" class="chip-btn" data-giri="${esc(sprint.chiave)}">Sprint</button>` : ''}${gara ? `<button type="button" class="chip-btn" data-giri="${esc(gara.chiave)}">Gara</button>` : ''}</div>`;
 }
 
@@ -468,7 +469,7 @@ function htmlCircuiti() {
     const serie = [...c.serie];
     const re = serie.map(s => info.albo?.[s] ? `${SIGLA[s]}: ${info.albo[s].piuVittorie}${info.albo[s].vittorie ? ` (${info.albo[s].vittorie})` : ''}` : '').filter(Boolean).join(' · ');
     const mappa = D.mappe[c.id];
-    return `<li><button type="button" class="mc-voce" data-circuito="${esc(c.id)}">${mappa ? `<img src="${esc(mappa.stile || mappa.immagine)}" alt="" loading="lazy" class="mc-mappa">` : '<span class="mc-mappa"></span>'}
+    return `<li><button type="button" class="mc-voce" data-circuito="${esc(c.id)}">${mappa ? sagoma(mappa, 'mc-mappa', serie[0]) : '<span class="mc-mappa"></span>'}
       <span class="mc-testo"><b>${serie.map(s => `<span class="tag-serie ts-${s}">${CORTO[s]}</span>`).join('')}${esc(info.nome || c.gp[0].gp)}</b>
       <small>${c.voti.length} ${c.voti.length === 1 ? 'GP visto' : 'GP visti'}${re ? ` · re della pista ${esc(re)}` : ''}</small></span>
       <span class="mc-voto">${stelleTesto(Math.round(c.media))}<small>${c.media.toFixed(1).replace('.', ',')}</small></span></button></li>`; }).join('')}</ol>
