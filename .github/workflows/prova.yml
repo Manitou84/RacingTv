@@ -1,9 +1,0 @@
-name: Prova (a mano)
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
-jobs:
-  prova:
-    runs-on: ubuntu-latest
-    steps:
-      - run: |
-          for u in data/giri.json data/giri/motogp-2026-ITA-RAC.json extra.js versione.json lib/jsqr.js; do echo "URL $u $(curl -s -o /tmp/f -w '%{http_code} %{size_download}' https://manitou84.github.io/RacingTv/docs/$u)"; done

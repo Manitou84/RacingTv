@@ -295,6 +295,7 @@
   }
 
   async function esci(ricarica = true) {
+    try { localStorage.removeItem('racingtv-chiave-giri'); } catch { /* niente */ }
     const t = leggi(K_SESSIONE)?.access_token;
     if (t) chiama('/auth/v1/logout', { metodo: 'POST', token: t }).catch(() => {});
     salvaSessione(null); scrivi(K_PROFILO, null);
@@ -371,5 +372,11 @@
     };
   }
 
-  window.Account = { configurato, avvia, salvaPreferenze, esci, apriAdmin, rpc: async (nome, corpo = {}) => { if (!(await token())) throw new Error('Accedi per vedere questi dati.'); return rpc(nome, corpo); }, profilo: () => leggi(K_PROFILO) };
+  async function segnalaErrore(x) {
+    try {
+      const t = await token(); if (!t) return;
+      await chiama('/rest/v1/racingtv_errori', { metodo: 'POST', token: t, corpo: { contesto: String(x.contesto || '').slice(0, 190), messaggio: String(x.messaggio || '').slice(0, 1900), dettaglio: String(x.dettaglio || '').slice(0, 3900), versione: x.versione || null, ua: navigator.userAgent.slice(0, 390) } });
+    } catch { /* la segnalazione è facoltativa */ }
+  }
+  window.Account = { configurato, segnalaErrore, avvia, salvaPreferenze, esci, apriAdmin, rpc: async (nome, corpo = {}) => { if (!(await token())) throw new Error('Accedi per vedere questi dati.'); return rpc(nome, corpo); }, profilo: () => leggi(K_PROFILO) };
 })();

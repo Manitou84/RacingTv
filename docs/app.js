@@ -20,12 +20,12 @@ const eGara = nome => /^Gara( [12])?$/.test(nome);
 const eSprint = nome => nome === 'Sprint' || nome === 'Superpole Race';
 const eQualifica = nome => /^Qualifiche/.test(nome) || nome === 'Superpole';
 const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
-const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti', 'diario', 'programma'];
+const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti', 'diario', 'programma', 'lapchart'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 61;
+const VERSIONE_APP = 62;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
-const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall', diario: 'pitwall', programma: 'pitwall' };
+const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall', diario: 'pitwall', programma: 'pitwall', lapchart: 'pitwall' };
 
 /* ---------- Memoria locale (può mancare: l'app funziona lo stesso) ---------- */
 const memoria = {
@@ -1544,7 +1544,7 @@ function cambiaSerie(serie) {
 }
 
 /* ---------- Navigazione ed eventi ---------- */
-const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage', hof: 'Hall of Fame', atleti: 'Altri atleti', diario: 'Il mio diario', programma: 'Il mio programma' };
+const TITOLI = { calendario: 'Calendario', notizie: 'Notizie', piloti: 'Paddock', classifiche: 'Paddock', test: 'Test e presentazioni', gioco: 'Pronostici e quiz', duello: 'Paddock', mercato: 'Schieramenti', novita: 'Cosa cambia', riepilogo: 'Riepilogo', garage: 'Garage', hof: 'Hall of Fame', atleti: 'Altri atleti', diario: 'Il mio diario', programma: 'Il mio programma', lapchart: 'Lap chart' };
 // Paddock: classifiche e piloti nella stessa scheda, con un selettore in cima
 const commutaPaddock = () => `<div class="commuta paddock-commuta" role="group" aria-label="Paddock">
   <button type="button" data-vai="classifiche" aria-pressed="${stato.vista === 'classifiche'}">Classifiche</button>
@@ -1581,9 +1581,9 @@ function disegna() {
     $('#etichettaGp').hidden = true; document.querySelector('.testata').classList.remove('annullato');
     $('#titoloGp').textContent = TITOLI[stato.vista];
     const w = weekendCorrente();
-    $('#dateGp').textContent = stato.vista === 'atleti' ? 'I post degli sportivi che segui' : stato.vista === 'diario' ? 'I GP che hai visto, con il tuo voto' : stato.vista === 'programma' ? 'MotoGP, Formula 1 e Superbike: cosa guardi e quando' : stato.tutti && stato.vista === 'notizie' ? LUNGO.tutti : SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
+    $('#dateGp').textContent = stato.vista === 'atleti' ? 'I post degli sportivi che segui' : stato.vista === 'diario' ? 'I GP che hai visto, con il tuo voto' : stato.vista === 'programma' ? 'MotoGP, Formula 1 e Superbike: cosa guardi e quando' : stato.vista === 'lapchart' ? 'Le gare giro per giro' : stato.tutti && stato.vista === 'notizie' ? LUNGO.tutti : SERIE[stato.serie] + (w ? `, ${w.gp}` : '');
     ({ calendario: disegnaCalendario, notizie: disegnaNotizie, piloti: disegnaPiloti, classifiche: disegnaClassifiche, test: disegnaTest,
-      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage(), hof: () => { $('#vista-hof').innerHTML = disegnaHof(); }, atleti: () => disegnaAtleti(), programma: () => disegnaProgramma(), diario: () => disegnaDiario() })[stato.vista]();
+      gioco: () => disegnaGioco(), duello: () => disegnaDuello(), mercato: () => disegnaMercato(), novita: () => disegnaNovita(), riepilogo: () => disegnaRiepilogo(), garage: () => disegnaGarage(), hof: () => { $('#vista-hof').innerHTML = disegnaHof(); }, atleti: () => disegnaAtleti(), programma: () => disegnaProgramma(), lapchart: () => disegnaLapchart(), diario: () => disegnaDiario() })[stato.vista]();
   }
   aggiornaBadge();
 }

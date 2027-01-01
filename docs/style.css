@@ -1478,3 +1478,10 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
 .scan-mirino { position: absolute; inset: 18%; border: 3px solid var(--giallo); border-radius: 18px; box-shadow: 0 0 0 999px rgba(0,0,0,.35); }
 .scan-foglio.ok .scan-mirino { border-color: #2fbf71; }
 #collegaInquadra { width: 100%; margin-top: 8px; }
+.lc-elenco { list-style: none; margin: 10px 0; padding: 0; }
+.lc-elenco li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; margin-bottom: 6px; border-radius: 12px; background: var(--pista); }
+.lc-e-testo { flex: 1; min-width: 0; }
+.lc-e-testo b { display: block; font-size: 14.5px; }
+.lc-e-testo small { color: var(--grigio); font-size: 12px; }
+.lc-e-tasti { display: flex; gap: 6px; flex: none; }
+@media (min-width: 1024px) and (min-height: 600px) { .lc-elenco { columns: 2; column-gap: 16px; } .lc-elenco li { break-inside: avoid; } }

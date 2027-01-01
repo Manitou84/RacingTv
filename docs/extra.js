@@ -3,14 +3,20 @@
    giro per giro delle gare (lap chart), il mio programma del weekend (diretta / differita / no per sessione),
    guida al weekend, stagioni dei piloti a confronto, i miei circuiti, glossario e regole, tasto «torna su» nei feed. */
 
+/* errori imprevisti: li segnalo (al massimo 5 per sessione) per capire cosa non va sui telefoni */
+let segnalati = 0;
+const segnala = (contesto, e) => { if (segnalati++ < 5) window.Account?.segnalaErrore?.({ contesto, messaggio: String(e?.message || e), dettaglio: String(e?.stack || ''), versione: VERSIONE_APP }); };
+addEventListener('error', e => segnala('errore', e.error || e.message));
+addEventListener('unhandledrejection', e => segnala('promessa', e.reason));
+
 /* ======================================================================
-   Giro per giro
+   Lap chart (giro per giro)
    ====================================================================== */
 const GIRI = { indice: [], chiave: null, cache: new Map() };
 const giri = { dati: null, sel: new Set(), modo: 'tutti', errore: null, caricando: false };
 fetch('data/giri.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => {
   GIRI.indice = j?.gare || [];
-  if (GIRI.indice.length && ['diario', 'calendario'].includes(stato.vista)) disegna();
+  if (GIRI.indice.length && ['diario', 'calendario', 'lapchart'].includes(stato.vista)) disegna();
 }).catch(() => {});
 
 // la gara con il giro per giro per un GP del calendario (stessa serie, data entro un giorno)
@@ -22,16 +28,21 @@ const garaCoperta = (serie, data) => { const dal = copertoDal(serie); return !!(
 function bottoniGiri(serie, data) {
   const gara = garaGiri(serie, data), sprint = garaGiri(serie, data, 'Sprint');
   if (!gara && !sprint) return '';
-  return `<div class="giri-bottoni">${ico('<path d="M3 17l5-5 4 3 8-9"/><path d="M3 21h18"/>')}<span>Giro per giro</span>${sprint ? `<button type="button" class="chip-btn" data-giri="${esc(sprint.chiave)}">Sprint</button>` : ''}${gara ? `<button type="button" class="chip-btn" data-giri="${esc(gara.chiave)}">Gara</button>` : ''}</div>`;
+  return `<div class="giri-bottoni">${ico('<path d="M3 17l5-5 4 3 8-9"/><path d="M3 21h18"/>')}<span>Lap chart</span>${sprint ? `<button type="button" class="chip-btn" data-giri="${esc(sprint.chiave)}">Sprint</button>` : ''}${gara ? `<button type="button" class="chip-btn" data-giri="${esc(gara.chiave)}">Gara</button>` : ''}</div>`;
 }
 
 const b64u8 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const K_CHIAVE_GIRI = 'racingtv-chiave-giri';
+const importaChiave = jwk => crypto.subtle.importKey('jwk', { kty: jwk.kty, n: jwk.n, e: jwk.e, d: jwk.d, p: jwk.p, q: jwk.q, dp: jwk.dp, dq: jwk.dq, qi: jwk.qi, ext: true }, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
 async function chiaveGiri() {
   if (GIRI.chiave) return GIRI.chiave;
-  if (!window.Account?.configurato) throw new Error('Il giro per giro si vede solo dopo l’accesso.');
+  // la chiave resta su questo dispositivo dopo la prima volta: il lap chart si apre anche senza rete
+  try { const j = JSON.parse(localStorage.getItem(K_CHIAVE_GIRI) || 'null'); if (j?.d) { GIRI.chiave = await importaChiave(j); return GIRI.chiave; } } catch { /* la richiedo */ }
+  if (!window.Account?.configurato || typeof Account.rpc !== 'function') throw new Error('Il lap chart si vede solo dopo l’accesso.');
   const jwk = await Account.rpc('racingtv_chiave_dati');
-  if (!jwk) throw new Error('Il tuo account non può ancora vedere questi dati.');
-  GIRI.chiave = await crypto.subtle.importKey('jwk', { kty: jwk.kty, n: jwk.n, e: jwk.e, d: jwk.d, p: jwk.p, q: jwk.q, dp: jwk.dp, dq: jwk.dq, qi: jwk.qi, ext: true }, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
+  if (!jwk || !jwk.d) throw new Error('Il tuo account non può ancora vedere questi dati.');
+  GIRI.chiave = await importaChiave(jwk);
+  try { localStorage.setItem(K_CHIAVE_GIRI, JSON.stringify(jwk)); } catch { /* memoria piena: pazienza */ }
   return GIRI.chiave;
 }
 async function leggiGiri(chiave) {
@@ -41,7 +52,9 @@ async function leggiGiri(chiave) {
   if (!r.ok) throw new Error('Dati della gara non trovati');
   const f = await r.json();
   const priv = await chiaveGiri();
-  const raw = await crypto.subtle.decrypt({ name: 'RSA-OAEP' }, priv, b64u8(f.k));
+  let raw;
+  try { raw = await crypto.subtle.decrypt({ name: 'RSA-OAEP' }, priv, b64u8(f.k)); }
+  catch (e) { localStorage.removeItem(K_CHIAVE_GIRI); GIRI.chiave = null; throw new Error('Chiave non valida: riprova, la richiedo di nuovo.'); }
   const aes = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
   const d = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64u8(f.iv) }, aes, b64u8(f.d))));
   GIRI.cache.set(chiave, d);
@@ -50,11 +63,17 @@ async function leggiGiri(chiave) {
 async function apriGiri(chiave) {
   const d = $('#giri');
   giri.dati = null; giri.errore = null; giri.sel = new Set(); giri.modo = 'tutti'; giri.caricando = true; giri.voce = GIRI.indice.find(g => g.chiave === chiave);
-  disegnaGiri();
-  if (!d.open) d.showModal();
-  try { giri.dati = await leggiGiri(chiave); } catch (e) { giri.errore = e.message; }
+  let passo = 'apertura';
+  try {
+    if (d && !d.open) d.showModal();
+    passo = 'disegno'; disegnaGiri();
+    passo = 'dati'; giri.dati = await leggiGiri(chiave);
+  } catch (e) {
+    giri.errore = `${e.message || e}`;
+    window.Account?.segnalaErrore?.({ contesto: `lapchart ${chiave} ${passo}`, messaggio: giri.errore, dettaglio: String(e.stack || ''), versione: VERSIONE_APP });
+  }
   giri.caricando = false;
-  disegnaGiri();
+  try { disegnaGiri(); } catch (e) { if (d) d.innerHTML = `<div class="vuoto"><strong>Errore</strong>${esc(e.message)}</div><button type="button" class="bottone" data-giri-chiudi>Chiudi</button>`; window.Account?.segnalaErrore?.({ contesto: `lapchart ${chiave} disegno finale`, messaggio: e.message, dettaglio: String(e.stack || ''), versione: VERSIONE_APP }); }
 }
 // colori: quelli della squadra; il secondo pilota della squadra ha la linea tratteggiata.
 // I piloti scelti per il confronto prendono colori ben distinti.
@@ -125,18 +144,18 @@ function svgGiri(d, X) {
     if (!p.ritiro) g += `<text class="lc-lab${on ? ' on' : ''}" data-giri-p="${n}" x="${L + NG * W + 6}" y="${uy + 3.5}"${on ? ` fill="${col}"` : ''}>${esc(p.cognome)}${p.pref ? ' ★' : ''}</text>`;
     g += `<polyline data-giri-p="${n}" points="${punti}" class="lc-tocco"/>`;
   }
-  return `<svg class="lc-svg${giri.sel.size ? ' sbiadito' : ''}" viewBox="0 0 ${w.toFixed(0)} ${h}" role="img" aria-label="Posizioni giro per giro">${g}</svg>`;
+  return `<svg class="lc-svg${giri.sel.size ? ' sbiadito' : ''}" viewBox="0 0 ${w.toFixed(0)} ${h}" role="img" aria-label="Lap chart: posizioni giro per giro">${g}</svg>`;
 }
 function disegnaGiri() {
   const box = $('#giri'), v = giri.voce || {};
   const serie = v.serie || 'motogp';
   const g = calendarioGioco(serie).find(x => Math.abs(Date.parse(x.data + 'T12:00:00Z') - Date.parse((v.data || '2000-01-01') + 'T12:00:00Z')) <= 2 * 864e5);
   const titolo = `${g?.gp || v.gp || 'Gara'}${v.sessione === 'Sprint' ? ' · Sprint' : ''}`;
-  let html = `<div class="foglio-testa"><div><small class="kick">${esc(SIGLA[serie] || '')} · ${v.data ? esc(fGiornoMeseBreve(v.data)) : ''} · giro per giro</small><h2>${esc(titolo)}</h2></div><button type="button" class="chiudi" data-giri-chiudi aria-label="Chiudi">×</button></div>`;
+  let html = `<div class="foglio-testa"><div><small class="kick">${esc(SIGLA[serie] || '')} · ${v.data ? esc(fGiornoMeseBreve(v.data)) : ''} · lap chart</small><h2>${esc(titolo)}</h2></div><button type="button" class="chiudi" data-giri-chiudi aria-label="Chiudi">×</button></div>`;
   if (giri.caricando) html += '<div class="vuoto">Carico la gara…</div>';
   else if (giri.errore) html += `<div class="vuoto"><strong>Non riesco ad aprire la gara</strong>${esc(giri.errore)}</div>`;
   else if (giri.dati && garaCoperta(serie, v.data)) {
-    html += `<div class="giri-velo">${SCUDO}<strong>Gara non ancora vista</strong><span>Il giro per giro svela il risultato.</span><button type="button" class="bottone" data-giri-scopri="${serie}">Ho visto la gara: scopri</button></div>`;
+    html += `<div class="giri-velo">${SCUDO}<strong>Gara non ancora vista</strong><span>Il lap chart svela il risultato.</span><button type="button" class="bottone" data-giri-scopri="${serie}">Ho visto la gara: scopri</button></div>`;
   } else if (giri.dati) {
     const d = giri.dati, X = preparaGiri(d), { P } = X;
     const elenco = [...X.nums].sort((a, b) => (P[a].f || 99) - (P[b].f || 99) || P[b].ultimo - P[a].ultimo);
@@ -561,3 +580,44 @@ function lineaRisultati(p) {
     <p class="nota piccola">${vittorie} ${vittorie === 1 ? 'vittoria' : 'vittorie'} e ${podi} podi nelle gare${p.serie === 'motogp' ? ' della domenica' : ''}. I podi sono in evidenza.</p>
     <ol class="linea-ris">${righe.reverse().join('')}</ol></div>`;
 }
+
+/* ======================================================================
+   Pit wall · Lap chart: l'elenco di tutte le gare con il giro per giro
+   ====================================================================== */
+let lcAnno = null, lcSerie = null;
+function disegnaLapchart() {
+  const el = $('#vista-lapchart');
+  if (!GIRI.indice.length) { el.innerHTML = '<div class="vuoto"><strong>Carico l’elenco delle gare…</strong></div>'; return; }
+  const anni = [...new Set(GIRI.indice.map(g => g.anno))].sort((a, b) => b - a);
+  if (!anni.includes(lcAnno)) lcAnno = anni[0];
+  const serieDisp = ELENCO_SERIE.filter(s => GIRI.indice.some(g => g.serie === s && g.anno === lcAnno));
+  if (!lcSerie) lcSerie = stato.tutti ? 'tutte' : stato.serie;
+  if (lcSerie !== 'tutte' && !serieDisp.includes(lcSerie)) lcSerie = 'tutte';
+  const gare = GIRI.indice.filter(g => g.anno === lcAnno && (lcSerie === 'tutte' || g.serie === lcSerie));
+  // raggruppo Sprint e Gara dello stesso weekend
+  const weekend = new Map();
+  for (const g of gare) {
+    const gara = g.sessione === 'Gara' ? g : gare.find(x => x.serie === g.serie && x.sessione === 'Gara' && Math.abs(Date.parse(x.data) - Date.parse(g.data)) <= 2.1 * 864e5) || g;
+    const k = gara.chiave;
+    if (!weekend.has(k)) weekend.set(k, { serie: g.serie, data: gara.data, gp: gara.gp, voci: [] });
+    weekend.get(k).voci.push(g);
+  }
+  const elenco = [...weekend.values()].sort((a, b) => b.data.localeCompare(a.data));
+  let html = `<div class="commuta" role="group" aria-label="Stagione">${anni.map(a => `<button type="button" data-lc-anno="${a}" aria-pressed="${a === lcAnno}">${a}</button>`).join('')}</div>
+    <div class="commuta piccolo" role="group" aria-label="Campionato"><button type="button" data-lc-serie="tutte" aria-pressed="${lcSerie === 'tutte'}">Tutti</button>${serieDisp.map(s => `<button type="button" data-lc-serie="${s}" aria-pressed="${lcSerie === s}">${SIGLA[s]}</button>`).join('')}</div>`;
+  if (!elenco.length) html += '<div class="vuoto"><strong>Nessuna gara</strong>Per questo campionato il lap chart non è ancora disponibile.</div>';
+  html += `<ol class="lc-elenco">${elenco.map(w => {
+    const g = calendarioGioco(w.serie).find(x => Math.abs(Date.parse(x.data + 'T12:00:00Z') - Date.parse(w.data + 'T12:00:00Z')) <= 1.1 * 864e5);
+    const nome = g?.gp || w.gp;
+    const coperta = garaCoperta(w.serie, w.data);
+    const voci = w.voci.sort((a, b) => (a.sessione === 'Sprint' ? 0 : 1) - (b.sessione === 'Sprint' ? 0 : 1));
+    return `<li><span class="lc-e-testo"><b><span class="tag-serie ts-${w.serie}">${CORTO[w.serie]}</span>${esc(nome)}</b><small>${esc(fGiornoMeseBreve(w.data))}${coperta ? ' · coperta dall’anti-spoiler' : ''}</small></span>
+      <span class="lc-e-tasti">${voci.map(v => `<button type="button" class="chip-btn" data-giri="${esc(v.chiave)}">${v.sessione}</button>`).join('')}</span></li>`;
+  }).join('')}</ol>
+  <p class="nota piccola">${lcSerie === 'sbk' ? '' : 'Superbike: il lap chart non è ancora disponibile. '}Le gare nuove arrivano da sole qualche ora dopo la fine.</p>`;
+  el.innerHTML = html;
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-lc-anno]'); if (a) { lcAnno = +a.dataset.lcAnno; disegna(); return; }
+  const s = e.target.closest('[data-lc-serie]'); if (s) { lcSerie = s.dataset.lcSerie; disegna(); }
+});

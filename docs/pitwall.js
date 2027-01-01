@@ -23,6 +23,7 @@ const ICONA = {
   bandiera: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
   chiudi: '<path d="M6 6l12 12M18 6L6 18"/>',
   diario: '<path d="M5 3h12a2 2 0 0 1 2 2v16l-4-2-4 2-4-2-2 1V5a2 2 0 0 1 2-2zM9 8h6M9 12h6"/>',
+  lapchart: '<path d="M3 17l5-5 4 3 8-9"/><path d="M3 21h18M3 3v18"/>',
   programma: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3M8 17h6"/>',
   glossario: '<path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 0 2 2h13M9 8h6M9 11h4"/>',
   atleti: '<circle cx="14" cy="4.5" r="2"/><path d="M8 21l3-6 3 2v4M6 12l3-4h5l3 4M11 15l1-7"/>'
@@ -783,13 +784,14 @@ function disegnaPitwall() {
     ['garage', 'Garage', 'Mezzi in 3D e tecnica', 'data-pw-vai="garage"'],
     ['gioco', 'Pronostici e quiz', q.oggi ? `Quiz di oggi: ${q.oggi.punti} su 5` : 'Il tuo gioco e il quiz del giorno', 'data-pw-vai="gioco"'],
     ['programma', 'Il mio programma', 'Diretta, differita o no: sessione per sessione', 'data-pw-vai="programma"'],
-    ['diario', 'Il mio diario', 'Voti, circuiti, giro per giro dei GP visti', 'data-pw-vai="diario"'],
+    ['diario', 'Il mio diario', 'Voti, circuiti e lap chart dei GP visti', 'data-pw-vai="diario"'],
     ['riepilogo', `Riepilogo ${anno}`, 'Numeri e record della stagione', 'data-pw-riepilogo'],
     ['mercato', `Schieramenti ${prossimo}`, 'Chi va dove', 'data-pw-vai="mercato"'],
     ['novita', `Cosa cambia nel ${prossimo}`, 'Regole e calendario', 'data-pw-vai="novita"'],
     ['test', 'Test e presentazioni', 'Il precampionato', 'data-pw-vai="test"'],
     ['atleti', 'Altri atleti', 'I post degli sportivi che scegli tu', 'data-pw-vai="atleti"'],
     ['glossario', 'Glossario e regole', 'Bandiere, penalità e parole della gara', 'data-glossario-apri'],
+    ['lapchart', 'Lap chart', 'Tutte le gare giro per giro, dalla griglia all’arrivo', 'data-pw-vai="lapchart"'],
     ['hof', 'Hall of Fame', 'Le leggende di MotoGP, F1 e Superbike', 'data-pw-hof']
   ];
   const extra = [
@@ -806,7 +808,7 @@ function disegnaPitwall() {
     pitlane: `<div class="pw-testa"><span class="pw-limite">60</span><h2>Pit wall</h2>${chiudi}</div>`
   }[stile];
   const tassello = ([ic, t, sub, attr, tag = 'button'], i, largo) => {
-    const hof = ic === 'hof', cl = `pw-t${largo ? ' largo' : ''}${hof ? ' hof' : ''}${i === 0 && !largo ? ' p1' : ''}`;
+    const hof = ic === 'hof' || ic === 'lapchart', cl = `pw-t${largo ? ' largo' : ''}${hof ? ' hof' : ''}${i === 0 && !largo ? ' p1' : ''}`;
     const apri = tag === 'a' ? `<a class="${cl}" ${attr}>` : `<button type="button" class="${cl}" ${attr}>`, fine = tag === 'a' ? '</a>' : '</button>';
     const testo = `<span class="tt"><b>${esc(t)}</b><small>${esc(sub)}</small></span>`;
     let n = '', dopo = '';
