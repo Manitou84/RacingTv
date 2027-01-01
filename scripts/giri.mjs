@@ -86,7 +86,7 @@ export function parseLapChart(righe) {
 
 /* ---------- Cifratura ---------- */
 const b64 = a => Buffer.from(a).toString('base64');
-async function cifra(oggetto, jwk) {
+export async function cifra(oggetto, jwk) {
   const pub = await crypto.subtle.importKey('jwk', jwk, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['encrypt']);
   const aes = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, true, ['encrypt']);
   const iv = crypto.getRandomValues(new Uint8Array(12));
