@@ -6,5 +6,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for u in data/giri.json data/giri/motogp-2026-ITA-RAC.json extra.js index.html versione.json; do echo "URL $u $(curl -s -o /tmp/f -w '%{http_code} %{size_download}' https://manitou84.github.io/RacingTv/$u)"; done
-          curl -s https://manitou84.github.io/RacingTv/index.html | grep -c 'id="giri"' | sed 's/^/GIRI-DIALOG /'
+          curl -s -i https://manitou84.github.io/RacingTv/ | head -40 | sed 's/^/PAGINA /'
+          curl -s -i https://manitou84.github.io/RacingTv/app.js | head -12 | sed 's/^/APPJS /'
