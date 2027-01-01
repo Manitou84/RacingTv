@@ -44,7 +44,8 @@
     "immagine": "mappe/balaton.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Balaton_Park_Circuit_layout_(automobile_racing).svg",
     "stile": "mappe/balaton-stile.png",
-    "trasp": "mappe/balaton-trasp.png"
+    "linea": "mappe/balaton-linea.png",
+    "fonteLinea": "© OpenStreetMap contributors (ODbL)"
   },
   "barcellona": {
     "file": "Circuit_de_Catalunya_moto_2021.svg",
@@ -148,7 +149,8 @@
     "immagine": "mappe/jeddah.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Jeddah_Corniche_Circuit_Logo.svg",
     "stile": "mappe/jeddah-stile.png",
-    "trasp": "mappe/jeddah-trasp.png"
+    "linea": "mappe/jeddah-linea.png",
+    "fonteLinea": "bacinger/f1-circuits (MIT)"
   },
   "jerez": {
     "file": "Circuito_de_Jerez_v2.svg",
@@ -188,7 +190,8 @@
     "immagine": "mappe/madrid.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Madring_(2026).svg",
     "stile": "mappe/madrid-stile.png",
-    "trasp": "mappe/madrid-trasp.png"
+    "linea": "mappe/madrid-linea.png",
+    "fonteLinea": "bacinger/f1-circuits (MIT)"
   },
   "magny-cours": {
     "file": "Circuit_de_Nevers_Magny-Cours.svg",
@@ -244,7 +247,8 @@
     "immagine": "mappe/montreal.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_Notre-Dame_(Circuit_Gilles_Villeneuve).svg",
     "stile": "mappe/montreal-stile.png",
-    "trasp": "mappe/montreal-trasp.png"
+    "linea": "mappe/montreal-linea.png",
+    "fonteLinea": "bacinger/f1-circuits (MIT)"
   },
   "monza": {
     "file": "Monza_track_map.svg",
@@ -260,7 +264,8 @@
     "immagine": "mappe/most.png",
     "pagina": "https://commons.wikimedia.org/wiki/File:Autodrom_Most_layout.svg",
     "stile": "mappe/most-stile.png",
-    "trasp": "mappe/most-trasp.png"
+    "linea": "mappe/most-linea.png",
+    "fonteLinea": "© OpenStreetMap contributors (ODbL)"
   },
   "motegi": {
     "file": "Twin_Ring_Motegi_map-2.svg",

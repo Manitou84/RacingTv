@@ -42,7 +42,7 @@ if __name__ == '__main__':
     mappe = json.load(open(mj, encoding='utf-8'))
     fatte = 0
     for k, v in mappe.items():
-        if k.startswith('_') or not isinstance(v, dict): continue
+        if k.startswith('_') or not isinstance(v, dict) or v.get('fonteLinea'): continue   # sagome da tracciati vettoriali: non si toccano
         src = os.path.join(RADICE, 'docs', v.get('immagine') or '')
         dst = os.path.join(CARTELLA, f'{k}-linea.png')
         if not v.get('immagine') or not os.path.exists(src) or k in ORIGINALE or src.lower().endswith(('.jpg', '.jpeg')) or not v.get('stile') or k in SCARTA:

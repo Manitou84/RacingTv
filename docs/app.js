@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti', 'diario', 'programma', 'lapchart'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 66;
+const VERSIONE_APP = 67;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall', diario: 'pitwall', programma: 'pitwall', lapchart: 'pitwall' };
 
@@ -550,7 +550,7 @@ function apriTracciato(id, gara = null) {
   $('#tracciatoContenuto').innerHTML = `
     ${gara ? `<p class="trac-gp">${esc(gara.gp)} · ${esc(fData(gara.data))}</p>` : ''}
     <p class="circ-nome"><strong>${esc(c.nome)}</strong><small>${esc(c.luogo || '')}</small></p>
-    ${mappa?.linea ? `<div class="trac-eroe" style="--col:${COLORE[stato.serie] || '#e4002b'}"><i style="-webkit-mask-image:url('${esc(mappa.linea)}');mask-image:url('${esc(mappa.linea)}')"></i><i class="bagliore" style="-webkit-mask-image:url('${esc(mappa.linea)}');mask-image:url('${esc(mappa.linea)}')"></i></div>
+    ${mappa?.linea ? `<div class="trac-eroe" style="--col:${COLORE[stato.serie] || '#e4002b'}"><i style="-webkit-mask-image:url('${esc(mappa.linea)}');mask-image:url('${esc(mappa.linea)}')"></i><i class="bagliore" style="-webkit-mask-image:url('${esc(mappa.linea)}');mask-image:url('${esc(mappa.linea)}')"></i></div>${mappa.fonteLinea ? `<p class="trac-fonte">Sagoma: ${esc(mappa.fonteLinea)}</p>` : ''}
       <details class="trac-curve"><summary><span class="tc-apri">Mostra i numeri delle curve</span><span class="tc-chiudi">Nascondi i numeri delle curve</span></summary>` : ''}
     ${mappa ? `<figure class="trac-mappa${mappa.stile ? ' stile sfumata' : ''}${!mappa.linea && mappa.trasp ? ' trasp' : ''}"><img src="${esc(!mappa.linea && mappa.trasp ? mappa.trasp : (mappa.stile || mappa.immagine))}" alt="Mappa del tracciato di ${esc(c.nome)}"><figcaption>${mappa.stile ? "Ridisegnata da una mappa di " : "Mappa: "}<a href="${esc(urlSicuro(mappa.pagina))}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></figcaption></figure>${mappa.linea ? '</details>' : ''}`
       : '<p class="nota piccola">Mappa del tracciato non ancora disponibile: arriva con il prossimo aggiornamento dei dati.</p>'}
