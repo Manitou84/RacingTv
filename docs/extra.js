@@ -124,7 +124,8 @@ function svgGiri(d, X) {
   const W = Math.max(4, Math.min(16, 300 / NG)), H = 16, L = 22, R = 80, T = 12, B = 18, w = L + NG * W + R, h = T + (righe - 1) * H + B + 6;
   const sel = [...giri.sel];
   const colSel = n => coloreScelto(P[n], n);
-  const mostra = n => visibileGiri(P[n]);
+  // con «Tutti» si vedono solo le linee dei piloti scelti; con Preferiti e Primi 6 quelle del filtro
+  const mostra = n => giri.modo === 'tutti' ? giri.sel.has(n) : visibileGiri(P[n]);
   let g = '';
   const passo = NG > 40 ? 10 : 5;
   for (let c = 0; c <= NG; c++) {
@@ -148,7 +149,8 @@ function svgGiri(d, X) {
     if (!p.ritiro) g += `<text class="lc-lab${on ? ' on' : ''}" data-giri-p="${n}" x="${L + NG * W + 6}" y="${uy + 3.5}"${on ? ` fill="${col}"` : ''}>${esc(p.cognome)}${p.pref ? ' ★' : ''}</text>`;
     g += `<polyline data-giri-p="${n}" points="${punti}" class="lc-tocco"/>`;
   }
-  return `<svg class="lc-svg${giri.sel.size ? ' sbiadito' : ''}" viewBox="0 0 ${w.toFixed(0)} ${h}" role="img" aria-label="Lap chart: posizioni giro per giro">${g}</svg>`;
+  if (giri.modo === 'tutti' && !giri.sel.size) g += `<text x="${(L + NG * W / 2).toFixed(0)}" y="${(T + (righe - 1) * H / 2).toFixed(0)}" class="lc-vuoto" text-anchor="middle">Scegli i piloti qui sotto</text><text x="${(L + NG * W / 2).toFixed(0)}" y="${(T + (righe - 1) * H / 2 + 16).toFixed(0)}" class="lc-vuoto piccolo" text-anchor="middle">o tocca «Seleziona tutti»</text>`;
+  return `<svg class="lc-svg${giri.sel.size && giri.modo !== 'tutti' ? ' sbiadito' : ''}" viewBox="0 0 ${w.toFixed(0)} ${h}" role="img" aria-label="Lap chart: posizioni giro per giro">${g}</svg>`;
 }
 function disegnaGiri() {
   const box = $('#giri'), v = giri.voce || {};
@@ -163,7 +165,7 @@ function disegnaGiri() {
   } else if (giri.dati) {
     const d = giri.dati, X = preparaGiri(d), { P } = X;
     const elenco = [...X.nums].sort((a, b) => (P[a].f || 99) - (P[b].f || 99) || P[b].ultimo - P[a].ultimo);
-    html += `<p class="nota">Dalla griglia all’arrivo: ogni incrocio è un sorpasso. Tocca uno o più piloti per confrontarli.</p>
+    html += `<p class="nota">Dalla griglia all’arrivo: ogni incrocio è un sorpasso. Scegli uno o più piloti per vedere le loro linee e confrontarli.</p>
       <div class="commuta piccolo" role="group" aria-label="Piloti nel grafico">${[['tutti', 'Tutti'], ['pref', 'Preferiti'], ['top', 'Primi 6']].map(([k, t]) => `<button type="button" data-giri-modo="${k}" aria-pressed="${giri.modo === k}">${t}</button>`).join('')}</div>
       ${(() => { const vis = X.nums.filter(n => visibileGiri(P[n])), tutti = vis.length && vis.every(n => giri.sel.has(n));
         return `<div class="lc-azioni"><button type="button" class="chip-btn" data-giri-tutti="${tutti ? 'no' : 'si'}">${tutti ? 'Deseleziona tutti' : 'Seleziona tutti'}</button><small>${giri.sel.size ? `${giri.sel.size} ${giri.sel.size === 1 ? 'pilota scelto' : 'piloti scelti'}` : ''}</small></div>`; })()}
