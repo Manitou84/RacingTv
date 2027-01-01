@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2027-01-01T12:05:16.290Z",
-  "postLetti": "2027-01-01T12:05:16.290Z",
+  "aggiornato": "2027-01-01T16:19:13.925Z",
+  "postLetti": "2027-01-01T16:19:13.925Z",
   "piloti": {
     "martin": {
       "utente": "89jorgemartin",
@@ -252,7 +252,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "marc-marquez": {
       "utente": "marcmarquez93",
@@ -704,7 +705,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "bezzecchi": {
       "utente": "marcobez72",
@@ -1081,7 +1083,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "ogura": {
       "utente": "aiogura79",
@@ -1248,7 +1251,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "acosta": {
       "utente": "37pedroacosta",
@@ -1780,7 +1784,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "di-giannantonio": {
       "utente": null,
@@ -2157,7 +2162,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "bagnaia": {
       "utente": "pecco63",
@@ -2529,7 +2535,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "aldeguer": {
       "utente": null,
@@ -2876,7 +2883,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "marini": {
       "utente": null,
@@ -3243,7 +3251,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "moreira": {
       "utente": "diogomoreira_11",
@@ -3625,7 +3634,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "quartararo": {
       "utente": "fabioquartararo20",
@@ -4042,7 +4052,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "morbidelli": {
       "utente": "frankymorbido",
@@ -4384,7 +4395,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "zarco": {
       "utente": "johannzarco",
@@ -4721,7 +4733,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "mir": {
       "utente": "joanmir36official",
@@ -5063,7 +5076,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "miller": {
       "utente": null,
@@ -5390,13 +5404,14 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "razgatlioglu": {
       "utente": "toprak_tr54",
       "fonte": "wikidata",
       "letto": "2026-12-31T10:10:16.778Z",
-      "errore": "Invalid user id"
+      "errore": "API access blocked."
     },
     "vinales": {
       "utente": "maverick12official",
@@ -5538,13 +5553,14 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-norris": {
       "utente": "landonorris",
       "fonte": "wikidata",
       "letto": "2026-12-31T10:10:16.778Z",
-      "errore": "Invalid user id"
+      "errore": "API access blocked."
     },
     "f1-piastri": {
       "utente": "oscarpiastri",
@@ -5756,7 +5772,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-leclerc": {
       "utente": "charles_leclerc",
@@ -6128,7 +6145,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-hamilton": {
       "utente": "lewishamilton",
@@ -6510,7 +6528,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-russell": {
       "utente": "georgerussell63",
@@ -6837,7 +6856,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-antonelli": {
       "utente": "kimi.antonelli",
@@ -7249,7 +7269,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-verstappen": {
       "utente": "maxverstappen1",
@@ -7491,7 +7512,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-hadjar": {
       "utente": "isackhadjar",
@@ -7763,7 +7785,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-lawson": {
       "utente": "liamlawson30",
@@ -8170,7 +8193,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-lindblad": {
       "utente": null,
@@ -8347,7 +8371,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-stroll": {
       "utente": "lance_stroll",
@@ -8609,7 +8634,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-albon": {
       "utente": "alex_albon",
@@ -8966,7 +8992,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-sainz": {
       "utente": "carlossainz55",
@@ -9353,7 +9380,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-hulkenberg": {
       "utente": "hulkhulkenberg",
@@ -9615,7 +9643,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-bortoleto": {
       "utente": "gabrielbortoleto_",
@@ -9907,7 +9936,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-gasly": {
       "utente": "pierregasly",
@@ -10389,7 +10419,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-colapinto": {
       "utente": "francolapinto",
@@ -10801,7 +10832,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-ocon": {
       "utente": "estebanocon",
@@ -11303,7 +11335,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-bearman": {
       "utente": "olliebearman",
@@ -11645,7 +11678,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-perez": {
       "utente": "schecoperez",
@@ -11927,7 +11961,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "f1-bottas": {
       "utente": "valtteribottas",
@@ -12339,7 +12374,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "sbk-bulega": {
       "utente": "nicolo_bulega11",
@@ -12571,7 +12607,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "sbk-lecuona": {
       "utente": null,
@@ -13028,7 +13065,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "sbk-sam-lowes": {
       "utente": "sam.lowes22",
@@ -13180,7 +13218,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "sbk-alex-lowes": {
       "utente": null,
@@ -13477,7 +13516,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "sbk-dixon": {
       "utente": null,
@@ -13749,7 +13789,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "sbk-van-der-mark": {
       "utente": null,
@@ -13946,7 +13987,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "sbk-manzi": {
       "utente": null,
@@ -14294,7 +14336,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "sbk-mackenzie": {
       "utente": null,
@@ -14581,7 +14624,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "tadejpogacar": {
       "utente": "tadejpogacar",
@@ -15046,7 +15090,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "alethaostgaard": {
       "utente": "alethaostgaard",
@@ -15411,7 +15456,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "woutvanaert": {
       "utente": "woutvanaert",
@@ -15956,7 +16002,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "mathieuvanderpoel": {
       "utente": "mathieuvanderpoel",
@@ -16206,7 +16253,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "valeyellow46": {
       "utente": "valeyellow46",
@@ -16786,7 +16834,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     },
     "inostripilotigp": {
       "utente": "inostripilotigp",
@@ -17146,7 +17195,8 @@
             }
           ]
         }
-      ]
+      ],
+      "errore": "API access blocked."
     }
   }
 }
