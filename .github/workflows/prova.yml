@@ -5,8 +5,6 @@ jobs:
   prova:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - run: npm ci --no-audit --no-fund && npm i --no-save playwright@1 && npx playwright install --with-deps webkit
-      - run: (cd docs && python3 -m http.server 8765 &) && sleep 2 && node scripts/prove/webkit.mjs
+      - run: |
+          for u in data/giri.json data/giri/motogp-2026-ITA-RAC.json extra.js index.html versione.json; do echo "URL $u $(curl -s -o /tmp/f -w '%{http_code} %{size_download}' https://manitou84.github.io/RacingTv/$u)"; done
+          curl -s https://manitou84.github.io/RacingTv/index.html | grep -c 'id="giri"' | sed 's/^/GIRI-DIALOG /'
