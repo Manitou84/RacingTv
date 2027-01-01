@@ -77,6 +77,10 @@ async function apriGiri(chiave) {
 }
 // colori: quelli della squadra; il secondo pilota della squadra ha la linea tratteggiata.
 // I piloti scelti per il confronto prendono colori ben distinti.
+// pilota visibile nel grafico con il filtro scelto (Tutti / Preferiti / Primi 6)
+const visibileGiri = p => giri.modo === 'tutti' || (giri.modo === 'pref' && p.pref) || (giri.modo === 'top' && p.f && p.f <= 6);
+// colore di un pilota scelto: colori ben distinti finché bastano, poi quelli della squadra
+const coloreScelto = (p, n) => { const sel = [...giri.sel]; return sel.length > COLORI_CONFRONTO.length ? p.colore : COLORI_CONFRONTO[sel.indexOf(n) % COLORI_CONFRONTO.length]; };
 const COLORI_CONFRONTO = ['#ffd23f', '#4cc9f0', '#ff5d8f', '#7ae582', '#ff8c42', '#b28dff', '#f2f2f2'];
 function coloreTeamSerie(team, serie) {
   const n = compatto(team || ''), ps = pilotiSerie(serie);
@@ -119,8 +123,8 @@ function svgGiri(d, X) {
   const righe = Math.max(...colonne.map(c => c.length));
   const W = Math.max(4, Math.min(16, 300 / NG)), H = 16, L = 22, R = 80, T = 12, B = 18, w = L + NG * W + R, h = T + (righe - 1) * H + B + 6;
   const sel = [...giri.sel];
-  const colSel = n => COLORI_CONFRONTO[sel.indexOf(n) % COLORI_CONFRONTO.length];
-  const mostra = n => giri.sel.has(n) || giri.modo === 'tutti' || (giri.modo === 'pref' && P[n].pref) || (giri.modo === 'top' && P[n].f && P[n].f <= 6);
+  const colSel = n => coloreScelto(P[n], n);
+  const mostra = n => visibileGiri(P[n]);
   let g = '';
   const passo = NG > 40 ? 10 : 5;
   for (let c = 0; c <= NG; c++) {
@@ -160,10 +164,13 @@ function disegnaGiri() {
     const d = giri.dati, X = preparaGiri(d), { P } = X;
     const elenco = [...X.nums].sort((a, b) => (P[a].f || 99) - (P[b].f || 99) || P[b].ultimo - P[a].ultimo);
     html += `<p class="nota">Dalla griglia all’arrivo: ogni incrocio è un sorpasso. Tocca uno o più piloti per confrontarli.</p>
-      <div class="commuta piccolo" role="group" aria-label="Piloti nel grafico">${[['tutti', 'Tutti'], ['pref', 'Preferiti'], ['top', 'Primi 6']].map(([k, t]) => `<button type="button" data-giri-modo="${k}" aria-pressed="${giri.modo === k}">${t}</button>`).join('')}${giri.sel.size ? '<button type="button" data-giri-azzera>Azzera</button>' : ''}</div>
+      <div class="commuta piccolo" role="group" aria-label="Piloti nel grafico">${[['tutti', 'Tutti'], ['pref', 'Preferiti'], ['top', 'Primi 6']].map(([k, t]) => `<button type="button" data-giri-modo="${k}" aria-pressed="${giri.modo === k}">${t}</button>`).join('')}</div>
+      ${(() => { const vis = X.nums.filter(n => visibileGiri(P[n])), tutti = vis.length && vis.every(n => giri.sel.has(n));
+        return `<div class="lc-azioni"><button type="button" class="chip-btn" data-giri-tutti="${tutti ? 'no' : 'si'}">${tutti ? 'Deseleziona tutti' : 'Seleziona tutti'}</button><small>${giri.sel.size ? `${giri.sel.size} ${giri.sel.size === 1 ? 'pilota scelto' : 'piloti scelti'}` : ''}</small></div>`; })()}
       <div class="lc-corpo"><div class="lc-sx"><div class="lc-carta">${svgGiri(d, X)}</div>
       <div class="lc-chips">${elenco.map(n => { const p = P[n], on = giri.sel.has(n), i = [...giri.sel].indexOf(n);
-        return `<button type="button" data-giri-p="${n}" aria-pressed="${on}" class="${p.tr ? 'tr' : ''}" style="--c:${on ? COLORI_CONFRONTO[i % COLORI_CONFRONTO.length] : p.colore}"><i></i>${n} ${esc(p.cognome)}${p.pref ? ' <b>★</b>' : ''}</button>`; }).join('')}</div>`;
+        const vis = visibileGiri(p);
+        return `<button type="button" data-giri-p="${n}" aria-pressed="${on}" class="${p.tr ? 'tr' : ''}${vis ? '' : ' off'}" style="--c:${on ? coloreScelto(p, n) : p.colore}"${vis ? '' : ' disabled aria-disabled="true"'}><i></i>${n} ${esc(p.cognome)}${p.pref ? ' <b>★</b>' : ''}</button>`; }).join('')}</div>`;
     html += `</div><div class="lc-dx">` + schedaGiri(X);
     // numeri della gara
     const fin = elenco.filter(n => !P[n].ritiro && P[n].g);
@@ -183,8 +190,13 @@ function disegnaGiri() {
 function schedaGiri(X) {
   const { P } = X, sel = [...giri.sel];
   const dif = p => p.ritiro ? 'rit.' : (p.g - p.f > 0 ? '+' : '') + (p.g - p.f);
+  if (sel.length > 4) {
+    const righe = [...sel].sort((a, b) => (P[a].f || 99) - (P[b].f || 99));
+    return `<div class="pan"><h3>Confronto <small>· ${sel.length} piloti</small></h3><div class="lc-tab"><table class="lc-tab-righe"><thead><tr><th></th><th>Gr.</th><th>Arr.</th><th>+/−</th><th>1° giro</th><th>In testa</th><th>Sorp.</th><th>Subiti</th></tr></thead><tbody>
+      ${righe.map(n => { const p = P[n]; return `<tr><th><i style="background:${coloreScelto(p, n)}"></i>${esc(p.cognome)}</th><td>${p.g || '–'}</td><td>${p.ritiro ? 'rit' : p.f}</td><td>${dif(p)}</td><td>${(p.l1 > 0 ? '+' : '') + p.l1}</td><td>${p.led}</td><td>${p.fatti}</td><td>${p.subiti}</td></tr>`; }).join('')}</tbody></table></div></div>`;
+  }
   if (sel.length >= 2) {
-    return `<div class="pan"><h3>Confronto</h3><div class="lc-tab"><table><thead><tr><th></th>${sel.map((n, i) => `<th style="color:${COLORI_CONFRONTO[i % COLORI_CONFRONTO.length]}">${esc(P[n].cognome)}</th>`).join('')}</tr></thead><tbody>
+    return `<div class="pan"><h3>Confronto</h3><div class="lc-tab"><table><thead><tr><th></th>${sel.map(n => `<th style="color:${coloreScelto(P[n], n)}">${esc(P[n].cognome)}</th>`).join('')}</tr></thead><tbody>
       ${[['Griglia', p => p.g ? p.g + '°' : '–'], ['Arrivo', p => p.ritiro ? 'rit.' : p.f + '°'], ['Posizioni', dif], ['Al primo giro', p => (p.l1 > 0 ? '+' : '') + p.l1], ['Giri in testa', p => p.led], ['Sorpassi fatti', p => p.fatti], ['Sorpassi subiti', p => p.subiti]]
         .map(([t, f]) => `<tr><th>${t}</th>${sel.map(n => `<td>${f(P[n])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${sel.length === 2 ? duelloGiri(X, sel) : ''}</div>`;
   }
@@ -207,9 +219,17 @@ document.addEventListener('click', e => {
   if (!t.closest('#giri')) return;
   if (t.closest('[data-giri-chiudi]')) { $('#giri').close(); return; }
   const s = t.closest('[data-giri-scopri]'); if (s) { finestreAttive(s.dataset.giriScopri).forEach(f => stato.visti.add(f.id)); salva(); disegnaGiri(); disegna(); return; }
-  const m = t.closest('[data-giri-modo]'); if (m) { giri.modo = m.dataset.giriModo; disegnaGiri(); return; }
+  const m = t.closest('[data-giri-modo]');
+  if (m) {
+    giri.modo = m.dataset.giriModo;
+    // restano scelti solo i piloti che si vedono nel grafico
+    if (giri.dati) { const { P } = preparaGiri(giri.dati); giri.sel = new Set([...giri.sel].filter(n => visibileGiri(P[n]))); }
+    disegnaGiri(); return;
+  }
+  const tt = t.closest('[data-giri-tutti]');
+  if (tt && giri.dati) { const X = preparaGiri(giri.dati); giri.sel = tt.dataset.giriTutti === 'si' ? new Set(X.nums.filter(n => visibileGiri(X.P[n]))) : new Set(); disegnaGiri(); return; }
   if (t.closest('[data-giri-azzera]')) { giri.sel.clear(); disegnaGiri(); return; }
-  const p = t.closest('[data-giri-p]'); if (p) { const n = +p.dataset.giriP; giri.sel.has(n) ? giri.sel.delete(n) : giri.sel.add(n); disegnaGiri(); }
+  const p = t.closest('[data-giri-p]'); if (p && !p.disabled) { const n = +p.dataset.giriP; giri.sel.has(n) ? giri.sel.delete(n) : giri.sel.add(n); disegnaGiri(); }
 });
 
 /* ======================================================================

@@ -1485,3 +1485,11 @@ input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; u
 .lc-e-testo small { color: var(--grigio); font-size: 12px; }
 .lc-e-tasti { display: flex; gap: 6px; flex: none; }
 @media (min-width: 1024px) and (min-height: 600px) { .lc-elenco { columns: 2; column-gap: 16px; } .lc-elenco li { break-inside: avoid; } }
+.lc-azioni { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; }
+.lc-azioni small { color: var(--grigio); font-size: 12px; }
+.lc-chips button.off { opacity: .35; filter: grayscale(1); background: #202227; color: #6b717a; cursor: default; }
+.lc-chips button.off i { background: #555b63 !important; }
+.lc-tab-righe th:first-child { text-align: left; white-space: nowrap; }
+.lc-tab-righe th i { display: inline-block; width: 10px; height: 4px; border-radius: 2px; margin-right: 6px; vertical-align: 3px; }
+.lc-tab-righe thead th { font-size: 11px; color: var(--grigio); font-weight: 600; }
+.lc-tab-righe td { font-size: 15px; }
