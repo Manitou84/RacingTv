@@ -15,6 +15,17 @@ pg.on('pageerror', e => console.log('ERRORE PAGINA', e.message));
 pg.on('console', m => console.log('CONSOLE', m.type(), m.text()));
 await pg.goto('http://localhost:8765/');
 await pg.waitForTimeout(2000);
+console.log('PASSI', await pg.evaluate(async ([k, f]) => {
+  const out = []; const b = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  let priv, raw, aes;
+  try { priv = await crypto.subtle.importKey('jwk', { kty: k.kty, n: k.n, e: k.e, d: k.d, p: k.p, q: k.q, dp: k.dp, dq: k.dq, qi: k.qi, ext: true }, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']); out.push('import ok'); } catch (e) { out.push('import ' + e.message); }
+  try { priv = priv || await crypto.subtle.importKey('jwk', k, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']); out.push('import2 ok'); } catch (e) { out.push('import2 ' + e.message); }
+  try { raw = await crypto.subtle.decrypt({ name: 'RSA-OAEP' }, priv, b(f.k)); out.push('rsa ok ' + raw.byteLength); } catch (e) { out.push('rsa ' + e.message); }
+  try { aes = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']); out.push('aesimp ok'); } catch (e) { out.push('aesimp ' + e.message); }
+  try { const d = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b(f.iv) }, aes, b(f.d)); out.push('aes ok ' + d.byteLength); } catch (e) { out.push('aes ' + e.message); }
+  try { const d = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b(f.iv), tagLength: 128 }, aes, b(f.d).buffer); out.push('aes2 ok ' + d.byteLength); } catch (e) { out.push('aes2 ' + e.message); }
+  return out.join(' | ');
+}, [priv, JSON.parse(file)]));
 await pg.evaluate(k => { Account.configurato = true; Account.rpc = async () => k; }, priv);
 await pg.evaluate(() => { stato.tutti = false; stato.serie = 'motogp'; D.calendarioAnno && (D.calendarioAnno.motogp = 2026); mostra('calendario'); });
 await pg.waitForTimeout(800);
