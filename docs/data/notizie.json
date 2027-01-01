@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2027-01-01T16:23:12.912Z",
+  "aggiornato": "2027-01-01T17:04:34.602Z",
   "articoli": [
+    {
+      "id": "dac006901227",
+      "serie": "motogp",
+      "titolo": "MotoGP, i cinque piloti che ricorderò con più piacere del 2026",
+      "link": "https://www.gpone.com/it/2027/01/01/motogp/motogp-i-cinque-piloti-che-ricordero-con-piu-piacere-del-2026.html",
+      "fonte": "GPOne",
+      "data": "2027-01-01T16:28:05.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2027/article/foto/01/MotoGP/generic/i-magnifici-5-1-del-motogp-copia.jpg?itok=DQWhoVGw",
+      "sommario": "Da Crutchlow a Márquez, passando per Acosta, Zarco e Miller. Cinque storie diverse, cinque modi di interpretare il mestiere di pilota e qualche buona ragione per continuare ad amare questo sport"
+    },
     {
       "id": "7e65cd495123",
       "serie": "f1",
@@ -2650,26 +2660,6 @@
       "data": "2026-12-11T20:19:45.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/aprilia-bsb-2027.jpg?itok=pEcbSh2L",
       "sommario": "La Casa di Noale tornerà a competere nel campionato britannico di Superbike con la RSV4 1100, supportando il team PBM/MET Racing in veste ufficiale"
-    },
-    {
-      "id": "891a4ec23f7c",
-      "serie": "sbk",
-      "titolo": "Jesus Torres, debutto con la Ducati V2 a Valencia a 2 decimi da Philipp Oettl",
-      "link": "https://www.gpone.com/it/2026/12/11/wsbk/torres-sorprende-al-debutto-con-la-ducati-v2-a-valencia-a-2-decimi-da-oettl.html",
-      "fonte": "GPOne",
-      "data": "2026-12-11T16:49:45.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-11-at-17-47-06.jpeg?itok=5LIbdkd8",
-      "sommario": "Inizio incoraggiante per il vincitore della Ducati V2 Future Champ con Renzi Corse, che per l’occasione è stato seguito da vicino da Pirro nel corso dell'uscita al Ricardo Tormo"
-    },
-    {
-      "id": "6035c80a58ec",
-      "serie": "sbk",
-      "titolo": "Taramasso: \"Meglio il debutto in SBK che in MotoGP per Michelin. Toprak apprezzerebbe queste gomme\"",
-      "link": "https://www.gpone.com/it/2026/12/11/wsbk/taramasso-meglio-il-debutto-in-sbk-che-in-motogp-per-michelin-toprak-apprezzerebbe-queste-gomme.html",
-      "fonte": "GPOne",
-      "data": "2026-12-11T16:43:47.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/cover-taramasso-sito.jpg?itok=hTfKmmS0",
-      "sommario": "“Morbidelli, Miller e Binder ci hanno detto che sembra di guidare una MotoGP con le gomme da pioggia. Queste Michelin sono più gentili, a fine 2027 saranno in vendita”"
     }
   ]
 }
