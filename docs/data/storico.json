@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T23:21:54.854Z",
+  "aggiornato": "2027-01-01T03:53:55.269Z",
   "fonte": "Wikipedia",
   "piloti": {
     "martin": [
@@ -85,7 +85,7 @@
         "campionato": "MotoGP",
         "pos": 3,
         "punti": 416,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "marc-marquez": [
@@ -192,7 +192,7 @@
         "campionato": "MotoGP",
         "pos": 1,
         "punti": 459,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "bezzecchi": [
@@ -271,7 +271,7 @@
         "campionato": "MotoGP",
         "pos": 2,
         "punti": 419,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "ogura": [
@@ -336,7 +336,7 @@
         "campionato": "MotoGP",
         "pos": 5,
         "punti": 325,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "acosta": [
@@ -380,7 +380,7 @@
         "campionato": "MotoGP",
         "pos": 4,
         "punti": 334,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "di-giannantonio": [
@@ -459,7 +459,7 @@
         "campionato": "MotoGP",
         "pos": 6,
         "punti": 310,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "raul-fernandez": [
@@ -538,7 +538,7 @@
         "campionato": "MotoGP",
         "pos": 7,
         "punti": 308,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "alex-marquez": [
@@ -645,7 +645,7 @@
         "campionato": "MotoGP",
         "pos": 8,
         "punti": 208,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "bagnaia": [
@@ -738,7 +738,7 @@
         "campionato": "MotoGP",
         "pos": 9,
         "punti": 173,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "aldeguer": [
@@ -782,7 +782,7 @@
         "campionato": "MotoGP",
         "pos": 11,
         "punti": 148,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "bastianini": [
@@ -875,7 +875,7 @@
         "campionato": "MotoGP",
         "pos": 10,
         "punti": 167,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "marini": [
@@ -954,7 +954,7 @@
         "campionato": "MotoGP",
         "pos": 13,
         "punti": 125,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "binder": [
@@ -1061,7 +1061,7 @@
         "campionato": "MotoGP",
         "pos": 12,
         "punti": 129,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "moreira": [
@@ -1098,7 +1098,7 @@
         "campionato": "MotoGP",
         "pos": 15,
         "punti": 82,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "quartararo": [
@@ -1184,7 +1184,7 @@
         "campionato": "MotoGP",
         "pos": 14,
         "punti": 87,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "morbidelli": [
@@ -1277,7 +1277,7 @@
         "campionato": "MotoGP",
         "pos": 16,
         "punti": 71,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "zarco": [
@@ -1391,7 +1391,7 @@
         "campionato": "MotoGP",
         "pos": 17,
         "punti": 66,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "mir": [
@@ -1470,7 +1470,7 @@
         "campionato": "MotoGP",
         "pos": 18,
         "punti": 39,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "miller": [
@@ -1577,7 +1577,7 @@
         "campionato": "MotoGP",
         "pos": 19,
         "punti": 34,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "rins": [
@@ -1684,7 +1684,7 @@
         "campionato": "MotoGP",
         "pos": 20,
         "punti": 31,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "razgatlioglu": [
@@ -1749,7 +1749,7 @@
         "campionato": "MotoGP",
         "pos": 22,
         "punti": 18,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "vinales": [
@@ -1856,7 +1856,7 @@
         "campionato": "MotoGP",
         "pos": 23,
         "punti": 17,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-norris": [
@@ -1928,6 +1928,13 @@
         "campionato": "Formula 1",
         "pos": 4,
         "punti": 284,
+        "inCorso": false
+      },
+      {
+        "anno": 2027,
+        "campionato": "Formula 2",
+        "pos": 25,
+        "punti": 0,
         "inCorso": true
       }
     ],
@@ -1972,7 +1979,7 @@
         "campionato": "Formula 1",
         "pos": 7,
         "punti": 200,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-leclerc": [
@@ -2044,6 +2051,13 @@
         "campionato": "Formula 1",
         "pos": 6,
         "punti": 262,
+        "inCorso": false
+      },
+      {
+        "anno": 2027,
+        "campionato": "Formula 2",
+        "pos": 1,
+        "punti": 282,
         "inCorso": true
       }
     ],
@@ -2186,7 +2200,7 @@
         "campionato": "Formula 1",
         "pos": 5,
         "punti": 283,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-russell": [
@@ -2251,7 +2265,7 @@
         "campionato": "Formula 1",
         "pos": 3,
         "punti": 294,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-antonelli": [
@@ -2274,7 +2288,7 @@
         "campionato": "Formula 1",
         "pos": 1,
         "punti": 442,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-verstappen": [
@@ -2360,7 +2374,7 @@
         "campionato": "Formula 1",
         "pos": 2,
         "punti": 341,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-hadjar": [
@@ -2397,7 +2411,7 @@
         "campionato": "Formula 1",
         "pos": 8,
         "punti": 130,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-lawson": [
@@ -2455,7 +2469,7 @@
         "campionato": "Formula 1",
         "pos": 9,
         "punti": 91,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-lindblad": [
@@ -2478,17 +2492,10 @@
         "campionato": "Formula 1",
         "pos": 11,
         "punti": 38,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-alonso": [
-      {
-        "anno": 2006,
-        "campionato": "Formula 1",
-        "pos": 1,
-        "punti": 134,
-        "inCorso": false
-      },
       {
         "anno": 2007,
         "campionato": "Formula 1",
@@ -2613,7 +2620,7 @@
         "campionato": "Formula 1",
         "pos": 18,
         "punti": 7,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-stroll": [
@@ -2685,7 +2692,7 @@
         "campionato": "Formula 1",
         "pos": 22,
         "punti": 0,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-albon": [
@@ -2750,6 +2757,13 @@
         "campionato": "Formula 1",
         "pos": 19,
         "punti": 5,
+        "inCorso": false
+      },
+      {
+        "anno": 2027,
+        "campionato": "Formula 2",
+        "pos": 10,
+        "punti": 86,
         "inCorso": true
       }
     ],
@@ -2836,7 +2850,7 @@
         "campionato": "Formula 1",
         "pos": 16,
         "punti": 11,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-hulkenberg": [
@@ -2943,7 +2957,7 @@
         "campionato": "Formula 1",
         "pos": 15,
         "punti": 14,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-bortoleto": [
@@ -2973,7 +2987,7 @@
         "campionato": "Formula 1",
         "pos": 14,
         "punti": 15,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-gasly": [
@@ -3045,7 +3059,7 @@
         "campionato": "Formula 1",
         "pos": 10,
         "punti": 54,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-colapinto": [
@@ -3082,7 +3096,7 @@
         "campionato": "Formula 1",
         "pos": 12,
         "punti": 35,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-ocon": [
@@ -3154,7 +3168,7 @@
         "campionato": "Formula 1",
         "pos": 17,
         "punti": 7,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-bearman": [
@@ -3191,7 +3205,7 @@
         "campionato": "Formula 1",
         "pos": 13,
         "punti": 24,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-perez": [
@@ -3298,7 +3312,7 @@
         "campionato": "Formula 1",
         "pos": 24,
         "punti": 0,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "f1-bottas": [
@@ -3391,7 +3405,7 @@
         "campionato": "Formula 1",
         "pos": 23,
         "punti": 0,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-bulega": [
@@ -3449,7 +3463,7 @@
         "campionato": "Superbike",
         "pos": 1,
         "punti": 726,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-lecuona": [
@@ -3528,7 +3542,7 @@
         "campionato": "Superbike",
         "pos": 2,
         "punti": 563,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-montella": [
@@ -3572,7 +3586,7 @@
         "campionato": "Superbike",
         "pos": 3,
         "punti": 318,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-bautista": [
@@ -3679,7 +3693,7 @@
         "campionato": "Superbike",
         "pos": 9,
         "punti": 167,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-sam-lowes": [
@@ -3800,7 +3814,7 @@
         "campionato": "Superbike",
         "pos": 4,
         "punti": 268,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-alex-lowes": [
@@ -3921,7 +3935,7 @@
         "campionato": "Superbike",
         "pos": 5,
         "punti": 259,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-bassani": [
@@ -3986,7 +4000,7 @@
         "campionato": "Superbike",
         "pos": 7,
         "punti": 222,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-baldassarri": [
@@ -4072,7 +4086,7 @@
         "campionato": "Superbike",
         "pos": 6,
         "punti": 236,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-surra": [
@@ -4095,7 +4109,7 @@
         "campionato": "Superbike",
         "pos": 8,
         "punti": 198,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-gerloff": [
@@ -4146,7 +4160,7 @@
         "campionato": "Superbike",
         "pos": 10,
         "punti": 165,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-rea": [
@@ -4281,7 +4295,7 @@
         "campionato": "Superbike",
         "pos": 24,
         "punti": 6,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-dixon": [
@@ -4360,7 +4374,7 @@
         "campionato": "Superbike",
         "pos": 19,
         "punti": 41,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-chantra": [
@@ -4418,7 +4432,7 @@
         "campionato": "Superbike",
         "pos": 21,
         "punti": 23,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-petrucci": [
@@ -4525,7 +4539,7 @@
         "campionato": "Superbike",
         "pos": 17,
         "punti": 61,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-oliveira": [
@@ -4604,7 +4618,7 @@
         "campionato": "Superbike",
         "pos": 11,
         "punti": 142,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-van-der-mark": [
@@ -4704,7 +4718,7 @@
         "campionato": "Superbike",
         "pos": 20,
         "punti": 23,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-soomer": [
@@ -4762,7 +4776,7 @@
         "campionato": "Superbike",
         "pos": 28,
         "punti": 0,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-locatelli": [
@@ -4834,7 +4848,7 @@
         "campionato": "Superbike",
         "pos": 12,
         "punti": 121,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-vierge": [
@@ -4913,7 +4927,7 @@
         "campionato": "Superbike",
         "pos": 13,
         "punti": 113,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-gardner": [
@@ -4992,7 +5006,7 @@
         "campionato": "Superbike",
         "pos": 16,
         "punti": 63,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-manzi": [
@@ -5064,7 +5078,7 @@
         "campionato": "Superbike",
         "pos": 18,
         "punti": 46,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-sofuoglu": [
@@ -5101,7 +5115,7 @@
         "campionato": "Superbike",
         "pos": 25,
         "punti": 4,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-baz": [
@@ -5208,7 +5222,7 @@
         "campionato": "Superbike",
         "pos": 23,
         "punti": 7,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-mackenzie": [
@@ -5280,7 +5294,7 @@
         "campionato": "Superbike",
         "pos": 15,
         "punti": 81,
-        "inCorso": true
+        "inCorso": false
       }
     ],
     "sbk-bridewell": [
@@ -5408,7 +5422,7 @@
         "campionato": "Superbike",
         "pos": 14,
         "punti": 83,
-        "inCorso": true
+        "inCorso": false
       }
     ]
   }

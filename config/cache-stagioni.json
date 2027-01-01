@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T23:21:54.854Z",
+  "aggiornato": "2027-01-01T03:53:55.269Z",
   "_fonte": "Wikipedia (inglese)",
   "stagioni": {
     "2021|MotoGP World Championship": {
@@ -62163,6 +62163,220 @@
       ],
       "letta": "2026-12-31T16:31:57.820Z",
       "tentativi": 0
+    },
+    "2027|MotoGP World Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1,
+      "gareVer": 4,
+      "tentativiGare": 1
+    },
+    "2027|Moto2 World Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1
+    },
+    "2027|Moto3 World Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1
+    },
+    "2027|Superbike World Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1,
+      "gareVer": 4,
+      "tentativiGare": 1
+    },
+    "2027|Formula One World Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1,
+      "gareVer": 4,
+      "tentativiGare": 1
+    },
+    "2027|FIA Formula 2 Championship": {
+      "piloti": [
+        {
+          "pos": 1,
+          "nome": "Charles Leclerc",
+          "punti": 282
+        },
+        {
+          "pos": 2,
+          "nome": "Artem Markelov",
+          "punti": 210
+        },
+        {
+          "pos": 3,
+          "nome": "Oliver Rowland",
+          "punti": 191
+        },
+        {
+          "pos": 4,
+          "nome": "Luca Ghiotto",
+          "punti": 185
+        },
+        {
+          "pos": 5,
+          "nome": "Nicholas Latifi",
+          "punti": 178
+        },
+        {
+          "pos": 6,
+          "nome": "Nobuharu Matsushita",
+          "punti": 131
+        },
+        {
+          "pos": 7,
+          "nome": "Nyck de Vries",
+          "punti": 114
+        },
+        {
+          "pos": 8,
+          "nome": "Antonio Fuoco",
+          "punti": 98
+        },
+        {
+          "pos": 9,
+          "nome": "Norman Nato",
+          "punti": 91
+        },
+        {
+          "pos": 10,
+          "nome": "Alexander Albon",
+          "punti": 86
+        },
+        {
+          "pos": 11,
+          "nome": "Jordan King",
+          "punti": 62
+        },
+        {
+          "pos": 12,
+          "nome": "Sérgio Sette Câmara",
+          "punti": 47
+        },
+        {
+          "pos": 13,
+          "nome": "Gustav Malja",
+          "punti": 44
+        },
+        {
+          "pos": 14,
+          "nome": "Sergio Canamasas",
+          "punti": 21
+        },
+        {
+          "pos": 15,
+          "nome": "Sean Gelael",
+          "punti": 17
+        },
+        {
+          "pos": 16,
+          "nome": "Johnny Cecotto Jr.",
+          "punti": 16
+        },
+        {
+          "pos": 17,
+          "nome": "Louis Delétraz",
+          "punti": 16
+        },
+        {
+          "pos": 18,
+          "nome": "Roberto Merhi",
+          "punti": 16
+        },
+        {
+          "pos": 19,
+          "nome": "Ralph Boschung",
+          "punti": 11
+        },
+        {
+          "pos": 20,
+          "nome": "Sergey Sirotkin",
+          "punti": 9
+        },
+        {
+          "pos": 21,
+          "nome": "Álex Palou",
+          "punti": 5
+        },
+        {
+          "pos": 22,
+          "nome": "Santino Ferrucci",
+          "punti": 4
+        },
+        {
+          "pos": 23,
+          "nome": "Nabil Jeffri",
+          "punti": 2
+        },
+        {
+          "pos": 24,
+          "nome": "Robert Vișoiu",
+          "punti": 1
+        },
+        {
+          "pos": 25,
+          "nome": "Lando Norris",
+          "punti": 0
+        },
+        {
+          "pos": 26,
+          "nome": "Callum Ilott",
+          "punti": 0
+        },
+        {
+          "pos": 27,
+          "nome": "Stefano Coletti",
+          "punti": 0
+        },
+        {
+          "pos": 28,
+          "nome": "René Binder",
+          "punti": 0
+        },
+        {
+          "pos": 29,
+          "nome": "Raffaele Marciello",
+          "punti": 0
+        }
+      ],
+      "costruttori": [],
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 0
+    },
+    "2027|FIA Formula 3 Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1
+    },
+    "2027|Super Formula Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1
+    },
+    "2027|Supersport World Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "mancante": true,
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1
+    },
+    "2027|British Superbike Championship": {
+      "piloti": [],
+      "costruttori": [],
+      "mancante": true,
+      "letta": "2027-01-01T03:53:55.269Z",
+      "tentativi": 1
     }
   },
   "diagnostica": {
@@ -62375,6 +62589,16 @@
     "2020|FIA Formula 3 Championship": "35 piloti, 0 costruttori",
     "2020|Super Formula Championship": "26 piloti, 0 costruttori",
     "2020|Supersport World Championship": "29 piloti, 4 costruttori",
-    "2020|British Superbike Championship": "26 piloti, 6 costruttori"
+    "2020|British Superbike Championship": "26 piloti, 6 costruttori",
+    "2027|MotoGP World Championship": "0 piloti, 0 costruttori",
+    "2027|Moto2 World Championship": "0 piloti, 0 costruttori",
+    "2027|Moto3 World Championship": "0 piloti, 0 costruttori",
+    "2027|Superbike World Championship": "0 piloti, 0 costruttori",
+    "2027|Formula One World Championship": "0 piloti, 0 costruttori",
+    "2027|FIA Formula 2 Championship": "29 piloti, 0 costruttori",
+    "2027|FIA Formula 3 Championship": "0 piloti, 0 costruttori",
+    "2027|Super Formula Championship": "0 piloti, 0 costruttori",
+    "2027|Supersport World Championship": "pagina assente",
+    "2027|British Superbike Championship": "pagina assente"
   }
 }
