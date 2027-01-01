@@ -1,6 +1,16 @@
 {
-  "aggiornato": "2027-01-01T18:13:11.118Z",
+  "aggiornato": "2027-01-01T20:14:09.421Z",
   "articoli": [
+    {
+      "id": "604eccca43e0",
+      "serie": "motogp",
+      "titolo": "Trackhouse svela le Aprilia il 14 gennaio, doppia presentazione Honda il 27 a Jakarta",
+      "link": "https://www.gpone.com/it/2027/01/01/motogp/trackhouse-svela-le-aprilia-il-14-gennaio-doppia-presentazione-honda-il-27-a-jakarta.html",
+      "fonte": "GPOne",
+      "data": "2027-01-01T18:53:13.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2027/article/foto/01/MotoGP/generic/presentazione-lcr.jpg?itok=TehH0yis",
+      "sommario": "Il team americano mostrerà la livrea delle RS-GP di Bastianini e Gonzalez a metà mese, mentre HRC e LCR presenteranno a fine gennaio le RC214V affidate alle coppie Quartararo-Moreira e Zarco-Alonso"
+    },
     {
       "id": "dac006901227",
       "serie": "motogp",
