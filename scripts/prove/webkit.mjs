@@ -7,7 +7,7 @@ const pub = await crypto.subtle.exportKey('jwk', kp.publicKey), priv = await cry
 const dati = { chiave: 'motogp-2026-ITA-RAC', serie: 'motogp', anno: 2026, data: '2026-05-31', gp: 'ITALY', sessione: 'Gara', griglia: [1, 2, 3, 4], posizioni: [[2, 1, 3, 4], [2, 3, 1, 4], [3, 2, 1]], piloti: { 1: { nome: 'Marc MARQUEZ', team: 'Ducati Lenovo Team', pos: 3 }, 2: { nome: 'Marco BEZZECCHI', team: 'Aprilia Racing', pos: 2 }, 3: { nome: 'Jorge MARTIN', team: 'Aprilia Racing', pos: 1 }, 4: { nome: 'Pecco BAGNAIA', team: 'Ducati Lenovo Team', pos: null } } };
 const file = JSON.stringify(await cifra(dati, pub));
 const b = await webkit.launch();
-const ctx = await b.newContext({ ...devices['iPhone 13'] });
+const ctx = await b.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block' });
 await ctx.route('**/config.js', r => r.fulfill({ body: 'window.RACINGTV_CONFIG={};', contentType: 'application/javascript' }));
 await ctx.route('**/data/giri/motogp-2026-ITA-RAC.json', r => r.fulfill({ body: file, contentType: 'application/json' }));
 const pg = await ctx.newPage();
