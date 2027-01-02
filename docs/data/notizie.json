@@ -1,6 +1,66 @@
 {
-  "aggiornato": "2027-01-02T08:01:57.206Z",
+  "aggiornato": "2027-01-02T15:37:18.499Z",
   "articoli": [
+    {
+      "id": "2175a9470ae3",
+      "serie": "motogp",
+      "titolo": "MotoGP, una Rossa sotto l'albero di Acosta: ecco la sua Panigale V4",
+      "link": "https://www.gpone.com/it/2027/01/02/motogp/motogp-una-rossa-sotto-lalbero-di-acosta-ecco-la-sua-panigale-v4.html",
+      "fonte": "GPOne",
+      "data": "2027-01-02T14:19:37.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2027/article/foto/01/MotoGP/generic/v4-acosta.jpeg?itok=6kuJhZbD",
+      "sommario": "Il pilota murciano potrà contare su una Ducati Panigale V4 preparata da Garage 51, la struttura di Michele Pirro, per i suoi allenamenti in pista"
+    },
+    {
+      "id": "f474fbbd700f",
+      "serie": "motogp",
+      "titolo": "Jack Miller saluta la MotoGP: “Molti piloti si prendono davvero sul serio, io l'ho fatto divertendomi”",
+      "link": "https://www.gpone.com/it/2027/01/02/motogp/miller-molti-piloti-si-prendono-davvero-sul-serio-io-lho-fatto-divertendomi.html",
+      "fonte": "GPOne",
+      "data": "2027-01-02T10:45:03.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2027/article/foto/01/MotoGP/generic/miller-motogp.png?itok=YISMinXe",
+      "sommario": "L'australiano saluta la MotoGP: \"Se sei felice nella tua pelle, quello è già un successo. Ho fatti tanti errori, ma senza di questi non sarei l'uomo che sono. Non ero qui per un concorso di bellezza\""
+    },
+    {
+      "id": "fdf11272025b",
+      "serie": "motogp",
+      "titolo": "Pedro Acosta e l'ipoteca alla barca per correre: \"Ho bussato io alla porta della Ducati\"",
+      "link": "https://www.gpone.com/it/2027/01/02/motogp/pedro-acosta-e-lipoteca-alla-barca-per-correre-ho-bussato-io-alla-porta-della-ducati.html",
+      "fonte": "GPOne",
+      "data": "2027-01-02T10:38:22.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/dirette/acosta-ducati-valencia-test.jpeg?itok=29u3xkmS",
+      "sommario": "Pedro racconta i retroscena della trattativa con Borgo Panigale e il mancato dream team con Márquez. \"Anche se mi avesse battuto, avrei avuto molto da guadagnare\". Dall'addio alla KTM ai sacrifici della famiglia. \"I miei"
+    },
+    {
+      "id": "b88335384278",
+      "serie": "motogp",
+      "titolo": "Pertamina sparisce dal logo VR46: i grandi sponsor abbondano in F1, ma scarseggiano in MotoGP",
+      "link": "https://www.gpone.com/it/2027/01/02/motogp/pertamina-sparisce-dal-logo-vr46-ma-dove-sono-finiti-i-grandi-sponsor.html",
+      "fonte": "GPOne",
+      "data": "2027-01-02T09:13:41.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2027/article/foto/01/MotoGP/generic/cover-sponsor.jpg?itok=ZWskB3N4",
+      "sommario": "Mentre la Formula 1 fa incetta di multinazionali, il Motomondiale fatica ad attrarre i grandi protagonisti dell'economia mondiale. Da BK8 a SuperFile, passando per Prima Assicurazioni, un viaggio fra le aziende che finan"
+    },
+    {
+      "id": "8146c9281651",
+      "serie": "sbk",
+      "titolo": "Ducati V2, con le regole della Supersport la nuova rischia di essere più lenta della vecchia",
+      "link": "https://www.gpone.com/it/2027/01/02/wsbk/supersport-la-nuova-ducati-v2-rischia-di-diventare-un-rebus-per-il-regolamento.html",
+      "fonte": "GPOne",
+      "data": "2027-01-02T09:08:21.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2027/article/foto/01/WSBK/generic/oettl.jpg?itok=_KOP_WYu",
+      "sommario": "IL CASO - Ducati sfoggia la nuova V2, ma come verrà bilanciata ai fini del regolamento? Ci sarà davvero il rischio che la vecchia possa essere più veloce della nuova? Dubbi e interrogativi tengono in ansia la Rossa"
+    },
+    {
+      "id": "88eb0501eaad",
+      "serie": "motogp",
+      "titolo": "Honda richiama Diogo Moreira dopo l'incidente: «Inaccettabile guidare sotto l'effetto dell'alcol»",
+      "link": "https://www.gpone.com/it/2027/01/02/motogp/honda-hrc-richiama-ufficialmente-moreira-inaccettabile-guidare-sotto-leffetto-dellalcol.html",
+      "fonte": "GPOne",
+      "data": "2027-01-02T08:23:46.000Z",
+      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/moreira-box-test.jpg?itok=c24ALZQ0",
+      "sommario": "La HRC prende posizione sull’incidente provocato dal brasiliano alla vigilia di Natale a Lleida e si riserva di adottare ulteriori provvedimenti dopo aver esaminato il rapporto della polizia. Il precedente di Pecco Bagna"
+    },
     {
       "id": "604eccca43e0",
       "serie": "motogp",
@@ -2590,76 +2650,6 @@
       "data": "2026-12-12T18:11:04.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/steiner.jpg?itok=mZpoIfwe",
       "sommario": "Il boss della squadra satellite di KTM è ancora alla ricerca di un title sponsor. “L’esposizione televisiva potrebbe diventare un problema. Se sei sulla moto sbagliata, questo ti crea grossi problemi”"
-    },
-    {
-      "id": "8ea3da9b5d51",
-      "serie": "motogp",
-      "titolo": "Valentino Rossi sulle doppie qualifiche: “Più spettacolo, ma maggiori rischi per i piloti”",
-      "link": "https://www.gpone.com/it/2026/12/12/motogp/valentino-rossi-sulle-doppie-qualifiche-piu-spettacolo-ma-maggiori-rischi-per-i-piloti.html",
-      "fonte": "GPOne",
-      "data": "2026-12-12T14:53:20.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/valentino-rossi-vr46.jpg?itok=Tc7UHkXa",
-      "sommario": "Vale riconosce il successo della Sprint, ma sottolinea le conseguenze. E indica Acosta, Bagnaia e Bezzecchi fra i favoriti per il titolo 2027. \"Gran parte dei migliori sono qui al Ranch\""
-    },
-    {
-      "id": "d64e28ad9e0f",
-      "serie": "motogp",
-      "titolo": "Marini e Di Giannantonio in pole alla 100 Km dei Campioni: Valentino Rossi 7°, la griglia",
-      "link": "https://www.gpone.com/it/2026/12/12/motogp/la-100-km-dei-campioni-marini-e-di-giannantonio-in-pole-position.html",
-      "fonte": "GPOne",
-      "data": "2026-12-12T13:07:34.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/100km-grid.jpg?itok=TZa1Qxh5",
-      "sommario": "Luca è il favorito: ieri ha vinto Sprint e Americana. Sullo schieramento Bezzecchi è 2° e Acosta 3°. Valentino Rossi 7° in coppia con David Alonso"
-    },
-    {
-      "id": "eaec139c5089",
-      "serie": "motogp",
-      "titolo": "Locatelli: “Miller? Non voglio alcun tipo di collaborazione in questo momento”",
-      "link": "https://www.gpone.com/it/2026/12/12/motogp/locatelli-miller-non-voglio-alcun-tipo-di-collaborazione-in-questo-momento.html",
-      "fonte": "GPOne",
-      "data": "2026-12-12T11:52:01.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/locatelli-test-valencia-2026.jpg?itok=m_PZsLCX",
-      "sommario": "“Non voglio dirgli cosa fare o non fare, anche perché ha più esperienza con le Michelin. Jack in Yamaha mette pressione, ma non mi importa. La grande differenza è che i piloti di MotoGP corrono molto più di noi”"
-    },
-    {
-      "id": "ca5a57fb28b3",
-      "serie": "motogp",
-      "titolo": "Romagnoli: “Con Martin studiavamo come battere Bagnaia, ora lo aiuterò a vincere”",
-      "link": "https://www.gpone.com/it/2026/12/12/motogp/romagnoli-con-martin-studiavamo-come-battere-bagnaia-ora-lo-aiutero-a-vincere.html",
-      "fonte": "GPOne",
-      "data": "2026-12-12T10:50:06.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/romagnoli-martin-aprilia001.jpg?itok=MCcyRwzr",
-      "sommario": "Il futuro capotecnico di Pecco in Aprilia conosce bene i segreti della sua guida: “La sua frenata in inserimento è pazzesca. Riportarlo alla vittoria varrebbe il doppio”"
-    },
-    {
-      "id": "8686d4676e6e",
-      "serie": "motogp",
-      "titolo": "Meregalli spiega le difficoltà di Yamaha nel 2026: \"Abbiamo perso tutti i dati\"",
-      "link": "https://www.gpone.com/it/2026/12/12/motogp/meregalli-spiega-le-difficolta-di-yamaha-nel-2026-abbiamo-perso-tutti-i-dati.html",
-      "fonte": "GPOne",
-      "data": "2026-12-12T10:06:43.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/meregalli.jpeg?itok=kte52Ope",
-      "sommario": "\"Anche dopo l'intero 2026, non possiamo dire di conoscere del tutto la moto col V4. Si comincerà a vedere qualcosa di quanto appreso a inizio della prossima stagione\""
-    },
-    {
-      "id": "376fcd10c93d",
-      "serie": "f1",
-      "titolo": "Antonelli incoronato re della F1, Verstappen salta la cerimonia FIA",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9379019/antonelli_incoronato_re_della_f1_verstappen_salta_la_cerimonia_fia",
-      "fonte": "Autosprint",
-      "data": "2026-12-12T10:00:00Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/12/221053518-2a133715-9aa7-4e6b-85aa-9bc910245454.jpg",
-      "sommario": "A Shanghai, l'italiano ha ricevuto ufficialmente il trofeo di Campione del Mondo di Formula 1 2026, insieme a Russell giunto 3° nel Mondiale. Assente invece per motivi personali Max Verstappen"
-    },
-    {
-      "id": "c4d08ccee913",
-      "serie": "sbk",
-      "titolo": "Foti: \"Morbidelli ci ha sorpreso: se ritrova sorriso e fiducia può fare grandi cose\"",
-      "link": "https://www.gpone.com/it/2026/12/12/wsbk/foti-morbidelli-ci-ha-sorpreso-se-ritrova-sorriso-e-fiducia-puo-fare-grandi-cose.html",
-      "fonte": "GPOne",
-      "data": "2026-12-12T09:30:44.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/WSBK/generic/whatsapp-image-2026-12-12-at-10-26-49.jpeg?itok=dmSXYk7w",
-      "sommario": "“Lui e Bulega hanno caratteristiche diverse. Il problema è che il nuovo regolamento ha tolto tantissimo a Ducati e ora gli altri si sono avvicinati”"
     }
   ]
 }

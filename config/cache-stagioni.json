@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T08:01:57.206Z",
+  "aggiornato": "2027-01-02T15:37:18.499Z",
   "_fonte": "Wikipedia (inglese)",
   "stagioni": {
     "2021|MotoGP World Championship": {
@@ -62167,38 +62167,38 @@
     "2027|MotoGP World Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6,
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7,
       "gareVer": 4,
-      "tentativiGare": 6
+      "tentativiGare": 7
     },
     "2027|Moto2 World Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7
     },
     "2027|Moto3 World Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7
     },
     "2027|Superbike World Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6,
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7,
       "gareVer": 4,
-      "tentativiGare": 6
+      "tentativiGare": 7
     },
     "2027|Formula One World Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6,
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7,
       "gareVer": 4,
-      "tentativiGare": 6
+      "tentativiGare": 7
     },
     "2027|FIA Formula 2 Championship": {
       "piloti": [
@@ -62349,34 +62349,34 @@
         }
       ],
       "costruttori": [],
-      "letta": "2027-01-02T08:01:57.206Z",
+      "letta": "2027-01-02T15:37:18.499Z",
       "tentativi": 0
     },
     "2027|FIA Formula 3 Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7
     },
     "2027|Super Formula Championship": {
       "piloti": [],
       "costruttori": [],
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7
     },
     "2027|Supersport World Championship": {
       "piloti": [],
       "costruttori": [],
       "mancante": true,
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7
     },
     "2027|British Superbike Championship": {
       "piloti": [],
       "costruttori": [],
       "mancante": true,
-      "letta": "2027-01-02T08:01:57.206Z",
-      "tentativi": 6
+      "letta": "2027-01-02T15:37:18.499Z",
+      "tentativi": 7
     }
   },
   "diagnostica": {
