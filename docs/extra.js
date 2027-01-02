@@ -644,3 +644,56 @@ document.addEventListener('click', e => {
   const a = e.target.closest('[data-lc-anno]'); if (a) { lcAnno = +a.dataset.lcAnno; disegna(); return; }
   const s = e.target.closest('[data-lc-serie]'); if (s) { lcSerie = s.dataset.lcSerie; disegna(); }
 });
+
+/* ======================================================================
+   Calendario: risultato del GP (podio, Sprint, pole) insieme al lap chart
+   ====================================================================== */
+function pilotaDaNome(serie, nome) {
+  const n = compatto(nome || '');
+  if (!n) return null;
+  return D.piloti.filter(p => p.serie === serie && n.endsWith(compatto(p.cognome))).sort((a, b) => compatto(b.cognome).length - compatto(a.cognome).length)[0] || null;
+}
+const cognomeDa = (serie, nome) => pilotaDaNome(serie, nome)?.cognome || String(nome || '').split(' ').slice(1).join(' ') || nome;
+// podio e dati del GP: prima dai dettagli del GP, poi dai risultati gara per gara della stagione
+function esitoGp(serie, g, i) {
+  const anno = g.data.slice(0, 4);
+  const vicino = d => d && Math.abs(Date.parse(d + 'T12:00:00Z') - Date.parse(g.data + 'T12:00:00Z')) < 2 * 864e5;
+  const det = Object.values(D.gpDettagli?.[serie]?.[anno] || {}).find(x => vicino(x.data) && !x.futuro);
+  if (det?.podio?.length >= 3) return { gare: [det.podio.slice(0, 3)], sprint: det.sprint?.[0] || null, pole: det.pole?.chi || null };
+  // da stagione.json (Superbike: Gara 1 e Gara 2, Superpole Race)
+  const dati = typeof datiStagione === 'function' ? datiStagione(serie) : null;
+  if (!dati || String(dati.anno) !== anno || i >= dati.corse) return null;
+  const nome = x => x.p ? `${x.p.nome} ${x.p.cognome}` : (pilota(x.id)?.cognome || '');
+  const nGare = Math.max(...dati.piloti.map(x => x.round[i]?.gare.length || 0));
+  const gare = [];
+  for (let k = 0; k < nGare; k++) {
+    const podio = [1, 2, 3].map(pos => dati.piloti.find(x => x.round[i]?.gare[k] === pos)).map(x => x ? nome(x) : null);
+    if (podio[0]) gare.push(podio);
+  }
+  const sp = dati.piloti.find(x => x.round[i]?.sprint?.[0] === 1);
+  return gare.length ? { gare, sprint: sp ? nome(sp) : null, pole: null } : null;
+}
+function esitoCal(serie, g, i, coperto) {
+  const lc = bottoniLc(serie, g.data);
+  const es = esitoGp(serie, g, i);
+  if (!es && !lc) return '';
+  let corpo = '';
+  if (coperto) corpo = `<div class="ce-coperto">${SCUDO}<span>Risultato coperto dall’anti-spoiler</span></div>`;
+  else if (es) {
+    const riga = (podio, titolo) => {
+      const v = pilotaDaNome(serie, podio[0]);
+      return `<div class="ce-gara">${titolo ? `<span class="ce-tit">${titolo}</span>` : ''}
+        <span class="ce-vinc" style="--tc:${v ? coloreTeamSerie(v.team, serie) : 'var(--giallo)'}"><span class="ce-coppa" aria-hidden="true">1</span><b>${esc(cognomeDa(serie, podio[0]))}</b>${v ? `<small>${esc(v.team)}</small>` : ''}</span>
+        <span class="ce-altri">${podio.slice(1).map((n, k) => n ? `<span><i class="m${k + 2}">${k + 2}</i>${esc(cognomeDa(serie, n))}</span>` : '').join('')}</span></div>`;
+    };
+    corpo = es.gare.map((p, k) => riga(p, es.gare.length > 1 ? `Gara ${k + 1}` : '')).join('');
+    const extra = [es.sprint ? `${serie === 'sbk' ? 'Superpole Race' : 'Sprint'}: <b>${esc(cognomeDa(serie, es.sprint))}</b>` : '', es.pole ? `Pole: <b>${esc(cognomeDa(serie, es.pole))}</b>` : ''].filter(Boolean);
+    if (extra.length) corpo += `<div class="ce-extra">${extra.join('<span class="ce-sep">·</span>')}</div>`;
+  }
+  return `<div class="cal-esito">${corpo}${lc}</div>`;
+}
+function bottoniLc(serie, data) {
+  const gara = garaGiri(serie, data), sprint = garaGiri(serie, data, 'Sprint');
+  if (!gara && !sprint) return '';
+  return `<div class="ce-lc"><span class="lc-cal-et">${ico('<path d="M3 17l5-5 4 3 8-9"/><path d="M3 21h18"/>')}Lap chart</span><span class="lc-cal-seg">${sprint ? `<button type="button" data-giri="${esc(sprint.chiave)}">Sprint</button>` : ''}${gara ? `<button type="button" data-giri="${esc(gara.chiave)}">Gara</button>` : ''}</span></div>`;
+}

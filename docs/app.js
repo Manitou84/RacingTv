@@ -23,7 +23,7 @@ const tutteLeSerie = v => Object.fromEntries(ELENCO_SERIE.map(k => [k, v]));
 const VISTE = ['tv8', 'calendario', 'notizie', 'piloti', 'classifiche', 'test', 'gioco', 'duello', 'mercato', 'novita', 'riepilogo', 'garage', 'hof', 'atleti', 'diario', 'programma', 'lapchart'];
 // le viste raggiunte dal Paddock e dal Pit wall: la scheda in basso resta accesa
 // versione dell'app: quando docs/versione.json ne annuncia una più nuova compare il banner «Aggiorna»
-const VERSIONE_APP = 67;
+const VERSIONE_APP = 68;
 const STILI_PITWALL = { monitor: ['Monitor', 'Torre dei tempi'], lavagna: ['Lavagna', 'Pit board con cordolo'], griglia: ['Griglia', 'Griglia di partenza'], tv: ['Diretta TV', 'Grafica da telecronaca'], volante: ['Volante', 'Pulsanti e display'], pitlane: ['Pit lane', 'I box lungo la corsia'] };
 const SCHEDA_DI = { piloti: 'paddock', classifiche: 'paddock', duello: 'paddock', test: 'pitwall', gioco: 'pitwall', mercato: 'pitwall', novita: 'pitwall', riepilogo: 'pitwall', garage: 'pitwall', hof: 'pitwall', atleti: 'pitwall', diario: 'pitwall', programma: 'pitwall', lapchart: 'pitwall' };
 
@@ -794,10 +794,10 @@ function disegnaCalendario() {
           <strong>${esc(g.gp)}</strong>
           <small>${esc(c.nome || g.circuito)}${c.luogo ? ` · ${esc(c.luogo)}` : ''}</small>
           <small class="cal-date">${esc(fGiorni(venerdi, g.data))}${g.nota ? ` · ${esc(g.nota)}` : ''}</small>
-          <span class="cal-chips">${stato_}${g.sprint && stato.serie !== 'sbk' ? '<em class="cal-chip">Sprint</em>' : ''}${vinc ? `<em class="cal-chip vinc">🏆 ${esc(vinc)}</em>` : passata && coperto ? '<em class="cal-chip">Risultato coperto</em>' : ''}</span>
+          <span class="cal-chips">${stato_}${g.sprint && stato.serie !== 'sbk' ? '<em class="cal-chip">Sprint</em>' : ''}${vinc && typeof esitoCal !== 'function' ? `<em class="cal-chip vinc">🏆 ${esc(vinc)}</em>` : passata && coperto && typeof esitoCal !== 'function' ? '<em class="cal-chip">Risultato coperto</em>' : ''}</span>
         </span>
         <span class="freccia" aria-hidden="true">›</span>
-      </button>${passata && !coperto && typeof bottoniGiri === 'function' ? bottoniGiri(stato.serie, g.data, 'cal') : ''}</li>`;
+      </button>${passata && !annCal && typeof esitoCal === 'function' ? esitoCal(stato.serie, g, i, coperto) : ''}</li>`;
   });
   html += '</ol><p class="nota piccola">Schede dei circuiti da Wikipedia; mappe da Wikimedia Commons.</p>';
   el.innerHTML = html;
