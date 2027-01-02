@@ -1,6 +1,36 @@
 {
-  "aggiornato": "2027-01-02T15:37:18.499Z",
+  "aggiornato": "2027-01-02T20:27:55.616Z",
   "articoli": [
+    {
+      "id": "913bc7016e8c",
+      "serie": "f1",
+      "titolo": "F1 2026, le pagelle: Aston Martin",
+      "link": "https://www.autosprint.it/news/formula1/2027/01/02-9415852/f1_2026_le_pagelle_aston_martin",
+      "fonte": "Autosprint",
+      "data": "2027-01-02T20:27:55.616Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/30/113530711-344e17b3-88a2-4a83-a01f-4d1b8bf8da6b.jpg",
+      "sommario": "Stagione disastrosa per la delusione dell'anno: Honda in ritardo, ma problemi anche sul telaio di una AMR26 rinnovata a metà stagione. Alonso unico faro, Stroll..."
+    },
+    {
+      "id": "051bc3398639",
+      "serie": "f1",
+      "titolo": "Audi promossa nel suo primo anno in F1, ma il sogno è Bortoleto campione del mondo",
+      "link": "https://www.autosprint.it/news/formula1/2027/01/02-9420220/audi_promossa_nel_suo_primo_anno_in_f1_ma_il_sogno_bortoleto_campione_del_mondo",
+      "fonte": "Autosprint",
+      "data": "2027-01-02T20:27:55.616Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/08/22/204947535-c32fc5cc-a7af-458e-9d18-4949637d3cf8.jpg",
+      "sommario": "Nel 2027 il marchio tedesco giocherà di conserva per investire maggiormente sul progetto 2028. Certa è invece la centralità della figura di Gabriel, che boss Binotto immagina già ai vertici"
+    },
+    {
+      "id": "a2549eda63f6",
+      "serie": "f1",
+      "titolo": "Il 2027 sarà l'ultimo anno con Spa fissa nel calendario F1",
+      "link": "https://www.autosprint.it/news/formula1/2027/01/02-9420221/il_2027_sar_l_ultimo_anno_con_spa_fissa_nel_calendario_f1",
+      "fonte": "Autosprint",
+      "data": "2027-01-02T20:27:55.616Z",
+      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2027/01/02/153903580-6de078d4-c917-433c-b3ce-8fc865fd249d.jpg",
+      "sommario": "L'amatissima gara belga sarà in parte sacrificata per mantenere il Mondiale entro il limite dei 24 GP, ma nel frattempo si addensano nuvole sull'inizio di stagione 2027"
+    },
     {
       "id": "2175a9470ae3",
       "serie": "motogp",
@@ -2590,66 +2620,6 @@
       "data": "2026-12-13T09:06:10.000Z",
       "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/11/MotoGP/generic/marquez-domenicali-titolo.jpeg?itok=c5vAPOyn",
       "sommario": "Il CEO di Ducati riconosce il peso determinante dello spagnolo nella conquista del titolo. Il ritiro inatteso, la fiducia in Acosta e l'indipendenza economica della Ducati dal gruppo tedesco"
-    },
-    {
-      "id": "4ff64c730272",
-      "serie": "motogp",
-      "titolo": "Augusto Fernandez vince la 100 Km dei Campioni, Valentino fuori dalla Top 10",
-      "link": "https://www.gpone.com/it/2026/12/12/motogp/augusto-fernandez-vince-la-100-km-dei-campioni-valentino-fuori-dalla-top-10.html",
-      "fonte": "GPOne",
-      "data": "2026-12-12T19:41:51.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/afernandez-ranch.jpg?itok=9lFPyIUM",
-      "sommario": "Il collaudatore Yamaha si è imposto insieme a Farioli sulle coppie Marini-Di Giannantonio e Baltus-Manzi. Una caduta di Alonso costa il podio a Rossi, problemi al motore per Bezzecchi"
-    },
-    {
-      "id": "4d4761aec825",
-      "serie": "f1",
-      "titolo": "La FIA boccia il ricorso McLaren, Red Bulla resta terza nel Mondiale 2026",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9379025/la_fia_boccia_il_ricorso_mclaren_red_bulla_resta_terza_nel_mondiale_2026",
-      "fonte": "Autosprint",
-      "data": "2026-12-12T19:12:17.367Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/1200/9999/2026/12/12/144357716-dd83cd15-f6c4-461e-9d31-20850a3fccc9.jpg",
-      "sommario": "La Federazione ha respinto la richiesta di revisione della squadra Papaya, che risponde insoddisfatta: allora perché Hadjar non è stato penalizzato ad Abu Dhabi?"
-    },
-    {
-      "id": "3a774e22920f",
-      "serie": "f1",
-      "titolo": "Emerson Fittipaldi, gli 80 anni di un'icona",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9375869/emerson_fittipaldi_gli_80_anni_di_un_icona",
-      "fonte": "Autosprint",
-      "data": "2026-12-12T19:12:17.367Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/11/092025935-e2f33b74-131e-43cf-9b56-590fd2a89675.jpg",
-      "sommario": "Nato a San Paolo il 12 dicembre 1946, Emerson Fittipaldi compie 80 anni: pioniere del motorsport brasiliano, ecco la sua avventura tra vittorie, opportunità e sogni"
-    },
-    {
-      "id": "a62f045c48b3",
-      "serie": "f1",
-      "titolo": "McLaren ha venduto una F1 che (ancora) non esiste a un prezzo record",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9378664/mclaren_ha_venduto_una_f1_che_ancora_non_esiste_a_un_prezzo_record",
-      "fonte": "Autosprint",
-      "data": "2026-12-12T19:12:17.367Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/12/133622300-19b4e6aa-13fa-4326-a324-6f79db6f8313.jpg",
-      "sommario": "L'asta organizzata dal team di Woking per la MCL41 è stata un successo, malgrado la vettura venduta ancora non sia stata svelata"
-    },
-    {
-      "id": "206cb270e2df",
-      "serie": "f1",
-      "titolo": "Alpine pensa già al 2027, Briatore: \"Sarò felice solo quando saliremo sul podio\"",
-      "link": "https://www.autosprint.it/news/formula1/2026/12/12-9378124/alpine_pensa_gi_al_2027_briatore_sar_felice_solo_quando_saliremo_sul_podio",
-      "fonte": "Autosprint",
-      "data": "2026-12-12T19:12:17.367Z",
-      "immagine": "https://cdn-autosprint.corrieredellosport.it/img/600/9999/2026/12/11/220409217-dd749a0f-2fef-4b10-ac35-0bb003800c84.jpg",
-      "sommario": "A pochi giorni dal termine della stagione 2026, il team principal di Enstone detta già gli obiettivi per il prossimo campionato non nascondendo le proprie ambizioni"
-    },
-    {
-      "id": "97d3ad13df73",
-      "serie": "motogp",
-      "titolo": "Steiner alla ricerca di uno sponsor per Tech3: \"Dopo Red Bull staremo sulle nostre gambe\"",
-      "link": "https://www.gpone.com/it/2026/12/12/motogp/steiner-alla-ricerca-di-uno-sponsor-per-tech3-dopo-red-bull-staremo-sulle-nostre-gambe.html",
-      "fonte": "GPOne",
-      "data": "2026-12-12T18:11:04.000Z",
-      "immagine": "https://www.gpone.com/sites/default/files/styles/thumb_xl/public/images/2026/article/foto/12/MotoGP/generic/steiner.jpg?itok=mZpoIfwe",
-      "sommario": "Il boss della squadra satellite di KTM è ancora alla ricerca di un title sponsor. “L’esposizione televisiva potrebbe diventare un problema. Se sei sulla moto sbagliata, questo ti crea grossi problemi”"
     }
   ]
 }
